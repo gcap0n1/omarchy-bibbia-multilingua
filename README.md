@@ -8,9 +8,7 @@ verses across your bar — the **complete Bible** (all 66 books) in **9
 translations** and 7 languages, fully **offline**, with a reading popup and a
 one-click language switcher.
 
-<!-- Add a screenshot of the bar widget here as preview.png
 ![preview](preview.png)
--->
 
 ## Features
 
