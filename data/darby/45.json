@@ -1,0 +1,2706 @@
+{
+  "translation": "Darby",
+  "abbreviation": "darby",
+  "lang": "fr",
+  "language": "French",
+  "direction": "LTR",
+  "encoding": "UTF-8",
+  "nr": 45,
+  "name": "Romains",
+  "chapters": [
+    {
+      "chapter": 1,
+      "name": "Romains 1",
+      "verses": [
+        {
+          "chapter": 1,
+          "verse": 1,
+          "name": "Romains 1:1",
+          "text": "Paul, esclave de J\u00e9sus Christ, ap\u00f4tre appel\u00e9, mis \u00e0 part pour l\u2019\u00e9vangile de Dieu "
+        },
+        {
+          "chapter": 1,
+          "verse": 2,
+          "name": "Romains 1:2",
+          "text": "(lequel il avait auparavant promis par ses proph\u00e8tes dans de saintes \u00e9critures), "
+        },
+        {
+          "chapter": 1,
+          "verse": 3,
+          "name": "Romains 1:3",
+          "text": "touchant son Fils (n\u00e9 de la semence de David, selon la chair, "
+        },
+        {
+          "chapter": 1,
+          "verse": 4,
+          "name": "Romains 1:4",
+          "text": "d\u00e9termin\u00e9 Fils de Dieu, en puissance, selon [l\u2019]Esprit de saintet\u00e9, par [la] r\u00e9surrection des morts), J\u00e9sus Christ, notre Seigneur, "
+        },
+        {
+          "chapter": 1,
+          "verse": 5,
+          "name": "Romains 1:5",
+          "text": "par lequel nous avons re\u00e7u gr\u00e2ce et apostolat, pour [l\u2019]ob\u00e9issance de [la] foi parmi toutes les nations, pour son nom, "
+        },
+        {
+          "chapter": 1,
+          "verse": 6,
+          "name": "Romains 1:6",
+          "text": "parmi lesquelles vous aussi, vous \u00eates des appel\u00e9s de J\u00e9sus Christ, "
+        },
+        {
+          "chapter": 1,
+          "verse": 7,
+          "name": "Romains 1:7",
+          "text": "\u2013 \u00e0 tous les bien-aim\u00e9s de Dieu qui sont \u00e0 Rome, saints appel\u00e9s\u00a0: Gr\u00e2ce et paix \u00e0 vous, de la part de Dieu notre P\u00e8re et du seigneur J\u00e9sus Christ\u202f!  "
+        },
+        {
+          "chapter": 1,
+          "verse": 8,
+          "name": "Romains 1:8",
+          "text": "  Premi\u00e8rement, je rends gr\u00e2ces \u00e0 mon Dieu, par J\u00e9sus Christ, pour vous tous, de ce que votre foi est publi\u00e9e dans le monde entier. "
+        },
+        {
+          "chapter": 1,
+          "verse": 9,
+          "name": "Romains 1:9",
+          "text": "Car Dieu, que je sers dans mon esprit dans l\u2019\u00e9vangile de son Fils, m\u2019est t\u00e9moin que sans cesse je fais mention de vous, "
+        },
+        {
+          "chapter": 1,
+          "verse": 10,
+          "name": "Romains 1:10",
+          "text": "demandant toujours dans mes pri\u00e8res, si en quelque mani\u00e8re, maintenant une fois, il me sera accord\u00e9 par la volont\u00e9 de Dieu d\u2019aller vers vous. "
+        },
+        {
+          "chapter": 1,
+          "verse": 11,
+          "name": "Romains 1:11",
+          "text": "Car je d\u00e9sire ardemment de vous voir, afin de vous faire part de quelque don de gr\u00e2ce spirituel, pour que vous soyez affermis, "
+        },
+        {
+          "chapter": 1,
+          "verse": 12,
+          "name": "Romains 1:12",
+          "text": "\u2009c\u2019est-\u00e0-dire pour que nous soyons consol\u00e9s ensemble au milieu de vous, vous et moi, chacun par la foi qui est dans l\u2019autre. "
+        },
+        {
+          "chapter": 1,
+          "verse": 13,
+          "name": "Romains 1:13",
+          "text": "Or je ne veux pas que vous ignoriez, fr\u00e8res, que je me suis souvent propos\u00e9 d\u2019aller vers vous (et que j\u2019en ai \u00e9t\u00e9 emp\u00each\u00e9 jusqu\u2019\u00e0 pr\u00e9sent), afin de recueillir quelque fruit parmi vous aussi, comme parmi les autres nations. "
+        },
+        {
+          "chapter": 1,
+          "verse": 14,
+          "name": "Romains 1:14",
+          "text": "Je suis d\u00e9biteur et envers les Grecs et envers les barbares, et envers les sages et envers les inintelligents\u00a0: "
+        },
+        {
+          "chapter": 1,
+          "verse": 15,
+          "name": "Romains 1:15",
+          "text": "ainsi, pour autant qu\u2019il d\u00e9pend de moi, je suis tout pr\u00eat \u00e0 vous annoncer l\u2019\u00e9vangile, \u00e0 vous aussi qui \u00eates \u00e0 Rome.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 16,
+          "name": "Romains 1:16",
+          "text": "  Car je n\u2019ai pas honte de l\u2019\u00e9vangile\u2009, car il est [la] puissance de Dieu en salut \u00e0 quiconque croit, et au Juif premi\u00e8rement, et au Grec. "
+        },
+        {
+          "chapter": 1,
+          "verse": 17,
+          "name": "Romains 1:17",
+          "text": "Car [la] justice de Dieu y est r\u00e9v\u00e9l\u00e9e sur le principe de la foi pour la foi, selon qu\u2019il est \u00e9crit\u00a0: \u00ab\u00a0Or le juste vivra de foi\u00a0\u00bb.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 18,
+          "name": "Romains 1:18",
+          "text": "  Car [la] col\u00e8re de Dieu est r\u00e9v\u00e9l\u00e9e du ciel contre toute impi\u00e9t\u00e9 et toute iniquit\u00e9 des hommes qui poss\u00e8dent la v\u00e9rit\u00e9 [tout en vivant] dans l\u2019iniquit\u00e9\u00a0: "
+        },
+        {
+          "chapter": 1,
+          "verse": 19,
+          "name": "Romains 1:19",
+          "text": "parce que ce qui peut se conna\u00eetre de Dieu est manifeste parmi eux\u202f; car Dieu le leur a manifest\u00e9\u202f; "
+        },
+        {
+          "chapter": 1,
+          "verse": 20,
+          "name": "Romains 1:20",
+          "text": "car, depuis la fondation du monde, ce qui ne peut se voir de lui, [savoir] et sa puissance \u00e9ternelle et sa divinit\u00e9, se discerne par le moyen de l\u2019intelligence, par les choses qui sont faites, de mani\u00e8re \u00e0 les rendre inexcusables\u00a0: "
+        },
+        {
+          "chapter": 1,
+          "verse": 21,
+          "name": "Romains 1:21",
+          "text": "\u2013 parce que, ayant connu Dieu, ils ne le glorifi\u00e8rent point comme Dieu, ni ne lui rendirent gr\u00e2ces\u202f; mais ils devinrent vains dans leurs raisonnements, et leur c\u0153ur destitu\u00e9 d\u2019intelligence fut rempli de t\u00e9n\u00e8bres\u00a0: "
+        },
+        {
+          "chapter": 1,
+          "verse": 22,
+          "name": "Romains 1:22",
+          "text": "se disant\u2009 sages, ils sont devenus fous, "
+        },
+        {
+          "chapter": 1,
+          "verse": 23,
+          "name": "Romains 1:23",
+          "text": "et ils ont chang\u00e9 la gloire du Dieu incorruptible en la ressemblance de l\u2019image d\u2019un homme corruptible et d\u2019oiseaux et de quadrup\u00e8des et de reptiles. "
+        },
+        {
+          "chapter": 1,
+          "verse": 24,
+          "name": "Romains 1:24",
+          "text": "C\u2019est pourquoi Dieu les a aussi livr\u00e9s, dans les convoitises de leurs c\u0153urs, \u00e0 l\u2019impuret\u00e9, en sorte que leurs corps soient d\u00e9shonor\u00e9s entre eux-m\u00eames\u00a0: "
+        },
+        {
+          "chapter": 1,
+          "verse": 25,
+          "name": "Romains 1:25",
+          "text": "eux qui ont chang\u00e9 la v\u00e9rit\u00e9 de Dieu en mensonge, et ont honor\u00e9 et servi la cr\u00e9ature plut\u00f4t que celui qui l\u2019a cr\u00e9\u00e9e, qui est b\u00e9ni\u2009 \u00e9ternellement. Amen\u202f! "
+        },
+        {
+          "chapter": 1,
+          "verse": 26,
+          "name": "Romains 1:26",
+          "text": "C\u2019est pourquoi Dieu les a livr\u00e9s \u00e0 des passions inf\u00e2mes, car\u2009 leurs femmes ont chang\u00e9 l\u2019usage naturel en celui qui est contre nature\u202f; "
+        },
+        {
+          "chapter": 1,
+          "verse": 27,
+          "name": "Romains 1:27",
+          "text": "et les hommes aussi pareillement, laissant l\u2019usage naturel de la femme, se sont embras\u00e9s dans leur convoitise l\u2019un envers l\u2019autre, commettant l\u2019infamie, m\u00e2les avec m\u00e2les, et recevant en eux-m\u00eames la due r\u00e9compense de leur \u00e9garement. "
+        },
+        {
+          "chapter": 1,
+          "verse": 28,
+          "name": "Romains 1:28",
+          "text": "Et comme ils n\u2019ont pas eu de sens moral pour garder la connaissance de Dieu, Dieu les a livr\u00e9s \u00e0 un esprit r\u00e9prouv\u00e9, pour pratiquer des choses qui ne conviennent pas, "
+        },
+        {
+          "chapter": 1,
+          "verse": 29,
+          "name": "Romains 1:29",
+          "text": "\u00e9tant remplis de toute injustice,\u2009 de m\u00e9chancet\u00e9, de cupidit\u00e9, de malice, \u2013 pleins d\u2019envie, de meurtres, de querelles, de fraude, de mauvaises m\u0153urs, \u2013 d\u00e9lateurs, "
+        },
+        {
+          "chapter": 1,
+          "verse": 30,
+          "name": "Romains 1:30",
+          "text": "m\u00e9disants, ha\u00efssables pour Dieu, outrageux, hautains, vantards, inventeurs de mauvaises choses, d\u00e9sob\u00e9issants \u00e0 leurs parents, "
+        },
+        {
+          "chapter": 1,
+          "verse": 31,
+          "name": "Romains 1:31",
+          "text": "sans intelligence, ne tenant pas ce qu\u2019ils ont promis, sans affection naturelle,\u2009 sans mis\u00e9ricorde, "
+        },
+        {
+          "chapter": 1,
+          "verse": 32,
+          "name": "Romains 1:32",
+          "text": "[et] qui, ayant connu la juste sentence de Dieu, que ceux qui commettent de telles choses sont dignes de mort, non seulement les pratiquent, mais encore trouvent leur plaisir en ceux qui les commettent.   "
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "name": "Romains 2",
+      "verses": [
+        {
+          "chapter": 2,
+          "verse": 1,
+          "name": "Romains 2:1",
+          "text": "C\u2019est pourquoi tu es inexcusable, \u00f4 homme, qui que tu sois qui juges\u202f; car en ce que tu juges autrui, tu te condamnes toi-m\u00eame, puisque toi qui juges, tu commets les m\u00eames choses. "
+        },
+        {
+          "chapter": 2,
+          "verse": 2,
+          "name": "Romains 2:2",
+          "text": "Or nous savons que le jugement de Dieu est selon la v\u00e9rit\u00e9 contre ceux qui commettent de telles choses. "
+        },
+        {
+          "chapter": 2,
+          "verse": 3,
+          "name": "Romains 2:3",
+          "text": "Et penses-tu\u2009, \u00f4 homme qui juges ceux qui commettent de telles choses et qui les pratiques, que tu \u00e9chapperas au jugement de Dieu\u202f? "
+        },
+        {
+          "chapter": 2,
+          "verse": 4,
+          "name": "Romains 2:4",
+          "text": "Ou m\u00e9prises-tu les richesses de sa bont\u00e9, et de sa patience, et de sa longue attente, ne connaissant pas que la bont\u00e9 de Dieu te pousse \u00e0 la repentance\u202f? "
+        },
+        {
+          "chapter": 2,
+          "verse": 5,
+          "name": "Romains 2:5",
+          "text": "Mais, selon ta duret\u00e9 et selon ton c\u0153ur sans repentance, tu amasses pour toi-m\u00eame la col\u00e8re dans le jour de la col\u00e8re et de la r\u00e9v\u00e9lation\u2009 du juste jugement de Dieu, "
+        },
+        {
+          "chapter": 2,
+          "verse": 6,
+          "name": "Romains 2:6",
+          "text": "qui rendra \u00e0 chacun selon ses \u0153uvres\u00a0: "
+        },
+        {
+          "chapter": 2,
+          "verse": 7,
+          "name": "Romains 2:7",
+          "text": "\u2009\u00e0 ceux qui, en pers\u00e9v\u00e9rant dans les bonnes \u0153uvres\u2009, cherchent la gloire et l\u2019honneur et l\u2019incorruptibilit\u00e9, \u2013 la vie \u00e9ternelle\u202f; "
+        },
+        {
+          "chapter": 2,
+          "verse": 8,
+          "name": "Romains 2:8",
+          "text": "mais \u00e0 ceux qui sont disputeurs et qui d\u00e9sob\u00e9issent \u00e0 la v\u00e9rit\u00e9, et ob\u00e9issent \u00e0 l\u2019iniquit\u00e9, \u2013 la col\u00e8re et l\u2019indignation\u202f; "
+        },
+        {
+          "chapter": 2,
+          "verse": 9,
+          "name": "Romains 2:9",
+          "text": "tribulation et angoisse sur toute \u00e2me d\u2019homme qui fait le mal, et du Juif premi\u00e8rement, et du Grec\u202f; "
+        },
+        {
+          "chapter": 2,
+          "verse": 10,
+          "name": "Romains 2:10",
+          "text": "mais gloire et honneur et paix \u00e0 tout [homme] qui fait le bien, et au Juif premi\u00e8rement, et au Grec\u202f; "
+        },
+        {
+          "chapter": 2,
+          "verse": 11,
+          "name": "Romains 2:11",
+          "text": "car il n\u2019y a pas d\u2019acception de personnes aupr\u00e8s de Dieu. "
+        },
+        {
+          "chapter": 2,
+          "verse": 12,
+          "name": "Romains 2:12",
+          "text": "Car tous ceux qui ont p\u00e9ch\u00e9 sans loi, p\u00e9riront aussi sans loi\u202f; et tous ceux qui ont p\u00e9ch\u00e9 sous [la] loi, seront jug\u00e9s par [la] loi "
+        },
+        {
+          "chapter": 2,
+          "verse": 13,
+          "name": "Romains 2:13",
+          "text": "(car ce ne sont pas les auditeurs de la loi qui sont justes devant Dieu\u202f; mais ce sont ceux qui accomplissent la loi qui seront justifi\u00e9s\u202f; "
+        },
+        {
+          "chapter": 2,
+          "verse": 14,
+          "name": "Romains 2:14",
+          "text": "car quand les nations qui n\u2019ont point de loi, font naturellement les choses de la loi, n\u2019ayant pas de loi, elles sont loi \u00e0 elles-m\u00eames, "
+        },
+        {
+          "chapter": 2,
+          "verse": 15,
+          "name": "Romains 2:15",
+          "text": "et elles montrent l\u2019\u0153uvre de la loi, \u00e9crite dans leurs c\u0153urs, leur conscience rendant en m\u00eame temps t\u00e9moignage, et leurs pens\u00e9es s\u2019accusant entre elles, ou aussi s\u2019excusant), "
+        },
+        {
+          "chapter": 2,
+          "verse": 16,
+          "name": "Romains 2:16",
+          "text": "[seront jug\u00e9s, dis-je,] au jour o\u00f9 Dieu jugera par J\u00e9sus Christ les secrets des hommes, selon mon \u00e9vangile.  "
+        },
+        {
+          "chapter": 2,
+          "verse": 17,
+          "name": "Romains 2:17",
+          "text": "  Or si toi, tu portes le nom de Juif, et que tu te reposes enti\u00e8rement sur la loi, et que tu te glorifies en Dieu, "
+        },
+        {
+          "chapter": 2,
+          "verse": 18,
+          "name": "Romains 2:18",
+          "text": "et que tu connaisses la volont\u00e9, et que tu saches discerner les choses excellentes, \u00e9tant instruit par la loi, "
+        },
+        {
+          "chapter": 2,
+          "verse": 19,
+          "name": "Romains 2:19",
+          "text": "et que tu croies que tu es conducteur d\u2019aveugles, lumi\u00e8re de ceux qui sont dans les t\u00e9n\u00e8bres, "
+        },
+        {
+          "chapter": 2,
+          "verse": 20,
+          "name": "Romains 2:20",
+          "text": "instructeur des hommes d\u00e9pourvus d\u2019intelligence, ma\u00eetre de petits enfants, ayant la formule de la connaissance et de la v\u00e9rit\u00e9 dans la loi\u202f; "
+        },
+        {
+          "chapter": 2,
+          "verse": 21,
+          "name": "Romains 2:21",
+          "text": "toi donc qui enseignes les autres, ne t\u2019enseignes-tu pas toi-m\u00eame\u202f? Toi qui pr\u00eaches qu\u2019on ne doit pas d\u00e9rober, d\u00e9robes-tu\u202f? "
+        },
+        {
+          "chapter": 2,
+          "verse": 22,
+          "name": "Romains 2:22",
+          "text": "Toi qui dis qu\u2019on ne doit pas commettre adult\u00e8re, commets-tu adult\u00e8re\u202f? Toi qui as en abomination les idoles, commets-tu des sacril\u00e8ges\u202f? "
+        },
+        {
+          "chapter": 2,
+          "verse": 23,
+          "name": "Romains 2:23",
+          "text": "Toi qui te glorifies en [la] loi, d\u00e9shonores-tu Dieu par la transgression de la loi\u202f? "
+        },
+        {
+          "chapter": 2,
+          "verse": 24,
+          "name": "Romains 2:24",
+          "text": "Car le nom de Dieu est blasph\u00e9m\u00e9 \u00e0 cause de vous parmi les nations, comme il est \u00e9crit. "
+        },
+        {
+          "chapter": 2,
+          "verse": 25,
+          "name": "Romains 2:25",
+          "text": "Car en effet [la] circoncision est profitable si tu accomplis [la] loi\u202f; mais si tu es transgresseur de [la] loi, ta circoncision est devenue incirconcision. "
+        },
+        {
+          "chapter": 2,
+          "verse": 26,
+          "name": "Romains 2:26",
+          "text": "Si donc l\u2019incirconcision garde les exigences de la loi, son incirconcision ne sera-t-elle pas compt\u00e9e pour circoncision\u202f; "
+        },
+        {
+          "chapter": 2,
+          "verse": 27,
+          "name": "Romains 2:27",
+          "text": "et l\u2019incirconcision qui l\u2019est par nature, en accomplissant la loi, ne te jugera-t-elle pas, toi qui, dans la lettre et la circoncision, es transgresseur de [la] loi\u202f? "
+        },
+        {
+          "chapter": 2,
+          "verse": 28,
+          "name": "Romains 2:28",
+          "text": "Car celui-l\u00e0 n\u2019est pas Juif qui l\u2019est au-dehors, et celle-l\u00e0 n\u2019est pas la circoncision qui l\u2019est au-dehors dans la chair\u202f; "
+        },
+        {
+          "chapter": 2,
+          "verse": 29,
+          "name": "Romains 2:29",
+          "text": "mais celui-l\u00e0 est Juif qui l\u2019est au-dedans, et la circoncision est du c\u0153ur, en esprit, non pas dans la lettre\u202f; et la louange de ce [Juif] ne vient pas des hommes, mais de Dieu.   "
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "name": "Romains 3",
+      "verses": [
+        {
+          "chapter": 3,
+          "verse": 1,
+          "name": "Romains 3:1",
+          "text": "Quel est donc l\u2019avantage du Juif, ou quel est le profit de la circoncision\u202f? "
+        },
+        {
+          "chapter": 3,
+          "verse": 2,
+          "name": "Romains 3:2",
+          "text": "\u2013 Grand de toute mani\u00e8re, et d\u2019abord en ce que les oracles de Dieu leur ont \u00e9t\u00e9 confi\u00e9s. "
+        },
+        {
+          "chapter": 3,
+          "verse": 3,
+          "name": "Romains 3:3",
+          "text": "Quoi donc\u202f? Si quelques-uns n\u2019ont pas cru, leur incr\u00e9dulit\u00e9 annulera-t-elle la fid\u00e9lit\u00e9 de Dieu\u202f? "
+        },
+        {
+          "chapter": 3,
+          "verse": 4,
+          "name": "Romains 3:4",
+          "text": "Qu\u2019ainsi n\u2019advienne\u202f! mais que Dieu soit vrai et tout homme menteur, selon ce qui est \u00e9crit\u00a0: \u00ab\u00a0En sorte que tu sois justifi\u00e9 dans tes paroles, et que tu aies gain de cause quand tu es jug\u00e9\u00a0\u00bb. "
+        },
+        {
+          "chapter": 3,
+          "verse": 5,
+          "name": "Romains 3:5",
+          "text": "Mais si notre injustice constate la justice de Dieu, que dirons-nous\u202f? Dieu est-il injuste quand il donne cours \u00e0 la col\u00e8re\u202f? \u2013 Je parle selon l\u2019homme. "
+        },
+        {
+          "chapter": 3,
+          "verse": 6,
+          "name": "Romains 3:6",
+          "text": "\u2013 Qu\u2019ainsi n\u2019advienne\u202f! puisqu\u2019[alors], comment Dieu jugera-t-il le monde\u202f? "
+        },
+        {
+          "chapter": 3,
+          "verse": 7,
+          "name": "Romains 3:7",
+          "text": "Car si la v\u00e9rit\u00e9 de Dieu dans mon mensonge a abond\u00e9 pour sa gloire, pourquoi moi aussi suis-je encore jug\u00e9 comme p\u00e9cheur\u202f? "
+        },
+        {
+          "chapter": 3,
+          "verse": 8,
+          "name": "Romains 3:8",
+          "text": "Et non, comme nous sommes calomnieusement accus\u00e9s et que quelques-uns pr\u00e9tendent que nous disons\u00a0: Faisons du mal, afin qu\u2019arrive le bien\u202f? \u2013 desquels le jugement est juste.  "
+        },
+        {
+          "chapter": 3,
+          "verse": 9,
+          "name": "Romains 3:9",
+          "text": "  Quoi donc\u202f? Sommes-nous plus excellents\u202f? Nullement. Car nous avons d\u00e9j\u00e0 accus\u00e9 et Juifs et Grecs d\u2019\u00eatre tous sous [le] p\u00e9ch\u00e9, "
+        },
+        {
+          "chapter": 3,
+          "verse": 10,
+          "name": "Romains 3:10",
+          "text": "selon qu\u2019il est \u00e9crit\u00a0: \u00ab\u00a0Il n\u2019y a point de juste, non pas m\u00eame un seul\u202f; "
+        },
+        {
+          "chapter": 3,
+          "verse": 11,
+          "name": "Romains 3:11",
+          "text": "il n\u2019y a personne qui ait de l\u2019intelligence, il n\u2019y a personne qui recherche Dieu\u202f; "
+        },
+        {
+          "chapter": 3,
+          "verse": 12,
+          "name": "Romains 3:12",
+          "text": "ils se sont tous d\u00e9tourn\u00e9s, ils se sont tous ensemble rendus inutiles\u202f; il n\u2019y en a aucun qui exerce la bont\u00e9, il n\u2019y en a pas m\u00eame un seul\u00a0\u00bb\u202f; "
+        },
+        {
+          "chapter": 3,
+          "verse": 13,
+          "name": "Romains 3:13",
+          "text": "\u00ab\u00a0c\u2019est un s\u00e9pulcre ouvert que leur gosier\u202f; ils ont frauduleusement us\u00e9 de leurs langues\u00a0\u00bb\u202f; \u00ab\u00a0il y a du venin d\u2019aspic sous leurs l\u00e8vres\u00a0\u00bb\u202f; "
+        },
+        {
+          "chapter": 3,
+          "verse": 14,
+          "name": "Romains 3:14",
+          "text": "\u00ab\u00a0et leur bouche est pleine de mal\u00e9diction et d\u2019amertume\u00a0\u00bb\u202f; "
+        },
+        {
+          "chapter": 3,
+          "verse": 15,
+          "name": "Romains 3:15",
+          "text": "\u00ab\u00a0leurs pieds sont rapides pour verser le sang\u202f; "
+        },
+        {
+          "chapter": 3,
+          "verse": 16,
+          "name": "Romains 3:16",
+          "text": "la destruction et la mis\u00e8re sont dans leurs voies, "
+        },
+        {
+          "chapter": 3,
+          "verse": 17,
+          "name": "Romains 3:17",
+          "text": "et ils n\u2019ont point connu la voie de la paix\u00a0\u00bb\u202f; "
+        },
+        {
+          "chapter": 3,
+          "verse": 18,
+          "name": "Romains 3:18",
+          "text": "\u00ab\u00a0il n\u2019y a point de crainte de Dieu devant leurs yeux\u00a0\u00bb. "
+        },
+        {
+          "chapter": 3,
+          "verse": 19,
+          "name": "Romains 3:19",
+          "text": "Or nous savons que tout ce que la loi dit, elle le dit \u00e0 ceux qui sont sous la loi, afin que toute bouche soit ferm\u00e9e, et que tout le monde soit coupable devant Dieu. "
+        },
+        {
+          "chapter": 3,
+          "verse": 20,
+          "name": "Romains 3:20",
+          "text": "C\u2019est pourquoi nulle chair ne sera justifi\u00e9e devant lui par des \u0153uvres de loi, car par [la] loi est la connaissance du p\u00e9ch\u00e9.  "
+        },
+        {
+          "chapter": 3,
+          "verse": 21,
+          "name": "Romains 3:21",
+          "text": "  Mais maintenant, sans loi, [la] justice de Dieu est manifest\u00e9e, t\u00e9moignage lui \u00e9tant rendu par la loi et [par] les proph\u00e8tes, "
+        },
+        {
+          "chapter": 3,
+          "verse": 22,
+          "name": "Romains 3:22",
+          "text": "\u2009[la] justice, dis-je, de Dieu par [la] foi en J\u00e9sus Christ envers tous, et sur tous ceux qui croient\u202f; car il n\u2019y a pas de diff\u00e9rence, "
+        },
+        {
+          "chapter": 3,
+          "verse": 23,
+          "name": "Romains 3:23",
+          "text": "car tous ont p\u00e9ch\u00e9 et n\u2019atteignent pas \u00e0 la gloire de Dieu, "
+        },
+        {
+          "chapter": 3,
+          "verse": 24,
+          "name": "Romains 3:24",
+          "text": "\u2013 \u00e9tant justifi\u00e9s gratuitement par sa gr\u00e2ce, par la r\u00e9demption qui est dans le christ J\u00e9sus, "
+        },
+        {
+          "chapter": 3,
+          "verse": 25,
+          "name": "Romains 3:25",
+          "text": "lequel Dieu a pr\u00e9sent\u00e9 pour propitiatoire, par la foi en son sang, afin de montrer sa justice \u00e0 cause du support des p\u00e9ch\u00e9s pr\u00e9c\u00e9dents "
+        },
+        {
+          "chapter": 3,
+          "verse": 26,
+          "name": "Romains 3:26",
+          "text": "dans la patience de Dieu, afin de montrer, [dis-je], sa justice dans le temps pr\u00e9sent, en sorte qu\u2019il soit juste et justifiant celui qui est de la foi de J\u00e9sus.  "
+        },
+        {
+          "chapter": 3,
+          "verse": 27,
+          "name": "Romains 3:27",
+          "text": "  O\u00f9 donc est la vanterie\u202f? \u2013 Elle a \u00e9t\u00e9 exclue. \u2013 Par quelle loi\u202f? \u2013 celle des \u0153uvres\u202f? \u2013 Non, mais par la loi de la foi\u202f; "
+        },
+        {
+          "chapter": 3,
+          "verse": 28,
+          "name": "Romains 3:28",
+          "text": "car nous concluons que l\u2019homme est justifi\u00e9 par [la] foi, sans \u0153uvres de loi. "
+        },
+        {
+          "chapter": 3,
+          "verse": 29,
+          "name": "Romains 3:29",
+          "text": "[Dieu] est-il seulement le Dieu des Juifs\u202f? ne l\u2019est-il pas aussi des nations\u202f? \u2013 Certes, aussi des nations\u202f; "
+        },
+        {
+          "chapter": 3,
+          "verse": 30,
+          "name": "Romains 3:30",
+          "text": "puisque c\u2019est un seul Dieu qui justifiera la circoncision sur le principe de [la] foi et l\u2019incirconcision par la foi. "
+        },
+        {
+          "chapter": 3,
+          "verse": 31,
+          "name": "Romains 3:31",
+          "text": "Annulons-nous donc [la] loi par la foi\u202f? Qu\u2019ainsi n\u2019advienne\u202f! au contraire, nous \u00e9tablissons [la] loi.   "
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "name": "Romains 4",
+      "verses": [
+        {
+          "chapter": 4,
+          "verse": 1,
+          "name": "Romains 4:1",
+          "text": "Que dirons-nous donc que, selon la chair, Abraham notre p\u00e8re a trouv\u00e9\u202f? "
+        },
+        {
+          "chapter": 4,
+          "verse": 2,
+          "name": "Romains 4:2",
+          "text": "Car si Abraham a \u00e9t\u00e9 justifi\u00e9 sur le principe des \u0153uvres, il a de quoi se glorifier, mais non pas relativement \u00e0 Dieu\u202f; "
+        },
+        {
+          "chapter": 4,
+          "verse": 3,
+          "name": "Romains 4:3",
+          "text": "car que dit l\u2019\u00e9criture\u202f? \u00ab\u00a0Et Abraham crut Dieu, et cela lui fut compt\u00e9 \u00e0 justice\u00a0\u00bb. "
+        },
+        {
+          "chapter": 4,
+          "verse": 4,
+          "name": "Romains 4:4",
+          "text": "Or \u00e0 celui qui fait des \u0153uvres, le salaire n\u2019est pas compt\u00e9 \u00e0 titre de gr\u00e2ce, mais \u00e0 titre de chose due\u202f; "
+        },
+        {
+          "chapter": 4,
+          "verse": 5,
+          "name": "Romains 4:5",
+          "text": "mais \u00e0 celui qui ne fait pas des \u0153uvres, mais qui croit en celui qui justifie l\u2019impie, sa foi [lui] est compt\u00e9e \u00e0 justice\u202f; "
+        },
+        {
+          "chapter": 4,
+          "verse": 6,
+          "name": "Romains 4:6",
+          "text": "ainsi que David aussi exprime la b\u00e9atitude de l\u2019homme \u00e0 qui Dieu compte la justice sans \u0153uvres\u00a0: "
+        },
+        {
+          "chapter": 4,
+          "verse": 7,
+          "name": "Romains 4:7",
+          "text": "\u00ab\u00a0Bienheureux ceux dont les iniquit\u00e9s ont \u00e9t\u00e9 pardonn\u00e9es et dont les p\u00e9ch\u00e9s ont \u00e9t\u00e9 couverts\u202f; "
+        },
+        {
+          "chapter": 4,
+          "verse": 8,
+          "name": "Romains 4:8",
+          "text": "bienheureux l\u2019homme \u00e0 qui le \u2736Seigneur ne compte point le p\u00e9ch\u00e9\u00a0\u00bb.  "
+        },
+        {
+          "chapter": 4,
+          "verse": 9,
+          "name": "Romains 4:9",
+          "text": "  Cette b\u00e9atitude donc [vient-elle] sur la circoncision ou aussi sur l\u2019incirconcision\u202f? Car nous disons que la foi fut compt\u00e9e \u00e0 Abraham \u00e0 justice. "
+        },
+        {
+          "chapter": 4,
+          "verse": 10,
+          "name": "Romains 4:10",
+          "text": "Comment donc lui fut-elle compt\u00e9e\u202f? quand il \u00e9tait dans la circoncision, ou dans l\u2019incirconcision\u202f? \u2013 Non pas dans la circoncision, mais dans l\u2019incirconcision. "
+        },
+        {
+          "chapter": 4,
+          "verse": 11,
+          "name": "Romains 4:11",
+          "text": "Et il re\u00e7ut le signe de la circoncision, comme sceau de la justice de la foi qu\u2019[il avait] dans l\u2019incirconcision, pour qu\u2019il soit le p\u00e8re de tous ceux qui croient \u00e9tant dans l\u2019incirconcision, pour que la justice leur soit aussi compt\u00e9e, "
+        },
+        {
+          "chapter": 4,
+          "verse": 12,
+          "name": "Romains 4:12",
+          "text": "et qu\u2019il soit p\u00e8re de circoncision, non seulement pour ceux qui sont de la circoncision, mais aussi pour ceux qui marchent sur les traces de la foi qu\u2019a eue notre p\u00e8re Abraham, dans l\u2019incirconcision.  "
+        },
+        {
+          "chapter": 4,
+          "verse": 13,
+          "name": "Romains 4:13",
+          "text": "  Car ce n\u2019est pas par [la] loi que la promesse d\u2019\u00eatre h\u00e9ritier\u2009 du monde [a \u00e9t\u00e9 faite] \u00e0 Abraham ou \u00e0 sa semence, mais par [la] justice de [la] foi. "
+        },
+        {
+          "chapter": 4,
+          "verse": 14,
+          "name": "Romains 4:14",
+          "text": "Car si ceux qui sont du principe de [la] loi sont h\u00e9ritiers, la foi est rendue vaine et la promesse annul\u00e9e\u202f; "
+        },
+        {
+          "chapter": 4,
+          "verse": 15,
+          "name": "Romains 4:15",
+          "text": "car [la] loi produit la col\u00e8re, mais l\u00e0 o\u00f9 il n\u2019y a pas de loi, il n\u2019y a pas non plus de transgression. "
+        },
+        {
+          "chapter": 4,
+          "verse": 16,
+          "name": "Romains 4:16",
+          "text": "Pour cette raison, [c\u2019est] sur le principe de [la] foi, afin que [ce soit] selon [la] gr\u00e2ce, pour que la promesse soit assur\u00e9e \u00e0 toute la semence, non seulement \u00e0 celle qui est de la loi, mais aussi \u00e0 celle qui est de la foi d\u2019Abraham, lequel est p\u00e8re de nous tous "
+        },
+        {
+          "chapter": 4,
+          "verse": 17,
+          "name": "Romains 4:17",
+          "text": "(selon qu\u2019il est \u00e9crit\u00a0: \u00ab\u00a0Je t\u2019ai \u00e9tabli p\u00e8re de plusieurs nations\u00a0\u00bb), devant Dieu qu\u2019il a cru, \u2013 qui fait vivre les morts et appelle les choses qui ne sont point comme si elles \u00e9taient, "
+        },
+        {
+          "chapter": 4,
+          "verse": 18,
+          "name": "Romains 4:18",
+          "text": "\u2013 qui, contre esp\u00e9rance, crut avec esp\u00e9rance, pour devenir\u2009 p\u00e8re de plusieurs nations, selon ce qui a \u00e9t\u00e9 dit\u00a0: \u00ab\u00a0Ainsi sera ta semence\u00a0\u00bb. "
+        },
+        {
+          "chapter": 4,
+          "verse": 19,
+          "name": "Romains 4:19",
+          "text": "Et n\u2019\u00e9tant pas faible dans la foi, il n\u2019eut pas \u00e9gard \u00e0 son propre corps d\u00e9j\u00e0 amorti, \u00e2g\u00e9 qu\u2019il \u00e9tait d\u2019environ 100 ans, ni \u00e0 l\u2019\u00e9tat de mort du sein de Sara\u202f; "
+        },
+        {
+          "chapter": 4,
+          "verse": 20,
+          "name": "Romains 4:20",
+          "text": "et il ne forma point de doute sur la promesse de Dieu par incr\u00e9dulit\u00e9, mais il fut fortifi\u00e9 dans la foi, donnant gloire \u00e0 Dieu, "
+        },
+        {
+          "chapter": 4,
+          "verse": 21,
+          "name": "Romains 4:21",
+          "text": "et \u00e9tant pleinement persuad\u00e9 que ce qu\u2019il a promis, il est puissant aussi pour l\u2019accomplir. "
+        },
+        {
+          "chapter": 4,
+          "verse": 22,
+          "name": "Romains 4:22",
+          "text": "C\u2019est pourquoi aussi cela lui a \u00e9t\u00e9 compt\u00e9 \u00e0 justice. "
+        },
+        {
+          "chapter": 4,
+          "verse": 23,
+          "name": "Romains 4:23",
+          "text": "Or ce n\u2019est pas pour lui seul qu\u2019il a \u00e9t\u00e9 \u00e9crit que cela lui a \u00e9t\u00e9 compt\u00e9, "
+        },
+        {
+          "chapter": 4,
+          "verse": 24,
+          "name": "Romains 4:24",
+          "text": "mais aussi pour nous, \u00e0 qui il sera compt\u00e9, \u00e0 nous qui croyons en celui qui a ressuscit\u00e9 d\u2019entre les morts J\u00e9sus notre Seigneur, "
+        },
+        {
+          "chapter": 4,
+          "verse": 25,
+          "name": "Romains 4:25",
+          "text": "lequel a \u00e9t\u00e9 livr\u00e9 pour nos fautes et a \u00e9t\u00e9 ressuscit\u00e9 pour notre justification.   "
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "name": "Romains 5",
+      "verses": [
+        {
+          "chapter": 5,
+          "verse": 1,
+          "name": "Romains 5:1",
+          "text": "Ayant donc \u00e9t\u00e9 justifi\u00e9s sur le principe de la foi, nous avons la paix avec Dieu par notre seigneur J\u00e9sus Christ, "
+        },
+        {
+          "chapter": 5,
+          "verse": 2,
+          "name": "Romains 5:2",
+          "text": "par lequel nous avons trouv\u00e9 aussi acc\u00e8s, par la foi, \u00e0 cette faveur dans laquelle nous sommes, et nous nous glorifions dans l\u2019esp\u00e9rance de la gloire de Dieu.  "
+        },
+        {
+          "chapter": 5,
+          "verse": 3,
+          "name": "Romains 5:3",
+          "text": "  Et non seulement [cela], mais aussi nous nous glorifions dans les tribulations, sachant que la tribulation produit la patience, "
+        },
+        {
+          "chapter": 5,
+          "verse": 4,
+          "name": "Romains 5:4",
+          "text": "et la patience l\u2019exp\u00e9rience, et l\u2019exp\u00e9rience l\u2019esp\u00e9rance\u202f; "
+        },
+        {
+          "chapter": 5,
+          "verse": 5,
+          "name": "Romains 5:5",
+          "text": "et l\u2019esp\u00e9rance ne rend point honteux, parce que l\u2019amour de Dieu est vers\u00e9 dans nos c\u0153urs par l\u2019Esprit Saint qui nous a \u00e9t\u00e9 donn\u00e9. "
+        },
+        {
+          "chapter": 5,
+          "verse": 6,
+          "name": "Romains 5:6",
+          "text": "Car Christ, alors que nous \u00e9tions encore sans force, au temps convenable, est mort pour des impies. "
+        },
+        {
+          "chapter": 5,
+          "verse": 7,
+          "name": "Romains 5:7",
+          "text": "Car \u00e0 peine, pour un juste, quelqu\u2019un mourra-t-il, (car pour l\u2019homme de bien, peut-\u00eatre, quelqu\u2019un se r\u00e9soudrait m\u00eame \u00e0 mourir)\u202f; "
+        },
+        {
+          "chapter": 5,
+          "verse": 8,
+          "name": "Romains 5:8",
+          "text": "mais Dieu constate son amour \u00e0 lui envers nous, en ce que, lorsque nous \u00e9tions encore p\u00e9cheurs, Christ est mort pour nous. "
+        },
+        {
+          "chapter": 5,
+          "verse": 9,
+          "name": "Romains 5:9",
+          "text": "Beaucoup plut\u00f4t donc, ayant \u00e9t\u00e9 maintenant justifi\u00e9s par son sang, serons-nous sauv\u00e9s de la col\u00e8re par lui. "
+        },
+        {
+          "chapter": 5,
+          "verse": 10,
+          "name": "Romains 5:10",
+          "text": "Car si, \u00e9tant ennemis, nous avons \u00e9t\u00e9 r\u00e9concili\u00e9s avec Dieu par la mort de son Fils, beaucoup plut\u00f4t, ayant \u00e9t\u00e9 r\u00e9concili\u00e9s, serons-nous sauv\u00e9s par sa vie.  "
+        },
+        {
+          "chapter": 5,
+          "verse": 11,
+          "name": "Romains 5:11",
+          "text": "  Et non seulement [cela], mais aussi nous nous glorifions en Dieu par notre seigneur J\u00e9sus Christ, par lequel nous avons maintenant re\u00e7u la r\u00e9conciliation.  "
+        },
+        {
+          "chapter": 5,
+          "verse": 12,
+          "name": "Romains 5:12",
+          "text": "   C\u2019est pourquoi, comme par un seul homme le p\u00e9ch\u00e9 est entr\u00e9 dans le monde, et par le p\u00e9ch\u00e9 la mort, et qu\u2019ainsi la mort a pass\u00e9 \u00e0 tous les hommes, en ce que tous ont p\u00e9ch\u00e9\u2026 "
+        },
+        {
+          "chapter": 5,
+          "verse": 13,
+          "name": "Romains 5:13",
+          "text": " (car jusqu\u2019\u00e0 [la] loi [le] p\u00e9ch\u00e9 \u00e9tait dans le monde\u202f; mais [le] p\u00e9ch\u00e9 n\u2019est pas mis en compte quand il n\u2019y a pas de loi\u202f; "
+        },
+        {
+          "chapter": 5,
+          "verse": 14,
+          "name": "Romains 5:14",
+          "text": "mais la mort r\u00e9gna depuis Adam jusqu\u2019\u00e0 Mo\u00efse, m\u00eame sur ceux qui ne p\u00e9ch\u00e8rent pas selon la ressemblance de la transgression d\u2019Adam, qui est la figure de celui qui devait venir. "
+        },
+        {
+          "chapter": 5,
+          "verse": 15,
+          "name": "Romains 5:15",
+          "text": "Mais n\u2019en est-il pas\u2009 du don de gr\u00e2ce comme de la faute\u202f? car si, par la faute d\u2019un seul,\u2009 plusieurs sont morts, beaucoup plut\u00f4t la gr\u00e2ce de Dieu et le don ont abond\u00e9 envers\u2009 plusieurs, par la gr\u00e2ce qui est d\u2019un seul homme, J\u00e9sus Christ. "
+        },
+        {
+          "chapter": 5,
+          "verse": 16,
+          "name": "Romains 5:16",
+          "text": "Et n\u2019en est-il pas du don comme [de ce qui est arriv\u00e9] par un seul qui a p\u00e9ch\u00e9\u202f? car\u2009 le jugement vient d\u2019un seul en condamnation, \u2013 mais le don de gr\u00e2ce, de plusieurs fautes, en justification. "
+        },
+        {
+          "chapter": 5,
+          "verse": 17,
+          "name": "Romains 5:17",
+          "text": "Car si, par la faute d\u2019un seul, la mort a r\u00e9gn\u00e9 par un seul, beaucoup plut\u00f4t ceux qui re\u00e7oivent l\u2019abondance de la gr\u00e2ce et du don de la justice, r\u00e9gneront-ils en vie par un seul, J\u00e9sus Christ)\u202f; "
+        },
+        {
+          "chapter": 5,
+          "verse": 18,
+          "name": "Romains 5:18",
+          "text": "ainsi donc, comme par une seule faute [les cons\u00e9quences de cette faute furent] envers tous les hommes en condamnation, ainsi aussi par une seule justice [les cons\u00e9quences de cette justice furent] envers tous les hommes en justification de vie. "
+        },
+        {
+          "chapter": 5,
+          "verse": 19,
+          "name": "Romains 5:19",
+          "text": "Car comme par la d\u00e9sob\u00e9issance d\u2019un seul homme plusieurs ont \u00e9t\u00e9 constitu\u00e9s p\u00e9cheurs, ainsi aussi par l\u2019ob\u00e9issance d\u2019un seul, plusieurs seront constitu\u00e9s justes. "
+        },
+        {
+          "chapter": 5,
+          "verse": 20,
+          "name": "Romains 5:20",
+          "text": "Or [la] loi est intervenue afin que la faute abonde\u202f; mais l\u00e0 o\u00f9 le p\u00e9ch\u00e9 abondait, la gr\u00e2ce a surabond\u00e9, "
+        },
+        {
+          "chapter": 5,
+          "verse": 21,
+          "name": "Romains 5:21",
+          "text": "afin que, comme le p\u00e9ch\u00e9 a r\u00e9gn\u00e9 par la mort, ainsi aussi la gr\u00e2ce r\u00e8gne par [la] justice pour [la] vie \u00e9ternelle par J\u00e9sus Christ notre Seigneur.   "
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "name": "Romains 6",
+      "verses": [
+        {
+          "chapter": 6,
+          "verse": 1,
+          "name": "Romains 6:1",
+          "text": "Que dirons-nous donc\u202f? Demeurerions-nous dans le p\u00e9ch\u00e9 afin que la gr\u00e2ce abonde\u202f? "
+        },
+        {
+          "chapter": 6,
+          "verse": 2,
+          "name": "Romains 6:2",
+          "text": "\u2013 Qu\u2019ainsi n\u2019advienne\u202f! Nous qui sommes morts au p\u00e9ch\u00e9, comment vivrons-nous encore dans le p\u00e9ch\u00e9\u202f? "
+        },
+        {
+          "chapter": 6,
+          "verse": 3,
+          "name": "Romains 6:3",
+          "text": "\u2013\u2009 Ignorez-vous que nous tous qui avons \u00e9t\u00e9 baptis\u00e9s pour le christ J\u00e9sus, nous avons \u00e9t\u00e9 baptis\u00e9s pour sa mort\u202f? "
+        },
+        {
+          "chapter": 6,
+          "verse": 4,
+          "name": "Romains 6:4",
+          "text": "Nous avons donc \u00e9t\u00e9 ensevelis avec lui par le bapt\u00eame, pour la mort, afin que comme Christ a \u00e9t\u00e9 ressuscit\u00e9 d\u2019entre les morts par la gloire du P\u00e8re, ainsi nous aussi nous marchions en nouveaut\u00e9 de vie. "
+        },
+        {
+          "chapter": 6,
+          "verse": 5,
+          "name": "Romains 6:5",
+          "text": "Car si nous avons \u00e9t\u00e9 identifi\u00e9s avec lui dans la ressemblance de sa mort, nous le serons donc aussi [dans la ressemblance] de [sa] r\u00e9surrection\u202f; "
+        },
+        {
+          "chapter": 6,
+          "verse": 6,
+          "name": "Romains 6:6",
+          "text": "sachant ceci, que notre vieil homme a \u00e9t\u00e9 crucifi\u00e9 avec lui, afin que le corps du p\u00e9ch\u00e9 soit annul\u00e9, pour que nous ne servions plus le p\u00e9ch\u00e9. "
+        },
+        {
+          "chapter": 6,
+          "verse": 7,
+          "name": "Romains 6:7",
+          "text": "Car celui qui est mort est justifi\u00e9 du p\u00e9ch\u00e9. "
+        },
+        {
+          "chapter": 6,
+          "verse": 8,
+          "name": "Romains 6:8",
+          "text": "Or si nous sommes morts avec Christ, nous croyons que nous vivrons aussi avec lui, "
+        },
+        {
+          "chapter": 6,
+          "verse": 9,
+          "name": "Romains 6:9",
+          "text": "sachant que Christ, ayant \u00e9t\u00e9 ressuscit\u00e9 d\u2019entre les morts, ne meurt plus\u202f; la mort ne domine plus sur lui. "
+        },
+        {
+          "chapter": 6,
+          "verse": 10,
+          "name": "Romains 6:10",
+          "text": "Car en ce qu\u2019il est mort, il est mort une fois pour toutes au p\u00e9ch\u00e9\u202f; mais en ce qu\u2019il vit, il vit \u00e0 Dieu. "
+        },
+        {
+          "chapter": 6,
+          "verse": 11,
+          "name": "Romains 6:11",
+          "text": "De m\u00eame vous aussi,\u2009 tenez-vous vous-m\u00eames pour\u2009 morts au p\u00e9ch\u00e9, mais pour vivants \u00e0 Dieu dans le christ J\u00e9sus\u2009.  "
+        },
+        {
+          "chapter": 6,
+          "verse": 12,
+          "name": "Romains 6:12",
+          "text": "  Que le p\u00e9ch\u00e9 donc ne r\u00e8gne point dans votre corps mortel pour que vous ob\u00e9issiez aux convoitises de celui-ci\u202f; "
+        },
+        {
+          "chapter": 6,
+          "verse": 13,
+          "name": "Romains 6:13",
+          "text": "et ne livrez pas vos membres au p\u00e9ch\u00e9 comme instruments d\u2019iniquit\u00e9, mais livrez-vous vous-m\u00eames \u00e0 Dieu, comme d\u2019entre les morts \u00e9tant [faits] vivants, \u2013 et vos membres \u00e0 Dieu, comme instruments de justice. "
+        },
+        {
+          "chapter": 6,
+          "verse": 14,
+          "name": "Romains 6:14",
+          "text": "Car le p\u00e9ch\u00e9 ne dominera pas sur vous, parce que vous n\u2019\u00eates pas sous [la] loi, mais sous [la] gr\u00e2ce.  "
+        },
+        {
+          "chapter": 6,
+          "verse": 15,
+          "name": "Romains 6:15",
+          "text": "  Quoi donc\u202f! p\u00e9cherions-nous, parce que nous ne sommes pas sous [la] loi, mais sous [la] gr\u00e2ce\u202f? \u2013 Qu\u2019ainsi n\u2019advienne\u202f! "
+        },
+        {
+          "chapter": 6,
+          "verse": 16,
+          "name": "Romains 6:16",
+          "text": "Ne savez-vous pas qu\u2019\u00e0 quiconque vous vous livrez vous-m\u00eames comme esclaves pour ob\u00e9ir, vous \u00eates esclaves de celui \u00e0 qui vous ob\u00e9issez, soit du p\u00e9ch\u00e9 pour [la] mort, soit de l\u2019ob\u00e9issance pour [la] justice. "
+        },
+        {
+          "chapter": 6,
+          "verse": 17,
+          "name": "Romains 6:17",
+          "text": "Or gr\u00e2ces \u00e0 Dieu de ce que vous \u00e9tiez esclaves du p\u00e9ch\u00e9, mais de ce que [ensuite] vous avez ob\u00e9i de c\u0153ur \u00e0 la forme de doctrine dans laquelle vous avez \u00e9t\u00e9 instruits. "
+        },
+        {
+          "chapter": 6,
+          "verse": 18,
+          "name": "Romains 6:18",
+          "text": "Mais ayant \u00e9t\u00e9 affranchis du p\u00e9ch\u00e9, vous avez \u00e9t\u00e9 asservis \u00e0 la justice "
+        },
+        {
+          "chapter": 6,
+          "verse": 19,
+          "name": "Romains 6:19",
+          "text": "(je parle \u00e0 la fa\u00e7on des hommes, \u00e0 cause de l\u2019infirmit\u00e9 de votre chair). Car ainsi que vous avez livr\u00e9 vos membres comme esclaves \u00e0 l\u2019impuret\u00e9 et \u00e0 l\u2019iniquit\u00e9 pour l\u2019iniquit\u00e9, ainsi livrez maintenant vos membres comme esclaves \u00e0 la justice pour la saintet\u00e9. "
+        },
+        {
+          "chapter": 6,
+          "verse": 20,
+          "name": "Romains 6:20",
+          "text": "Car lorsque vous \u00e9tiez esclaves du p\u00e9ch\u00e9, vous \u00e9tiez libres \u00e0 l\u2019\u00e9gard de la justice. "
+        },
+        {
+          "chapter": 6,
+          "verse": 21,
+          "name": "Romains 6:21",
+          "text": "Quel fruit donc aviez-vous alors des choses dont maintenant vous avez honte\u202f? car la fin de ces choses est la mort. "
+        },
+        {
+          "chapter": 6,
+          "verse": 22,
+          "name": "Romains 6:22",
+          "text": "\u2013 Mais maintenant, ayant \u00e9t\u00e9 affranchis du p\u00e9ch\u00e9 et asservis \u00e0 Dieu, vous avez votre fruit dans la saintet\u00e9 et pour fin la vie \u00e9ternelle. "
+        },
+        {
+          "chapter": 6,
+          "verse": 23,
+          "name": "Romains 6:23",
+          "text": "Car les gages du p\u00e9ch\u00e9, c\u2019est la mort\u202f; mais le don de gr\u00e2ce de Dieu, c\u2019est la vie \u00e9ternelle dans le christ J\u00e9sus, notre Seigneur.   "
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "name": "Romains 7",
+      "verses": [
+        {
+          "chapter": 7,
+          "verse": 1,
+          "name": "Romains 7:1",
+          "text": "\u2009Ignorez-vous, fr\u00e8res, (car je parle \u00e0 gens qui entendent ce que c\u2019est que [la] loi,) que la loi a autorit\u00e9 sur l\u2019homme aussi longtemps qu\u2019il vit\u202f? "
+        },
+        {
+          "chapter": 7,
+          "verse": 2,
+          "name": "Romains 7:2",
+          "text": "Car la femme qui est soumise \u00e0 un mari, est li\u00e9e \u00e0 son mari par [la] loi, tant qu\u2019il vit\u202f; mais si le mari meurt, elle est d\u00e9li\u00e9e de la loi du mari. "
+        },
+        {
+          "chapter": 7,
+          "verse": 3,
+          "name": "Romains 7:3",
+          "text": "Ainsi donc, le mari \u00e9tant vivant, elle sera appel\u00e9e adult\u00e8re si elle est \u00e0 un autre homme\u202f; mais si le mari meurt, elle est libre de la loi, de sorte qu\u2019elle n\u2019est pas adult\u00e8re en \u00e9tant \u00e0 un autre homme. "
+        },
+        {
+          "chapter": 7,
+          "verse": 4,
+          "name": "Romains 7:4",
+          "text": "C\u2019est pourquoi, mes fr\u00e8res, vous aussi, vous avez \u00e9t\u00e9 mis \u00e0 mort \u00e0 la loi par le corps du Christ, pour \u00eatre\u2009 \u00e0 un autre, \u00e0 celui qui est ressuscit\u00e9 d\u2019entre les morts, afin que nous portions du fruit pour Dieu. "
+        },
+        {
+          "chapter": 7,
+          "verse": 5,
+          "name": "Romains 7:5",
+          "text": "Car, quand nous \u00e9tions dans la chair, les passions des p\u00e9ch\u00e9s, lesquelles sont par la loi, agissaient dans nos membres pour porter du fruit pour la mort\u202f; "
+        },
+        {
+          "chapter": 7,
+          "verse": 6,
+          "name": "Romains 7:6",
+          "text": "mais maintenant nous avons \u00e9t\u00e9 d\u00e9li\u00e9s de la loi, \u00e9tant morts dans ce en quoi nous \u00e9tions tenus, en sorte que nous servions en nouveaut\u00e9 d\u2019esprit, et non pas en vieillesse de lettre.  "
+        },
+        {
+          "chapter": 7,
+          "verse": 7,
+          "name": "Romains 7:7",
+          "text": "  Que dirons-nous donc\u202f? La loi est-elle p\u00e9ch\u00e9\u202f? \u2013 Qu\u2019ainsi n\u2019advienne\u202f! Mais je n\u2019aurais pas connu le p\u00e9ch\u00e9, si ce n\u2019avait \u00e9t\u00e9 par [la] loi\u202f; car\u2009 je n\u2019aurais pas eu conscience de la convoitise, si la loi n\u2019avait dit\u00a0: \u00ab\u00a0Tu ne convoiteras point\u00a0\u00bb. "
+        },
+        {
+          "chapter": 7,
+          "verse": 8,
+          "name": "Romains 7:8",
+          "text": "Mais le p\u00e9ch\u00e9, ayant trouv\u00e9 une occasion par le commandement, a produit en moi toutes les convoitises, car sans [la] loi [le] p\u00e9ch\u00e9 est mort. "
+        },
+        {
+          "chapter": 7,
+          "verse": 9,
+          "name": "Romains 7:9",
+          "text": "Or moi, \u00e9tant autrefois sans loi, je vivais\u202f; mais le commandement \u00e9tant venu, le p\u00e9ch\u00e9 a repris vie, et moi je mourus\u202f; "
+        },
+        {
+          "chapter": 7,
+          "verse": 10,
+          "name": "Romains 7:10",
+          "text": "et le commandement qui \u00e9tait pour la vie, a \u00e9t\u00e9 trouv\u00e9 lui-m\u00eame pour moi pour la mort. "
+        },
+        {
+          "chapter": 7,
+          "verse": 11,
+          "name": "Romains 7:11",
+          "text": "Car le p\u00e9ch\u00e9, ayant trouv\u00e9 une occasion par le commandement, me s\u00e9duisit, et par lui me tua.  "
+        },
+        {
+          "chapter": 7,
+          "verse": 12,
+          "name": "Romains 7:12",
+          "text": "  La loi donc\u2009 est sainte, et le commandement est saint, et juste, et bon. "
+        },
+        {
+          "chapter": 7,
+          "verse": 13,
+          "name": "Romains 7:13",
+          "text": "Ce qui est bon est-il donc devenu pour moi [la] mort\u202f? \u2013 Qu\u2019ainsi n\u2019advienne\u202f! Mais le p\u00e9ch\u00e9, afin qu\u2019il paraisse p\u00e9ch\u00e9, m\u2019a caus\u00e9 la mort par ce qui est bon, afin que le p\u00e9ch\u00e9 devienne par le commandement\u2009 excessivement p\u00e9cheur. "
+        },
+        {
+          "chapter": 7,
+          "verse": 14,
+          "name": "Romains 7:14",
+          "text": "Car nous savons que la loi est spirituelle\u00a0: mais moi je suis charnel, vendu au p\u00e9ch\u00e9\u202f; "
+        },
+        {
+          "chapter": 7,
+          "verse": 15,
+          "name": "Romains 7:15",
+          "text": "car ce que je fais, je ne le reconnais pas, car ce n\u2019est pas ce que je veux, que je fais, mais ce que je hais, je le pratique. "
+        },
+        {
+          "chapter": 7,
+          "verse": 16,
+          "name": "Romains 7:16",
+          "text": "Or si c\u2019est ce que je ne veux pas que je pratique, j\u2019approuve la loi, [reconnaissant] qu\u2019elle est bonne. "
+        },
+        {
+          "chapter": 7,
+          "verse": 17,
+          "name": "Romains 7:17",
+          "text": "Or maintenant, ce n\u2019est plus moi qui fais cela, mais c\u2019est le p\u00e9ch\u00e9 qui habite en moi. "
+        },
+        {
+          "chapter": 7,
+          "verse": 18,
+          "name": "Romains 7:18",
+          "text": "Car je sais qu\u2019en moi, c\u2019est-\u00e0-dire en ma chair, il n\u2019habite point de bien\u202f; car le vouloir est avec moi, mais accomplir le bien, [cela] je ne le trouve pas. "
+        },
+        {
+          "chapter": 7,
+          "verse": 19,
+          "name": "Romains 7:19",
+          "text": "Car le bien que je veux, je ne le pratique pas\u202f; mais le mal que je ne veux pas, je le fais. "
+        },
+        {
+          "chapter": 7,
+          "verse": 20,
+          "name": "Romains 7:20",
+          "text": "Or si ce que je ne veux pas, moi, \u2013 je le pratique, ce n\u2019est plus moi qui l\u2019accomplis, mais c\u2019est le p\u00e9ch\u00e9 qui habite en moi. "
+        },
+        {
+          "chapter": 7,
+          "verse": 21,
+          "name": "Romains 7:21",
+          "text": "Je trouve donc cette loi pour moi qui veux pratiquer le bien, que le mal est avec moi. "
+        },
+        {
+          "chapter": 7,
+          "verse": 22,
+          "name": "Romains 7:22",
+          "text": "Car je prends plaisir \u00e0 la loi de Dieu selon l\u2019homme int\u00e9rieur\u202f; "
+        },
+        {
+          "chapter": 7,
+          "verse": 23,
+          "name": "Romains 7:23",
+          "text": "mais je vois dans mes membres une autre loi qui combat contre la loi de mon entendement et qui me rend captif de la loi du p\u00e9ch\u00e9 qui existe dans mes membres. "
+        },
+        {
+          "chapter": 7,
+          "verse": 24,
+          "name": "Romains 7:24",
+          "text": "Mis\u00e9rable homme que je suis, qui me d\u00e9livrera de ce corps de mort\u202f? "
+        },
+        {
+          "chapter": 7,
+          "verse": 25,
+          "name": "Romains 7:25",
+          "text": "Je rends gr\u00e2ces \u00e0 Dieu par J\u00e9sus Christ notre Seigneur. Ainsi donc moi-m\u00eame,\u2009 de l\u2019entendement je sers la loi de Dieu\u202f; mais de la chair, la loi du p\u00e9ch\u00e9.   "
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "name": "Romains 8",
+      "verses": [
+        {
+          "chapter": 8,
+          "verse": 1,
+          "name": "Romains 8:1",
+          "text": "Il n\u2019y a donc maintenant aucune condamnation pour ceux qui sont dans le christ J\u00e9sus\u202f; "
+        },
+        {
+          "chapter": 8,
+          "verse": 2,
+          "name": "Romains 8:2",
+          "text": "car la loi de l\u2019Esprit de vie dans le christ J\u00e9sus, m\u2019a affranchi de la loi du p\u00e9ch\u00e9 et de la mort\u202f; "
+        },
+        {
+          "chapter": 8,
+          "verse": 3,
+          "name": "Romains 8:3",
+          "text": "car ce qui \u00e9tait impossible \u00e0 la loi, en ce qu\u2019elle \u00e9tait faible par la chair, Dieu, ayant envoy\u00e9 son propre Fils en ressemblance de chair de p\u00e9ch\u00e9, et pour [le] p\u00e9ch\u00e9, a condamn\u00e9 le p\u00e9ch\u00e9 dans la chair, "
+        },
+        {
+          "chapter": 8,
+          "verse": 4,
+          "name": "Romains 8:4",
+          "text": "afin que la juste exigence de la loi soit accomplie en nous, qui ne marchons pas selon [la] chair, mais selon [l\u2019]Esprit. "
+        },
+        {
+          "chapter": 8,
+          "verse": 5,
+          "name": "Romains 8:5",
+          "text": "Car ceux qui sont selon [la] chair ont leurs pens\u00e9es aux choses de la chair\u202f; mais ceux qui sont selon [l\u2019]Esprit, aux choses de l\u2019Esprit\u202f; "
+        },
+        {
+          "chapter": 8,
+          "verse": 6,
+          "name": "Romains 8:6",
+          "text": "car la pens\u00e9e de la chair est [la] mort\u202f; mais la pens\u00e9e de l\u2019Esprit, vie et paix\u202f; "
+        },
+        {
+          "chapter": 8,
+          "verse": 7,
+          "name": "Romains 8:7",
+          "text": "\u2013 parce que la pens\u00e9e de la chair est inimiti\u00e9 contre Dieu, car elle ne se soumet pas \u00e0 la loi de Dieu, car aussi elle ne le peut pas. "
+        },
+        {
+          "chapter": 8,
+          "verse": 8,
+          "name": "Romains 8:8",
+          "text": "Et ceux qui sont dans la chair ne peuvent plaire \u00e0 Dieu. "
+        },
+        {
+          "chapter": 8,
+          "verse": 9,
+          "name": "Romains 8:9",
+          "text": "Or vous n\u2019\u00eates pas dans [la] chair, mais dans [l\u2019]Esprit, si du moins [l\u2019]Esprit de Dieu habite en vous\u202f; mais si quelqu\u2019un n\u2019a pas [l\u2019]Esprit de Christ, celui-l\u00e0 n\u2019est pas de lui. "
+        },
+        {
+          "chapter": 8,
+          "verse": 10,
+          "name": "Romains 8:10",
+          "text": "Mais si Christ est en vous, le corps est bien mort \u00e0 cause du p\u00e9ch\u00e9, mais l\u2019Esprit est vie \u00e0 cause de [la] justice. "
+        },
+        {
+          "chapter": 8,
+          "verse": 11,
+          "name": "Romains 8:11",
+          "text": "Et si l\u2019Esprit de celui qui a ressuscit\u00e9 J\u00e9sus d\u2019entre les morts habite en vous, celui qui a ressuscit\u00e9 le Christ d\u2019entre les morts vivifiera vos corps mortels aussi, \u00e0 cause de son Esprit qui habite en vous.  "
+        },
+        {
+          "chapter": 8,
+          "verse": 12,
+          "name": "Romains 8:12",
+          "text": "  Ainsi donc, fr\u00e8res, nous sommes d\u00e9biteurs, non pas \u00e0 la chair pour vivre selon [la] chair\u202f; "
+        },
+        {
+          "chapter": 8,
+          "verse": 13,
+          "name": "Romains 8:13",
+          "text": "car si vous vivez selon [la] chair, vous mourrez\u2009\u202f; mais si par [l\u2019]Esprit vous faites mourir les actions du corps, vous vivrez. "
+        },
+        {
+          "chapter": 8,
+          "verse": 14,
+          "name": "Romains 8:14",
+          "text": "Car tous ceux qui sont conduits par [l\u2019]Esprit de Dieu, ceux-l\u00e0 sont fils de Dieu. "
+        },
+        {
+          "chapter": 8,
+          "verse": 15,
+          "name": "Romains 8:15",
+          "text": "Car vous n\u2019avez pas re\u00e7u un esprit de servitude pour \u00eatre de nouveau dans la crainte, mais vous avez re\u00e7u [l\u2019]Esprit d\u2019adoption, par lequel nous crions\u00a0: Abba, P\u00e8re\u202f! "
+        },
+        {
+          "chapter": 8,
+          "verse": 16,
+          "name": "Romains 8:16",
+          "text": "L\u2019Esprit lui-m\u00eame rend t\u00e9moignage avec notre esprit, que nous sommes enfants de Dieu\u202f; "
+        },
+        {
+          "chapter": 8,
+          "verse": 17,
+          "name": "Romains 8:17",
+          "text": "et si [nous sommes] enfants, [nous sommes] aussi h\u00e9ritiers\u202f; h\u00e9ritiers de Dieu,\u2009 coh\u00e9ritiers de Christ\u202f; si du moins nous souffrons avec lui, afin que nous soyons aussi glorifi\u00e9s avec lui.  "
+        },
+        {
+          "chapter": 8,
+          "verse": 18,
+          "name": "Romains 8:18",
+          "text": "  Car j\u2019estime que les souffrances du temps pr\u00e9sent ne sont pas dignes [d\u2019\u00eatre compar\u00e9es] avec la gloire \u00e0 venir qui doit nous \u00eatre r\u00e9v\u00e9l\u00e9e\u2009. "
+        },
+        {
+          "chapter": 8,
+          "verse": 19,
+          "name": "Romains 8:19",
+          "text": "Car la vive attente de la cr\u00e9ation attend la r\u00e9v\u00e9lation des fils de Dieu. "
+        },
+        {
+          "chapter": 8,
+          "verse": 20,
+          "name": "Romains 8:20",
+          "text": "Car la cr\u00e9ation a \u00e9t\u00e9 assujettie \u00e0 la vanit\u00e9 (non de sa volont\u00e9, mais \u00e0 cause de celui qui l\u2019a assujettie), dans l\u2019esp\u00e9rance "
+        },
+        {
+          "chapter": 8,
+          "verse": 21,
+          "name": "Romains 8:21",
+          "text": "que la cr\u00e9ation elle-m\u00eame aussi sera affranchie de la servitude de la corruption, pour [jouir de] la libert\u00e9 de la gloire des enfants de Dieu. "
+        },
+        {
+          "chapter": 8,
+          "verse": 22,
+          "name": "Romains 8:22",
+          "text": "Car nous savons que toute la cr\u00e9ation ensemble soupire et est en travail jusqu\u2019\u00e0 maintenant\u202f; "
+        },
+        {
+          "chapter": 8,
+          "verse": 23,
+          "name": "Romains 8:23",
+          "text": "et non seulement [elle], mais nous-m\u00eames aussi qui avons les pr\u00e9mices de l\u2019Esprit, nous aussi, nous soupirons en nous-m\u00eames, attendant l\u2019adoption, la d\u00e9livrance de notre corps. "
+        },
+        {
+          "chapter": 8,
+          "verse": 24,
+          "name": "Romains 8:24",
+          "text": "Car nous avons \u00e9t\u00e9 sauv\u00e9s en esp\u00e9rance\u00a0: or une esp\u00e9rance qu\u2019on voit n\u2019est pas une esp\u00e9rance\u202f; car ce que quelqu\u2019un voit, pourquoi aussi l\u2019esp\u00e8re-t-il\u202f? "
+        },
+        {
+          "chapter": 8,
+          "verse": 25,
+          "name": "Romains 8:25",
+          "text": "Mais si ce que nous ne voyons pas, nous l\u2019esp\u00e9rons, nous l\u2019attendons avec patience. "
+        },
+        {
+          "chapter": 8,
+          "verse": 26,
+          "name": "Romains 8:26",
+          "text": "\u2009De m\u00eame aussi l\u2019Esprit nous est en aide dans notre infirmit\u00e9\u202f; car nous ne savons pas ce qu\u2019il faut demander comme il convient\u202f; mais l\u2019Esprit lui-m\u00eame interc\u00e8de par\u2009 des soupirs inexprimables\u202f; "
+        },
+        {
+          "chapter": 8,
+          "verse": 27,
+          "name": "Romains 8:27",
+          "text": "\u2013 et celui qui sonde les c\u0153urs sait quelle est la pens\u00e9e de l\u2019Esprit, car il interc\u00e8de pour les saints, selon Dieu\u202f; "
+        },
+        {
+          "chapter": 8,
+          "verse": 28,
+          "name": "Romains 8:28",
+          "text": "\u2013 mais nous savons que toutes choses travaillent ensemble pour le bien de ceux qui aiment Dieu, de ceux qui sont appel\u00e9s selon [son] propos. "
+        },
+        {
+          "chapter": 8,
+          "verse": 29,
+          "name": "Romains 8:29",
+          "text": "Car ceux qu\u2019il a pr\u00e9connus, il les a aussi pr\u00e9destin\u00e9s \u00e0 \u00eatre conformes \u00e0 l\u2019image de son Fils, pour qu\u2019il soit premier-n\u00e9 entre plusieurs fr\u00e8res. "
+        },
+        {
+          "chapter": 8,
+          "verse": 30,
+          "name": "Romains 8:30",
+          "text": "Et ceux qu\u2019il a pr\u00e9destin\u00e9s, il les a aussi appel\u00e9s\u202f; et ceux qu\u2019il a appel\u00e9s, il les a aussi justifi\u00e9s\u202f; et ceux qu\u2019il a justifi\u00e9s, il les a aussi glorifi\u00e9s.  "
+        },
+        {
+          "chapter": 8,
+          "verse": 31,
+          "name": "Romains 8:31",
+          "text": "  Que dirons-nous donc \u00e0 ces choses\u202f? Si Dieu est pour nous, qui sera contre nous\u202f? "
+        },
+        {
+          "chapter": 8,
+          "verse": 32,
+          "name": "Romains 8:32",
+          "text": "Celui m\u00eame qui n\u2019a pas \u00e9pargn\u00e9 son propre Fils, mais qui l\u2019a livr\u00e9 pour nous tous, comment ne nous fera-t-il pas don aussi, librement, de toutes choses avec lui\u202f? "
+        },
+        {
+          "chapter": 8,
+          "verse": 33,
+          "name": "Romains 8:33",
+          "text": "Qui intentera accusation contre des \u00e9lus de Dieu\u202f? \u2013 C\u2019est Dieu qui justifie\u202f; "
+        },
+        {
+          "chapter": 8,
+          "verse": 34,
+          "name": "Romains 8:34",
+          "text": "qui est celui qui condamne\u202f? \u2013 C\u2019est Christ qui est mort, mais plut\u00f4t qui est aussi ressuscit\u00e9, qui est aussi \u00e0 la droite de Dieu, qui aussi interc\u00e8de pour nous\u202f; "
+        },
+        {
+          "chapter": 8,
+          "verse": 35,
+          "name": "Romains 8:35",
+          "text": "qui est-ce qui nous s\u00e9parera de l\u2019amour du Christ\u202f? Tribulation, ou d\u00e9tresse, ou pers\u00e9cution, ou famine, ou nudit\u00e9, ou p\u00e9ril, ou \u00e9p\u00e9e\u202f? "
+        },
+        {
+          "chapter": 8,
+          "verse": 36,
+          "name": "Romains 8:36",
+          "text": "Selon qu\u2019il est \u00e9crit\u00a0: \u00ab\u00a0Pour l\u2019amour de toi, nous sommes mis \u00e0 mort tout le jour\u202f; nous avons \u00e9t\u00e9 estim\u00e9s comme des brebis de tuerie\u00a0\u00bb. "
+        },
+        {
+          "chapter": 8,
+          "verse": 37,
+          "name": "Romains 8:37",
+          "text": "Au contraire, dans toutes ces choses, nous sommes plus que vainqueurs par celui qui nous a aim\u00e9s. "
+        },
+        {
+          "chapter": 8,
+          "verse": 38,
+          "name": "Romains 8:38",
+          "text": "Car je suis assur\u00e9 que ni mort, ni vie, ni anges, ni principaut\u00e9s, ni choses pr\u00e9sentes, ni choses \u00e0 venir, ni puissances, "
+        },
+        {
+          "chapter": 8,
+          "verse": 39,
+          "name": "Romains 8:39",
+          "text": "ni hauteur, ni profondeur, ni aucune autre cr\u00e9ature, ne pourra nous s\u00e9parer de l\u2019amour de Dieu, qui est dans le christ J\u00e9sus, notre Seigneur.   "
+        }
+      ]
+    },
+    {
+      "chapter": 9,
+      "name": "Romains 9",
+      "verses": [
+        {
+          "chapter": 9,
+          "verse": 1,
+          "name": "Romains 9:1",
+          "text": "Je dis la v\u00e9rit\u00e9 en Christ\u202f; je ne mens point, ma conscience me rendant t\u00e9moignage par l\u2019Esprit Saint, "
+        },
+        {
+          "chapter": 9,
+          "verse": 2,
+          "name": "Romains 9:2",
+          "text": "que j\u2019ai une grande tristesse et une douleur continuelle dans mon c\u0153ur\u202f; "
+        },
+        {
+          "chapter": 9,
+          "verse": 3,
+          "name": "Romains 9:3",
+          "text": "car moi-m\u00eame j\u2019ai souhait\u00e9 d\u2019\u00eatre [par] anath\u00e8me [s\u00e9par\u00e9] du Christ, pour mes fr\u00e8res, mes parents selon la chair, "
+        },
+        {
+          "chapter": 9,
+          "verse": 4,
+          "name": "Romains 9:4",
+          "text": "qui sont Isra\u00e9lites, auxquels sont l\u2019adoption, et la gloire, et les alliances, et le don de la loi, et le service [divin], et les promesses\u202f; "
+        },
+        {
+          "chapter": 9,
+          "verse": 5,
+          "name": "Romains 9:5",
+          "text": "auxquels sont les p\u00e8res, et desquels, selon la chair, est [issu] le Christ, qui est sur toutes choses Dieu b\u00e9ni \u00e9ternellement. Amen\u202f! "
+        },
+        {
+          "chapter": 9,
+          "verse": 6,
+          "name": "Romains 9:6",
+          "text": "\u2013 Ce n\u2019est pas cependant comme si la parole de Dieu avait \u00e9t\u00e9 sans effet, car tous ceux qui sont [issus] d\u2019Isra\u00ebl ne sont pas Isra\u00ebl\u202f; "
+        },
+        {
+          "chapter": 9,
+          "verse": 7,
+          "name": "Romains 9:7",
+          "text": "aussi, pour \u00eatre [la] semence d\u2019Abraham, ils ne sont pas tous enfants\u202f; mais \u00ab\u00a0en Isaac te sera appel\u00e9e [une] semence\u00a0\u00bb\u202f; "
+        },
+        {
+          "chapter": 9,
+          "verse": 8,
+          "name": "Romains 9:8",
+          "text": "c\u2019est-\u00e0-dire, ce ne sont pas les enfants de la chair qui sont enfants de Dieu\u202f; mais les enfants de la promesse sont compt\u00e9s pour semence. "
+        },
+        {
+          "chapter": 9,
+          "verse": 9,
+          "name": "Romains 9:9",
+          "text": "Car cette parole est [une parole] de promesse\u00a0: \u00ab\u00a0En cette saison-ci, je viendrai, et Sara aura un fils\u00a0\u00bb. "
+        },
+        {
+          "chapter": 9,
+          "verse": 10,
+          "name": "Romains 9:10",
+          "text": "Et non seulement [cela], mais aussi quant \u00e0 Rebecca, lorsqu\u2019elle con\u00e7ut\u2009 d\u2019un, d\u2019Isaac, notre p\u00e8re, "
+        },
+        {
+          "chapter": 9,
+          "verse": 11,
+          "name": "Romains 9:11",
+          "text": "(car avant que les enfants soient n\u00e9s et qu\u2019ils aient rien fait de bon ou de mauvais, afin que le propos de Dieu selon l\u2019\u00e9lection demeure, non point sur le principe des \u0153uvres, mais de celui qui appelle,) "
+        },
+        {
+          "chapter": 9,
+          "verse": 12,
+          "name": "Romains 9:12",
+          "text": "il lui fut dit\u00a0: \u00ab\u2009\u00a0Le plus grand sera asservi au plus petit\u00a0\u00bb\u202f; "
+        },
+        {
+          "chapter": 9,
+          "verse": 13,
+          "name": "Romains 9:13",
+          "text": "ainsi qu\u2019il est \u00e9crit\u00a0: \u00ab\u00a0J\u2019ai aim\u00e9 Jacob, et j\u2019ai ha\u00ef \u00c9sa\u00fc\u00a0\u00bb.  "
+        },
+        {
+          "chapter": 9,
+          "verse": 14,
+          "name": "Romains 9:14",
+          "text": "  Que dirons-nous donc\u202f? Y a-t-il\u2009 de l\u2019injustice en Dieu\u202f? Qu\u2019ainsi n\u2019advienne\u202f! "
+        },
+        {
+          "chapter": 9,
+          "verse": 15,
+          "name": "Romains 9:15",
+          "text": "Car il dit \u00e0 Mo\u00efse\u00a0: \u00ab\u00a0Je ferai mis\u00e9ricorde \u00e0 celui \u00e0 qui je fais mis\u00e9ricorde, et j\u2019aurai compassion de qui j\u2019ai compassion\u00a0\u00bb. "
+        },
+        {
+          "chapter": 9,
+          "verse": 16,
+          "name": "Romains 9:16",
+          "text": "Ainsi donc ce n\u2019est pas de celui qui veut, ni de celui qui court, mais de Dieu qui fait mis\u00e9ricorde. "
+        },
+        {
+          "chapter": 9,
+          "verse": 17,
+          "name": "Romains 9:17",
+          "text": "Car l\u2019\u00e9criture dit au Pharaon\u00a0: \u00ab\u00a0C\u2019est pour cela m\u00eame que je t\u2019ai suscit\u00e9, pour montrer en toi ma puissance, et pour que mon nom soit publi\u00e9 dans toute la terre\u00a0\u00bb. "
+        },
+        {
+          "chapter": 9,
+          "verse": 18,
+          "name": "Romains 9:18",
+          "text": "Ainsi donc il fait mis\u00e9ricorde \u00e0 qui il veut, et il endurcit qui il veut.  "
+        },
+        {
+          "chapter": 9,
+          "verse": 19,
+          "name": "Romains 9:19",
+          "text": "  Tu me diras donc\u00a0: Pourquoi se plaint-il encore\u202f? car qui est-ce qui a r\u00e9sist\u00e9 \u00e0 sa volont\u00e9\u202f? "
+        },
+        {
+          "chapter": 9,
+          "verse": 20,
+          "name": "Romains 9:20",
+          "text": "Mais plut\u00f4t, toi, \u00f4 homme, qui es-tu, qui contestes contre Dieu\u202f? La chose form\u00e9e dira-t-elle\u2009 \u00e0 celui qui l\u2019a form\u00e9e\u00a0: Pourquoi m\u2019as-tu ainsi faite\u202f? "
+        },
+        {
+          "chapter": 9,
+          "verse": 21,
+          "name": "Romains 9:21",
+          "text": "\u2009Le potier n\u2019a-t-il pas pouvoir sur l\u2019argile pour faire de la m\u00eame masse un vase \u00e0 honneur et un autre \u00e0 d\u00e9shonneur\u202f? "
+        },
+        {
+          "chapter": 9,
+          "verse": 22,
+          "name": "Romains 9:22",
+          "text": "Et si Dieu, voulant montrer sa col\u00e8re et faire conna\u00eetre sa puissance, a support\u00e9 avec une grande patience des vases de col\u00e8re tout pr\u00e9par\u00e9s pour la destruction\u202f; "
+        },
+        {
+          "chapter": 9,
+          "verse": 23,
+          "name": "Romains 9:23",
+          "text": "\u2013 et afin de faire conna\u00eetre les richesses de sa gloire dans des vases de mis\u00e9ricorde qu\u2019il a pr\u00e9par\u00e9s d\u2019avance pour la gloire\u2026\u202f? "
+        },
+        {
+          "chapter": 9,
+          "verse": 24,
+          "name": "Romains 9:24",
+          "text": "lesquels aussi il a appel\u00e9s, [savoir] nous, non seulement d\u2019entre les Juifs, mais aussi d\u2019entre les nations\u00a0: "
+        },
+        {
+          "chapter": 9,
+          "verse": 25,
+          "name": "Romains 9:25",
+          "text": "comme aussi il dit en Os\u00e9e\u00a0: \u00ab\u00a0J\u2019appellerai mon peuple celui qui n\u2019\u00e9tait pas mon peuple, et bien-aim\u00e9e celle qui n\u2019\u00e9tait pas bien-aim\u00e9e\u00a0\u00bb\u202f; "
+        },
+        {
+          "chapter": 9,
+          "verse": 26,
+          "name": "Romains 9:26",
+          "text": "\u00ab\u00a0et il arrivera que dans le lieu o\u00f9 il leur a \u00e9t\u00e9 dit\u00a0: Vous n\u2019\u00eates pas mon peuple, l\u00e0 ils seront appel\u00e9s fils du Dieu vivant\u00a0\u00bb. "
+        },
+        {
+          "chapter": 9,
+          "verse": 27,
+          "name": "Romains 9:27",
+          "text": "Mais \u00c9sa\u00efe s\u2019\u00e9crie au sujet d\u2019Isra\u00ebl\u00a0: \u00ab\u00a0Quand le nombre des fils d\u2019Isra\u00ebl serait comme le sable de la mer, le r\u00e9sidu [seul] sera sauv\u00e9. "
+        },
+        {
+          "chapter": 9,
+          "verse": 28,
+          "name": "Romains 9:28",
+          "text": "Car il consomme et abr\u00e8ge l\u2019affaire en justice, parce que le \u2736Seigneur fera une affaire abr\u00e9g\u00e9e sur la terre\u00a0\u00bb. "
+        },
+        {
+          "chapter": 9,
+          "verse": 29,
+          "name": "Romains 9:29",
+          "text": "Et comme \u00c9sa\u00efe a dit auparavant\u00a0: \u00ab\u00a0Si le \u2736Seigneur Sabaoth ne nous avait laiss\u00e9 [quelque] semence, nous serions devenus comme Sodome et nous aurions \u00e9t\u00e9 semblables \u00e0 Gomorrhe\u00a0\u00bb.  "
+        },
+        {
+          "chapter": 9,
+          "verse": 30,
+          "name": "Romains 9:30",
+          "text": "  Que dirons-nous donc\u202f? Que les nations qui ne poursuivaient pas [la] justice, ont trouv\u00e9 [la] justice,\u2009 [la] justice qui est sur le principe de [la] foi. "
+        },
+        {
+          "chapter": 9,
+          "verse": 31,
+          "name": "Romains 9:31",
+          "text": "Mais Isra\u00ebl, poursuivant une loi de justice, n\u2019est point parvenu \u00e0 [cette] loi. "
+        },
+        {
+          "chapter": 9,
+          "verse": 32,
+          "name": "Romains 9:32",
+          "text": "Pourquoi\u202f? \u2013 Parce que ce n\u2019a point \u00e9t\u00e9 sur le principe de la foi, mais comme sur le principe des \u0153uvres\u2009\u00a0: car ils ont heurt\u00e9 contre la pierre d\u2019achoppement, "
+        },
+        {
+          "chapter": 9,
+          "verse": 33,
+          "name": "Romains 9:33",
+          "text": "selon qu\u2019il est \u00e9crit\u00a0: \u00ab\u00a0Voici, je mets en Sion une pierre d\u2019achoppement, et un rocher de chute\u00a0\u00bb, et \u00ab\u2009\u00a0celui qui croit en lui ne sera pas confus\u00a0\u00bb.   "
+        }
+      ]
+    },
+    {
+      "chapter": 10,
+      "name": "Romains 10",
+      "verses": [
+        {
+          "chapter": 10,
+          "verse": 1,
+          "name": "Romains 10:1",
+          "text": "Fr\u00e8res,\u2009 le souhait de mon c\u0153ur, et la supplication [que j\u2019adresse] \u00e0 Dieu pour eux, c\u2019est qu\u2019ils soient sauv\u00e9s. "
+        },
+        {
+          "chapter": 10,
+          "verse": 2,
+          "name": "Romains 10:2",
+          "text": "Car je leur rends t\u00e9moignage qu\u2019ils ont du z\u00e8le pour Dieu, mais non selon la connaissance. "
+        },
+        {
+          "chapter": 10,
+          "verse": 3,
+          "name": "Romains 10:3",
+          "text": "Car, ignorant la justice de Dieu et cherchant \u00e0 \u00e9tablir leur propre justice, ils ne se sont pas soumis \u00e0 la justice de Dieu. "
+        },
+        {
+          "chapter": 10,
+          "verse": 4,
+          "name": "Romains 10:4",
+          "text": "Car Christ est [la] fin de [la] loi pour justice \u00e0 tout croyant.  "
+        },
+        {
+          "chapter": 10,
+          "verse": 5,
+          "name": "Romains 10:5",
+          "text": "  Car Mo\u00efse d\u00e9crit la justice qui vient de la loi\u00a0: \u00ab\u00a0L\u2019homme qui aura pratiqu\u00e9 ces choses vivra par elles\u00a0\u00bb. "
+        },
+        {
+          "chapter": 10,
+          "verse": 6,
+          "name": "Romains 10:6",
+          "text": "Mais la justice qui est sur le principe de la foi parle ainsi\u00a0: Ne dis pas en ton c\u0153ur\u00a0: \u00ab\u00a0Qui montera au ciel\u202f?\u00a0\u00bb \u2013 c\u2019est \u00e0 savoir pour en faire descendre Christ\u202f; "
+        },
+        {
+          "chapter": 10,
+          "verse": 7,
+          "name": "Romains 10:7",
+          "text": "ou\u00a0: \u00ab\u00a0Qui descendra dans l\u2019ab\u00eeme\u202f?\u00a0\u00bb \u2013 c\u2019est \u00e0 savoir pour faire monter Christ d\u2019entre les morts. "
+        },
+        {
+          "chapter": 10,
+          "verse": 8,
+          "name": "Romains 10:8",
+          "text": "Mais que dit-elle\u202f? \u00ab\u00a0La parole est pr\u00e8s de toi, dans ta bouche et dans ton c\u0153ur\u00a0\u00bb, c\u2019est-\u00e0-dire la parole de la foi, laquelle nous pr\u00eachons, "
+        },
+        {
+          "chapter": 10,
+          "verse": 9,
+          "name": "Romains 10:9",
+          "text": "[savoir] que, si tu confesses de ta bouche J\u00e9sus comme Seigneur et que tu croies dans ton c\u0153ur que Dieu l\u2019a ressuscit\u00e9 d\u2019entre les morts, tu seras sauv\u00e9. "
+        },
+        {
+          "chapter": 10,
+          "verse": 10,
+          "name": "Romains 10:10",
+          "text": "Car du c\u0153ur on croit \u00e0 justice, et de la bouche on fait confession \u00e0 salut. "
+        },
+        {
+          "chapter": 10,
+          "verse": 11,
+          "name": "Romains 10:11",
+          "text": "Car l\u2019\u00e9criture dit\u00a0: \u00ab\u00a0Quiconque croit en lui ne sera pas confus\u00a0\u00bb. "
+        },
+        {
+          "chapter": 10,
+          "verse": 12,
+          "name": "Romains 10:12",
+          "text": "Car il n\u2019y a pas de diff\u00e9rence\u2009 de Juif et de Grec, car le m\u00eame Seigneur de tous est riche envers tous ceux qui l\u2019invoquent\u202f; "
+        },
+        {
+          "chapter": 10,
+          "verse": 13,
+          "name": "Romains 10:13",
+          "text": "\u00ab\u00a0car quiconque invoquera le nom du \u2736Seigneur sera sauv\u00e9\u00a0\u00bb.  "
+        },
+        {
+          "chapter": 10,
+          "verse": 14,
+          "name": "Romains 10:14",
+          "text": "  Comment donc invoqueront-ils celui en qui ils n\u2019ont point cru\u202f? Et comment croiront-ils en celui dont ils n\u2019ont point entendu parler\u202f? Et comment entendront-ils sans quelqu\u2019un qui pr\u00eache\u202f? "
+        },
+        {
+          "chapter": 10,
+          "verse": 15,
+          "name": "Romains 10:15",
+          "text": "Et comment pr\u00eacheront-ils, \u00e0 moins qu\u2019ils ne soient envoy\u00e9s\u202f? selon qu\u2019il est \u00e9crit\u00a0: \u00ab\u00a0Combien sont beaux les pieds de ceux qui annoncent la paix, de ceux qui annoncent de bonnes choses\u00a0\u00bb. "
+        },
+        {
+          "chapter": 10,
+          "verse": 16,
+          "name": "Romains 10:16",
+          "text": "Mais tous n\u2019ont pas ob\u00e9i \u00e0 l\u2019\u00e9vangile\u202f; car \u00c9sa\u00efe dit\u00a0: \u00ab\u00a0\u2736Seigneur, qui est-ce qui a cru \u00e0 ce qu\u2019il a entendu de nous\u202f?\u00a0\u00bb. "
+        },
+        {
+          "chapter": 10,
+          "verse": 17,
+          "name": "Romains 10:17",
+          "text": "Ainsi la foi est de ce qu\u2019on entend, et ce qu\u2019on entend par la parole de Dieu. "
+        },
+        {
+          "chapter": 10,
+          "verse": 18,
+          "name": "Romains 10:18",
+          "text": "Mais je dis\u00a0: N\u2019ont-ils pas entendu\u202f? Oui, certes, \u00ab\u00a0leur voix est all\u00e9e par toute la terre, et leurs paroles jusqu\u2019aux extr\u00e9mit\u00e9s de la terre habit\u00e9e\u00a0\u00bb. "
+        },
+        {
+          "chapter": 10,
+          "verse": 19,
+          "name": "Romains 10:19",
+          "text": "Mais je dis\u00a0: Isra\u00ebl n\u2019a-t-il pas connu\u202f? Mo\u00efse, le premier, dit\u00a0: \u00ab\u00a0Je vous exciterai \u00e0 la jalousie par ce qui n\u2019est pas une nation\u202f; je vous provoquerai \u00e0 la col\u00e8re par une nation sans intelligence\u00a0\u00bb. "
+        },
+        {
+          "chapter": 10,
+          "verse": 20,
+          "name": "Romains 10:20",
+          "text": "Mais \u00c9sa\u00efe s\u2019enhardit tout \u00e0 fait, et dit\u00a0: \u00ab\u00a0J\u2019ai \u00e9t\u00e9 trouv\u00e9 de ceux qui ne me cherchaient point, et j\u2019ai \u00e9t\u00e9 manifest\u00e9 \u00e0 ceux qui ne s\u2019enqu\u00e9raient point de moi\u00a0\u00bb. "
+        },
+        {
+          "chapter": 10,
+          "verse": 21,
+          "name": "Romains 10:21",
+          "text": "Mais quant \u00e0 Isra\u00ebl, il dit\u00a0: \u00ab\u00a0Tout le long du jour j\u2019ai \u00e9tendu mes mains vers un peuple d\u00e9sob\u00e9issant et contredisant\u00a0\u00bb.   "
+        }
+      ]
+    },
+    {
+      "chapter": 11,
+      "name": "Romains 11",
+      "verses": [
+        {
+          "chapter": 11,
+          "verse": 1,
+          "name": "Romains 11:1",
+          "text": "Je dis donc\u00a0: Dieu a-t-il\u2009 rejet\u00e9 son peuple\u202f? Qu\u2019ainsi n\u2019advienne\u202f! Car moi aussi je suis Isra\u00e9lite, de la semence d\u2019Abraham, de la tribu de Benjamin. "
+        },
+        {
+          "chapter": 11,
+          "verse": 2,
+          "name": "Romains 11:2",
+          "text": "Dieu n\u2019a point rejet\u00e9 son peuple, lequel il a pr\u00e9connu. Ne savez-vous pas ce que l\u2019\u00e9criture dit dans [l\u2019histoire d\u2019]\u00c9lie, comment il fait requ\u00eate \u00e0 Dieu contre Isra\u00ebl\u202f? "
+        },
+        {
+          "chapter": 11,
+          "verse": 3,
+          "name": "Romains 11:3",
+          "text": "\u00ab\u00a0\u2736Seigneur, ils ont tu\u00e9 tes proph\u00e8tes\u202f; ils ont renvers\u00e9 tes autels\u202f; et moi, je suis demeur\u00e9 seul, et ils cherchent ma vie.\u00a0\u00bb "
+        },
+        {
+          "chapter": 11,
+          "verse": 4,
+          "name": "Romains 11:4",
+          "text": "Mais que lui dit la r\u00e9ponse divine\u202f? \u00ab\u00a0Je me suis r\u00e9serv\u00e9 7\u202f000 hommes qui n\u2019ont pas fl\u00e9chi le genou devant Baal\u00a0\u00bb. "
+        },
+        {
+          "chapter": 11,
+          "verse": 5,
+          "name": "Romains 11:5",
+          "text": "Ainsi donc, au temps actuel aussi, il y a un r\u00e9sidu selon [l\u2019]\u00e9lection de [la] gr\u00e2ce. "
+        },
+        {
+          "chapter": 11,
+          "verse": 6,
+          "name": "Romains 11:6",
+          "text": "Or, si c\u2019est par la gr\u00e2ce, ce n\u2019est plus sur le principe des \u0153uvres, puisque autrement la gr\u00e2ce n\u2019est plus [la] gr\u00e2ce. "
+        },
+        {
+          "chapter": 11,
+          "verse": 7,
+          "name": "Romains 11:7",
+          "text": "Quoi donc\u202f? Ce qu\u2019Isra\u00ebl recherche, il ne l\u2019a pas obtenu, mais l\u2019\u00e9lection l\u2019a obtenu, et les autres ont \u00e9t\u00e9 endurcis, "
+        },
+        {
+          "chapter": 11,
+          "verse": 8,
+          "name": "Romains 11:8",
+          "text": "selon qu\u2019il est \u00e9crit\u00a0: \u00ab\u00a0Dieu leur a donn\u00e9 un esprit d\u2019\u00e9tourdissement, des yeux pour ne point voir et des oreilles pour ne point entendre, jusqu\u2019au jour d\u2019aujourd\u2019hui\u00a0\u00bb. "
+        },
+        {
+          "chapter": 11,
+          "verse": 9,
+          "name": "Romains 11:9",
+          "text": "Et David dit\u00a0: \u00ab\u00a0Que leur table devienne pour eux\u2009 un filet, et\u2009 un pi\u00e8ge, et\u2009 une occasion de chute, et\u2009 une r\u00e9tribution\u202f; "
+        },
+        {
+          "chapter": 11,
+          "verse": 10,
+          "name": "Romains 11:10",
+          "text": "que leurs yeux soient obscurcis pour ne point voir\u202f; et courbe continuellement leur dos\u00a0\u00bb.  "
+        },
+        {
+          "chapter": 11,
+          "verse": 11,
+          "name": "Romains 11:11",
+          "text": "  Je dis donc\u00a0: Ont-ils\u2009 bronch\u00e9 afin qu\u2019ils tombent\u202f? Qu\u2019ainsi n\u2019advienne\u202f! Mais par leur chute, le salut [parvient] aux nations pour les exciter \u00e0 la jalousie. "
+        },
+        {
+          "chapter": 11,
+          "verse": 12,
+          "name": "Romains 11:12",
+          "text": "Or, si leur chute est la richesse du monde, et leur diminution, la richesse des nations, combien plus le sera leur pl\u00e9nitude\u202f! "
+        },
+        {
+          "chapter": 11,
+          "verse": 13,
+          "name": "Romains 11:13",
+          "text": "Car je parle \u00e0 vous, nations, en tant que moi je suis en effet ap\u00f4tre des nations, je glorifie mon minist\u00e8re, "
+        },
+        {
+          "chapter": 11,
+          "verse": 14,
+          "name": "Romains 11:14",
+          "text": "si en quelque fa\u00e7on je puis exciter \u00e0 la jalousie ma chair et sauver quelques-uns d\u2019entre eux. "
+        },
+        {
+          "chapter": 11,
+          "verse": 15,
+          "name": "Romains 11:15",
+          "text": "Car si leur mise \u00e0 l\u2019\u00e9cart est la r\u00e9conciliation du monde, quelle sera leur r\u00e9ception, sinon la vie d\u2019entre les morts.  "
+        },
+        {
+          "chapter": 11,
+          "verse": 16,
+          "name": "Romains 11:16",
+          "text": "  Or, si les pr\u00e9mices sont saintes, la masse l\u2019est aussi\u202f; et si la racine est sainte, les branches le sont aussi. "
+        },
+        {
+          "chapter": 11,
+          "verse": 17,
+          "name": "Romains 11:17",
+          "text": "Or, si quelques-unes des branches ont \u00e9t\u00e9 arrach\u00e9es, et si toi qui \u00e9tais un olivier sauvage, as \u00e9t\u00e9 ent\u00e9 au milieu d\u2019elles, et es devenu coparticipant de la racine et de la graisse de l\u2019olivier, "
+        },
+        {
+          "chapter": 11,
+          "verse": 18,
+          "name": "Romains 11:18",
+          "text": "ne te glorifie pas contre les branches\u202f; mais si tu te glorifies, ce n\u2019est pas toi qui portes la racine, mais c\u2019est la racine qui te porte. "
+        },
+        {
+          "chapter": 11,
+          "verse": 19,
+          "name": "Romains 11:19",
+          "text": "Tu diras donc\u00a0: Les branches ont \u00e9t\u00e9 arrach\u00e9es, afin que moi je sois ent\u00e9. "
+        },
+        {
+          "chapter": 11,
+          "verse": 20,
+          "name": "Romains 11:20",
+          "text": "Bien\u202f! elles ont \u00e9t\u00e9 arrach\u00e9es pour cause d\u2019incr\u00e9dulit\u00e9, et toi tu es debout par la foi. Ne t\u2019enorgueillis pas, mais crains "
+        },
+        {
+          "chapter": 11,
+          "verse": 21,
+          "name": "Romains 11:21",
+          "text": "(si en effet Dieu n\u2019a pas \u00e9pargn\u00e9 les branches [qui sont telles] selon la nature), qu\u2019il ne t\u2019\u00e9pargne pas non plus. "
+        },
+        {
+          "chapter": 11,
+          "verse": 22,
+          "name": "Romains 11:22",
+          "text": "Consid\u00e8re donc la bont\u00e9 et la s\u00e9v\u00e9rit\u00e9 de Dieu\u00a0: la s\u00e9v\u00e9rit\u00e9 envers ceux qui sont tomb\u00e9s\u202f;\u2009 la bont\u00e9 de Dieu envers toi, si tu pers\u00e9v\u00e8res dans cette bont\u00e9\u202f; puisque autrement, toi aussi, tu seras coup\u00e9. "
+        },
+        {
+          "chapter": 11,
+          "verse": 23,
+          "name": "Romains 11:23",
+          "text": "Et eux aussi, s\u2019ils ne pers\u00e9v\u00e8rent pas dans l\u2019incr\u00e9dulit\u00e9, ils seront ent\u00e9s, car Dieu est puissant pour les enter de nouveau. "
+        },
+        {
+          "chapter": 11,
+          "verse": 24,
+          "name": "Romains 11:24",
+          "text": "Car si toi, tu as \u00e9t\u00e9 coup\u00e9 de l\u2019olivier qui selon la nature \u00e9tait sauvage, et as \u00e9t\u00e9 ent\u00e9 contre nature sur l\u2019olivier franc, combien plus ceux qui en sont selon la nature seront-ils ent\u00e9s sur leur propre olivier\u202f? "
+        },
+        {
+          "chapter": 11,
+          "verse": 25,
+          "name": "Romains 11:25",
+          "text": "Car je ne veux pas, fr\u00e8res, que vous ignoriez ce myst\u00e8re-ci, afin que vous ne soyez pas sages \u00e0 vos propres yeux\u00a0: c\u2019est qu\u2019un endurcissement partiel est arriv\u00e9 \u00e0 Isra\u00ebl jusqu\u2019\u00e0 ce que la pl\u00e9nitude des nations soit entr\u00e9e\u202f; "
+        },
+        {
+          "chapter": 11,
+          "verse": 26,
+          "name": "Romains 11:26",
+          "text": "et ainsi tout Isra\u00ebl sera sauv\u00e9, selon qu\u2019il est \u00e9crit\u00a0: \u00ab\u00a0Le lib\u00e9rateur viendra de Sion\u202f; il d\u00e9tournera de Jacob l\u2019impi\u00e9t\u00e9. "
+        },
+        {
+          "chapter": 11,
+          "verse": 27,
+          "name": "Romains 11:27",
+          "text": "Et c\u2019est l\u00e0 l\u2019alliance de ma part pour eux, lorsque j\u2019\u00f4terai leurs p\u00e9ch\u00e9s\u00a0\u00bb. "
+        },
+        {
+          "chapter": 11,
+          "verse": 28,
+          "name": "Romains 11:28",
+          "text": "\u2009En ce qui concerne l\u2019\u00e9vangile, ils sont ennemis \u00e0 cause de vous\u202f; mais en ce qui concerne l\u2019\u00e9lection, ils sont bien-aim\u00e9s \u00e0 cause des p\u00e8res. "
+        },
+        {
+          "chapter": 11,
+          "verse": 29,
+          "name": "Romains 11:29",
+          "text": "Car les dons de gr\u00e2ce et l\u2019appel de Dieu sont sans repentir. "
+        },
+        {
+          "chapter": 11,
+          "verse": 30,
+          "name": "Romains 11:30",
+          "text": "Car comme vous aussi vous avez \u00e9t\u00e9 autrefois d\u00e9sob\u00e9issants \u00e0 Dieu et que maintenant vous \u00eates devenus des objets de mis\u00e9ricorde par la d\u00e9sob\u00e9issance de ceux-ci, "
+        },
+        {
+          "chapter": 11,
+          "verse": 31,
+          "name": "Romains 11:31",
+          "text": "de m\u00eame ceux-ci aussi ont \u00e9t\u00e9 maintenant d\u00e9sob\u00e9issants \u00e0 votre mis\u00e9ricorde, afin qu\u2019eux aussi deviennent des objets de mis\u00e9ricorde. "
+        },
+        {
+          "chapter": 11,
+          "verse": 32,
+          "name": "Romains 11:32",
+          "text": "Car Dieu a renferm\u00e9 tous, [Juifs et nations], dans la d\u00e9sob\u00e9issance, afin de faire mis\u00e9ricorde \u00e0 tous. "
+        },
+        {
+          "chapter": 11,
+          "verse": 33,
+          "name": "Romains 11:33",
+          "text": "\u00d4 profondeur des richesses et de la sagesse et de la connaissance de Dieu\u202f! Que ses jugements sont insondables, et ses voies introuvables\u202f! "
+        },
+        {
+          "chapter": 11,
+          "verse": 34,
+          "name": "Romains 11:34",
+          "text": "Car qui a connu la pens\u00e9e du \u2736Seigneur, ou qui a \u00e9t\u00e9 son conseiller\u202f? "
+        },
+        {
+          "chapter": 11,
+          "verse": 35,
+          "name": "Romains 11:35",
+          "text": "ou qui lui a donn\u00e9 le premier, et il lui sera rendu\u202f? "
+        },
+        {
+          "chapter": 11,
+          "verse": 36,
+          "name": "Romains 11:36",
+          "text": "Car de lui, et par lui, et pour lui, sont toutes choses\u202f! \u00c0 lui soit la gloire \u00e9ternellement\u202f! Amen.   "
+        }
+      ]
+    },
+    {
+      "chapter": 12,
+      "name": "Romains 12",
+      "verses": [
+        {
+          "chapter": 12,
+          "verse": 1,
+          "name": "Romains 12:1",
+          "text": "Je vous exhorte donc, fr\u00e8res, par les compassions de Dieu, \u00e0 pr\u00e9senter vos corps en sacrifice vivant, saint, agr\u00e9able \u00e0 Dieu, [ce qui est] votre service intelligent. "
+        },
+        {
+          "chapter": 12,
+          "verse": 2,
+          "name": "Romains 12:2",
+          "text": "Et ne vous conformez pas \u00e0 ce si\u00e8cle\u202f; mais soyez transform\u00e9s par le renouvellement de [votre] entendement, pour que vous discerniez quelle est la volont\u00e9 de Dieu, bonne et agr\u00e9able et parfaite. "
+        },
+        {
+          "chapter": 12,
+          "verse": 3,
+          "name": "Romains 12:3",
+          "text": "Car, par la gr\u00e2ce qui m\u2019a \u00e9t\u00e9 donn\u00e9e, je dis \u00e0 chacun de ceux qui sont parmi vous de ne pas avoir une haute pens\u00e9e [de lui-m\u00eame], au-dessus de celle qu\u2019il convient d\u2019avoir, mais de penser de mani\u00e8re \u00e0 avoir de saines pens\u00e9es, selon la mesure de foi que Dieu a d\u00e9partie \u00e0 chacun. "
+        },
+        {
+          "chapter": 12,
+          "verse": 4,
+          "name": "Romains 12:4",
+          "text": "Car comme dans un seul corps nous avons plusieurs membres, et que tous les membres n\u2019ont pas la m\u00eame fonction, "
+        },
+        {
+          "chapter": 12,
+          "verse": 5,
+          "name": "Romains 12:5",
+          "text": "ainsi nous qui sommes plusieurs, sommes un seul corps en Christ, et chacun individuellement membres l\u2019un de l\u2019autre. "
+        },
+        {
+          "chapter": 12,
+          "verse": 6,
+          "name": "Romains 12:6",
+          "text": "Or ayant des dons de gr\u00e2ce diff\u00e9rents, selon la gr\u00e2ce qui nous a \u00e9t\u00e9 donn\u00e9e, soit la proph\u00e9tie, [proph\u00e9tisons] selon la proportion de la foi\u202f; "
+        },
+        {
+          "chapter": 12,
+          "verse": 7,
+          "name": "Romains 12:7",
+          "text": "soit le service, [soyons occup\u00e9s] du service\u202f; soit celui qui enseigne, [qu\u2019il s\u2019applique] \u00e0 l\u2019enseignement\u202f; "
+        },
+        {
+          "chapter": 12,
+          "verse": 8,
+          "name": "Romains 12:8",
+          "text": "soit celui qui exhorte, \u00e0 l\u2019exhortation\u202f; \u2013 celui qui distribue, [qu\u2019il le fasse] en simplicit\u00e9\u202f; celui qui est \u00e0 la t\u00eate, [qu\u2019il conduise] soigneusement\u202f; celui qui exerce la mis\u00e9ricorde, [qu\u2019il le fasse] joyeusement.  "
+        },
+        {
+          "chapter": 12,
+          "verse": 9,
+          "name": "Romains 12:9",
+          "text": "  Que l\u2019amour soit sans hypocrisie\u202f; ayez en horreur le mal, tenez ferme au bien\u202f; "
+        },
+        {
+          "chapter": 12,
+          "verse": 10,
+          "name": "Romains 12:10",
+          "text": "quant \u00e0 l\u2019amour fraternel, soyez pleins d\u2019affection les uns pour les autres\u202f; quant \u00e0 l\u2019honneur, \u00e9tant les premiers \u00e0 le rendre aux autres\u202f; "
+        },
+        {
+          "chapter": 12,
+          "verse": 11,
+          "name": "Romains 12:11",
+          "text": "quant \u00e0 l\u2019activit\u00e9, pas paresseux\u202f; fervents en esprit\u202f; servant le Seigneur\u202f; "
+        },
+        {
+          "chapter": 12,
+          "verse": 12,
+          "name": "Romains 12:12",
+          "text": "vous r\u00e9jouissant dans l\u2019esp\u00e9rance\u202f; patients dans la tribulation\u202f; pers\u00e9v\u00e9rants dans la pri\u00e8re\u202f; "
+        },
+        {
+          "chapter": 12,
+          "verse": 13,
+          "name": "Romains 12:13",
+          "text": "subvenant aux n\u00e9cessit\u00e9s des saints\u202f; vous appliquant \u00e0 l\u2019hospitalit\u00e9. "
+        },
+        {
+          "chapter": 12,
+          "verse": 14,
+          "name": "Romains 12:14",
+          "text": "B\u00e9nissez ceux qui vous pers\u00e9cutent\u202f; b\u00e9nissez et ne maudissez pas. "
+        },
+        {
+          "chapter": 12,
+          "verse": 15,
+          "name": "Romains 12:15",
+          "text": "R\u00e9jouissez-vous avec ceux qui se r\u00e9jouissent, et pleurez avec ceux qui pleurent\u202f; "
+        },
+        {
+          "chapter": 12,
+          "verse": 16,
+          "name": "Romains 12:16",
+          "text": "ayant, les uns envers les autres, un m\u00eame sentiment\u202f; ne pensant pas aux choses \u00e9lev\u00e9es, mais vous associant aux humbles. Ne soyez pas sages \u00e0 vos propres yeux\u202f;\u2026 "
+        },
+        {
+          "chapter": 12,
+          "verse": 17,
+          "name": "Romains 12:17",
+          "text": "ne rendant \u00e0 personne mal pour mal\u202f; vous proposant ce qui est honn\u00eate devant tous les hommes\u202f; "
+        },
+        {
+          "chapter": 12,
+          "verse": 18,
+          "name": "Romains 12:18",
+          "text": "s\u2019il est possible, autant que cela d\u00e9pend de vous, vivant en paix avec tous les hommes\u202f; "
+        },
+        {
+          "chapter": 12,
+          "verse": 19,
+          "name": "Romains 12:19",
+          "text": "ne vous vengeant pas vous-m\u00eames, bien-aim\u00e9s\u202f; mais laissez agir la col\u00e8re, car il est \u00e9crit\u00a0: \u00ab\u00a0\u00c0 moi la vengeance\u202f; moi je rendrai, dit le \u2736Seigneur\u00a0\u00bb. "
+        },
+        {
+          "chapter": 12,
+          "verse": 20,
+          "name": "Romains 12:20",
+          "text": "\u00ab\u00a0Si donc ton ennemi a faim, donne-lui \u00e0 manger\u202f; s\u2019il a soif, donne-lui \u00e0 boire\u202f; car en faisant cela tu entasseras des charbons de feu sur sa t\u00eate\u00a0\u00bb. "
+        },
+        {
+          "chapter": 12,
+          "verse": 21,
+          "name": "Romains 12:21",
+          "text": "Ne sois pas surmont\u00e9 par le mal, mais surmonte le mal par le bien.   "
+        }
+      ]
+    },
+    {
+      "chapter": 13,
+      "name": "Romains 13",
+      "verses": [
+        {
+          "chapter": 13,
+          "verse": 1,
+          "name": "Romains 13:1",
+          "text": "Que toute \u00e2me se soumette aux autorit\u00e9s qui sont au-dessus d\u2019elle\u202f; car il n\u2019existe pas d\u2019autorit\u00e9, si ce n\u2019est de par Dieu\u202f; et celles\u2009 qui existent sont ordonn\u00e9es de Dieu\u202f; "
+        },
+        {
+          "chapter": 13,
+          "verse": 2,
+          "name": "Romains 13:2",
+          "text": "de sorte que celui qui r\u00e9siste \u00e0 l\u2019autorit\u00e9 r\u00e9siste \u00e0 l\u2019ordonnance de Dieu\u202f; et ceux qui r\u00e9sistent feront venir un jugement sur eux-m\u00eames. "
+        },
+        {
+          "chapter": 13,
+          "verse": 3,
+          "name": "Romains 13:3",
+          "text": "Car les magistrats ne sont pas une terreur pour une bonne \u0153uvre, mais pour une mauvaise. Or veux-tu ne pas craindre l\u2019autorit\u00e9\u202f? fais le bien, et tu recevras d\u2019elle de la louange\u202f; "
+        },
+        {
+          "chapter": 13,
+          "verse": 4,
+          "name": "Romains 13:4",
+          "text": "car [le magistrat] est serviteur de Dieu pour ton bien\u202f; mais si tu fais le mal, crains\u202f; car il ne porte pas l\u2019\u00e9p\u00e9e en vain\u202f; car il est serviteur de Dieu, vengeur pour [ex\u00e9cuter] la col\u00e8re sur celui qui fait le mal. "
+        },
+        {
+          "chapter": 13,
+          "verse": 5,
+          "name": "Romains 13:5",
+          "text": "C\u2019est pourquoi il est n\u00e9cessaire d\u2019\u00eatre soumis, non seulement \u00e0 cause de la col\u00e8re, mais aussi \u00e0 cause de la conscience. "
+        },
+        {
+          "chapter": 13,
+          "verse": 6,
+          "name": "Romains 13:6",
+          "text": "Car c\u2019est pour cela que vous payez aussi les tributs\u202f; \u2013 car ils sont ministres de Dieu, s\u2019employant constamment \u00e0 cela m\u00eame. "
+        },
+        {
+          "chapter": 13,
+          "verse": 7,
+          "name": "Romains 13:7",
+          "text": "Rendez \u00e0 tous ce qui leur est d\u00fb\u00a0: \u00e0 qui le tribut, le tribut\u202f; \u00e0 qui le p\u00e9age, le p\u00e9age\u202f; \u00e0 qui la crainte, la crainte\u202f; \u00e0 qui l\u2019honneur, l\u2019honneur. "
+        },
+        {
+          "chapter": 13,
+          "verse": 8,
+          "name": "Romains 13:8",
+          "text": "Ne devez rien \u00e0 personne, sinon de vous aimer les uns les autres, car celui qui aime les autres a accompli [la] loi. "
+        },
+        {
+          "chapter": 13,
+          "verse": 9,
+          "name": "Romains 13:9",
+          "text": "Car ce [qui est dit]\u00a0: \u00ab\u00a0Tu ne commettras point adult\u00e8re, tu ne tueras point, tu ne d\u00e9roberas point\u2009, tu ne convoiteras point\u00a0\u00bb, et tout autre commandement qu\u2019il puisse y avoir, est r\u00e9sum\u00e9 dans cette parole-ci\u00a0: \u00ab\u00a0Tu aimeras ton prochain comme toi-m\u00eame\u00a0\u00bb. "
+        },
+        {
+          "chapter": 13,
+          "verse": 10,
+          "name": "Romains 13:10",
+          "text": "L\u2019amour ne fait point de mal au prochain\u202f; l\u2019amour donc est la somme de la loi.  "
+        },
+        {
+          "chapter": 13,
+          "verse": 11,
+          "name": "Romains 13:11",
+          "text": "  Et [encore] ceci\u00a0: connaissant le temps, que c\u2019est d\u00e9j\u00e0 l\u2019heure de nous r\u00e9veiller du sommeil, car maintenant le salut est plus pr\u00e8s de nous que lorsque nous avons cru\u00a0: "
+        },
+        {
+          "chapter": 13,
+          "verse": 12,
+          "name": "Romains 13:12",
+          "text": "la nuit est fort avanc\u00e9e, et le jour s\u2019est approch\u00e9\u202f; rejetons donc les \u0153uvres des t\u00e9n\u00e8bres, et rev\u00eatons les armes de la lumi\u00e8re. "
+        },
+        {
+          "chapter": 13,
+          "verse": 13,
+          "name": "Romains 13:13",
+          "text": "Conduisons-nous honn\u00eatement, comme de jour\u202f; non point en orgies ni en ivrogneries\u202f; non point en impudicit\u00e9s ni en d\u00e9bauches\u202f; non point en querelles ni en envie. "
+        },
+        {
+          "chapter": 13,
+          "verse": 14,
+          "name": "Romains 13:14",
+          "text": "Mais rev\u00eatez le seigneur J\u00e9sus Christ, et ne prenez pas soin de la chair pour [satisfaire \u00e0 ses] convoitises.   "
+        }
+      ]
+    },
+    {
+      "chapter": 14,
+      "name": "Romains 14",
+      "verses": [
+        {
+          "chapter": 14,
+          "verse": 1,
+          "name": "Romains 14:1",
+          "text": "Or quant \u00e0 celui qui est faible en foi, recevez-le\u202f; non pas pour la d\u00e9cision de questions [douteuses]. "
+        },
+        {
+          "chapter": 14,
+          "verse": 2,
+          "name": "Romains 14:2",
+          "text": "L\u2019un croit pouvoir manger de toutes choses\u202f; l\u2019autre qui est faible, mange des herbes\u00a0: "
+        },
+        {
+          "chapter": 14,
+          "verse": 3,
+          "name": "Romains 14:3",
+          "text": "que celui qui mange ne m\u00e9prise pas celui qui ne mange pas\u202f; et que celui qui ne mange pas ne juge pas celui qui mange, car Dieu l\u2019a re\u00e7u. "
+        },
+        {
+          "chapter": 14,
+          "verse": 4,
+          "name": "Romains 14:4",
+          "text": "Qui es-tu, toi qui juges le domestique d\u2019autrui\u202f? Il se tient debout ou il tombe pour son propre ma\u00eetre\u202f; et il sera tenu debout, car le Seigneur est puissant pour le tenir debout. "
+        },
+        {
+          "chapter": 14,
+          "verse": 5,
+          "name": "Romains 14:5",
+          "text": "L\u2019un estime un jour plus qu\u2019un autre jour, et l\u2019autre estime tous les jours [\u00e9gaux]\u00a0: que chacun soit pleinement persuad\u00e9 dans son propre esprit. "
+        },
+        {
+          "chapter": 14,
+          "verse": 6,
+          "name": "Romains 14:6",
+          "text": "Celui qui a \u00e9gard au jour, y a \u00e9gard \u00e0 cause du Seigneur\u2009\u202f; et celui qui mange, mange \u00e0 cause du Seigneur, car il rend gr\u00e2ces \u00e0 Dieu\u202f; et celui qui ne mange pas, ne mange pas \u00e0 cause du Seigneur, et il rend gr\u00e2ces \u00e0 Dieu. "
+        },
+        {
+          "chapter": 14,
+          "verse": 7,
+          "name": "Romains 14:7",
+          "text": "Car nul de nous ne vit ayant \u00e9gard \u00e0 lui-m\u00eame, et nul ne meurt ayant \u00e9gard \u00e0 lui-m\u00eame\u00a0: "
+        },
+        {
+          "chapter": 14,
+          "verse": 8,
+          "name": "Romains 14:8",
+          "text": "mais soit que nous vivions, nous vivons ayant \u00e9gard au Seigneur, soit que nous mourions, nous mourons ayant \u00e9gard au Seigneur\u202f; soit donc que nous vivions, soit que nous mourions, nous sommes du Seigneur. "
+        },
+        {
+          "chapter": 14,
+          "verse": 9,
+          "name": "Romains 14:9",
+          "text": "Car c\u2019est pour cela que Christ\u2009 est mort\u2009 et qu\u2019il a rev\u00e9cu\u2009, afin qu\u2019il domine et sur les morts et sur les vivants. "
+        },
+        {
+          "chapter": 14,
+          "verse": 10,
+          "name": "Romains 14:10",
+          "text": "Mais toi, pourquoi juges-tu ton fr\u00e8re\u202f? Ou aussi toi, pourquoi m\u00e9prises-tu ton fr\u00e8re\u202f? Car nous compara\u00eetrons tous devant le tribunal de Dieu\u2009\u202f; "
+        },
+        {
+          "chapter": 14,
+          "verse": 11,
+          "name": "Romains 14:11",
+          "text": "car il est \u00e9crit\u00a0: \u00ab\u00a0Je suis vivant, dit le \u2736Seigneur, que tout genou se ploiera devant moi, et que toute langue confessera hautement Dieu\u00a0\u00bb. "
+        },
+        {
+          "chapter": 14,
+          "verse": 12,
+          "name": "Romains 14:12",
+          "text": "Ainsi donc, chacun de nous rendra compte pour lui-m\u00eame \u00e0 Dieu. "
+        },
+        {
+          "chapter": 14,
+          "verse": 13,
+          "name": "Romains 14:13",
+          "text": "Ne nous jugeons donc plus l\u2019un l\u2019autre\u202f; mais jugez plut\u00f4t ceci, de ne pas mettre une pierre d\u2019achoppement ou une occasion de chute devant votre fr\u00e8re. "
+        },
+        {
+          "chapter": 14,
+          "verse": 14,
+          "name": "Romains 14:14",
+          "text": "Je sais, et je suis persuad\u00e9 dans le seigneur J\u00e9sus, que rien n\u2019est souill\u00e9 par soi-m\u00eame, sauf qu\u2019\u00e0 celui qui croit qu\u2019une chose est souill\u00e9e, elle lui est souill\u00e9e. "
+        },
+        {
+          "chapter": 14,
+          "verse": 15,
+          "name": "Romains 14:15",
+          "text": "Car si, \u00e0 cause d\u2019une viande, ton fr\u00e8re est attrist\u00e9, tu ne marches plus selon l\u2019amour. Ne d\u00e9truis pas par ta viande celui pour lequel Christ est mort. "
+        },
+        {
+          "chapter": 14,
+          "verse": 16,
+          "name": "Romains 14:16",
+          "text": "Que ce qui est bien en vous ne soit donc pas bl\u00e2m\u00e9. "
+        },
+        {
+          "chapter": 14,
+          "verse": 17,
+          "name": "Romains 14:17",
+          "text": "Car le royaume de Dieu n\u2019est pas manger et boire, mais justice, et paix, et joie dans l\u2019Esprit Saint. "
+        },
+        {
+          "chapter": 14,
+          "verse": 18,
+          "name": "Romains 14:18",
+          "text": "Car celui qui en cela sert le Christ est agr\u00e9able \u00e0 Dieu et approuv\u00e9 des hommes.  "
+        },
+        {
+          "chapter": 14,
+          "verse": 19,
+          "name": "Romains 14:19",
+          "text": "  Ainsi donc poursuivons les choses qui tendent \u00e0 la paix et celles qui tendent \u00e0 l\u2019\u00e9dification mutuelle. "
+        },
+        {
+          "chapter": 14,
+          "verse": 20,
+          "name": "Romains 14:20",
+          "text": "\u00c0 cause d\u2019une viande, ne d\u00e9truis pas l\u2019\u0153uvre de Dieu. Toutes choses, il est vrai, sont pures\u202f; mais il y a du mal pour l\u2019homme qui mange en bronchant. "
+        },
+        {
+          "chapter": 14,
+          "verse": 21,
+          "name": "Romains 14:21",
+          "text": "Il est bon de ne pas manger de chair, de ne pas boire de vin, et de ne [faire aucune chose] en laquelle ton fr\u00e8re bronche, ou est scandalis\u00e9, ou est faible. "
+        },
+        {
+          "chapter": 14,
+          "verse": 22,
+          "name": "Romains 14:22",
+          "text": "Toi, tu as de la foi\u202f; aie-la par-devers toi-m\u00eame devant Dieu\u202f; bienheureux est celui qui ne se juge pas lui-m\u00eame en ce qu\u2019il approuve\u202f; "
+        },
+        {
+          "chapter": 14,
+          "verse": 23,
+          "name": "Romains 14:23",
+          "text": "mais celui qui h\u00e9site, s\u2019il mange, est condamn\u00e9, parce qu\u2019[il n\u2019agit] pas sur un principe de foi. Or tout ce qui n\u2019est pas sur le principe de la foi est p\u00e9ch\u00e9.   "
+        }
+      ]
+    },
+    {
+      "chapter": 15,
+      "name": "Romains 15",
+      "verses": [
+        {
+          "chapter": 15,
+          "verse": 1,
+          "name": "Romains 15:1",
+          "text": "Or nous devons, nous les forts, porter les infirmit\u00e9s des faibles, et non pas nous plaire \u00e0 nous-m\u00eames. "
+        },
+        {
+          "chapter": 15,
+          "verse": 2,
+          "name": "Romains 15:2",
+          "text": "Que chacun de nous cherche \u00e0 plaire \u00e0 son prochain, en vue du bien, pour l\u2019\u00e9dification. "
+        },
+        {
+          "chapter": 15,
+          "verse": 3,
+          "name": "Romains 15:3",
+          "text": "Car aussi le Christ n\u2019a point cherch\u00e9 \u00e0 plaire \u00e0 lui-m\u00eame, mais selon qu\u2019il est \u00e9crit\u00a0: \u00ab\u00a0Les outrages de ceux qui t\u2019outragent sont tomb\u00e9s sur moi\u00a0\u00bb. "
+        },
+        {
+          "chapter": 15,
+          "verse": 4,
+          "name": "Romains 15:4",
+          "text": "Car toutes les choses qui ont \u00e9t\u00e9 \u00e9crites auparavant ont \u00e9t\u00e9 \u00e9crites pour notre instruction, afin que, par la patience et par la consolation des \u00e9critures, nous ayons esp\u00e9rance. "
+        },
+        {
+          "chapter": 15,
+          "verse": 5,
+          "name": "Romains 15:5",
+          "text": "Or le Dieu de patience et de consolation vous donne d\u2019avoir entre vous un m\u00eame sentiment selon le christ J\u00e9sus, "
+        },
+        {
+          "chapter": 15,
+          "verse": 6,
+          "name": "Romains 15:6",
+          "text": "afin que, d\u2019un commun accord, d\u2019une m\u00eame bouche, vous glorifiiez le Dieu et P\u00e8re de notre seigneur J\u00e9sus Christ. "
+        },
+        {
+          "chapter": 15,
+          "verse": 7,
+          "name": "Romains 15:7",
+          "text": "C\u2019est pourquoi recevez-vous les uns les autres, comme aussi le Christ vous a re\u00e7us, \u00e0 la gloire de Dieu.  "
+        },
+        {
+          "chapter": 15,
+          "verse": 8,
+          "name": "Romains 15:8",
+          "text": "  Car je dis que J\u00e9sus Christ a \u00e9t\u00e9 serviteur de [la] circoncision, pour la v\u00e9rit\u00e9 de Dieu, pour la confirmation des promesses [faites] aux p\u00e8res, "
+        },
+        {
+          "chapter": 15,
+          "verse": 9,
+          "name": "Romains 15:9",
+          "text": "et pour que les nations glorifient Dieu pour [la] mis\u00e9ricorde, selon qu\u2019il est \u00e9crit\u00a0: \u00ab\u00a0C\u2019est pourquoi je te c\u00e9l\u00e9brerai parmi les nations, et je psalmodierai \u00e0 ton nom\u00a0\u00bb. "
+        },
+        {
+          "chapter": 15,
+          "verse": 10,
+          "name": "Romains 15:10",
+          "text": "Et encore, il dit\u00a0: \u00ab\u00a0Nations, r\u00e9jouissez-vous avec son peuple\u00a0\u00bb. "
+        },
+        {
+          "chapter": 15,
+          "verse": 11,
+          "name": "Romains 15:11",
+          "text": "Et encore\u00a0: \u00ab\u00a0Louez le \u2736Seigneur, vous toutes les nations, et que tous les peuples le c\u00e9l\u00e8brent\u00a0\u00bb. "
+        },
+        {
+          "chapter": 15,
+          "verse": 12,
+          "name": "Romains 15:12",
+          "text": "Et encore \u00c9sa\u00efe dit\u00a0: \u00ab\u00a0Il y aura la racine de Jess\u00e9, et il y en aura un qui s\u2019\u00e9l\u00e8vera pour gouverner les nations\u202f; c\u2019est en lui que les nations esp\u00e9reront\u00a0\u00bb. "
+        },
+        {
+          "chapter": 15,
+          "verse": 13,
+          "name": "Romains 15:13",
+          "text": "Or que le Dieu d\u2019esp\u00e9rance vous remplisse de toute joie et paix en croyant, pour que vous abondiez en esp\u00e9rance par la puissance de l\u2019Esprit Saint.  "
+        },
+        {
+          "chapter": 15,
+          "verse": 14,
+          "name": "Romains 15:14",
+          "text": "  Or je suis persuad\u00e9, mes fr\u00e8res, moi-m\u00eame aussi, \u00e0 votre \u00e9gard, que vous-m\u00eames aussi vous \u00eates pleins de bont\u00e9, remplis de toute connaissance et capables de vous exhorter l\u2019un l\u2019autre. "
+        },
+        {
+          "chapter": 15,
+          "verse": 15,
+          "name": "Romains 15:15",
+          "text": "Mais je vous ai \u00e9crit en quelque sorte plus hardiment, fr\u00e8res, comme r\u00e9veillant vos souvenirs, \u00e0 cause de la gr\u00e2ce qui m\u2019a \u00e9t\u00e9 donn\u00e9e par Dieu, "
+        },
+        {
+          "chapter": 15,
+          "verse": 16,
+          "name": "Romains 15:16",
+          "text": "pour que je sois ministre du christ J\u00e9sus envers les nations, exer\u00e7ant la sacrificature dans l\u2019\u00e9vangile de Dieu, afin que l\u2019offrande des nations soit agr\u00e9able, \u00e9tant sanctifi\u00e9e par l\u2019Esprit Saint. "
+        },
+        {
+          "chapter": 15,
+          "verse": 17,
+          "name": "Romains 15:17",
+          "text": "J\u2019ai donc de quoi me glorifier dans le christ J\u00e9sus, dans les choses qui concernent Dieu. "
+        },
+        {
+          "chapter": 15,
+          "verse": 18,
+          "name": "Romains 15:18",
+          "text": "Car je n\u2019oserai rien dire que Christ n\u2019ait accompli par moi pour l\u2019ob\u00e9issance des nations, par parole et par \u0153uvre, "
+        },
+        {
+          "chapter": 15,
+          "verse": 19,
+          "name": "Romains 15:19",
+          "text": "par la puissance de miracles et de prodiges, par la puissance de l\u2019Esprit [de Dieu]\u202f; de sorte que, depuis J\u00e9rusalem, et tout alentour, jusqu\u2019en Illyrie, j\u2019ai pleinement annonc\u00e9 l\u2019\u00e9vangile du Christ\u202f; "
+        },
+        {
+          "chapter": 15,
+          "verse": 20,
+          "name": "Romains 15:20",
+          "text": "mais ainsi m\u2019attachant \u00e0 \u00e9vang\u00e9liser, non pas l\u00e0 o\u00f9 Christ avait \u00e9t\u00e9 pr\u00each\u00e9, (afin que je n\u2019\u00e9difie pas sur le fondement d\u2019autrui) "
+        },
+        {
+          "chapter": 15,
+          "verse": 21,
+          "name": "Romains 15:21",
+          "text": "mais selon qu\u2019il est \u00e9crit\u00a0: \u00ab\u00a0Ceux \u00e0 qui il n\u2019a pas \u00e9t\u00e9 annonc\u00e9, verront, et ceux qui n\u2019ont pas entendu, comprendront\u00a0\u00bb. "
+        },
+        {
+          "chapter": 15,
+          "verse": 22,
+          "name": "Romains 15:22",
+          "text": "C\u2019est pourquoi aussi j\u2019ai \u00e9t\u00e9 souvent emp\u00each\u00e9 d\u2019aller vers vous\u202f; "
+        },
+        {
+          "chapter": 15,
+          "verse": 23,
+          "name": "Romains 15:23",
+          "text": "mais maintenant, n\u2019ayant plus de sujet [de m\u2019arr\u00eater] dans ces pays-ci, et ayant depuis plusieurs ann\u00e9es un grand d\u00e9sir d\u2019aller vers vous, "
+        },
+        {
+          "chapter": 15,
+          "verse": 24,
+          "name": "Romains 15:24",
+          "text": "pour le cas o\u00f9 je me rendrais en Espagne\u2026\u2009\u202f; car j\u2019esp\u00e8re que je vous verrai \u00e0 mon passage, et que vous me ferez la conduite\u2009 de ce c\u00f4t\u00e9-l\u00e0, quand j\u2019aurai d\u2019abord un peu joui de vous\u202f; "
+        },
+        {
+          "chapter": 15,
+          "verse": 25,
+          "name": "Romains 15:25",
+          "text": "mais \u00e0 pr\u00e9sent je vais \u00e0 J\u00e9rusalem, \u00e9tant occup\u00e9 au service des saints\u202f; "
+        },
+        {
+          "chapter": 15,
+          "verse": 26,
+          "name": "Romains 15:26",
+          "text": "car la Mac\u00e9doine et l\u2019Acha\u00efe ont trouv\u00e9 bon de subvenir, par une contribution, aux besoins des pauvres d\u2019entre les saints qui sont \u00e0 J\u00e9rusalem\u202f; "
+        },
+        {
+          "chapter": 15,
+          "verse": 27,
+          "name": "Romains 15:27",
+          "text": "car elles l\u2019ont pris \u00e0 c\u0153ur, et elles sont leurs d\u00e9biteurs\u202f; car si les nations ont particip\u00e9 \u00e0 leurs [biens] spirituels, elles sont aussi sous l\u2019obligation de les servir dans les choses charnelles. "
+        },
+        {
+          "chapter": 15,
+          "verse": 28,
+          "name": "Romains 15:28",
+          "text": "Apr\u00e8s donc que j\u2019aurai achev\u00e9 cette [\u0153uvre] et que je leur aurai scell\u00e9 ce fruit, j\u2019irai en Espagne en passant par [chez] vous. "
+        },
+        {
+          "chapter": 15,
+          "verse": 29,
+          "name": "Romains 15:29",
+          "text": "Et je sais qu\u2019en allant aupr\u00e8s de vous, j\u2019irai dans la pl\u00e9nitude de la b\u00e9n\u00e9diction\u2009 de Christ. "
+        },
+        {
+          "chapter": 15,
+          "verse": 30,
+          "name": "Romains 15:30",
+          "text": "Mais je vous exhorte, fr\u00e8res, par notre seigneur J\u00e9sus Christ et par l\u2019amour de l\u2019Esprit, \u00e0 combattre avec moi dans vos pri\u00e8res \u00e0 Dieu pour moi, "
+        },
+        {
+          "chapter": 15,
+          "verse": 31,
+          "name": "Romains 15:31",
+          "text": "afin que je sois d\u00e9livr\u00e9 des incr\u00e9dules qui sont en Jud\u00e9e, et que mon service que j\u2019ai [\u00e0 accomplir] \u00e0 J\u00e9rusalem soit agr\u00e9able aux saints, "
+        },
+        {
+          "chapter": 15,
+          "verse": 32,
+          "name": "Romains 15:32",
+          "text": "afin que j\u2019aille vers vous avec joie par la volont\u00e9 de Dieu, et que je me r\u00e9cr\u00e9e avec vous. "
+        },
+        {
+          "chapter": 15,
+          "verse": 33,
+          "name": "Romains 15:33",
+          "text": "Or, que le Dieu de paix soit avec vous tous\u202f! Amen.   "
+        }
+      ]
+    },
+    {
+      "chapter": 16,
+      "name": "Romains 16",
+      "verses": [
+        {
+          "chapter": 16,
+          "verse": 1,
+          "name": "Romains 16:1",
+          "text": "Or je vous recommande Ph\u0153b\u00e9, notre s\u0153ur, qui est servante de l\u2019assembl\u00e9e qui est \u00e0 Cenchr\u00e9e, "
+        },
+        {
+          "chapter": 16,
+          "verse": 2,
+          "name": "Romains 16:2",
+          "text": "afin que vous la receviez dans le Seigneur, comme il convient \u00e0 des saints, et que vous l\u2019assistiez dans toute affaire pour laquelle\u2009 elle aurait besoin de vous\u202f;\u2009 car elle-m\u00eame aussi a \u00e9t\u00e9 en aide \u00e0 plusieurs, et \u00e0 moi-m\u00eame. "
+        },
+        {
+          "chapter": 16,
+          "verse": 3,
+          "name": "Romains 16:3",
+          "text": "Saluez Prisca et Aquilas, mes compagnons d\u2019\u0153uvre dans le christ J\u00e9sus "
+        },
+        {
+          "chapter": 16,
+          "verse": 4,
+          "name": "Romains 16:4",
+          "text": "(qui, pour ma vie, ont expos\u00e9 leur propre cou\u202f; auxquels je ne rends pas gr\u00e2ces moi seul, mais aussi toutes les assembl\u00e9es des nations), "
+        },
+        {
+          "chapter": 16,
+          "verse": 5,
+          "name": "Romains 16:5",
+          "text": "et l\u2019assembl\u00e9e qui [se r\u00e9unit] dans leur maison. Saluez \u00c9pa\u00efn\u00e8te, mon bien-aim\u00e9, qui est les pr\u00e9mices de l\u2019Asie pour Christ. "
+        },
+        {
+          "chapter": 16,
+          "verse": 6,
+          "name": "Romains 16:6",
+          "text": "Saluez Marie, qui a beaucoup travaill\u00e9 pour vous. "
+        },
+        {
+          "chapter": 16,
+          "verse": 7,
+          "name": "Romains 16:7",
+          "text": "Saluez Andronique et Junias, mes parents et mes compagnons de captivit\u00e9, qui sont distingu\u00e9s parmi les ap\u00f4tres, qui m\u00eame ont \u00e9t\u00e9 avant moi en Christ. "
+        },
+        {
+          "chapter": 16,
+          "verse": 8,
+          "name": "Romains 16:8",
+          "text": "Saluez Amplias, mon bien-aim\u00e9 dans le Seigneur. "
+        },
+        {
+          "chapter": 16,
+          "verse": 9,
+          "name": "Romains 16:9",
+          "text": "Saluez Urbain, notre compagnon d\u2019\u0153uvre en Christ, et Stachys, mon bien-aim\u00e9. "
+        },
+        {
+          "chapter": 16,
+          "verse": 10,
+          "name": "Romains 16:10",
+          "text": "Saluez Appell\u00e8s,\u2009 approuv\u00e9 en Christ. Saluez ceux de chez Aristobule. "
+        },
+        {
+          "chapter": 16,
+          "verse": 11,
+          "name": "Romains 16:11",
+          "text": "Saluez H\u00e9rodion, mon parent. Saluez ceux de chez Narcisse qui sont dans le Seigneur. "
+        },
+        {
+          "chapter": 16,
+          "verse": 12,
+          "name": "Romains 16:12",
+          "text": "Saluez Tryph\u00e8ne et Tryphose, lesquelles travaillent dans le Seigneur. Saluez Persis, la bien-aim\u00e9e, qui a beaucoup travaill\u00e9 dans le Seigneur. "
+        },
+        {
+          "chapter": 16,
+          "verse": 13,
+          "name": "Romains 16:13",
+          "text": "Saluez Rufus, l\u2019\u00e9lu dans le Seigneur, et sa m\u00e8re, qui est aussi la mienne. "
+        },
+        {
+          "chapter": 16,
+          "verse": 14,
+          "name": "Romains 16:14",
+          "text": "Saluez Asyncrite, Phl\u00e9gon, Hermas, Patrobas, Herm\u00e8s, et les fr\u00e8res qui sont avec eux. "
+        },
+        {
+          "chapter": 16,
+          "verse": 15,
+          "name": "Romains 16:15",
+          "text": "Saluez Philologue, et Julie, N\u00e9r\u00e9e et sa s\u0153ur, et Olympas, et tous les saints qui sont avec eux. "
+        },
+        {
+          "chapter": 16,
+          "verse": 16,
+          "name": "Romains 16:16",
+          "text": "Saluez-vous les uns les autres par un saint baiser. Toutes les assembl\u00e9es du Christ vous saluent.  "
+        },
+        {
+          "chapter": 16,
+          "verse": 17,
+          "name": "Romains 16:17",
+          "text": "  Or je vous exhorte, fr\u00e8res, \u00e0 avoir l\u2019\u0153il sur ceux qui causent les divisions et les occasions de chute par [des choses qui ne sont] pas selon la doctrine que vous avez apprise\u202f; et \u00e9loignez-vous d\u2019eux. "
+        },
+        {
+          "chapter": 16,
+          "verse": 18,
+          "name": "Romains 16:18",
+          "text": "Car ces sortes de gens ne servent pas notre seigneur\u2009 Christ, mais leur propre ventre\u202f; et par de douces paroles et un beau langage, ils s\u00e9duisent les c\u0153urs des simples. "
+        },
+        {
+          "chapter": 16,
+          "verse": 19,
+          "name": "Romains 16:19",
+          "text": "Car votre ob\u00e9issance est venue \u00e0 [la connaissance de] tous. Je me r\u00e9jouis donc \u00e0 votre sujet\u202f; mais je d\u00e9sire que vous soyez\u2009 sages quant au bien, et simples quant au mal. "
+        },
+        {
+          "chapter": 16,
+          "verse": 20,
+          "name": "Romains 16:20",
+          "text": "Or le Dieu de paix brisera bient\u00f4t Satan sous vos pieds. Que la gr\u00e2ce de notre seigneur J\u00e9sus Christ soit avec vous\u202f!  "
+        },
+        {
+          "chapter": 16,
+          "verse": 21,
+          "name": "Romains 16:21",
+          "text": "  Timoth\u00e9e, mon compagnon d\u2019\u0153uvre, et Lucius, et Jason, et Sosipater, mes parents, vous saluent.  "
+        },
+        {
+          "chapter": 16,
+          "verse": 22,
+          "name": "Romains 16:22",
+          "text": "  Moi, Tertius, qui ai \u00e9crit la lettre, je vous salue dans le Seigneur. "
+        },
+        {
+          "chapter": 16,
+          "verse": 23,
+          "name": "Romains 16:23",
+          "text": "Ga\u00efus, mon h\u00f4te et celui de toute l\u2019assembl\u00e9e, vous salue. \u00c9raste, l\u2019administrateur de la ville, et le fr\u00e8re Quartus vous saluent. "
+        },
+        {
+          "chapter": 16,
+          "verse": 24,
+          "name": "Romains 16:24",
+          "text": "Que la gr\u00e2ce de notre seigneur J\u00e9sus Christ soit avec vous tous\u202f! Amen.  "
+        },
+        {
+          "chapter": 16,
+          "verse": 25,
+          "name": "Romains 16:25",
+          "text": "  Or, \u00e0 celui qui est puissant pour vous affermir selon mon \u00e9vangile et la pr\u00e9dication de J\u00e9sus Christ, selon la r\u00e9v\u00e9lation du myst\u00e8re \u00e0 l\u2019\u00e9gard duquel le silence a \u00e9t\u00e9 gard\u00e9 d\u00e8s les temps \u00e9ternels, "
+        },
+        {
+          "chapter": 16,
+          "verse": 26,
+          "name": "Romains 16:26",
+          "text": "mais qui a \u00e9t\u00e9 manifest\u00e9 maintenant, et qui, par des \u00e9crits proph\u00e9tiques, a \u00e9t\u00e9 donn\u00e9 \u00e0 conna\u00eetre \u00e0 toutes les nations, selon le commandement du Dieu \u00e9ternel, pour [l\u2019]ob\u00e9issance de [la] foi,\u2026 "
+        },
+        {
+          "chapter": 16,
+          "verse": 27,
+          "name": "Romains 16:27",
+          "text": "au Dieu qui seul est sage, par J\u00e9sus Christ, \u2013 auquel soit la gloire \u00e9ternellement\u202f! Amen.    "
+        }
+      ]
+    }
+  ]
+}

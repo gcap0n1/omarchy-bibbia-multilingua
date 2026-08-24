@@ -1,0 +1,348 @@
+{
+  "translation": "Luther (1545)",
+  "abbreviation": "luther1545",
+  "lang": "de",
+  "language": "German",
+  "direction": "LTR",
+  "encoding": "UTF-8",
+  "nr": 36,
+  "name": "Zefanja",
+  "chapters": [
+    {
+      "chapter": 1,
+      "name": "Zefanja 1",
+      "verses": [
+        {
+          "chapter": 1,
+          "verse": 1,
+          "name": "Zefanja 1:1",
+          "text": "Dies ist das Wort des HErrn, welches geschah zu Zephanja, dem Sohn Chusis, des Sohns Gedaljas, des Sohns Amarjas, des Sohns Hiskias, zur Zeit Josias, des Sohns Amons, des K\u00f6nigs Judas: "
+        },
+        {
+          "chapter": 1,
+          "verse": 2,
+          "name": "Zefanja 1:2",
+          "text": "Ich will alles aus dem Lande wegnehmen, spricht der HErr. "
+        },
+        {
+          "chapter": 1,
+          "verse": 3,
+          "name": "Zefanja 1:3",
+          "text": "Ich will beide, Menschen und Vieh, beide, V\u00f6gel des Himmels und Fische im Meer, wegnehmen samt den \u00c4rgernissen und den Gottlosen; ja, ich will die Menschen ausreuten aus dem Lande, spricht der HErr. "
+        },
+        {
+          "chapter": 1,
+          "verse": 4,
+          "name": "Zefanja 1:4",
+          "text": "Ich will meine Hand ausstrecken \u00fcber Juda und \u00fcber alle, die zu Jerusalem wohnen; also will ich das \u00fcbrige von Baal ausreuten, dazu den Namen der Kamarim und Priester aus diesem Ort "
+        },
+        {
+          "chapter": 1,
+          "verse": 5,
+          "name": "Zefanja 1:5",
+          "text": "und die, so auf den D\u00e4chern des Himmels Heer anbeten, die es anbeten und schw\u00f6ren doch bei dem HErrn und zugleich bei Malchom, "
+        },
+        {
+          "chapter": 1,
+          "verse": 6,
+          "name": "Zefanja 1:6",
+          "text": "und die vom HErrn abfallen und die nach dem HErrn nichts fragen und ihn nicht achten. "
+        },
+        {
+          "chapter": 1,
+          "verse": 7,
+          "name": "Zefanja 1:7",
+          "text": "Seid stille vor dem HErrn HErrn; denn des HErrn Tag ist nahe! Denn der HErr hat ein Schlachtopfer zubereitet und seine G\u00e4ste dazu geladen. "
+        },
+        {
+          "chapter": 1,
+          "verse": 8,
+          "name": "Zefanja 1:8",
+          "text": "Und am Tage des Schlachtopfers des HErrn will ich heimsuchen die F\u00fcrsten und des K\u00f6nigs Kinder und alle, die ein fremd Kleid tragen. "
+        },
+        {
+          "chapter": 1,
+          "verse": 9,
+          "name": "Zefanja 1:9",
+          "text": "Auch will ich zur selbigen Zeit die heimsuchen, so \u00fcber die Schwelle springen, die ihrer Herren Haus f\u00fcllen mit Rauben und Tr\u00fcgen. "
+        },
+        {
+          "chapter": 1,
+          "verse": 10,
+          "name": "Zefanja 1:10",
+          "text": "Zur selbigen Zeit, spricht der HErr, wird sich ein laut Geschrei erheben von dem Fischtor an und ein Geheul von dem andern Tor und ein gro\u00dfer Jammer auf den H\u00fcgeln. "
+        },
+        {
+          "chapter": 1,
+          "verse": 11,
+          "name": "Zefanja 1:11",
+          "text": "Heulet, die ihr in der M\u00fchle wohnet! Denn das ganze Kr\u00e4mervolk ist dahin, und alle, die Geld sammeln, sind ausgerottet. "
+        },
+        {
+          "chapter": 1,
+          "verse": 12,
+          "name": "Zefanja 1:12",
+          "text": "Zur selbigen Zeit will ich Jerusalem mit Laternen durchsuchen und will heimsuchen die Leute, die auf ihren Hefen liegen und sprechen in ihrem Herzen: Der HErr wird weder Gutes noch B\u00f6ses tun. "
+        },
+        {
+          "chapter": 1,
+          "verse": 13,
+          "name": "Zefanja 1:13",
+          "text": "Und sollen ihre G\u00fcter zum Raube werden und ihre H\u00e4user zur W\u00fcste. Sie werden H\u00e4user bauen und nicht drinnen wohnen; sie werden Weinberge pflanzen und keinen Wein davon trinken. "
+        },
+        {
+          "chapter": 1,
+          "verse": 14,
+          "name": "Zefanja 1:14",
+          "text": "Denn des HErrn gro\u00dfer Tag ist nahe; er ist nahe und eilet sehr. Wenn das Geschrei vom Tage des HErrn kommen wird, so werden die Starken alsdann bitterlich schreien. "
+        },
+        {
+          "chapter": 1,
+          "verse": 15,
+          "name": "Zefanja 1:15",
+          "text": "Denn dieser Tag ist ein Tag des Grimmes, ein Tag der Tr\u00fcbsal und Angst, ein Tag des Wetters und Ungest\u00fcms, ein Tag der Finsternis und Dunkels, ein Tag der Wolken und Nebel, "
+        },
+        {
+          "chapter": 1,
+          "verse": 16,
+          "name": "Zefanja 1:16",
+          "text": "ein Tag der Posaunen und Trommeten wider die festen St\u00e4dte und hohen Schl\u00f6sser. "
+        },
+        {
+          "chapter": 1,
+          "verse": 17,
+          "name": "Zefanja 1:17",
+          "text": "Ich will den Leuten bange machen, da\u00df sie umhergehen sollen wie die Blinden, darum da\u00df sie wider den HErrn ges\u00fcndiget haben. Ihr Blut soll vergossen werden, als w\u00e4re es Staub, und ihr Leib, als w\u00e4re es Kot. "
+        },
+        {
+          "chapter": 1,
+          "verse": 18,
+          "name": "Zefanja 1:18",
+          "text": "Es wird sie ihr Silber und Gold nicht erretten m\u00f6gen am Tage des Zorns des HErrn, sondern das ganze Land soll durch das Feuer seines Eifers verzehret werden; denn er wird's pl\u00f6tzlich ein Ende machen mit allen, die im Lande wohnen.  "
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "name": "Zefanja 2",
+      "verses": [
+        {
+          "chapter": 2,
+          "verse": 1,
+          "name": "Zefanja 2:1",
+          "text": "Sammelt euch und kommet her, ihr feindseliges Volk, "
+        },
+        {
+          "chapter": 2,
+          "verse": 2,
+          "name": "Zefanja 2:2",
+          "text": "ehe denn das Urteil ausgehe, da\u00df ihr, wie die Spreu bei Tage, dahinfahret, ehe denn des HErrn grimmiger Zorn \u00fcber euch komme, ehe der Tag des HErrn Zorns \u00fcber euch komme. "
+        },
+        {
+          "chapter": 2,
+          "verse": 3,
+          "name": "Zefanja 2:3",
+          "text": "Suchet den HErrn, alle ihr Elenden im Lande, die ihr seine Rechte haltet! Suchet Gerechtigkeit, suchet Demut, auf da\u00df ihr am Tage des HErrn Zorns m\u00f6get verborgen werden. "
+        },
+        {
+          "chapter": 2,
+          "verse": 4,
+          "name": "Zefanja 2:4",
+          "text": "Denn Gasa mu\u00df verlassen werden und Askalon w\u00fcst werden; Asdod soll im Mittag vertrieben werden und Akaron ausgewurzelt werden. "
+        },
+        {
+          "chapter": 2,
+          "verse": 5,
+          "name": "Zefanja 2:5",
+          "text": "Wehe denen, so am Meer hinab wohnen, den Kriegern! Des HErrn Wort wird \u00fcber euch kommen. Du, Kanaan, der Philister Land, ich will, dich umbringen, da\u00df niemand mehr da wohnen soll. "
+        },
+        {
+          "chapter": 2,
+          "verse": 6,
+          "name": "Zefanja 2:6",
+          "text": "Es sollen am Meer hinab eitel Hirtenh\u00e4user und Schafh\u00fcrden sein. "
+        },
+        {
+          "chapter": 2,
+          "verse": 7,
+          "name": "Zefanja 2:7",
+          "text": "Und dasselbe soll den \u00fcbrigen vom Hause Juda zuteil werden, da\u00df sie darauf weiden sollen. Des Abends sollen sie sich in den H\u00e4usern Askalons lagern, wenn sie nun der HErr, ihr GOtt, wiederum heimgesucht und ihr Gef\u00e4ngnis gewendet hat. "
+        },
+        {
+          "chapter": 2,
+          "verse": 8,
+          "name": "Zefanja 2:8",
+          "text": "Ich habe die Schmach Moabs und das L\u00e4stern der Kinder Ammon geh\u00f6ret, damit sie mein Volk geschm\u00e4het und auf desselbigen Grenzen sich ger\u00fchmet haben. "
+        },
+        {
+          "chapter": 2,
+          "verse": 9,
+          "name": "Zefanja 2:9",
+          "text": "Wohlan, so wahr ich lebe, spricht der HErr Zebaoth, der GOtt Israels: Moab soll wie Sodom und die Kinder Ammon wie Gomorrha werden, ja, wie ein Nesselstrauch und Salzgrube und eine ewige W\u00fcstnis. Die \u00fcbrigen meines Volks sollen sie rauben und die \u00dcberbliebenen meines Volks sollen sie erben. "
+        },
+        {
+          "chapter": 2,
+          "verse": 10,
+          "name": "Zefanja 2:10",
+          "text": "Das soll ihnen begegnen f\u00fcr ihre Hoffart, da\u00df sie des HErrn Zebaoth Volk geschm\u00e4het und sich ger\u00fchmet haben. "
+        },
+        {
+          "chapter": 2,
+          "verse": 11,
+          "name": "Zefanja 2:11",
+          "text": "Schrecklich wird der HErr \u00fcber sie sein; denn er wird alle G\u00f6tter auf Erden vertilgen. Und sollen ihn anbeten alle Inseln unter den Heiden, ein jeglicher an seinem Ort. "
+        },
+        {
+          "chapter": 2,
+          "verse": 12,
+          "name": "Zefanja 2:12",
+          "text": "Auch sollt ihr Mohren durch mein Schwert erschlagen werden. "
+        },
+        {
+          "chapter": 2,
+          "verse": 13,
+          "name": "Zefanja 2:13",
+          "text": "Und er wird seine Hand strecken \u00fcber Mitternacht und Assur umbringen. Ninive wird er \u00f6de machen, d\u00fcrr wie eine W\u00fcste, "
+        },
+        {
+          "chapter": 2,
+          "verse": 14,
+          "name": "Zefanja 2:14",
+          "text": "da\u00df drinnen sich lagern werden allerlei Tiere unter den Heiden; auch Rohrdommeln und Igel werden wohnen auf ihren T\u00fcrmen und werden in den Fenstern singen und die Raben auf den Balken; denn die Zedernbretter sollen abgerissen werden. "
+        },
+        {
+          "chapter": 2,
+          "verse": 15,
+          "name": "Zefanja 2:15",
+          "text": "Das ist die fr\u00f6hliche Stadt, die so sicher wohnete und sprach in ihrem Herzen: Ich bin's, und keine mehr! Wie ist sie so w\u00fcst worden, da\u00df die Tiere drinnen wohnen! Und wer vor\u00fcbergehet, pfeifet sie an und klappet mit der Hand \u00fcber sie.  "
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "name": "Zefanja 3",
+      "verses": [
+        {
+          "chapter": 3,
+          "verse": 1,
+          "name": "Zefanja 3:1",
+          "text": "Wehe der scheu\u00dflichen, unfl\u00e4tigen, tyrannischen Stadt! "
+        },
+        {
+          "chapter": 3,
+          "verse": 2,
+          "name": "Zefanja 3:2",
+          "text": "Sie will nicht gehorchen noch sich z\u00fcchtigen lassen; sie will auf den HErrn nicht trauen noch sich zu ihrem GOtt halten. "
+        },
+        {
+          "chapter": 3,
+          "verse": 3,
+          "name": "Zefanja 3:3",
+          "text": "Ihre F\u00fcrsten sind unter ihnen br\u00fcllende L\u00f6wen und ihre Richter W\u00f6lfe am Abend, die nichts lassen bis auf den Morgen \u00fcberbleiben. "
+        },
+        {
+          "chapter": 3,
+          "verse": 4,
+          "name": "Zefanja 3:4",
+          "text": "Ihre Propheten sind leichtfertig und Ver\u00e4chter. Ihre Priester entweihen das Heiligtum und deuten das Gesetz freventlich. "
+        },
+        {
+          "chapter": 3,
+          "verse": 5,
+          "name": "Zefanja 3:5",
+          "text": "Aber der HErr, der unter ihnen ist, lehret wohl recht und tut kein Arges. Er l\u00e4\u00dft alle Morgen seine Rechte \u00f6ffentlich lehren und l\u00e4\u00dft nicht ab; aber die b\u00f6sen Leute wollen sich nicht sch\u00e4men lernen. "
+        },
+        {
+          "chapter": 3,
+          "verse": 6,
+          "name": "Zefanja 3:6",
+          "text": "Darum will ich diese Leute ausrotten, ihre Schl\u00f6sser verw\u00fcsten und ihre Gassen so leer machen, da\u00df niemand darauf gehen soll; ihre St\u00e4dte sollen zerst\u00f6ret werden, da\u00df niemand mehr da wohne. "
+        },
+        {
+          "chapter": 3,
+          "verse": 7,
+          "name": "Zefanja 3:7",
+          "text": "Ich lie\u00df dir sagen: Mich sollst du f\u00fcrchten und dich lassen z\u00fcchtigen, so w\u00fcrde ihre Wohnung nicht ausgerottet und der keines kommen, damit ich sie heimsuchen werde. Aber sie sind flei\u00dfig, allerlei Bosheit zu \u00fcben. "
+        },
+        {
+          "chapter": 3,
+          "verse": 8,
+          "name": "Zefanja 3:8",
+          "text": "Darum, spricht der HErr, m\u00fcsset ihr wiederum mein auch harren, bis ich mich aufmache zu seiner Zeit, da ich auch rechten werde und die Heiden versammeln und die K\u00f6nigreiche zuhauf bringen, meinen Zorn \u00fcber sie zu sch\u00fctten, ja, allen Zorn meines Grimmes. Denn alle Welt soll durch meines Eifers Feuer verzehret werden. "
+        },
+        {
+          "chapter": 3,
+          "verse": 9,
+          "name": "Zefanja 3:9",
+          "text": "Alsdann will ich den V\u00f6lkern anders predigen lassen mit freundlichen Lippen, da\u00df sie alle sollen des HErrn Namen anrufen und ihm dienen eintr\u00e4chtiglich. "
+        },
+        {
+          "chapter": 3,
+          "verse": 10,
+          "name": "Zefanja 3:10",
+          "text": "Man wird mir meine Anbeter, n\u00e4mlich die Zerstreuten von jenseit des Wassers im Mohrenlande, herbringen zum Geschenk. "
+        },
+        {
+          "chapter": 3,
+          "verse": 11,
+          "name": "Zefanja 3:11",
+          "text": "Zur selbigen Zeit wirst du dich nicht mehr sch\u00e4men alles deines Tuns, damit du wider mich \u00fcbertreten hast; denn ich will die stolzen Heiligen von dir tun, da\u00df du nicht mehr sollst dich erheben um meines heiligen Berges willen. "
+        },
+        {
+          "chapter": 3,
+          "verse": 12,
+          "name": "Zefanja 3:12",
+          "text": "Ich will in dir lassen \u00fcberbleiben ein arm, gering Volk; die werden auf des HErrn Namen trauen. "
+        },
+        {
+          "chapter": 3,
+          "verse": 13,
+          "name": "Zefanja 3:13",
+          "text": "Die \u00dcbrigen in Israel werden kein B\u00f6ses tun noch falsch reden, und man wird in ihrem Munde keine betr\u00fcgliche Zunge finden, sondern sie sollen weiden und ruhen, ohne alle Furcht. "
+        },
+        {
+          "chapter": 3,
+          "verse": 14,
+          "name": "Zefanja 3:14",
+          "text": "Jauchze, du Tochter Zion! Rufe, Israel! Freue dich und sei fr\u00f6hlich von ganzem Herzen, du Tochter Jerusalem! "
+        },
+        {
+          "chapter": 3,
+          "verse": 15,
+          "name": "Zefanja 3:15",
+          "text": "Denn der HErr hat deine Strafe weggenommen und deine Feinde abgewendet. Der HErr, der K\u00f6nig Israels, ist bei dir, da\u00df du dich vor keinem Ungl\u00fcck mehr f\u00fcrchten darfst. "
+        },
+        {
+          "chapter": 3,
+          "verse": 16,
+          "name": "Zefanja 3:16",
+          "text": "Zur selbigen Zeit wird man sprechen zu Jerusalem: F\u00fcrchte dich nicht! und zu Zion: La\u00df deine H\u00e4nde nicht la\u00df werden! "
+        },
+        {
+          "chapter": 3,
+          "verse": 17,
+          "name": "Zefanja 3:17",
+          "text": "Denn der HErr, dein GOtt, ist bei dir, ein starker Heiland; er wird sich \u00fcber dich freuen und dir freundlich sein und vergeben und wird \u00fcber dir mit Schall fr\u00f6hlich sein. "
+        },
+        {
+          "chapter": 3,
+          "verse": 18,
+          "name": "Zefanja 3:18",
+          "text": "Die, so durch Satzungen ge\u00e4ngstet waren, will ich wegschaffen, da\u00df sie von dir kommen, welche Satzungen ihre Last waren, davon sie Schmach hatten. "
+        },
+        {
+          "chapter": 3,
+          "verse": 19,
+          "name": "Zefanja 3:19",
+          "text": "Siehe, ich will's mit allen denen ausmachen zur selbigen Zeit, die dich beleidigen; und will der Hinkenden helfen und die Versto\u00dfene sammeln; und will sie zu Lob und Ehren machen in allen Landen, darin man sie verachtet. "
+        },
+        {
+          "chapter": 3,
+          "verse": 20,
+          "name": "Zefanja 3:20",
+          "text": "Zur selbigen Zeit will ich euch hereinbringen und euch zur selbigen Zeit versammeln. Denn ich will euch zu Lob und Ehren machen unter allen V\u00f6lkern auf Erden, wenn ich euer Gef\u00e4ngnis wenden werde vor euren Augen, spricht der HErr.   "
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2706 @@
+{
+  "translation": "Vulgata Clementina",
+  "abbreviation": "vulgate",
+  "lang": "la",
+  "language": "Latin",
+  "direction": "LTR",
+  "encoding": "UTF-8",
+  "nr": 45,
+  "name": "Ad Romanos",
+  "chapters": [
+    {
+      "chapter": 1,
+      "name": "Ad Romanos 1",
+      "verses": [
+        {
+          "chapter": 1,
+          "verse": 1,
+          "name": "Ad Romanos 1:1",
+          "text": "Paulus, servus Jesu Christi, vocatus Apostolus, segregatus in Evangelium Dei, "
+        },
+        {
+          "chapter": 1,
+          "verse": 2,
+          "name": "Ad Romanos 1:2",
+          "text": "quod ante promiserat per prophetas suos in Scripturis sanctis "
+        },
+        {
+          "chapter": 1,
+          "verse": 3,
+          "name": "Ad Romanos 1:3",
+          "text": "de Filio suo, qui factus est ei ex semine David secundum carnem, "
+        },
+        {
+          "chapter": 1,
+          "verse": 4,
+          "name": "Ad Romanos 1:4",
+          "text": "qui pr\u00e6destinatus est Filius Dei in virtute secundum spiritum sanctificationis ex resurrectione mortuorum Jesu Christi Domini nostri : "
+        },
+        {
+          "chapter": 1,
+          "verse": 5,
+          "name": "Ad Romanos 1:5",
+          "text": "per quem accepimus gratiam, et apostolatum ad obediendum fidei in omnibus gentibus pro nomine ejus, "
+        },
+        {
+          "chapter": 1,
+          "verse": 6,
+          "name": "Ad Romanos 1:6",
+          "text": "in quibus estis et vos vocati Jesu Christi : "
+        },
+        {
+          "chapter": 1,
+          "verse": 7,
+          "name": "Ad Romanos 1:7",
+          "text": "omnibus qui sunt Rom\u00e6, dilectis Dei, vocatis sanctis. Gratia vobis, et pax a Deo Patre nostro, et Domino Jesu Christo.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 8,
+          "name": "Ad Romanos 1:8",
+          "text": " Primum quidem gratias ago Deo meo per Jesum Christum pro omnibus vobis : quia fides vestra annuntiatur in universo mundo. "
+        },
+        {
+          "chapter": 1,
+          "verse": 9,
+          "name": "Ad Romanos 1:9",
+          "text": "Testis enim mihi est Deus, cui servio in spiritu meo in Evangelio Filii ejus, quod sine intermissione memoriam vestri facio "
+        },
+        {
+          "chapter": 1,
+          "verse": 10,
+          "name": "Ad Romanos 1:10",
+          "text": "semper in orationibus meis : obsecrans, si quomodo tandem aliquando prosperum iter habeam in voluntate Dei veniendi ad vos. "
+        },
+        {
+          "chapter": 1,
+          "verse": 11,
+          "name": "Ad Romanos 1:11",
+          "text": "Desidero enim videre vos, ut aliquid impertiar vobis grati\u00e6 spiritualis ad confirmandos vos : "
+        },
+        {
+          "chapter": 1,
+          "verse": 12,
+          "name": "Ad Romanos 1:12",
+          "text": "id est, simul consolari in vobis per eam qu\u00e6 invicem est, fidem vestram atque meam. "
+        },
+        {
+          "chapter": 1,
+          "verse": 13,
+          "name": "Ad Romanos 1:13",
+          "text": "Nolo autem vos ignorare fratres : quia s\u00e6pe proposui venire ad vos (et prohibitus sum usque adhuc) ut aliquem fructum habeam et in vobis, sicut et in ceteris gentibus. "
+        },
+        {
+          "chapter": 1,
+          "verse": 14,
+          "name": "Ad Romanos 1:14",
+          "text": "Gr\u00e6cis ac barbaris, sapientibus, et insipientibus debitor sum : "
+        },
+        {
+          "chapter": 1,
+          "verse": 15,
+          "name": "Ad Romanos 1:15",
+          "text": "ita (quod in me) promptum est et vobis, qui Rom\u00e6 estis, evangelizare.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 16,
+          "name": "Ad Romanos 1:16",
+          "text": " Non enim erubesco Evangelium. Virtus enim Dei est in salutem omni credenti, Jud\u00e6o primum, et Gr\u00e6co. "
+        },
+        {
+          "chapter": 1,
+          "verse": 17,
+          "name": "Ad Romanos 1:17",
+          "text": "Justitia enim Dei in eo revelatur ex fide in fidem : sicut scriptum est : Justus autem ex fide vivit.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 18,
+          "name": "Ad Romanos 1:18",
+          "text": " Revelatur enim ira Dei de c\u00e6lo super omnem impietatem, et injustitiam hominum eorum, qui veritatem Dei in injustitia detinent : "
+        },
+        {
+          "chapter": 1,
+          "verse": 19,
+          "name": "Ad Romanos 1:19",
+          "text": "quia quod notum est Dei, manifestum est in illis. Deus enim illis manifestavit. "
+        },
+        {
+          "chapter": 1,
+          "verse": 20,
+          "name": "Ad Romanos 1:20",
+          "text": "Invisibilia enim ipsius, a creatura mundi, per ea qu\u00e6 facta sunt, intellecta, conspiciuntur : sempiterna quoque ejus virtus, et divinitas : ita ut sint inexcusabiles. "
+        },
+        {
+          "chapter": 1,
+          "verse": 21,
+          "name": "Ad Romanos 1:21",
+          "text": "Quia cum cognovissent Deum, non sicut Deum glorificaverunt, aut gratias egerunt : sed evanuerunt in cogitationibus suis, et obscuratum est insipiens cor eorum : "
+        },
+        {
+          "chapter": 1,
+          "verse": 22,
+          "name": "Ad Romanos 1:22",
+          "text": "dicentes enim se esse sapientes, stulti facti sunt. "
+        },
+        {
+          "chapter": 1,
+          "verse": 23,
+          "name": "Ad Romanos 1:23",
+          "text": "Et mutaverunt gloriam incorruptibilis Dei in similitudinem imaginis corruptibilis hominis, et volucrum, et quadrupedum, et serpentium.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 24,
+          "name": "Ad Romanos 1:24",
+          "text": " Propter quod tradidit illos Deus in desideria cordis eorum, in immunditiam, ut contumeliis afficiant corpora sua in semetipsis : "
+        },
+        {
+          "chapter": 1,
+          "verse": 25,
+          "name": "Ad Romanos 1:25",
+          "text": "qui commutaverunt veritatem Dei in mendacium : et coluerunt, et servierunt creatur\u00e6 potius quam Creatori, qui est benedictus in s\u00e6cula. Amen. "
+        },
+        {
+          "chapter": 1,
+          "verse": 26,
+          "name": "Ad Romanos 1:26",
+          "text": "Propterea tradidit illos Deus in passiones ignomini\u00e6 : nam femin\u00e6 eorum immutaverunt naturalem usum in eum usum qui est contra naturam. "
+        },
+        {
+          "chapter": 1,
+          "verse": 27,
+          "name": "Ad Romanos 1:27",
+          "text": "Similiter autem et masculi, relicto naturali usu femin\u00e6, exarserunt in desideriis suis in invicem, masculi in masculos turpitudinem operantes, et mercedem, quam oportuit, erroris sui in semetipsis recipientes. "
+        },
+        {
+          "chapter": 1,
+          "verse": 28,
+          "name": "Ad Romanos 1:28",
+          "text": "Et sicut non probaverunt Deum habere in notitia, tradidit illos Deus in reprobum sensum, ut faciant ea qu\u00e6 non conveniunt, "
+        },
+        {
+          "chapter": 1,
+          "verse": 29,
+          "name": "Ad Romanos 1:29",
+          "text": "repletos omni iniquitate, malitia, fornicatione, avaritia, nequitia, plenos invidia, homicidio, contentione, dolo, malignitate : susurrones, "
+        },
+        {
+          "chapter": 1,
+          "verse": 30,
+          "name": "Ad Romanos 1:30",
+          "text": "detractores, Deo odibiles, contumeliosos, superbos, elatos, inventores malorum, parentibus non obedientes, "
+        },
+        {
+          "chapter": 1,
+          "verse": 31,
+          "name": "Ad Romanos 1:31",
+          "text": "insipientes, incompositos, sine affectione, absque f\u0153dere, sine misericordia. "
+        },
+        {
+          "chapter": 1,
+          "verse": 32,
+          "name": "Ad Romanos 1:32",
+          "text": "Qui cum justitiam Dei cognovissent, non intellexerunt quoniam qui talia agunt, digni sunt morte : et non solum qui ea faciunt, sed etiam qui consentiunt facientibus.   "
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "name": "Ad Romanos 2",
+      "verses": [
+        {
+          "chapter": 2,
+          "verse": 1,
+          "name": "Ad Romanos 2:1",
+          "text": "Propter quod inexcusabilis es, o homo omnis qui judicas. In quo enim judicas alterum, teipsum condemnas : eadem enim agis qu\u00e6 judicas. "
+        },
+        {
+          "chapter": 2,
+          "verse": 2,
+          "name": "Ad Romanos 2:2",
+          "text": "Scimus enim quoniam judicium Dei est secundum veritatem in eos qui talia agunt. "
+        },
+        {
+          "chapter": 2,
+          "verse": 3,
+          "name": "Ad Romanos 2:3",
+          "text": "Existimas autem hoc, o homo, qui judicas eos qui talia agunt, et facis ea, quia tu effugies judicium Dei ? "
+        },
+        {
+          "chapter": 2,
+          "verse": 4,
+          "name": "Ad Romanos 2:4",
+          "text": "an divitias bonitatis ejus, et patienti\u00e6, et longanimitatis contemnis ? ignoras quoniam benignitas Dei ad p\u0153nitentiam te adducit ? "
+        },
+        {
+          "chapter": 2,
+          "verse": 5,
+          "name": "Ad Romanos 2:5",
+          "text": "Secundum autem duritiam tuam, et imp\u0153nitens cor, thesaurizas tibi iram in die ir\u00e6, et revelationis justi judicii Dei, "
+        },
+        {
+          "chapter": 2,
+          "verse": 6,
+          "name": "Ad Romanos 2:6",
+          "text": "qui reddet unicuique secundum opera ejus : "
+        },
+        {
+          "chapter": 2,
+          "verse": 7,
+          "name": "Ad Romanos 2:7",
+          "text": "iis quidem qui secundum patientiam boni operis, gloriam, et honorem, et incorruptionem qu\u00e6runt, vitam \u00e6ternam : "
+        },
+        {
+          "chapter": 2,
+          "verse": 8,
+          "name": "Ad Romanos 2:8",
+          "text": "iis autem qui sunt ex contentione, et qui non acquiescunt veritati, credunt autem iniquitati, ira et indignatio. "
+        },
+        {
+          "chapter": 2,
+          "verse": 9,
+          "name": "Ad Romanos 2:9",
+          "text": "Tribulatio et angustia in omnem animam hominis operantis malum, Jud\u00e6i primum, et Gr\u00e6ci : "
+        },
+        {
+          "chapter": 2,
+          "verse": 10,
+          "name": "Ad Romanos 2:10",
+          "text": "gloria autem, et honor, et pax omni operanti bonum, Jud\u00e6o primum, et Gr\u00e6co : "
+        },
+        {
+          "chapter": 2,
+          "verse": 11,
+          "name": "Ad Romanos 2:11",
+          "text": "non enim est acceptio personarum apud Deum.  "
+        },
+        {
+          "chapter": 2,
+          "verse": 12,
+          "name": "Ad Romanos 2:12",
+          "text": " Quicumque enim sine lege peccaverunt, sine lege peribunt : et quicumque in lege peccaverunt, per legem judicabuntur. "
+        },
+        {
+          "chapter": 2,
+          "verse": 13,
+          "name": "Ad Romanos 2:13",
+          "text": "Non enim auditores legis justi sunt apud Deum, sed factores legis justificabuntur. "
+        },
+        {
+          "chapter": 2,
+          "verse": 14,
+          "name": "Ad Romanos 2:14",
+          "text": "Cum autem gentes, qu\u00e6 legem non habent, naturaliter ea, qu\u00e6 legis sunt, faciunt, ejusmodi legem non habentes, ipsi sibi sunt lex : "
+        },
+        {
+          "chapter": 2,
+          "verse": 15,
+          "name": "Ad Romanos 2:15",
+          "text": "qui ostendunt opus legis scriptum in cordibus suis, testimonium reddente illis conscientia ipsorum, et inter se invicem cogitationibus accusantibus, aut etiam defendentibus, "
+        },
+        {
+          "chapter": 2,
+          "verse": 16,
+          "name": "Ad Romanos 2:16",
+          "text": "in die, cum judicabit Deus occulta hominum, secundum Evangelium meum per Jesum Christum.  "
+        },
+        {
+          "chapter": 2,
+          "verse": 17,
+          "name": "Ad Romanos 2:17",
+          "text": " Si autem tu Jud\u00e6us cognominaris, et requiescis in lege, et gloriaris in Deo, "
+        },
+        {
+          "chapter": 2,
+          "verse": 18,
+          "name": "Ad Romanos 2:18",
+          "text": "et nosti voluntatem ejus, et probas utiliora, instructus per legem, "
+        },
+        {
+          "chapter": 2,
+          "verse": 19,
+          "name": "Ad Romanos 2:19",
+          "text": "confidis teipsum esse ducem c\u00e6corum, lumen eorum qui in tenebris sunt, "
+        },
+        {
+          "chapter": 2,
+          "verse": 20,
+          "name": "Ad Romanos 2:20",
+          "text": "eruditorem insipientium, magistrum infantium, habentem formam scienti\u00e6, et veritatis in lege. "
+        },
+        {
+          "chapter": 2,
+          "verse": 21,
+          "name": "Ad Romanos 2:21",
+          "text": "Qui ergo alium doces, teipsum non doces : qui pr\u00e6dicas non furandum, furaris : "
+        },
+        {
+          "chapter": 2,
+          "verse": 22,
+          "name": "Ad Romanos 2:22",
+          "text": "qui dicis non m\u0153chandum, m\u0153charis : qui abominaris idola, sacrilegium facis : "
+        },
+        {
+          "chapter": 2,
+          "verse": 23,
+          "name": "Ad Romanos 2:23",
+          "text": "qui in lege gloriaris, per pr\u00e6varicationem legis Deum inhonoras. "
+        },
+        {
+          "chapter": 2,
+          "verse": 24,
+          "name": "Ad Romanos 2:24",
+          "text": "(Nomen enim Dei per vos blasphematur inter gentes, sicut scriptum est.)  "
+        },
+        {
+          "chapter": 2,
+          "verse": 25,
+          "name": "Ad Romanos 2:25",
+          "text": " Circumcisio quidem prodest, si legem observes : si autem pr\u00e6varicator legis sis, circumcisio tua pr\u00e6putium facta est. "
+        },
+        {
+          "chapter": 2,
+          "verse": 26,
+          "name": "Ad Romanos 2:26",
+          "text": "Si igitur pr\u00e6putium justitias legis custodiat, nonne pr\u00e6putium illius in circumcisionem reputabitur ? "
+        },
+        {
+          "chapter": 2,
+          "verse": 27,
+          "name": "Ad Romanos 2:27",
+          "text": "et judicabit id quod ex natura est pr\u00e6putium, legem consummans, te, qui per litteram et circumcisionem pr\u00e6varicator legis es ? "
+        },
+        {
+          "chapter": 2,
+          "verse": 28,
+          "name": "Ad Romanos 2:28",
+          "text": "Non enim qui in manifesto, Jud\u00e6us est : neque qu\u00e6 in manifesto, in carne, est circumcisio : "
+        },
+        {
+          "chapter": 2,
+          "verse": 29,
+          "name": "Ad Romanos 2:29",
+          "text": "sed qui in abscondito, Jud\u00e6us est : et circumcisio cordis in spiritu, non littera : cujus laus non ex hominibus, sed ex Deo est.   "
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "name": "Ad Romanos 3",
+      "verses": [
+        {
+          "chapter": 3,
+          "verse": 1,
+          "name": "Ad Romanos 3:1",
+          "text": "Quid ergo amplius Jud\u00e6o est ? aut qu\u00e6 utilitas circumcisionis ? "
+        },
+        {
+          "chapter": 3,
+          "verse": 2,
+          "name": "Ad Romanos 3:2",
+          "text": "Multum per omnem modum. Primum quidem quia credita sunt illis eloquia Dei. "
+        },
+        {
+          "chapter": 3,
+          "verse": 3,
+          "name": "Ad Romanos 3:3",
+          "text": "Quid enim si quidam illorum non crediderunt ? numquid incredulitas illorum fidem Dei evacuabit ? Absit. "
+        },
+        {
+          "chapter": 3,
+          "verse": 4,
+          "name": "Ad Romanos 3:4",
+          "text": "Est autem Deus verax : omnis autem homo mendax, sicut scriptum est :   Ut justificeris in sermonibus tuis :  et vincas cum judicaris. "
+        },
+        {
+          "chapter": 3,
+          "verse": 5,
+          "name": "Ad Romanos 3:5",
+          "text": "Si autem iniquitas nostra justitiam Dei commendat, quid dicemus ? Numquid iniquus est Deus, qui infert iram ? "
+        },
+        {
+          "chapter": 3,
+          "verse": 6,
+          "name": "Ad Romanos 3:6",
+          "text": "secundum hominem dico. Absit. Alioquin quomodo judicabit Deus hunc mundum ? "
+        },
+        {
+          "chapter": 3,
+          "verse": 7,
+          "name": "Ad Romanos 3:7",
+          "text": "Si enim veritas Dei in meo mendacio abundavit in gloriam ipsius : quid adhuc et ego tamquam peccator judicor ? "
+        },
+        {
+          "chapter": 3,
+          "verse": 8,
+          "name": "Ad Romanos 3:8",
+          "text": "et non (sicut blasphemamur, et sicut aiunt quidam nos dicere) faciamus mala ut veniant bona : quorum damnatio justa est.  "
+        },
+        {
+          "chapter": 3,
+          "verse": 9,
+          "name": "Ad Romanos 3:9",
+          "text": " Quid ergo ? pr\u00e6cellimus eos ? Nequaquam. Causati enim sumus Jud\u00e6os et Gr\u00e6cos omnes sub peccato esse, "
+        },
+        {
+          "chapter": 3,
+          "verse": 10,
+          "name": "Ad Romanos 3:10",
+          "text": "sicut scriptum est :   Quia non est justus quisquam : "
+        },
+        {
+          "chapter": 3,
+          "verse": 11,
+          "name": "Ad Romanos 3:11",
+          "text": " non est intelligens, non est requirens Deum. "
+        },
+        {
+          "chapter": 3,
+          "verse": 12,
+          "name": "Ad Romanos 3:12",
+          "text": " Omnes declinaverunt, simul inutiles facti sunt :  non est qui faciat bonum, non est usque ad unum. "
+        },
+        {
+          "chapter": 3,
+          "verse": 13,
+          "name": "Ad Romanos 3:13",
+          "text": " Sepulchrum patens est guttur eorum,  linguis suis dolose agebant :  venenum aspidum sub labiis eorum : "
+        },
+        {
+          "chapter": 3,
+          "verse": 14,
+          "name": "Ad Romanos 3:14",
+          "text": " quorum os maledictione, et amaritudine plenum est : "
+        },
+        {
+          "chapter": 3,
+          "verse": 15,
+          "name": "Ad Romanos 3:15",
+          "text": " veloces pedes eorum ad effundendum sanguinem : "
+        },
+        {
+          "chapter": 3,
+          "verse": 16,
+          "name": "Ad Romanos 3:16",
+          "text": " contritio et infelicitas in viis eorum : "
+        },
+        {
+          "chapter": 3,
+          "verse": 17,
+          "name": "Ad Romanos 3:17",
+          "text": " et viam pacis non cognoverunt : "
+        },
+        {
+          "chapter": 3,
+          "verse": 18,
+          "name": "Ad Romanos 3:18",
+          "text": " non est timor Dei ante oculos eorum. "
+        },
+        {
+          "chapter": 3,
+          "verse": 19,
+          "name": "Ad Romanos 3:19",
+          "text": "Scimus autem quoniam qu\u00e6cumque lex loquitur, iis, qui in lege sunt, loquitur : ut omne os obstruatur, et subditus fiat omnis mundus Deo : "
+        },
+        {
+          "chapter": 3,
+          "verse": 20,
+          "name": "Ad Romanos 3:20",
+          "text": "quia ex operibus legis non justificabitur omnis caro coram illo. Per legem enim cognitio peccati.  "
+        },
+        {
+          "chapter": 3,
+          "verse": 21,
+          "name": "Ad Romanos 3:21",
+          "text": " Nunc autem sine lege justitia Dei manifestata est : testificata a lege et prophetis. "
+        },
+        {
+          "chapter": 3,
+          "verse": 22,
+          "name": "Ad Romanos 3:22",
+          "text": "Justitia autem Dei per fidem Jesu Christi in omnes et super omnes qui credunt in eum : non enim est distinctio : "
+        },
+        {
+          "chapter": 3,
+          "verse": 23,
+          "name": "Ad Romanos 3:23",
+          "text": "omnes enim peccaverunt, et egent gloria Dei. "
+        },
+        {
+          "chapter": 3,
+          "verse": 24,
+          "name": "Ad Romanos 3:24",
+          "text": "Justificati gratis per gratiam ipsius, per redemptionem qu\u00e6 est in Christo Jesu, "
+        },
+        {
+          "chapter": 3,
+          "verse": 25,
+          "name": "Ad Romanos 3:25",
+          "text": "quem proposuit Deus propitiationem per fidem in sanguine ipsius, ad ostensionem justiti\u00e6 su\u00e6 propter remissionem pr\u00e6cedentium delictorum "
+        },
+        {
+          "chapter": 3,
+          "verse": 26,
+          "name": "Ad Romanos 3:26",
+          "text": "in sustentatione Dei, ad ostensionem justiti\u00e6 ejus in hoc tempore : ut sit ipse justus, et justificans eum, qui est ex fide Jesu Christi.  "
+        },
+        {
+          "chapter": 3,
+          "verse": 27,
+          "name": "Ad Romanos 3:27",
+          "text": " Ubi est ergo gloriatio tua ? Exclusa est. Per quam legem ? Factorum ? Non : sed per legem fidei. "
+        },
+        {
+          "chapter": 3,
+          "verse": 28,
+          "name": "Ad Romanos 3:28",
+          "text": "Arbitramur enim justificari hominem per fidem sine operibus legis. "
+        },
+        {
+          "chapter": 3,
+          "verse": 29,
+          "name": "Ad Romanos 3:29",
+          "text": "An Jud\u00e6orum Deus tantum ? nonne et gentium ? Immo et gentium : "
+        },
+        {
+          "chapter": 3,
+          "verse": 30,
+          "name": "Ad Romanos 3:30",
+          "text": "quoniam quidem unus est Deus, qui justificat circumcisionem ex fide, et pr\u00e6putium per fidem. "
+        },
+        {
+          "chapter": 3,
+          "verse": 31,
+          "name": "Ad Romanos 3:31",
+          "text": "Legem ergo destruimus per fidem ? Absit : sed legem statuimus.   "
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "name": "Ad Romanos 4",
+      "verses": [
+        {
+          "chapter": 4,
+          "verse": 1,
+          "name": "Ad Romanos 4:1",
+          "text": "Quid ergo dicemus invenisse Abraham patrem nostrum secundum carnem ? "
+        },
+        {
+          "chapter": 4,
+          "verse": 2,
+          "name": "Ad Romanos 4:2",
+          "text": "Si enim Abraham ex operibus justificatus est, habet gloriam, sed non apud Deum. "
+        },
+        {
+          "chapter": 4,
+          "verse": 3,
+          "name": "Ad Romanos 4:3",
+          "text": "Quid enim dicit Scriptura ? Credidit Abraham Deo, et reputatum est illi ad justitiam. "
+        },
+        {
+          "chapter": 4,
+          "verse": 4,
+          "name": "Ad Romanos 4:4",
+          "text": "Ei autem qui operatur, merces non imputatur secundum gratiam, sed secundum debitum. "
+        },
+        {
+          "chapter": 4,
+          "verse": 5,
+          "name": "Ad Romanos 4:5",
+          "text": "Ei vero qui non operatur, credenti autem in eum, qui justificat impium, reputatur fides ejus ad justitiam secundum propositum grati\u00e6 Dei. "
+        },
+        {
+          "chapter": 4,
+          "verse": 6,
+          "name": "Ad Romanos 4:6",
+          "text": "Sicut et David dicit beatitudinem hominis, cui Deus accepto fert justitiam sine operibus :  "
+        },
+        {
+          "chapter": 4,
+          "verse": 7,
+          "name": "Ad Romanos 4:7",
+          "text": "  Beati, quorum remiss\u00e6 sunt iniquitates,  et quorum tecta sunt peccata. "
+        },
+        {
+          "chapter": 4,
+          "verse": 8,
+          "name": "Ad Romanos 4:8",
+          "text": " Beatus vir, cui non imputavit Dominus peccatum. "
+        },
+        {
+          "chapter": 4,
+          "verse": 9,
+          "name": "Ad Romanos 4:9",
+          "text": "Beatitudo ergo h\u00e6c in circumcisione tantum manet, an etiam in pr\u00e6putio ? Dicimus enim quia reputata est Abrah\u00e6 fides ad justitiam. "
+        },
+        {
+          "chapter": 4,
+          "verse": 10,
+          "name": "Ad Romanos 4:10",
+          "text": "Quomodo ergo reputata est ? in circumcisione, an in pr\u00e6putio ? Non in circumcisione, sed in pr\u00e6putio. "
+        },
+        {
+          "chapter": 4,
+          "verse": 11,
+          "name": "Ad Romanos 4:11",
+          "text": "Et signum accepit circumcisionis, signaculum justiti\u00e6 fidei, qu\u00e6 est in pr\u00e6putio : ut sit pater omnium credentium per pr\u00e6putium, ut reputetur et illis ad justitiam : "
+        },
+        {
+          "chapter": 4,
+          "verse": 12,
+          "name": "Ad Romanos 4:12",
+          "text": "et sit pater circumcisionis non iis tantum, qui sunt ex circumcisione, sed et iis qui sectantur vestigia fidei, qu\u00e6 est in pr\u00e6putio patris nostri Abrah\u00e6.  "
+        },
+        {
+          "chapter": 4,
+          "verse": 13,
+          "name": "Ad Romanos 4:13",
+          "text": " Non enim per legem promissio Abrah\u00e6, aut semini ejus ut h\u00e6res esset mundi : sed per justitiam fidei. "
+        },
+        {
+          "chapter": 4,
+          "verse": 14,
+          "name": "Ad Romanos 4:14",
+          "text": "Si enim qui ex lege, h\u00e6redes sunt : exinanita est fides, abolita est promissio. "
+        },
+        {
+          "chapter": 4,
+          "verse": 15,
+          "name": "Ad Romanos 4:15",
+          "text": "Lex enim iram operatur. Ubi enim non est lex, nec pr\u00e6varicatio. "
+        },
+        {
+          "chapter": 4,
+          "verse": 16,
+          "name": "Ad Romanos 4:16",
+          "text": "Ideo ex fide, ut secundum gratiam firma sit promissio omni semini, non ei qui ex lege est solum, sed et ei qui ex fide est Abrah\u00e6, qui pater est omnium nostrum "
+        },
+        {
+          "chapter": 4,
+          "verse": 17,
+          "name": "Ad Romanos 4:17",
+          "text": "(sicut scriptum est : Quia patrem multarum gentium posui te) ante Deum, cui credidit, qui vivificat mortuos, et vocat ea qu\u00e6 non sunt, tamquam ea qu\u00e6 sunt : "
+        },
+        {
+          "chapter": 4,
+          "verse": 18,
+          "name": "Ad Romanos 4:18",
+          "text": "qui contra spem in spem credidit, ut fieret pater multarum gentium secundum quod dictum est ei : Sic erit semen tuum. "
+        },
+        {
+          "chapter": 4,
+          "verse": 19,
+          "name": "Ad Romanos 4:19",
+          "text": "Et non infirmatus est fide, nec consideravit corpus suum emortuum, cum jam fere centum esset annorum, et emortuam vulvam Sar\u00e6. "
+        },
+        {
+          "chapter": 4,
+          "verse": 20,
+          "name": "Ad Romanos 4:20",
+          "text": "In repromissione etiam Dei non h\u00e6sitavit diffidentia, sed confortatus est fide, dans gloriam Deo : "
+        },
+        {
+          "chapter": 4,
+          "verse": 21,
+          "name": "Ad Romanos 4:21",
+          "text": "plenissime sciens, quia qu\u00e6cumque promisit, potens est et facere. "
+        },
+        {
+          "chapter": 4,
+          "verse": 22,
+          "name": "Ad Romanos 4:22",
+          "text": "Ideo et reputatum est illi ad justitiam. "
+        },
+        {
+          "chapter": 4,
+          "verse": 23,
+          "name": "Ad Romanos 4:23",
+          "text": "Non est autem scriptum tantum propter ipsum quia reputatum est illi ad justitiam : "
+        },
+        {
+          "chapter": 4,
+          "verse": 24,
+          "name": "Ad Romanos 4:24",
+          "text": "sed et propter nos, quibus reputabitur credentibus in eum, qui suscitavit Jesum Christum Dominum nostrum a mortuis, "
+        },
+        {
+          "chapter": 4,
+          "verse": 25,
+          "name": "Ad Romanos 4:25",
+          "text": "qui traditus est propter delicta nostra, et resurrexit propter justificationem nostram.   "
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "name": "Ad Romanos 5",
+      "verses": [
+        {
+          "chapter": 5,
+          "verse": 1,
+          "name": "Ad Romanos 5:1",
+          "text": "Justificati ergo ex fide, pacem habeamus ad Deum per Dominum nostrum Jesum Christum : "
+        },
+        {
+          "chapter": 5,
+          "verse": 2,
+          "name": "Ad Romanos 5:2",
+          "text": "per quem et habemus accessum per fidem in gratiam istam, in qua stamus, et gloriamur in spe glori\u00e6 filiorum Dei. "
+        },
+        {
+          "chapter": 5,
+          "verse": 3,
+          "name": "Ad Romanos 5:3",
+          "text": "Non solum autem, sed et gloriamur in tribulationibus : scientes quod tribulatio patientiam operatur : "
+        },
+        {
+          "chapter": 5,
+          "verse": 4,
+          "name": "Ad Romanos 5:4",
+          "text": "patientia autem probationem, probatio vero spem, "
+        },
+        {
+          "chapter": 5,
+          "verse": 5,
+          "name": "Ad Romanos 5:5",
+          "text": "spes autem non confundit : quia caritas Dei diffusa est in cordibus nostris per Spiritum Sanctum, qui datus est nobis. "
+        },
+        {
+          "chapter": 5,
+          "verse": 6,
+          "name": "Ad Romanos 5:6",
+          "text": "Ut quid enim Christus, cum adhuc infirmi essemus, secundum tempus, pro impiis mortuus est ? "
+        },
+        {
+          "chapter": 5,
+          "verse": 7,
+          "name": "Ad Romanos 5:7",
+          "text": "vix enim pro justo quis moritur : nam pro bono forsitan quis audeat mori. "
+        },
+        {
+          "chapter": 5,
+          "verse": 8,
+          "name": "Ad Romanos 5:8",
+          "text": "Commendat autem caritatem suam Deus in nobis : quoniam cum adhuc peccatores essemus, secundum tempus, "
+        },
+        {
+          "chapter": 5,
+          "verse": 9,
+          "name": "Ad Romanos 5:9",
+          "text": "Christus pro nobis mortuus est : multo igitur magis nunc justificati in sanguine ipsius, salvi erimus ab ira per ipsum. "
+        },
+        {
+          "chapter": 5,
+          "verse": 10,
+          "name": "Ad Romanos 5:10",
+          "text": "Si enim cum inimici essemus, reconciliati sumus Deo per mortem filii ejus : multo magis reconciliati, salvi erimus in vita ipsius. "
+        },
+        {
+          "chapter": 5,
+          "verse": 11,
+          "name": "Ad Romanos 5:11",
+          "text": "Non solum autem : sed et gloriamur in Deo per Dominum nostrum Jesum Christum, per quem nunc reconciliationem accepimus.  "
+        },
+        {
+          "chapter": 5,
+          "verse": 12,
+          "name": "Ad Romanos 5:12",
+          "text": " Propterea sicut per unum hominem peccatum in hunc mundum intravit, et per peccatum mors, et ita in omnes homines mors pertransiit, in quo omnes peccaverunt. "
+        },
+        {
+          "chapter": 5,
+          "verse": 13,
+          "name": "Ad Romanos 5:13",
+          "text": "Usque ad legem enim peccatum erat in mundo : peccatum autem non imputabatur, cum lex non esset. "
+        },
+        {
+          "chapter": 5,
+          "verse": 14,
+          "name": "Ad Romanos 5:14",
+          "text": "Sed regnavit mors ab Adam usque ad Moysen etiam in eos qui non peccaverunt in similitudinem pr\u00e6varicationis Ad\u00e6, qui est forma futuri. "
+        },
+        {
+          "chapter": 5,
+          "verse": 15,
+          "name": "Ad Romanos 5:15",
+          "text": "Sed non sicut delictum, ita et donum : si enim unius delicto multi mortui sunt : multo magis gratia Dei et donum in gratia unius hominis Jesu Christi in plures abundavit. "
+        },
+        {
+          "chapter": 5,
+          "verse": 16,
+          "name": "Ad Romanos 5:16",
+          "text": "Et non sicut per unum peccatum, ita et donum. Nam judicium quidem ex uno in condemnationem : gratia autem ex multis delictis in justificationem. "
+        },
+        {
+          "chapter": 5,
+          "verse": 17,
+          "name": "Ad Romanos 5:17",
+          "text": "Si enim unius delicto mors regnavit per unum : multo magis abundantiam grati\u00e6, et donationis, et justiti\u00e6 accipientes, in vita regnabunt per unum Jesum Christum. "
+        },
+        {
+          "chapter": 5,
+          "verse": 18,
+          "name": "Ad Romanos 5:18",
+          "text": "Igitur sicut per unius delictum in omnes homines in condemnationem : sic et per unius justitiam in omnes homines in justificationem vit\u00e6. "
+        },
+        {
+          "chapter": 5,
+          "verse": 19,
+          "name": "Ad Romanos 5:19",
+          "text": "Sicut enim per inobedientiam unius hominis, peccatores constituti sunt multi : ita et per unius obeditionem, justi constituentur multi. "
+        },
+        {
+          "chapter": 5,
+          "verse": 20,
+          "name": "Ad Romanos 5:20",
+          "text": "Lex autem subintravit ut abundaret delictum. Ubi autem abundavit delictum, superabundavit gratia : "
+        },
+        {
+          "chapter": 5,
+          "verse": 21,
+          "name": "Ad Romanos 5:21",
+          "text": "ut sicut regnavit peccatum in mortem : ita et gratia regnet per justitiam in vitam \u00e6ternam, per Jesum Christum Dominum nostrum.   "
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "name": "Ad Romanos 6",
+      "verses": [
+        {
+          "chapter": 6,
+          "verse": 1,
+          "name": "Ad Romanos 6:1",
+          "text": "Quid ergo dicemus ? permanebimus in peccato ut gratia abundet ? "
+        },
+        {
+          "chapter": 6,
+          "verse": 2,
+          "name": "Ad Romanos 6:2",
+          "text": "Absit. Qui enim mortui sumus peccato, quomodo adhuc vivemus in illo ? "
+        },
+        {
+          "chapter": 6,
+          "verse": 3,
+          "name": "Ad Romanos 6:3",
+          "text": "an ignoratis quia quicumque baptizati sumus in Christo Jesu, in morte ipsius baptizati sumus ? "
+        },
+        {
+          "chapter": 6,
+          "verse": 4,
+          "name": "Ad Romanos 6:4",
+          "text": "Consepulti enim sumus cum illo per baptismum in mortem : ut quomodo Christus surrexit a mortuis per gloriam Patris, ita et nos in novitate vit\u00e6 ambulemus. "
+        },
+        {
+          "chapter": 6,
+          "verse": 5,
+          "name": "Ad Romanos 6:5",
+          "text": "Si enim complantati facti sumus similitudini mortis ejus : simul et resurrectionis erimus. "
+        },
+        {
+          "chapter": 6,
+          "verse": 6,
+          "name": "Ad Romanos 6:6",
+          "text": "Hoc scientes, quia vetus homo noster simul crucifixus est, ut destruatur corpus peccati, et ultra non serviamus peccato. "
+        },
+        {
+          "chapter": 6,
+          "verse": 7,
+          "name": "Ad Romanos 6:7",
+          "text": "Qui enim mortuus est, justificatus est a peccato. "
+        },
+        {
+          "chapter": 6,
+          "verse": 8,
+          "name": "Ad Romanos 6:8",
+          "text": "Si autem mortui sumus cum Christo, credimus quia simul etiam vivemus cum Christo, "
+        },
+        {
+          "chapter": 6,
+          "verse": 9,
+          "name": "Ad Romanos 6:9",
+          "text": "scientes quod Christus resurgens ex mortuis jam non moritur : mors illi ultra non dominabitur. "
+        },
+        {
+          "chapter": 6,
+          "verse": 10,
+          "name": "Ad Romanos 6:10",
+          "text": "Quod enim mortuus est peccato, mortuus est semel : quod autem vivit, vivit Deo. "
+        },
+        {
+          "chapter": 6,
+          "verse": 11,
+          "name": "Ad Romanos 6:11",
+          "text": "Ita et vos existimate vos mortuos quidem esse peccato, viventes autem Deo, in Christo Jesu Domino nostro.  "
+        },
+        {
+          "chapter": 6,
+          "verse": 12,
+          "name": "Ad Romanos 6:12",
+          "text": " Non ergo regnet peccatum in vestro mortali corpore ut obediatis concupiscentiis ejus. "
+        },
+        {
+          "chapter": 6,
+          "verse": 13,
+          "name": "Ad Romanos 6:13",
+          "text": "Sed neque exhibeatis membra vestra arma iniquitatis peccato : sed exhibete vos Deo, tamquam ex mortuis viventes : et membra vestra arma justiti\u00e6 Deo. "
+        },
+        {
+          "chapter": 6,
+          "verse": 14,
+          "name": "Ad Romanos 6:14",
+          "text": "Peccatum enim vobis non dominabitur : non enim sub lege estis, sed sub gratia. "
+        },
+        {
+          "chapter": 6,
+          "verse": 15,
+          "name": "Ad Romanos 6:15",
+          "text": "Quid ergo ? peccabimus, quoniam non sumus sub lege, sed sub gratia ? Absit. "
+        },
+        {
+          "chapter": 6,
+          "verse": 16,
+          "name": "Ad Romanos 6:16",
+          "text": "Nescitis quoniam cui exhibetis vos servos ad obediendum, servi estis ejus, cui obeditis, sive peccati ad mortem, sive obeditionis ad justitiam ? "
+        },
+        {
+          "chapter": 6,
+          "verse": 17,
+          "name": "Ad Romanos 6:17",
+          "text": "Gratias autem Deo quod fuistis servi peccati, obedistis autem ex corde in eam formam doctrin\u00e6, in quam traditi estis. "
+        },
+        {
+          "chapter": 6,
+          "verse": 18,
+          "name": "Ad Romanos 6:18",
+          "text": "Liberati autem a peccato, servi facti estis justiti\u00e6. "
+        },
+        {
+          "chapter": 6,
+          "verse": 19,
+          "name": "Ad Romanos 6:19",
+          "text": "Humanum dico, propter infirmitatem carnis vestr\u00e6 : sicut enim exhibuistis membra vestra servire immunditi\u00e6, et iniquitati ad iniquitatem, ita nunc exhibete membra vestra servire justiti\u00e6 in sanctificationem. "
+        },
+        {
+          "chapter": 6,
+          "verse": 20,
+          "name": "Ad Romanos 6:20",
+          "text": "Cum enim servi essetis peccati, liberi fuistis justiti\u00e6. "
+        },
+        {
+          "chapter": 6,
+          "verse": 21,
+          "name": "Ad Romanos 6:21",
+          "text": "Quem ergo fructum habuistis tunc in illis, in quibus nunc erubescitis ? nam finis illorum mors est. "
+        },
+        {
+          "chapter": 6,
+          "verse": 22,
+          "name": "Ad Romanos 6:22",
+          "text": "Nunc vero liberati a peccato, servi autem facti Deo, habetis fructum vestrum in sanctificationem, finem vero vitam \u00e6ternam. "
+        },
+        {
+          "chapter": 6,
+          "verse": 23,
+          "name": "Ad Romanos 6:23",
+          "text": "Stipendia enim peccati, mors. Gratia autem Dei, vita \u00e6terna, in Christo Jesu Domino nostro.   "
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "name": "Ad Romanos 7",
+      "verses": [
+        {
+          "chapter": 7,
+          "verse": 1,
+          "name": "Ad Romanos 7:1",
+          "text": "An ignoratis, fratres (scientibus enim legem loquor), quia lex in homine dominatur quanto tempore vivit ? "
+        },
+        {
+          "chapter": 7,
+          "verse": 2,
+          "name": "Ad Romanos 7:2",
+          "text": "Nam qu\u00e6 sub viro est mulier, vivente viro, alligata est legi : si autem mortuus fuerit vir ejus, soluta est a lege viri. "
+        },
+        {
+          "chapter": 7,
+          "verse": 3,
+          "name": "Ad Romanos 7:3",
+          "text": "Igitur, vivente viro, vocabitur adultera si fuerit cum alio viro : si autem mortuus fuerit vir ejus, liberata est a lege viri, ut non sit adultera si fuerit cum alio viro. "
+        },
+        {
+          "chapter": 7,
+          "verse": 4,
+          "name": "Ad Romanos 7:4",
+          "text": "Itaque fratres mei, et vos mortificati estis legi per corpus Christi : ut sitis alterius, qui ex mortuis resurrexit, ut fructificemus Deo. "
+        },
+        {
+          "chapter": 7,
+          "verse": 5,
+          "name": "Ad Romanos 7:5",
+          "text": "Cum enim essemus in carne, passiones peccatorum, qu\u00e6 per legem erant, operabantur in membris nostris, ut fructificarent morti. "
+        },
+        {
+          "chapter": 7,
+          "verse": 6,
+          "name": "Ad Romanos 7:6",
+          "text": "Nunc autem soluti sumus a lege mortis, in qua detinebamur, ita ut serviamus in novitate spiritus, et non in vetustate litter\u00e6.  "
+        },
+        {
+          "chapter": 7,
+          "verse": 7,
+          "name": "Ad Romanos 7:7",
+          "text": " Quid ergo dicemus ? lex peccatum est ? Absit. Sed peccatum non cognovi, nisi per legem : nam concupiscentiam nesciebam, nisi lex diceret : Non concupisces. "
+        },
+        {
+          "chapter": 7,
+          "verse": 8,
+          "name": "Ad Romanos 7:8",
+          "text": "Occasione autem accepta, peccatum per mandatum operatum est in me omnem concupiscentiam. Sine lege enim peccatum mortuum erat. "
+        },
+        {
+          "chapter": 7,
+          "verse": 9,
+          "name": "Ad Romanos 7:9",
+          "text": "Ego autem vivebam sine lege aliquando : sed cum venisset mandatum, peccatum revixit. "
+        },
+        {
+          "chapter": 7,
+          "verse": 10,
+          "name": "Ad Romanos 7:10",
+          "text": "Ego autem mortuus sum : et inventum est mihi mandatum, quod erat ad vitam, hoc esse ad mortem. "
+        },
+        {
+          "chapter": 7,
+          "verse": 11,
+          "name": "Ad Romanos 7:11",
+          "text": "Nam peccatum occasione accepta per mandatum, seduxit me, et per illud occidit. "
+        },
+        {
+          "chapter": 7,
+          "verse": 12,
+          "name": "Ad Romanos 7:12",
+          "text": "Itaque lex quidem sancta, et mandatum sanctum, et justum, et bonum.  "
+        },
+        {
+          "chapter": 7,
+          "verse": 13,
+          "name": "Ad Romanos 7:13",
+          "text": " Quod ergo bonum est, mihi factum est mors ? Absit. Sed peccatum, ut appareat peccatum, per bonum operatum est mihi mortem : ut fiat supra modum peccans peccatum per mandatum. "
+        },
+        {
+          "chapter": 7,
+          "verse": 14,
+          "name": "Ad Romanos 7:14",
+          "text": "Scimus enim quia lex spiritualis est : ego autem carnalis sum, venundatus sub peccato. "
+        },
+        {
+          "chapter": 7,
+          "verse": 15,
+          "name": "Ad Romanos 7:15",
+          "text": "Quod enim operor, non intelligo : non enim quod volo bonum, hoc ago : sed quod odi malum, illud facio. "
+        },
+        {
+          "chapter": 7,
+          "verse": 16,
+          "name": "Ad Romanos 7:16",
+          "text": "Si autem quod nolo, illud facio : consentio legi, quoniam bona est. "
+        },
+        {
+          "chapter": 7,
+          "verse": 17,
+          "name": "Ad Romanos 7:17",
+          "text": "Nunc autem jam non ego operor illud, sed quod habitat in me peccatum. "
+        },
+        {
+          "chapter": 7,
+          "verse": 18,
+          "name": "Ad Romanos 7:18",
+          "text": "Scio enim quia non habitat in me, hoc est in carne mea, bonum. Nam velle, adjacet mihi : perficere autem bonum, non invenio. "
+        },
+        {
+          "chapter": 7,
+          "verse": 19,
+          "name": "Ad Romanos 7:19",
+          "text": "Non enim quod volo bonum, hoc facio : sed quod nolo malum, hoc ago. "
+        },
+        {
+          "chapter": 7,
+          "verse": 20,
+          "name": "Ad Romanos 7:20",
+          "text": "Si autem quod nolo, illud facio : jam non ego operor illud, sed quod habitat in me, peccatum. "
+        },
+        {
+          "chapter": 7,
+          "verse": 21,
+          "name": "Ad Romanos 7:21",
+          "text": "Invenio igitur legem, volenti mihi facere bonum, quoniam mihi malum adjacet : "
+        },
+        {
+          "chapter": 7,
+          "verse": 22,
+          "name": "Ad Romanos 7:22",
+          "text": "condelector enim legi Dei secundum interiorem hominem : "
+        },
+        {
+          "chapter": 7,
+          "verse": 23,
+          "name": "Ad Romanos 7:23",
+          "text": "video autem aliam legem in membris meis, repugnantem legi mentis me\u00e6, et captivantem me in lege peccati, qu\u00e6 est in membris meis. "
+        },
+        {
+          "chapter": 7,
+          "verse": 24,
+          "name": "Ad Romanos 7:24",
+          "text": "Infelix ego homo, quis me liberabit de corpore mortis hujus ? "
+        },
+        {
+          "chapter": 7,
+          "verse": 25,
+          "name": "Ad Romanos 7:25",
+          "text": "gratia Dei per Jesum Christum Dominum nostrum. Igitur ego ipse mente servio legi Dei : carne autem, legi peccati.   "
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "name": "Ad Romanos 8",
+      "verses": [
+        {
+          "chapter": 8,
+          "verse": 1,
+          "name": "Ad Romanos 8:1",
+          "text": "Nihil ergo nunc damnationis est iis qui sunt in Christo Jesu : qui non secundum carnem ambulant. "
+        },
+        {
+          "chapter": 8,
+          "verse": 2,
+          "name": "Ad Romanos 8:2",
+          "text": "Lex enim spiritus vit\u00e6 in Christo Jesu liberavit me a lege peccati et mortis. "
+        },
+        {
+          "chapter": 8,
+          "verse": 3,
+          "name": "Ad Romanos 8:3",
+          "text": "Nam quod impossibile erat legi, in quo infirmabatur per carnem : Deus Filium suum mittens in similitudinem carnis peccati et de peccato, damnavit peccatum in carne, "
+        },
+        {
+          "chapter": 8,
+          "verse": 4,
+          "name": "Ad Romanos 8:4",
+          "text": "ut justificatio legis impleretur in nobis, qui non secundum carnem ambulamus, sed secundum spiritum. "
+        },
+        {
+          "chapter": 8,
+          "verse": 5,
+          "name": "Ad Romanos 8:5",
+          "text": "Qui enim secundum carnem sunt, qu\u00e6 carnis sunt, sapiunt : qui vero secundum spiritum sunt, qu\u00e6 sunt spiritus, sentiunt. "
+        },
+        {
+          "chapter": 8,
+          "verse": 6,
+          "name": "Ad Romanos 8:6",
+          "text": "Nam prudentia carnis, mors est : prudentia autem spiritus, vita et pax : "
+        },
+        {
+          "chapter": 8,
+          "verse": 7,
+          "name": "Ad Romanos 8:7",
+          "text": "quoniam sapientia carnis inimica est Deo : legi enim Dei non est subjecta, nec enim potest. "
+        },
+        {
+          "chapter": 8,
+          "verse": 8,
+          "name": "Ad Romanos 8:8",
+          "text": "Qui autem in carne sunt, Deo placere non possunt. "
+        },
+        {
+          "chapter": 8,
+          "verse": 9,
+          "name": "Ad Romanos 8:9",
+          "text": "Vos autem in carne non estis, sed in spiritu : si tamen Spiritus Dei habitat in vobis. Si quis autem Spiritum Christi non habet, hic non est ejus. "
+        },
+        {
+          "chapter": 8,
+          "verse": 10,
+          "name": "Ad Romanos 8:10",
+          "text": "Si autem Christus in vobis est, corpus quidem mortuum est propter peccatum, spiritus vero vivit propter justificationem. "
+        },
+        {
+          "chapter": 8,
+          "verse": 11,
+          "name": "Ad Romanos 8:11",
+          "text": "Quod si Spiritus ejus, qui suscitavit Jesum a mortuis, habitat in vobis : qui suscitavit Jesum Christum a mortuis, vivificabit et mortalia corpora vestra, propter inhabitantem Spiritum ejus in vobis. "
+        },
+        {
+          "chapter": 8,
+          "verse": 12,
+          "name": "Ad Romanos 8:12",
+          "text": "Ergo fratres, debitores sumus non carni, ut secundum carnem vivamus. "
+        },
+        {
+          "chapter": 8,
+          "verse": 13,
+          "name": "Ad Romanos 8:13",
+          "text": "Si enim secundum carnem vixeritis, moriemini : si autem spiritu facta carnis mortificaveritis, vivetis.  "
+        },
+        {
+          "chapter": 8,
+          "verse": 14,
+          "name": "Ad Romanos 8:14",
+          "text": " Quicumque enim Spiritu Dei aguntur, ii sunt filii Dei. "
+        },
+        {
+          "chapter": 8,
+          "verse": 15,
+          "name": "Ad Romanos 8:15",
+          "text": "Non enim accepistis spiritum servitutis iterum in timore, sed accepistis spiritum adoptionis filiorum, in quo clamamus : Abba (Pater). "
+        },
+        {
+          "chapter": 8,
+          "verse": 16,
+          "name": "Ad Romanos 8:16",
+          "text": "Ipse enim Spiritus testimonium reddit spiritui nostro quod sumus filii Dei. "
+        },
+        {
+          "chapter": 8,
+          "verse": 17,
+          "name": "Ad Romanos 8:17",
+          "text": "Si autem filii, et h\u00e6redes : h\u00e6redes, quidem Dei, coh\u00e6redes autem Christi : si tamen compatimur ut et conglorificemur.  "
+        },
+        {
+          "chapter": 8,
+          "verse": 18,
+          "name": "Ad Romanos 8:18",
+          "text": " Existimo enim quod non sunt condign\u00e6 passiones hujus temporis ad futuram gloriam, qu\u00e6 revelabitur in nobis. "
+        },
+        {
+          "chapter": 8,
+          "verse": 19,
+          "name": "Ad Romanos 8:19",
+          "text": "Nam exspectatio creatur\u00e6 revelationem filiorum Dei exspectat. "
+        },
+        {
+          "chapter": 8,
+          "verse": 20,
+          "name": "Ad Romanos 8:20",
+          "text": "Vanitati enim creatura subjecta est non volens, sed propter eum, qui subjecit eam in spe : "
+        },
+        {
+          "chapter": 8,
+          "verse": 21,
+          "name": "Ad Romanos 8:21",
+          "text": "quia et ipsa creatura liberabitur a servitute corruptionis in libertatem glori\u00e6 filiorum Dei. "
+        },
+        {
+          "chapter": 8,
+          "verse": 22,
+          "name": "Ad Romanos 8:22",
+          "text": "Scimus enim quod omnis creatura ingemiscit, et parturit usque adhuc. "
+        },
+        {
+          "chapter": 8,
+          "verse": 23,
+          "name": "Ad Romanos 8:23",
+          "text": "Non solum autem illa, sed et nos ipsi primitias spiritus habentes : et ipsi intra nos gemimus adoptionem filiorum Dei exspectantes, redemptionem corporis nostri. "
+        },
+        {
+          "chapter": 8,
+          "verse": 24,
+          "name": "Ad Romanos 8:24",
+          "text": "Spe enim salvi facti sumus. Spes autem, qu\u00e6 videtur, non est spes : nam quod videt quis, quid sperat ? "
+        },
+        {
+          "chapter": 8,
+          "verse": 25,
+          "name": "Ad Romanos 8:25",
+          "text": "Si autem quod non videmus, speramus : per patientiam exspectamus.  "
+        },
+        {
+          "chapter": 8,
+          "verse": 26,
+          "name": "Ad Romanos 8:26",
+          "text": " Similiter autem et Spiritus adjuvat infirmitatem nostram : nam quid oremus, sicut oportet, nescimus : sed ipse Spiritus postulat pro nobis gemitibus inenarrabilibus. "
+        },
+        {
+          "chapter": 8,
+          "verse": 27,
+          "name": "Ad Romanos 8:27",
+          "text": "Qui autem scrutatur corda, scit quid desideret Spiritus : quia secundum Deum postulat pro sanctis.  "
+        },
+        {
+          "chapter": 8,
+          "verse": 28,
+          "name": "Ad Romanos 8:28",
+          "text": " Scimus autem quoniam diligentibus Deum omnia cooperantur in bonum, iis qui secundum propositum vocati sunt sancti. "
+        },
+        {
+          "chapter": 8,
+          "verse": 29,
+          "name": "Ad Romanos 8:29",
+          "text": "Nam quos pr\u00e6scivit, et pr\u00e6destinavit conformes fieri imaginis Filii sui, ut sit ipse primogenitus in multis fratribus. "
+        },
+        {
+          "chapter": 8,
+          "verse": 30,
+          "name": "Ad Romanos 8:30",
+          "text": "Quos autem pr\u00e6destinavit, hos et vocavit : et quos vocavit, hos et justificavit : quos autem justificavit, illos et glorificavit. "
+        },
+        {
+          "chapter": 8,
+          "verse": 31,
+          "name": "Ad Romanos 8:31",
+          "text": "Quid ergo dicemus ad h\u00e6c ? si Deus pro nobis, quis contra nos ? "
+        },
+        {
+          "chapter": 8,
+          "verse": 32,
+          "name": "Ad Romanos 8:32",
+          "text": "Qui etiam proprio Filio suo non pepercit, sed pro nobis omnibus tradidit illum : quomodo non etiam cum illo omnia nobis donavit ? "
+        },
+        {
+          "chapter": 8,
+          "verse": 33,
+          "name": "Ad Romanos 8:33",
+          "text": "Quis accusabit adversus electos Dei ? Deus qui justificat, "
+        },
+        {
+          "chapter": 8,
+          "verse": 34,
+          "name": "Ad Romanos 8:34",
+          "text": "quis est qui condemnet ? Christus Jesus, qui mortuus est, immo qui et resurrexit, qui est ad dexteram Dei, qui etiam interpellat pro nobis. "
+        },
+        {
+          "chapter": 8,
+          "verse": 35,
+          "name": "Ad Romanos 8:35",
+          "text": "Quis ergo nos separabit a caritate Christi ? tribulatio ? an angustia ? an fames ? an nuditas ? an periculum ? an persecutio ? an gladius ? "
+        },
+        {
+          "chapter": 8,
+          "verse": 36,
+          "name": "Ad Romanos 8:36",
+          "text": "(Sicut scriptum est :   Quia propter te mortificamur tota die :  \u00e6stimati sumus sicut oves occisionis.) "
+        },
+        {
+          "chapter": 8,
+          "verse": 37,
+          "name": "Ad Romanos 8:37",
+          "text": "Sed in his omnibus superamus propter eum qui dilexit nos. "
+        },
+        {
+          "chapter": 8,
+          "verse": 38,
+          "name": "Ad Romanos 8:38",
+          "text": "Certus sum enim quia neque mors, neque vita, neque angeli, neque principatus, neque virtutes, neque instantia, neque futura, neque fortitudo, "
+        },
+        {
+          "chapter": 8,
+          "verse": 39,
+          "name": "Ad Romanos 8:39",
+          "text": "neque altitudo, neque profundum, neque creatura alia poterit nos separare a caritate Dei, qu\u00e6 est in Christo Jesu Domino nostro.  "
+        }
+      ]
+    },
+    {
+      "chapter": 9,
+      "name": "Ad Romanos 9",
+      "verses": [
+        {
+          "chapter": 9,
+          "verse": 1,
+          "name": "Ad Romanos 9:1",
+          "text": "Veritatem dico in Christo, non mentior : testimonium mihi perhibente conscientia mea in Spiritu Sancto : "
+        },
+        {
+          "chapter": 9,
+          "verse": 2,
+          "name": "Ad Romanos 9:2",
+          "text": "quoniam tristitia mihi magna est, et continuus dolor cordi meo. "
+        },
+        {
+          "chapter": 9,
+          "verse": 3,
+          "name": "Ad Romanos 9:3",
+          "text": "Optabam enim ego ipse anathema esse a Christo pro fratribus meis, qui sunt cognati mei secundum carnem, "
+        },
+        {
+          "chapter": 9,
+          "verse": 4,
+          "name": "Ad Romanos 9:4",
+          "text": "qui sunt Isra\u00eblit\u00e6, quorum adoptio est filiorum, et gloria, et testamentum, et legislatio, et obsequium, et promissa : "
+        },
+        {
+          "chapter": 9,
+          "verse": 5,
+          "name": "Ad Romanos 9:5",
+          "text": "quorum patres, et ex quibus est Christus secundum carnem, qui est super omnia Deus benedictus in s\u00e6cula. Amen. "
+        },
+        {
+          "chapter": 9,
+          "verse": 6,
+          "name": "Ad Romanos 9:6",
+          "text": "Non autem quod exciderit verbum Dei. Non enim omnes qui ex Isra\u00ebl sunt, ii sunt Isra\u00eblit\u00e6 : "
+        },
+        {
+          "chapter": 9,
+          "verse": 7,
+          "name": "Ad Romanos 9:7",
+          "text": "neque qui semen sunt Abrah\u00e6, omnes filii : sed in Isaac vocabitur tibi semen : "
+        },
+        {
+          "chapter": 9,
+          "verse": 8,
+          "name": "Ad Romanos 9:8",
+          "text": "id est, non qui filii carnis, hi filii Dei : sed qui filii sunt promissionis, \u00e6stimantur in semine. "
+        },
+        {
+          "chapter": 9,
+          "verse": 9,
+          "name": "Ad Romanos 9:9",
+          "text": "Promissionis enim verbum hoc est : Secundum hoc tempus veniam : et erit Sar\u00e6 filius. "
+        },
+        {
+          "chapter": 9,
+          "verse": 10,
+          "name": "Ad Romanos 9:10",
+          "text": "Non solum autem illa : sed et Rebecca ex uno concubitu habens, Isaac patris nostri. "
+        },
+        {
+          "chapter": 9,
+          "verse": 11,
+          "name": "Ad Romanos 9:11",
+          "text": "Cum enim nondum nati fuissent, aut aliquid boni egissent, aut mali (ut secundum electionem propositum Dei maneret), "
+        },
+        {
+          "chapter": 9,
+          "verse": 12,
+          "name": "Ad Romanos 9:12",
+          "text": "non ex operibus, sed ex vocante dictum est ei quia major serviet minori, "
+        },
+        {
+          "chapter": 9,
+          "verse": 13,
+          "name": "Ad Romanos 9:13",
+          "text": "sicut scriptum est : Jacob dilexi, Esau autem odio habui.  "
+        },
+        {
+          "chapter": 9,
+          "verse": 14,
+          "name": "Ad Romanos 9:14",
+          "text": " Quid ergo dicemus ? numquid iniquitas apud Deum ? Absit. "
+        },
+        {
+          "chapter": 9,
+          "verse": 15,
+          "name": "Ad Romanos 9:15",
+          "text": "Moysi enim dicit : Miserebor cujus misereor : et misericordiam pr\u00e6stabo cujus miserebor. "
+        },
+        {
+          "chapter": 9,
+          "verse": 16,
+          "name": "Ad Romanos 9:16",
+          "text": "Igitur non volentis, neque currentis, sed miserentis est Dei. "
+        },
+        {
+          "chapter": 9,
+          "verse": 17,
+          "name": "Ad Romanos 9:17",
+          "text": "Dicit enim Scriptura Pharaoni : Quia in hoc ipsum excitavi te, ut ostendam in te virtutem meam : et ut annuntietur nomen meum in universa terra. "
+        },
+        {
+          "chapter": 9,
+          "verse": 18,
+          "name": "Ad Romanos 9:18",
+          "text": "Ergo cujus vult miseretur, et quem vult indurat. "
+        },
+        {
+          "chapter": 9,
+          "verse": 19,
+          "name": "Ad Romanos 9:19",
+          "text": "Dicis itaque mihi : Quid adhuc queritur ? voluntati enim ejus quis resistit ? "
+        },
+        {
+          "chapter": 9,
+          "verse": 20,
+          "name": "Ad Romanos 9:20",
+          "text": "O homo, tu quis es, qui respondeas Deo ? numquid dicit figmentum ei qui se finxit : Quid me fecisti sic ? "
+        },
+        {
+          "chapter": 9,
+          "verse": 21,
+          "name": "Ad Romanos 9:21",
+          "text": "an non habet potestatem figulus luti ex eadem massa facere aliud quidem vas in honorem, aliud vero in contumeliam ? "
+        },
+        {
+          "chapter": 9,
+          "verse": 22,
+          "name": "Ad Romanos 9:22",
+          "text": "Quod si Deus volens ostendere iram, et notum facere potentiam suam, sustinuit in multa patientia vasa ir\u00e6, apta in interitum, "
+        },
+        {
+          "chapter": 9,
+          "verse": 23,
+          "name": "Ad Romanos 9:23",
+          "text": "ut ostenderet divitias glori\u00e6 su\u00e6 in vasa misericordi\u00e6, qu\u00e6 pr\u00e6paravit in gloriam. "
+        },
+        {
+          "chapter": 9,
+          "verse": 24,
+          "name": "Ad Romanos 9:24",
+          "text": "Quos et vocavit nos non solum ex Jud\u00e6is, sed etiam in gentibus, "
+        },
+        {
+          "chapter": 9,
+          "verse": 25,
+          "name": "Ad Romanos 9:25",
+          "text": "sicut in Osee dicit : Vocabo non plebem meam, plebem meam : et non dilectam, dilectam : et non misericordiam consecutam, misericordiam consecutam. "
+        },
+        {
+          "chapter": 9,
+          "verse": 26,
+          "name": "Ad Romanos 9:26",
+          "text": "Et erit : in loco, ubi dictum est eis : Non plebs mea vos : ibi vocabuntur filii Dei vivi. "
+        },
+        {
+          "chapter": 9,
+          "verse": 27,
+          "name": "Ad Romanos 9:27",
+          "text": "Isaias autem clamat pro Isra\u00ebl : Si fuerit numerus filiorum Isra\u00ebl tamquam arena maris, reliqui\u00e6 salv\u00e6 fient. "
+        },
+        {
+          "chapter": 9,
+          "verse": 28,
+          "name": "Ad Romanos 9:28",
+          "text": "Verbum enim consummans, et abbrevians in \u00e6quitate : quia verbum breviatum faciet Dominus super terram : "
+        },
+        {
+          "chapter": 9,
+          "verse": 29,
+          "name": "Ad Romanos 9:29",
+          "text": "et sicut pr\u00e6dixit Isaias : Nisi Dominus Sabaoth reliquisset nobis semen, sicut Sodoma facti essemus, et sicut Gomorrha similes fuissemus.  "
+        },
+        {
+          "chapter": 9,
+          "verse": 30,
+          "name": "Ad Romanos 9:30",
+          "text": " Quid ergo dicemus ? Quod gentes, qu\u00e6 non sectabantur justitiam, apprehenderunt justitiam : justitiam autem, qu\u00e6 ex fide est. "
+        },
+        {
+          "chapter": 9,
+          "verse": 31,
+          "name": "Ad Romanos 9:31",
+          "text": "Isra\u00ebl vero sectando legem justiti\u00e6, in legem justiti\u00e6 non pervenit. "
+        },
+        {
+          "chapter": 9,
+          "verse": 32,
+          "name": "Ad Romanos 9:32",
+          "text": "Quare ? Quia non ex fide, sed quasi ex operibus : offenderunt enim in lapidem offensionis, "
+        },
+        {
+          "chapter": 9,
+          "verse": 33,
+          "name": "Ad Romanos 9:33",
+          "text": "sicut scriptum est : Ecce pono in Sion lapidem offensionis, et petram scandali : et omnis qui credit in eum, non confundetur.   "
+        }
+      ]
+    },
+    {
+      "chapter": 10,
+      "name": "Ad Romanos 10",
+      "verses": [
+        {
+          "chapter": 10,
+          "verse": 1,
+          "name": "Ad Romanos 10:1",
+          "text": "Fratres, voluntas quidem cordis mei, et obsecratio ad Deum, fit pro illis in salutem. "
+        },
+        {
+          "chapter": 10,
+          "verse": 2,
+          "name": "Ad Romanos 10:2",
+          "text": "Testimonium enim perhibeo illis quod \u00e6mulationem Dei habent, sed non secundum scientiam. "
+        },
+        {
+          "chapter": 10,
+          "verse": 3,
+          "name": "Ad Romanos 10:3",
+          "text": "Ignorantes enim justitiam Dei, et suam qu\u00e6rentes statuere, justiti\u00e6 Dei non sunt subjecti. "
+        },
+        {
+          "chapter": 10,
+          "verse": 4,
+          "name": "Ad Romanos 10:4",
+          "text": "Finis enim legis, Christus, ad justitiam omni credenti.  "
+        },
+        {
+          "chapter": 10,
+          "verse": 5,
+          "name": "Ad Romanos 10:5",
+          "text": " Moyses enim scripsit, quoniam justitiam, qu\u00e6 ex lege est, qui fecerit homo, vivet in ea. "
+        },
+        {
+          "chapter": 10,
+          "verse": 6,
+          "name": "Ad Romanos 10:6",
+          "text": "Qu\u00e6 autem ex fide est justitia, sic dicit : Ne dixeris in corde tuo : Quis ascendet in c\u00e6lum ? id est, Christum deducere : "
+        },
+        {
+          "chapter": 10,
+          "verse": 7,
+          "name": "Ad Romanos 10:7",
+          "text": "aut, Quis descendet in abyssum ? hoc est, Christum a mortuis revocare. "
+        },
+        {
+          "chapter": 10,
+          "verse": 8,
+          "name": "Ad Romanos 10:8",
+          "text": "Sed quid dicit Scriptura ? Prope est verbum in ore tuo, et in corde tuo : hoc est verbum fidei, quod pr\u00e6dicamus. "
+        },
+        {
+          "chapter": 10,
+          "verse": 9,
+          "name": "Ad Romanos 10:9",
+          "text": "Quia si confitearis in ore tuo Dominum Jesum, et in corde tuo credideris quod Deus illum suscitavit a mortuis, salvus eris. "
+        },
+        {
+          "chapter": 10,
+          "verse": 10,
+          "name": "Ad Romanos 10:10",
+          "text": "Corde enim creditur ad justitiam : ore autem confessio fit ad salutem. "
+        },
+        {
+          "chapter": 10,
+          "verse": 11,
+          "name": "Ad Romanos 10:11",
+          "text": "Dicit enim Scriptura : Omnis qui credit in illum, non confundetur. "
+        },
+        {
+          "chapter": 10,
+          "verse": 12,
+          "name": "Ad Romanos 10:12",
+          "text": "Non enim est distinctio Jud\u00e6i et Gr\u00e6ci : nam idem Dominus omnium, dives in omnes qui invocant illum. "
+        },
+        {
+          "chapter": 10,
+          "verse": 13,
+          "name": "Ad Romanos 10:13",
+          "text": "Omnis enim quicumque invocaverit nomen Domini, salvus erit.  "
+        },
+        {
+          "chapter": 10,
+          "verse": 14,
+          "name": "Ad Romanos 10:14",
+          "text": " Quomodo ergo invocabunt, in quem non crediderunt ? aut quomodo credent ei, quem non audierunt ? quomodo autem audient sine pr\u00e6dicante ? "
+        },
+        {
+          "chapter": 10,
+          "verse": 15,
+          "name": "Ad Romanos 10:15",
+          "text": "quomodo vero pr\u00e6dicabunt nisi mittantur ? sicut scriptum est : Quam speciosi pedes evangelizantium pacem, evangelizantium bona ! "
+        },
+        {
+          "chapter": 10,
+          "verse": 16,
+          "name": "Ad Romanos 10:16",
+          "text": "Sed non omnes obediunt Evangelio. Isaias enim dicit : Domine, quis credidit auditui nostro ? "
+        },
+        {
+          "chapter": 10,
+          "verse": 17,
+          "name": "Ad Romanos 10:17",
+          "text": "Ergo fides ex auditu, auditus autem per verbum Christi. "
+        },
+        {
+          "chapter": 10,
+          "verse": 18,
+          "name": "Ad Romanos 10:18",
+          "text": "Sed dico : Numquid non audierunt ? Et quidem in omnem terram exivit sonus eorum, et in fines orbis terr\u00e6 verba eorum. "
+        },
+        {
+          "chapter": 10,
+          "verse": 19,
+          "name": "Ad Romanos 10:19",
+          "text": "Sed dico : Numquid Isra\u00ebl non cognovit ? Primus Moyses dicit : Ego ad \u00e6mulationem vos adducam in non gentem : in gentem insipientem, in iram vos mittam. "
+        },
+        {
+          "chapter": 10,
+          "verse": 20,
+          "name": "Ad Romanos 10:20",
+          "text": "Isaias autem audet, et dicit : Inventus sum a non qu\u00e6rentibus me : palam apparui iis qui me non interrogabant. "
+        },
+        {
+          "chapter": 10,
+          "verse": 21,
+          "name": "Ad Romanos 10:21",
+          "text": "Ad Isra\u00ebl autem dicit : Tota die expandi manus meas ad populum non credentem, et contradicentem.   "
+        }
+      ]
+    },
+    {
+      "chapter": 11,
+      "name": "Ad Romanos 11",
+      "verses": [
+        {
+          "chapter": 11,
+          "verse": 1,
+          "name": "Ad Romanos 11:1",
+          "text": "Dico ergo : Numquid Deus repulit populum suum ? Absit. Nam et ego Isra\u00eblita sum ex semine Abraham, de tribu Benjamin : "
+        },
+        {
+          "chapter": 11,
+          "verse": 2,
+          "name": "Ad Romanos 11:2",
+          "text": "non repulit Deus plebem suam, quam pr\u00e6scivit. An nescitis in Elia quid dicit Scriptura ? quemadmodum interpellat Deum adversum Isra\u00ebl : "
+        },
+        {
+          "chapter": 11,
+          "verse": 3,
+          "name": "Ad Romanos 11:3",
+          "text": "Domine, prophetas tuos occiderunt, altaria tua suffoderunt : et ego relictus sum solus, et qu\u00e6runt animam meam. "
+        },
+        {
+          "chapter": 11,
+          "verse": 4,
+          "name": "Ad Romanos 11:4",
+          "text": "Sed quid dicit illi divinum responsum ? Reliqui mihi septem millia virorum, qui non curvaverunt genua ante Baal. "
+        },
+        {
+          "chapter": 11,
+          "verse": 5,
+          "name": "Ad Romanos 11:5",
+          "text": "Sic ergo et in hoc tempore reliqui\u00e6 secundum electionem grati\u00e6 salv\u00e6 fact\u00e6 sunt. "
+        },
+        {
+          "chapter": 11,
+          "verse": 6,
+          "name": "Ad Romanos 11:6",
+          "text": "Si autem gratia, jam non ex operibus : alioquin gratia jam non est gratia. "
+        },
+        {
+          "chapter": 11,
+          "verse": 7,
+          "name": "Ad Romanos 11:7",
+          "text": "Quid ergo ? Quod qu\u00e6rebat Isra\u00ebl, hoc non est consecutus : electio autem consecuta est : ceteri vero exc\u00e6cati sunt : "
+        },
+        {
+          "chapter": 11,
+          "verse": 8,
+          "name": "Ad Romanos 11:8",
+          "text": "sicut scriptum est : Dedit illis Deus spiritum compunctionis : oculos ut non videant, et aures ut non audiant, usque in hodiernum diem. "
+        },
+        {
+          "chapter": 11,
+          "verse": 9,
+          "name": "Ad Romanos 11:9",
+          "text": "Et David dicit : Fiat mensa eorum in laqueum, et in captionem, et in scandalum, et in retributionem illis. "
+        },
+        {
+          "chapter": 11,
+          "verse": 10,
+          "name": "Ad Romanos 11:10",
+          "text": "Obscurentur oculi eorum ne videant : et dorsum eorum semper incurva.  "
+        },
+        {
+          "chapter": 11,
+          "verse": 11,
+          "name": "Ad Romanos 11:11",
+          "text": " Dico ergo : Numquid sic offenderunt ut caderent ? Absit. Sed illorum delicto, salus est gentibus ut illos \u00e6mulentur. "
+        },
+        {
+          "chapter": 11,
+          "verse": 12,
+          "name": "Ad Romanos 11:12",
+          "text": "Quod si delictum illorum diviti\u00e6 sunt mundi, et diminutio eorum diviti\u00e6 gentium : quanto magis plenitudo eorum ? "
+        },
+        {
+          "chapter": 11,
+          "verse": 13,
+          "name": "Ad Romanos 11:13",
+          "text": "Vobis enim dico gentibus : Quamdiu quidem ego sum gentium Apostolus, ministerium meum honorificabo, "
+        },
+        {
+          "chapter": 11,
+          "verse": 14,
+          "name": "Ad Romanos 11:14",
+          "text": "si quomodo ad \u00e6mulandum provocem carnem meam, et salvos faciam aliquos ex illis. "
+        },
+        {
+          "chapter": 11,
+          "verse": 15,
+          "name": "Ad Romanos 11:15",
+          "text": "Si enim amissio eorum, reconciliatio est mundi : qu\u00e6 assumptio, nisi vita ex mortuis ? "
+        },
+        {
+          "chapter": 11,
+          "verse": 16,
+          "name": "Ad Romanos 11:16",
+          "text": "Quod si delibatio sancta est, et massa : et si radix sancta, et rami. "
+        },
+        {
+          "chapter": 11,
+          "verse": 17,
+          "name": "Ad Romanos 11:17",
+          "text": "Quod si aliqui ex ramis fracti sunt, tu autem cum oleaster esses, insertus es in illis, et socius radicis, et pinguedinis oliv\u00e6 factus es, "
+        },
+        {
+          "chapter": 11,
+          "verse": 18,
+          "name": "Ad Romanos 11:18",
+          "text": "noli gloriari adversus ramos. Quod si gloriaris : non tu radicem portas, sed radix te. "
+        },
+        {
+          "chapter": 11,
+          "verse": 19,
+          "name": "Ad Romanos 11:19",
+          "text": "Dices ergo : Fracti sunt rami ut ego inserar. "
+        },
+        {
+          "chapter": 11,
+          "verse": 20,
+          "name": "Ad Romanos 11:20",
+          "text": "Bene : propter incredulitatem fracti sunt. Tu autem fide stas : noli altum sapere, sed time. "
+        },
+        {
+          "chapter": 11,
+          "verse": 21,
+          "name": "Ad Romanos 11:21",
+          "text": "Si enim Deus naturalibus ramis non pepercit : ne forte nec tibi parcat. "
+        },
+        {
+          "chapter": 11,
+          "verse": 22,
+          "name": "Ad Romanos 11:22",
+          "text": "Vide ergo bonitatem, et severitatem Dei : in eos quidem qui ceciderunt, severitatem : in te autem bonitatem Dei, si permanseris in bonitate, alioquin et tu excideris. "
+        },
+        {
+          "chapter": 11,
+          "verse": 23,
+          "name": "Ad Romanos 11:23",
+          "text": "Sed et illi, si non permanserint in incredulitate, inserentur : potens est enim Deus iterum inserere illos. "
+        },
+        {
+          "chapter": 11,
+          "verse": 24,
+          "name": "Ad Romanos 11:24",
+          "text": "Nam si tu ex naturali excisus es oleastro, et contra naturam insertus es in bonam olivam : quanto magis ii qui secundum naturam inserentur su\u00e6 oliv\u00e6 ?  "
+        },
+        {
+          "chapter": 11,
+          "verse": 25,
+          "name": "Ad Romanos 11:25",
+          "text": " Nolo enim vos ignorare, fratres, mysterium hoc (ut non sitis vobis ipsis sapientes), quia c\u00e6citas ex parte contigit in Isra\u00ebl, donec plenitudo gentium intraret, "
+        },
+        {
+          "chapter": 11,
+          "verse": 26,
+          "name": "Ad Romanos 11:26",
+          "text": "et sic omnis Isra\u00ebl salvus fieret, sicut scriptum est : Veniet ex Sion, qui eripiat, et avertat impietatem a Jacob. "
+        },
+        {
+          "chapter": 11,
+          "verse": 27,
+          "name": "Ad Romanos 11:27",
+          "text": "Et hoc illis a me testamentum : cum abstulero peccata eorum. "
+        },
+        {
+          "chapter": 11,
+          "verse": 28,
+          "name": "Ad Romanos 11:28",
+          "text": "Secundum Evangelium quidem, inimici propter vos : secundum electionem autem, carissimi propter patres. "
+        },
+        {
+          "chapter": 11,
+          "verse": 29,
+          "name": "Ad Romanos 11:29",
+          "text": "Sine p\u0153nitentia enim sunt dona et vocatio Dei. "
+        },
+        {
+          "chapter": 11,
+          "verse": 30,
+          "name": "Ad Romanos 11:30",
+          "text": "Sicut enim aliquando et vos non credidistis Deo, nunc autem misericordiam consecuti estis propter incredulitatem illorum : "
+        },
+        {
+          "chapter": 11,
+          "verse": 31,
+          "name": "Ad Romanos 11:31",
+          "text": "ita et isti nunc non crediderunt in vestram misericordiam : ut et ipsi misericordiam consequantur. "
+        },
+        {
+          "chapter": 11,
+          "verse": 32,
+          "name": "Ad Romanos 11:32",
+          "text": "Conclusit enim Deus omnia in incredulitate, ut omnium misereatur.  "
+        },
+        {
+          "chapter": 11,
+          "verse": 33,
+          "name": "Ad Romanos 11:33",
+          "text": " O altitudo divitiarum sapienti\u00e6, et scienti\u00e6 Dei : quam incomprehensibilia sunt judicia ejus, et investigabiles vi\u00e6 ejus ! "
+        },
+        {
+          "chapter": 11,
+          "verse": 34,
+          "name": "Ad Romanos 11:34",
+          "text": "Quis enim cognovit sensum Domini ? aut quis consiliarius ejus fuit ? "
+        },
+        {
+          "chapter": 11,
+          "verse": 35,
+          "name": "Ad Romanos 11:35",
+          "text": "aut quis prior dedit illi, et retribuetur ei ? "
+        },
+        {
+          "chapter": 11,
+          "verse": 36,
+          "name": "Ad Romanos 11:36",
+          "text": "Quoniam ex ipso, et per ipsum, et in ipso sunt omnia : ipsi gloria in s\u00e6cula. Amen.   "
+        }
+      ]
+    },
+    {
+      "chapter": 12,
+      "name": "Ad Romanos 12",
+      "verses": [
+        {
+          "chapter": 12,
+          "verse": 1,
+          "name": "Ad Romanos 12:1",
+          "text": "Obsecro itaque vos fratres per misericordiam Dei, ut exhibeatis corpora vestra hostiam viventem, sanctam, Deo placentem, rationabile obsequium vestrum. "
+        },
+        {
+          "chapter": 12,
+          "verse": 2,
+          "name": "Ad Romanos 12:2",
+          "text": "Et nolite conformari huic s\u00e6culo, sed reformamini in novitate sensus vestri : ut probetis qu\u00e6 sit voluntas Dei bona, et beneplacens, et perfecta. "
+        },
+        {
+          "chapter": 12,
+          "verse": 3,
+          "name": "Ad Romanos 12:3",
+          "text": "Dico enim per gratiam qu\u00e6 data est mihi, omnibus qui sunt inter vos, non plus sapere quam oportet sapere, sed sapere ad sobrietatem : et unicuique sicut Deus divisit mensuram fidei. "
+        },
+        {
+          "chapter": 12,
+          "verse": 4,
+          "name": "Ad Romanos 12:4",
+          "text": "Sicut enim in uno corpore multa membra habemus, omnia autem membra non eumdem actum habent : "
+        },
+        {
+          "chapter": 12,
+          "verse": 5,
+          "name": "Ad Romanos 12:5",
+          "text": "ita multi unum corpus sumus in Christo, singuli autem alter alterius membra. "
+        },
+        {
+          "chapter": 12,
+          "verse": 6,
+          "name": "Ad Romanos 12:6",
+          "text": "Habentes autem donationes secundum gratiam, qu\u00e6 data est nobis, differentes : sive prophetiam secundum rationem fidei, "
+        },
+        {
+          "chapter": 12,
+          "verse": 7,
+          "name": "Ad Romanos 12:7",
+          "text": "sive ministerium in ministrando, sive qui docet in doctrina, "
+        },
+        {
+          "chapter": 12,
+          "verse": 8,
+          "name": "Ad Romanos 12:8",
+          "text": "qui exhortatur in exhortando, qui tribuit in simplicitate, qui pr\u00e6est in sollicitudine, qui miseretur in hilaritate.  "
+        },
+        {
+          "chapter": 12,
+          "verse": 9,
+          "name": "Ad Romanos 12:9",
+          "text": " Dilectio sine simulatione : odientes malum, adh\u00e6rentes bono : "
+        },
+        {
+          "chapter": 12,
+          "verse": 10,
+          "name": "Ad Romanos 12:10",
+          "text": "caritate fraternitatis invicem diligentes : honore invicem pr\u00e6venientes : "
+        },
+        {
+          "chapter": 12,
+          "verse": 11,
+          "name": "Ad Romanos 12:11",
+          "text": "sollicitudine non pigri : spiritu ferventes : Domino servientes : "
+        },
+        {
+          "chapter": 12,
+          "verse": 12,
+          "name": "Ad Romanos 12:12",
+          "text": "spe gaudentes : in tribulatione patientes : orationi instantes : "
+        },
+        {
+          "chapter": 12,
+          "verse": 13,
+          "name": "Ad Romanos 12:13",
+          "text": "necessitatibus sanctorum communicantes : hospitalitatem sectantes. "
+        },
+        {
+          "chapter": 12,
+          "verse": 14,
+          "name": "Ad Romanos 12:14",
+          "text": "Benedicite persequentibus vos : benedicite, et nolite maledicere. "
+        },
+        {
+          "chapter": 12,
+          "verse": 15,
+          "name": "Ad Romanos 12:15",
+          "text": "Gaudere cum gaudentibus, flere cum flentibus : "
+        },
+        {
+          "chapter": 12,
+          "verse": 16,
+          "name": "Ad Romanos 12:16",
+          "text": "idipsum invicem sentientes : non alta sapientes, sed humilibus consentientes. Nolite esse prudentes apud vosmetipsos : "
+        },
+        {
+          "chapter": 12,
+          "verse": 17,
+          "name": "Ad Romanos 12:17",
+          "text": "nulli malum pro malo reddentes : providentes bona non tantum coram Deo, sed etiam coram omnibus hominibus. "
+        },
+        {
+          "chapter": 12,
+          "verse": 18,
+          "name": "Ad Romanos 12:18",
+          "text": "Si fieri potest, quod ex vobis est, cum omnibus hominibus pacem habentes : "
+        },
+        {
+          "chapter": 12,
+          "verse": 19,
+          "name": "Ad Romanos 12:19",
+          "text": "non vosmetipsos defendentes carissimi, sed date locum ir\u00e6. Scriptum est enim : Mihi vindicta : ego retribuam, dicit Dominus. "
+        },
+        {
+          "chapter": 12,
+          "verse": 20,
+          "name": "Ad Romanos 12:20",
+          "text": "Sed si esurierit inimicus tuus, ciba illum : si sitit, potum da illi : hoc enim faciens, carbones ignis congeres super caput ejus. "
+        },
+        {
+          "chapter": 12,
+          "verse": 21,
+          "name": "Ad Romanos 12:21",
+          "text": "Noli vinci a malo, sed vince in bono malum.   "
+        }
+      ]
+    },
+    {
+      "chapter": 13,
+      "name": "Ad Romanos 13",
+      "verses": [
+        {
+          "chapter": 13,
+          "verse": 1,
+          "name": "Ad Romanos 13:1",
+          "text": "Omnis anima potestatibus sublimioribus subdita sit : non est enim potestas nisi a Deo : qu\u00e6 autem sunt, a Deo ordinat\u00e6 sunt. "
+        },
+        {
+          "chapter": 13,
+          "verse": 2,
+          "name": "Ad Romanos 13:2",
+          "text": "Itaque qui resistit potestati, Dei ordinationi resistit. Qui autem resistunt, ipsi sibi damnationem acquirunt : "
+        },
+        {
+          "chapter": 13,
+          "verse": 3,
+          "name": "Ad Romanos 13:3",
+          "text": "nam principes non sunt timori boni operis, sed mali. Vis autem non timere potestatem ? Bonum fac : et habebis laudem ex illa : "
+        },
+        {
+          "chapter": 13,
+          "verse": 4,
+          "name": "Ad Romanos 13:4",
+          "text": "Dei enim minister est tibi in bonum. Si autem malum feceris, time : non enim sine causa gladium portat. Dei enim minister est : vindex in iram ei qui malum agit. "
+        },
+        {
+          "chapter": 13,
+          "verse": 5,
+          "name": "Ad Romanos 13:5",
+          "text": "Ideo necessitate subditi estote non solum propter iram, sed etiam propter conscientiam. "
+        },
+        {
+          "chapter": 13,
+          "verse": 6,
+          "name": "Ad Romanos 13:6",
+          "text": "Ideo enim et tributa pr\u00e6statis : ministri enim Dei sunt, in hoc ipsum servientes. "
+        },
+        {
+          "chapter": 13,
+          "verse": 7,
+          "name": "Ad Romanos 13:7",
+          "text": "Reddite ergo omnibus debita : cui tributum, tributum : cui vectigal, vectigal : cui timorem, timorem : cui honorem, honorem.  "
+        },
+        {
+          "chapter": 13,
+          "verse": 8,
+          "name": "Ad Romanos 13:8",
+          "text": " Nemini quidquam debeatis, nisi ut invicem diligatis : qui enim diligit proximum, legem implevit. "
+        },
+        {
+          "chapter": 13,
+          "verse": 9,
+          "name": "Ad Romanos 13:9",
+          "text": "Nam : Non adulterabis : non occides : non furaberis : non falsum testimonium dices : non concupisces : et si quod est aliud mandatum, in hoc verbo instauratur : diliges proximum tuum sicut teipsum. "
+        },
+        {
+          "chapter": 13,
+          "verse": 10,
+          "name": "Ad Romanos 13:10",
+          "text": "Dilectio proximi malum non operatur. Plenitudo ergo legis est dilectio.  "
+        },
+        {
+          "chapter": 13,
+          "verse": 11,
+          "name": "Ad Romanos 13:11",
+          "text": " Et hoc scientes tempus : quia hora est jam nos de somno surgere. Nunc enim propior est nostra salus, quam cum credidimus. "
+        },
+        {
+          "chapter": 13,
+          "verse": 12,
+          "name": "Ad Romanos 13:12",
+          "text": "Nox pr\u00e6cessit, dies autem appropinquavit. Abjiciamus ergo opera tenebrarum, et induamur arma lucis. "
+        },
+        {
+          "chapter": 13,
+          "verse": 13,
+          "name": "Ad Romanos 13:13",
+          "text": "Sicut in die honeste ambulemus : non in comessationibus, et ebrietatibus, non in cubilibus, et impudicitiis, non in contentione, et \u00e6mulatione : "
+        },
+        {
+          "chapter": 13,
+          "verse": 14,
+          "name": "Ad Romanos 13:14",
+          "text": "sed induimini Dominum Jesum Christum, et carnis curam ne feceritis in desideriis.   "
+        }
+      ]
+    },
+    {
+      "chapter": 14,
+      "name": "Ad Romanos 14",
+      "verses": [
+        {
+          "chapter": 14,
+          "verse": 1,
+          "name": "Ad Romanos 14:1",
+          "text": "Infirmum autem in fide assumite, non in disceptationibus cogitationum. "
+        },
+        {
+          "chapter": 14,
+          "verse": 2,
+          "name": "Ad Romanos 14:2",
+          "text": "Alius enim credit se manducare omnia : qui autem infirmus est, olus manducet. "
+        },
+        {
+          "chapter": 14,
+          "verse": 3,
+          "name": "Ad Romanos 14:3",
+          "text": "Is qui manducat, non manducantem non spernat : et qui non manducat, manducantem non judicet : Deus enim illum assumpsit. "
+        },
+        {
+          "chapter": 14,
+          "verse": 4,
+          "name": "Ad Romanos 14:4",
+          "text": "Tu quis es, qui judicas alienum servum ? domino suo stat, aut cadit : stabit autem : potens est enim Deus statuere illum. "
+        },
+        {
+          "chapter": 14,
+          "verse": 5,
+          "name": "Ad Romanos 14:5",
+          "text": "Nam alius judicat diem inter diem : alius autem judicat omnem diem : unusquisque in suo sensu abundet. "
+        },
+        {
+          "chapter": 14,
+          "verse": 6,
+          "name": "Ad Romanos 14:6",
+          "text": "Qui sapit diem, Domino sapit, et qui manducat, Domino manducat : gratias enim agit Deo. Et qui non manducat, Domino non manducat, et gratias agit Deo. "
+        },
+        {
+          "chapter": 14,
+          "verse": 7,
+          "name": "Ad Romanos 14:7",
+          "text": "Nemo enim nostrum sibi vivit, et nemo sibi moritur. "
+        },
+        {
+          "chapter": 14,
+          "verse": 8,
+          "name": "Ad Romanos 14:8",
+          "text": "Sive enim vivemus, Domino vivimus : sive morimur, Domino morimur. Sive ergo vivimus, sive morimur, Domini sumus. "
+        },
+        {
+          "chapter": 14,
+          "verse": 9,
+          "name": "Ad Romanos 14:9",
+          "text": "In hoc enim Christus mortuus est, et resurrexit : ut et mortuorum et vivorum dominetur. "
+        },
+        {
+          "chapter": 14,
+          "verse": 10,
+          "name": "Ad Romanos 14:10",
+          "text": "Tu autem quid judicas fratrem tuum ? aut tu quare spernis fratrem tuum ? omnes enim stabimus ante tribunal Christi. "
+        },
+        {
+          "chapter": 14,
+          "verse": 11,
+          "name": "Ad Romanos 14:11",
+          "text": "Scriptum est enim : Vivo ego, dicit Dominus, quoniam mihi flectetur omne genu : et omnis lingua confitebitur Deo. "
+        },
+        {
+          "chapter": 14,
+          "verse": 12,
+          "name": "Ad Romanos 14:12",
+          "text": "Itaque unusquisque nostrum pro se rationem reddet Deo.  "
+        },
+        {
+          "chapter": 14,
+          "verse": 13,
+          "name": "Ad Romanos 14:13",
+          "text": " Non ergo amplius invicem judicemus : sed hoc judicate magis, ne ponatis offendiculum fratri, vel scandalum. "
+        },
+        {
+          "chapter": 14,
+          "verse": 14,
+          "name": "Ad Romanos 14:14",
+          "text": "Scio, et confido in Domino Jesu, quia nihil commune per ipsum, nisi ei qui existimat quid commune esset, illi commune est. "
+        },
+        {
+          "chapter": 14,
+          "verse": 15,
+          "name": "Ad Romanos 14:15",
+          "text": "Si enim propter cibum frater tuus contristatur, jam non secundum caritatem ambulas. Noli cibo tuo illum perdere, pro quo Christus mortuus est. "
+        },
+        {
+          "chapter": 14,
+          "verse": 16,
+          "name": "Ad Romanos 14:16",
+          "text": "Non ergo blasphemetur bonum nostrum. "
+        },
+        {
+          "chapter": 14,
+          "verse": 17,
+          "name": "Ad Romanos 14:17",
+          "text": "Non est enim regnum Dei esca et potus : sed justitia, et pax, et gaudium in Spiritu Sancto : "
+        },
+        {
+          "chapter": 14,
+          "verse": 18,
+          "name": "Ad Romanos 14:18",
+          "text": "qui enim in hoc servit Christo, placet Deo, et probatus est hominibus. "
+        },
+        {
+          "chapter": 14,
+          "verse": 19,
+          "name": "Ad Romanos 14:19",
+          "text": "Itaque qu\u00e6 pacis sunt, sectemur : et qu\u00e6 \u00e6dificationis sunt, in invicem custodiamus. "
+        },
+        {
+          "chapter": 14,
+          "verse": 20,
+          "name": "Ad Romanos 14:20",
+          "text": "Noli propter escam destruere opus Dei, omnia quidem sunt munda : sed malum est homini, qui per offendiculum manducat. "
+        },
+        {
+          "chapter": 14,
+          "verse": 21,
+          "name": "Ad Romanos 14:21",
+          "text": "Bonum est non manducare carnem, et non bibere vinum, neque in quo frater tuus offenditur, aut scandalizatur, aut infirmatur. "
+        },
+        {
+          "chapter": 14,
+          "verse": 22,
+          "name": "Ad Romanos 14:22",
+          "text": "Tu fidem habes ? penes temetipsum habe coram Deo. Beatus qui non judicat semetipsum in eo quod probat. "
+        },
+        {
+          "chapter": 14,
+          "verse": 23,
+          "name": "Ad Romanos 14:23",
+          "text": "Qui autem discernit, si manducaverit, damnatus est : quia non ex fide. Omne autem, quod non est ex fide, peccatum est.   "
+        }
+      ]
+    },
+    {
+      "chapter": 15,
+      "name": "Ad Romanos 15",
+      "verses": [
+        {
+          "chapter": 15,
+          "verse": 1,
+          "name": "Ad Romanos 15:1",
+          "text": "Debemus autem nos firmiores imbecillitates infirmorum sustinere, et non nobis placere. "
+        },
+        {
+          "chapter": 15,
+          "verse": 2,
+          "name": "Ad Romanos 15:2",
+          "text": "Unusquisque vestrum proximo suo placeat in bonum, ad \u00e6dificationem. "
+        },
+        {
+          "chapter": 15,
+          "verse": 3,
+          "name": "Ad Romanos 15:3",
+          "text": "Etenim Christus non sibi placuit, sed sicut scriptum est : Improperia improperantium tibi ceciderunt super me. "
+        },
+        {
+          "chapter": 15,
+          "verse": 4,
+          "name": "Ad Romanos 15:4",
+          "text": "Qu\u00e6cumque enim scripta sunt, ad nostram doctrinam scripta sunt : ut per patientiam, et consolationem Scripturarum, spem habeamus. "
+        },
+        {
+          "chapter": 15,
+          "verse": 5,
+          "name": "Ad Romanos 15:5",
+          "text": "Deus autem patienti\u00e6 et solatii det vobis idipsum sapere in alterutrum secundum Jesum Christum : "
+        },
+        {
+          "chapter": 15,
+          "verse": 6,
+          "name": "Ad Romanos 15:6",
+          "text": "ut unanimes, uno ore honorificetis Deum et patrem Domini nostri Jesu Christi. "
+        },
+        {
+          "chapter": 15,
+          "verse": 7,
+          "name": "Ad Romanos 15:7",
+          "text": "Propter quod suscipite invicem, sicut et Christus suscepit vos in honorem Dei. "
+        },
+        {
+          "chapter": 15,
+          "verse": 8,
+          "name": "Ad Romanos 15:8",
+          "text": "Dico enim Christum Jesum ministrum fuisse circumcisionis propter veritatem Dei, ad confirmandas promissiones patrum : "
+        },
+        {
+          "chapter": 15,
+          "verse": 9,
+          "name": "Ad Romanos 15:9",
+          "text": "gentes autem super misericordia honorare Deum, sicut scriptum est : Propterea confitebor tibi in gentibus, Domine, et nomini tuo cantabo. "
+        },
+        {
+          "chapter": 15,
+          "verse": 10,
+          "name": "Ad Romanos 15:10",
+          "text": "Et iterum dicit : L\u00e6tamini gentes cum plebe ejus. "
+        },
+        {
+          "chapter": 15,
+          "verse": 11,
+          "name": "Ad Romanos 15:11",
+          "text": "Et iterum : Laudate omnes gentes Dominum : et magnificate eum omnes populi. "
+        },
+        {
+          "chapter": 15,
+          "verse": 12,
+          "name": "Ad Romanos 15:12",
+          "text": "Et rursus Isaias ait : Erit radix Jesse, et qui exsurget regere gentes, in eum gentes sperabunt. "
+        },
+        {
+          "chapter": 15,
+          "verse": 13,
+          "name": "Ad Romanos 15:13",
+          "text": "Deus autem spei repleat vos omni gaudio, et pace in credendo : ut abundetis in spe, et virtute Spiritus Sancti.  "
+        },
+        {
+          "chapter": 15,
+          "verse": 14,
+          "name": "Ad Romanos 15:14",
+          "text": " Certus sum autem fratres mei et ego ipse de vobis, quoniam et ipsi pleni estis dilectione, repleti omni scientia, ita ut possitis alterutrum monere. "
+        },
+        {
+          "chapter": 15,
+          "verse": 15,
+          "name": "Ad Romanos 15:15",
+          "text": "Audacius autem scripsi vobis fratres ex parte, tamquam in memoriam vos reducens : propter gratiam, qu\u00e6 data est mihi a Deo, "
+        },
+        {
+          "chapter": 15,
+          "verse": 16,
+          "name": "Ad Romanos 15:16",
+          "text": "ut sim minister Christi Jesu in gentibus : sanctificans Evangelium Dei, ut fiat oblatio gentium accepta, et sanctificata in Spiritu Sancto. "
+        },
+        {
+          "chapter": 15,
+          "verse": 17,
+          "name": "Ad Romanos 15:17",
+          "text": "Habeo igitur gloriam in Christo Jesu ad Deum. "
+        },
+        {
+          "chapter": 15,
+          "verse": 18,
+          "name": "Ad Romanos 15:18",
+          "text": "Non enim audeo aliquid loqui eorum, qu\u00e6 per me non efficit Christus in obedientiam gentium, verbo et factis : "
+        },
+        {
+          "chapter": 15,
+          "verse": 19,
+          "name": "Ad Romanos 15:19",
+          "text": "in virtute signorum, et prodigiorum, in virtute Spiritus Sancti : ita ut ab Jerusalem per circuitum usque ad Illyricum repleverim Evangelium Christi. "
+        },
+        {
+          "chapter": 15,
+          "verse": 20,
+          "name": "Ad Romanos 15:20",
+          "text": "Sic autem pr\u00e6dicavi Evangelium hoc, non ubi nominatus est Christus, ne super alienum fundamentum \u00e6dificarem : "
+        },
+        {
+          "chapter": 15,
+          "verse": 21,
+          "name": "Ad Romanos 15:21",
+          "text": "sed sicut scriptum est : Quibus non est annuntiatum de eo, videbunt : et qui non audierunt, intelligent.  "
+        },
+        {
+          "chapter": 15,
+          "verse": 22,
+          "name": "Ad Romanos 15:22",
+          "text": " Propter quod et impediebar plurimum venire ad vos, et prohibitus sum usque adhuc. "
+        },
+        {
+          "chapter": 15,
+          "verse": 23,
+          "name": "Ad Romanos 15:23",
+          "text": "Nunc vero ulterius locum non habens in his regionibus, cupiditatem autem habens veniendi ad vos ex multis jam pr\u00e6cedentibus annis : "
+        },
+        {
+          "chapter": 15,
+          "verse": 24,
+          "name": "Ad Romanos 15:24",
+          "text": "cum in Hispaniam proficisci c\u0153pero, spero quod pr\u00e6teriens videam vos, et a vobis deducar illuc, si vobis primum ex parte fruitus fuero. "
+        },
+        {
+          "chapter": 15,
+          "verse": 25,
+          "name": "Ad Romanos 15:25",
+          "text": "Nunc igitur proficiscar in Jerusalem ministrare sanctis. "
+        },
+        {
+          "chapter": 15,
+          "verse": 26,
+          "name": "Ad Romanos 15:26",
+          "text": "Probaverunt enim Macedonia et Achaia collationem aliquam facere in pauperes sanctorum, qui sunt in Jerusalem. "
+        },
+        {
+          "chapter": 15,
+          "verse": 27,
+          "name": "Ad Romanos 15:27",
+          "text": "Placuit enim eis : et debitores sunt eorum. Nam si spiritualium eorum participes facti sunt gentiles, debent et in carnalibus ministrare illis. "
+        },
+        {
+          "chapter": 15,
+          "verse": 28,
+          "name": "Ad Romanos 15:28",
+          "text": "Hoc igitur cum consummavero, et assignavero eis fructum hunc, per vos proficiscar in Hispaniam. "
+        },
+        {
+          "chapter": 15,
+          "verse": 29,
+          "name": "Ad Romanos 15:29",
+          "text": "Scio autem quoniam veniens ad vos, in abundantia benedictionis Evangelii Christi veniam. "
+        },
+        {
+          "chapter": 15,
+          "verse": 30,
+          "name": "Ad Romanos 15:30",
+          "text": "Obsecro ergo vos fratres per Dominum nostrum Jesum Christum, et per caritatem Sancti Spiritus, ut adjuvetis me in orationibus vestris pro me ad Deum, "
+        },
+        {
+          "chapter": 15,
+          "verse": 31,
+          "name": "Ad Romanos 15:31",
+          "text": "ut liberer ab infidelibus, qui sunt in Jud\u00e6a, et obsequii mei oblatio accepta fiat in Jerusalem sanctis, "
+        },
+        {
+          "chapter": 15,
+          "verse": 32,
+          "name": "Ad Romanos 15:32",
+          "text": "ut veniam ad vos in gaudio per voluntatem Dei, et refrigerer vobiscum. "
+        },
+        {
+          "chapter": 15,
+          "verse": 33,
+          "name": "Ad Romanos 15:33",
+          "text": "Deus autem pacis sit cum omnibus vobis. Amen.   "
+        }
+      ]
+    },
+    {
+      "chapter": 16,
+      "name": "Ad Romanos 16",
+      "verses": [
+        {
+          "chapter": 16,
+          "verse": 1,
+          "name": "Ad Romanos 16:1",
+          "text": "Commendo autem vobis Ph\u0153ben sororem nostram, qu\u00e6 est in ministerio ecclesi\u00e6, qu\u00e6 est in Cenchris : "
+        },
+        {
+          "chapter": 16,
+          "verse": 2,
+          "name": "Ad Romanos 16:2",
+          "text": "ut eam suscipiatis in Domino digne sanctis : et assistatis ei in quocumque negotio vestri indiguerit : etenim ipsa quoque astitit multis, et mihi ipsi. "
+        },
+        {
+          "chapter": 16,
+          "verse": 3,
+          "name": "Ad Romanos 16:3",
+          "text": "Salutate Priscam et Aquilam, adjutores meos in Christo Jesu "
+        },
+        {
+          "chapter": 16,
+          "verse": 4,
+          "name": "Ad Romanos 16:4",
+          "text": "(qui pro anima mea suas cervices supposuerunt : quibus non solus ego gratias ago, sed et cunct\u00e6 ecclesi\u00e6 gentium), "
+        },
+        {
+          "chapter": 16,
+          "verse": 5,
+          "name": "Ad Romanos 16:5",
+          "text": "et domesticam ecclesiam eorum. Salutate Ep\u00e6netum dilectum mihi, qui est primitivus Asi\u00e6 in Christo. "
+        },
+        {
+          "chapter": 16,
+          "verse": 6,
+          "name": "Ad Romanos 16:6",
+          "text": "Salutate Mariam, qu\u00e6 multum laboravit in vobis. "
+        },
+        {
+          "chapter": 16,
+          "verse": 7,
+          "name": "Ad Romanos 16:7",
+          "text": "Salutate Andronicum et Juniam, cognatos, et concaptivos meos : qui sunt nobiles in Apostolis, qui et ante me fuerunt in Christo. "
+        },
+        {
+          "chapter": 16,
+          "verse": 8,
+          "name": "Ad Romanos 16:8",
+          "text": "Salutate Ampliatum dilectissimum mihi in Domino. "
+        },
+        {
+          "chapter": 16,
+          "verse": 9,
+          "name": "Ad Romanos 16:9",
+          "text": "Salutate Urbanum adjutorem nostrum in Christo Jesu, et Stachyn dilectum meum. "
+        },
+        {
+          "chapter": 16,
+          "verse": 10,
+          "name": "Ad Romanos 16:10",
+          "text": "Salutate Apellen probum in Christo. "
+        },
+        {
+          "chapter": 16,
+          "verse": 11,
+          "name": "Ad Romanos 16:11",
+          "text": "Salutate eos qui sunt ex Aristoboli domo. Salutate Herodionem cognatum meum. Salutate eos qui sunt ex Narcisi domo, qui sunt in Domino. "
+        },
+        {
+          "chapter": 16,
+          "verse": 12,
+          "name": "Ad Romanos 16:12",
+          "text": "Salutate Tryph\u00e6nam et Tryphosam, qu\u00e6 laborant in Domino. Salutate Persidem carissimam, qu\u00e6 multum laboravit in Domino. "
+        },
+        {
+          "chapter": 16,
+          "verse": 13,
+          "name": "Ad Romanos 16:13",
+          "text": "Salutate Rufum electum in Domino, et matrem ejus, et meam. "
+        },
+        {
+          "chapter": 16,
+          "verse": 14,
+          "name": "Ad Romanos 16:14",
+          "text": "Salutate Asyncritum, Phlegontem, Hermam, Patrobam, Hermen, et qui cum eis sunt, fratres. "
+        },
+        {
+          "chapter": 16,
+          "verse": 15,
+          "name": "Ad Romanos 16:15",
+          "text": "Salutate Philologum et Juliam, Nereum, et sororem ejus, et Olympiadem, et omnes qui cum eis sunt, sanctos. "
+        },
+        {
+          "chapter": 16,
+          "verse": 16,
+          "name": "Ad Romanos 16:16",
+          "text": "Salutate invicem in osculo sancto. Salutant vos omnes ecclesi\u00e6 Christi. "
+        },
+        {
+          "chapter": 16,
+          "verse": 17,
+          "name": "Ad Romanos 16:17",
+          "text": "Rogo autem vos fratres, ut observetis eos qui dissensiones et offendicula, pr\u00e6ter doctrinam, quam vos didicistis, faciunt, et declinate ab illis. "
+        },
+        {
+          "chapter": 16,
+          "verse": 18,
+          "name": "Ad Romanos 16:18",
+          "text": "Hujuscemodi enim Christo Domino nostro non serviunt, sed suo ventri : et per dulces sermones et benedictiones seducunt corda innocentium. "
+        },
+        {
+          "chapter": 16,
+          "verse": 19,
+          "name": "Ad Romanos 16:19",
+          "text": "Vestra enim obedientia in omnem locum divulgata est. Gaudeo igitur in vobis. Sed volo vos sapientes esse in bono, et simplices in malo. "
+        },
+        {
+          "chapter": 16,
+          "verse": 20,
+          "name": "Ad Romanos 16:20",
+          "text": "Deus autem pacis conterat Satanam sub pedibus vestris velociter. Gratia Domini nostri Jesu Christi vobiscum. "
+        },
+        {
+          "chapter": 16,
+          "verse": 21,
+          "name": "Ad Romanos 16:21",
+          "text": "Salutat vos Timotheus adjutor meus, et Lucius, et Jason, et Sosipater cognati mei. "
+        },
+        {
+          "chapter": 16,
+          "verse": 22,
+          "name": "Ad Romanos 16:22",
+          "text": "Saluto vos ego Tertius, qui scripsi epistolam, in Domino. "
+        },
+        {
+          "chapter": 16,
+          "verse": 23,
+          "name": "Ad Romanos 16:23",
+          "text": "Salutat vos Cajus hospes meus, et universa ecclesia. Salutat vos Erastus arcarius civitatis, et Quartus, frater. "
+        },
+        {
+          "chapter": 16,
+          "verse": 24,
+          "name": "Ad Romanos 16:24",
+          "text": "Gratia Domini nostri Jesu Christi cum omnibus vobis. Amen.  "
+        },
+        {
+          "chapter": 16,
+          "verse": 25,
+          "name": "Ad Romanos 16:25",
+          "text": " Ei autem, qui potens est vos confirmare juxta Evangelium meum, et pr\u00e6dicationem Jesu Christi, secundum revelationem mysterii temporibus \u00e6ternis taciti "
+        },
+        {
+          "chapter": 16,
+          "verse": 26,
+          "name": "Ad Romanos 16:26",
+          "text": "(quod nunc patefactum est per Scripturas prophetarum secundum pr\u00e6ceptum \u00e6terni Dei, ad obeditionem fidei), in cunctis gentibus cogniti, "
+        },
+        {
+          "chapter": 16,
+          "verse": 27,
+          "name": "Ad Romanos 16:27",
+          "text": "soli sapienti Deo, per Jesum Christum, cui honor et gloria in s\u00e6cula s\u00e6culorum. Amen.    "
+        }
+      ]
+    }
+  ]
+}

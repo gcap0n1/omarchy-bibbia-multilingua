@@ -1,0 +1,576 @@
+{
+  "translation": "Vulgata Clementina",
+  "abbreviation": "vulgate",
+  "lang": "la",
+  "language": "Latin",
+  "direction": "LTR",
+  "encoding": "UTF-8",
+  "nr": 52,
+  "name": "I Ad Thessalonicenses",
+  "chapters": [
+    {
+      "chapter": 1,
+      "name": "I Ad Thessalonicenses 1",
+      "verses": [
+        {
+          "chapter": 1,
+          "verse": 1,
+          "name": "I Ad Thessalonicenses 1:1",
+          "text": "Paulus, et Silvanus, et Timotheus ecclesi\u00e6 Thessalonicensium in Deo Patre, et Domino Jesu Christo. "
+        },
+        {
+          "chapter": 1,
+          "verse": 2,
+          "name": "I Ad Thessalonicenses 1:2",
+          "text": "Gratia vobis, et pax.   Gratias agimus Deo semper pro omnibus vobis, memoriam vestri facientes in orationibus nostris sine intermissione, "
+        },
+        {
+          "chapter": 1,
+          "verse": 3,
+          "name": "I Ad Thessalonicenses 1:3",
+          "text": "memores operis fidei vestr\u00e6, et laboris, et caritatis, et sustinenti\u00e6 spei Domini nostri Jesu Christi, ante Deum et Patrem nostrum : "
+        },
+        {
+          "chapter": 1,
+          "verse": 4,
+          "name": "I Ad Thessalonicenses 1:4",
+          "text": "scientes, fratres dilecti a Deo, electionem vestram : "
+        },
+        {
+          "chapter": 1,
+          "verse": 5,
+          "name": "I Ad Thessalonicenses 1:5",
+          "text": "quia Evangelium nostrum non fuit ad vos in sermone tantum, sed et in virtute, et in Spiritu Sancto, et in plenitudine multa, sicut scitis quales fuerimus in vobis propter vos. "
+        },
+        {
+          "chapter": 1,
+          "verse": 6,
+          "name": "I Ad Thessalonicenses 1:6",
+          "text": "Et vos imitatores nostri facti estis, et Domini, excipientes verbum in tribulatione multa, cum gaudio Spiritus Sancti : "
+        },
+        {
+          "chapter": 1,
+          "verse": 7,
+          "name": "I Ad Thessalonicenses 1:7",
+          "text": "ita ut facti sitis forma omnibus credentibus in Macedonia, et in Achaia. "
+        },
+        {
+          "chapter": 1,
+          "verse": 8,
+          "name": "I Ad Thessalonicenses 1:8",
+          "text": "A vobis enim diffamatus est sermo Domini, non solum in Macedonia, et in Achaia, sed et in omni loco fides vestra, qu\u00e6 est ad Deum, profecta est ita ut non sit nobis necesse quidquam loqui. "
+        },
+        {
+          "chapter": 1,
+          "verse": 9,
+          "name": "I Ad Thessalonicenses 1:9",
+          "text": "Ipsi enim de nobis annuntiant qualem introitum habuerimus ad vos : et quomodo conversi estis ad Deum a simulacris, servire Deo vivo, et vero, "
+        },
+        {
+          "chapter": 1,
+          "verse": 10,
+          "name": "I Ad Thessalonicenses 1:10",
+          "text": "et exspectare Filium ejus de c\u00e6lis (quem suscitavit a mortuis) Jesum, qui eripuit nos ab ira ventura.   "
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "name": "I Ad Thessalonicenses 2",
+      "verses": [
+        {
+          "chapter": 2,
+          "verse": 1,
+          "name": "I Ad Thessalonicenses 2:1",
+          "text": "Nam ipsi scitis, fratres, introitum nostrum ad vos, quia non inanis fuit : "
+        },
+        {
+          "chapter": 2,
+          "verse": 2,
+          "name": "I Ad Thessalonicenses 2:2",
+          "text": "sed ante passi, et contumeliis affecti (sicut scitis) in Philippis, fiduciam habuimus in Deo nostro, loqui ad vos Evangelium Dei in multa sollicitudine. "
+        },
+        {
+          "chapter": 2,
+          "verse": 3,
+          "name": "I Ad Thessalonicenses 2:3",
+          "text": "Exhortatio enim nostra non de errore, neque de immunditia, neque in dolo, "
+        },
+        {
+          "chapter": 2,
+          "verse": 4,
+          "name": "I Ad Thessalonicenses 2:4",
+          "text": "sed sicut probati sumus a Deo ut crederetur nobis Evangelium : ita loquimur non quasi hominibus placentes, sed Deo, qui probat corda nostra. "
+        },
+        {
+          "chapter": 2,
+          "verse": 5,
+          "name": "I Ad Thessalonicenses 2:5",
+          "text": "Neque enim aliquando fuimus in sermone adulationis, sicut scitis : neque in occasione avariti\u00e6 : Deus testis est : "
+        },
+        {
+          "chapter": 2,
+          "verse": 6,
+          "name": "I Ad Thessalonicenses 2:6",
+          "text": "nec qu\u00e6rentes ab hominibus gloriam, neque a vobis, neque ab aliis. "
+        },
+        {
+          "chapter": 2,
+          "verse": 7,
+          "name": "I Ad Thessalonicenses 2:7",
+          "text": "Cum possemus vobis oneri esse ut Christi apostoli : sed facti sumus parvuli in medio vestrum, tamquam si nutrix foveat filios suos. "
+        },
+        {
+          "chapter": 2,
+          "verse": 8,
+          "name": "I Ad Thessalonicenses 2:8",
+          "text": "Ita desiderantes vos, cupide volebamus tradere vobis non solum Evangelium Dei, sed etiam animas nostras : quoniam carissimi nobis facti estis. "
+        },
+        {
+          "chapter": 2,
+          "verse": 9,
+          "name": "I Ad Thessalonicenses 2:9",
+          "text": "Memores enim estis, fratres, laboris nostri, et fatigationis : nocte ac die operantes, ne quem vestrum gravaremus, pr\u00e6dicavimus in vobis Evangelium Dei. "
+        },
+        {
+          "chapter": 2,
+          "verse": 10,
+          "name": "I Ad Thessalonicenses 2:10",
+          "text": "Vos testes estis, et Deus, quam sancte, et juste, et sine querela, vobis, qui credidistis, fuimus : "
+        },
+        {
+          "chapter": 2,
+          "verse": 11,
+          "name": "I Ad Thessalonicenses 2:11",
+          "text": "sicut scitis, qualiter unumquemque vestrum (sicut pater filios suos) "
+        },
+        {
+          "chapter": 2,
+          "verse": 12,
+          "name": "I Ad Thessalonicenses 2:12",
+          "text": "deprecantes vos, et consolantes, testificati sumus, ut ambularetis digne Deo, qui vocavit vos in suum regnum et gloriam.  "
+        },
+        {
+          "chapter": 2,
+          "verse": 13,
+          "name": "I Ad Thessalonicenses 2:13",
+          "text": " Ideo et nos gratias agimus Deo sine intermissione : quoniam cum accepissetis a nobis verbum auditus Dei, accepistis illud, non ut verbum hominum, sed (sicut est vere) verbum Dei, qui operatur in vobis, qui credidistis : "
+        },
+        {
+          "chapter": 2,
+          "verse": 14,
+          "name": "I Ad Thessalonicenses 2:14",
+          "text": "vos enim imitatores facti estis, fratres, ecclesiarum Dei, qu\u00e6 sunt in Jud\u00e6a in Christo Jesu : quia eadem passi estis et vos a contribulibus vestris, sicut et ipsi a Jud\u00e6is : "
+        },
+        {
+          "chapter": 2,
+          "verse": 15,
+          "name": "I Ad Thessalonicenses 2:15",
+          "text": "qui et Dominum occiderunt Jesum, et prophetas, et nos persecuti sunt, et Deo non placent, et omnibus hominibus adversantur, "
+        },
+        {
+          "chapter": 2,
+          "verse": 16,
+          "name": "I Ad Thessalonicenses 2:16",
+          "text": "prohibentes nos gentibus loqui ut salv\u00e6 fiant, ut impleant peccata sua semper : pervenit enim ira Dei super illos usque in finem. "
+        },
+        {
+          "chapter": 2,
+          "verse": 17,
+          "name": "I Ad Thessalonicenses 2:17",
+          "text": "Nos autem fratres desolati a vobis ad tempus hor\u00e6, aspectu, non corde, abundantius festinavimus faciem vestram videre cum multo desiderio : "
+        },
+        {
+          "chapter": 2,
+          "verse": 18,
+          "name": "I Ad Thessalonicenses 2:18",
+          "text": "quoniam voluimus venire ad vos, ego quidem Paulus, et semel, et iterum : sed impedivit nos Satanas. "
+        },
+        {
+          "chapter": 2,
+          "verse": 19,
+          "name": "I Ad Thessalonicenses 2:19",
+          "text": "Qu\u00e6 est enim nostra spes aut gaudium, aut corona glori\u00e6 ? nonne vos ante Dominum nostrum Jesum Christum estis in adventu ejus ? "
+        },
+        {
+          "chapter": 2,
+          "verse": 20,
+          "name": "I Ad Thessalonicenses 2:20",
+          "text": "vos enim estis gloria nostra et gaudium.   "
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "name": "I Ad Thessalonicenses 3",
+      "verses": [
+        {
+          "chapter": 3,
+          "verse": 1,
+          "name": "I Ad Thessalonicenses 3:1",
+          "text": "Propter quod non sustinentes amplius, placuit nobis remanere Athenis, solis : "
+        },
+        {
+          "chapter": 3,
+          "verse": 2,
+          "name": "I Ad Thessalonicenses 3:2",
+          "text": "et misimus Timotheum fratrem nostrum, et ministrum Dei in Evangelio Christi, ad confirmandos vos, et exhortandos pro fide vestra : "
+        },
+        {
+          "chapter": 3,
+          "verse": 3,
+          "name": "I Ad Thessalonicenses 3:3",
+          "text": "ut nemo moveatur in tribulationibus istis : ipsi enim scitis quod in hoc positi sumus. "
+        },
+        {
+          "chapter": 3,
+          "verse": 4,
+          "name": "I Ad Thessalonicenses 3:4",
+          "text": "Nam et cum apud vos essemus, pr\u00e6dicebamus vobis passuros nos tribulationes, sicut et factum est, et scitis. "
+        },
+        {
+          "chapter": 3,
+          "verse": 5,
+          "name": "I Ad Thessalonicenses 3:5",
+          "text": "Propterea et ego amplius non sustinens, misi ad cognoscendam fidem vestram : ne forte tentaverit vos is qui tentat, et inanis fiat labor noster. "
+        },
+        {
+          "chapter": 3,
+          "verse": 6,
+          "name": "I Ad Thessalonicenses 3:6",
+          "text": "Nunc autem veniente Timotheo ad nos a vobis, et annuntiante nobis fidem et caritatem vestram, et quia memoriam nostri habetis bonam semper, desiderantes nos videre, sicut et nos quoque vos : "
+        },
+        {
+          "chapter": 3,
+          "verse": 7,
+          "name": "I Ad Thessalonicenses 3:7",
+          "text": "ideo consolati sumus, fratres, in vobis in omni necessitate et tribulatione nostra, per fidem vestram, "
+        },
+        {
+          "chapter": 3,
+          "verse": 8,
+          "name": "I Ad Thessalonicenses 3:8",
+          "text": "quoniam nunc vivimus, si vos statis in Domino. "
+        },
+        {
+          "chapter": 3,
+          "verse": 9,
+          "name": "I Ad Thessalonicenses 3:9",
+          "text": "Quam enim gratiarum actionem possumus Deo retribuere pro vobis in omni gaudio, quo gaudemus propter vos ante Deum nostrum, "
+        },
+        {
+          "chapter": 3,
+          "verse": 10,
+          "name": "I Ad Thessalonicenses 3:10",
+          "text": "nocte ac die abundantius orantes, ut videamus faciem vestram, et compleamus ea qu\u00e6 desunt fidei vestr\u00e6 ? "
+        },
+        {
+          "chapter": 3,
+          "verse": 11,
+          "name": "I Ad Thessalonicenses 3:11",
+          "text": "Ipse autem Deus, et Pater noster, et Dominus noster Jesus Christus, dirigat viam nostram ad vos. "
+        },
+        {
+          "chapter": 3,
+          "verse": 12,
+          "name": "I Ad Thessalonicenses 3:12",
+          "text": "Vos autem Dominus multiplicet, et abundare faciat caritatem vestram in invicem, et in omnes, quemadmodum et nos in vobis : "
+        },
+        {
+          "chapter": 3,
+          "verse": 13,
+          "name": "I Ad Thessalonicenses 3:13",
+          "text": "ad confirmanda corda vestra sine querela in sanctitate, ante Deum et Patrem nostrum, in adventu Domini nostri Jesu Christi cum omnibus sanctis ejus. Amen.   "
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "name": "I Ad Thessalonicenses 4",
+      "verses": [
+        {
+          "chapter": 4,
+          "verse": 1,
+          "name": "I Ad Thessalonicenses 4:1",
+          "text": "De cetero ergo, fratres, rogamus vos et obsecramus in Domino Jesu, ut quemadmodum accepistis a nobis quomodo oporteat vos ambulare, et placere Deo, sic et ambuletis ut abundetis magis. "
+        },
+        {
+          "chapter": 4,
+          "verse": 2,
+          "name": "I Ad Thessalonicenses 4:2",
+          "text": "Scitis enim qu\u00e6 pr\u00e6cepta dederim vobis per Dominum Jesum. "
+        },
+        {
+          "chapter": 4,
+          "verse": 3,
+          "name": "I Ad Thessalonicenses 4:3",
+          "text": "H\u00e6c est enim voluntas Dei, sanctificatio vestra : ut abstineatis vos a fornicatione, "
+        },
+        {
+          "chapter": 4,
+          "verse": 4,
+          "name": "I Ad Thessalonicenses 4:4",
+          "text": "ut sciat unusquisque vestrum vas suum possidere in sanctificatione, et honore : "
+        },
+        {
+          "chapter": 4,
+          "verse": 5,
+          "name": "I Ad Thessalonicenses 4:5",
+          "text": "non in passione desiderii, sicut et gentes, qu\u00e6 ignorant Deum : "
+        },
+        {
+          "chapter": 4,
+          "verse": 6,
+          "name": "I Ad Thessalonicenses 4:6",
+          "text": "et ne quis supergrediatur, neque circumveniat in negotio fratrem suum : quoniam vindex est Dominus de his omnibus, sicut pr\u00e6diximus vobis, et testificati sumus. "
+        },
+        {
+          "chapter": 4,
+          "verse": 7,
+          "name": "I Ad Thessalonicenses 4:7",
+          "text": "Non enim vocavit nos Deus in immunditiam, sed in sanctificationem. "
+        },
+        {
+          "chapter": 4,
+          "verse": 8,
+          "name": "I Ad Thessalonicenses 4:8",
+          "text": "Itaque qui h\u00e6c spernit, non hominem spernit, sed Deum : qui etiam dedit Spiritum suum Sanctum in nobis. "
+        },
+        {
+          "chapter": 4,
+          "verse": 9,
+          "name": "I Ad Thessalonicenses 4:9",
+          "text": "De caritate autem fraternitatis non necesse habemus scribere vobis : ipsi enim vos a Deo didicistis ut diligatis invicem. "
+        },
+        {
+          "chapter": 4,
+          "verse": 10,
+          "name": "I Ad Thessalonicenses 4:10",
+          "text": "Etenim illud facitis in omnes fratres in universa Macedonia. Rogamus autem vos, fratres, ut abundetis magis, "
+        },
+        {
+          "chapter": 4,
+          "verse": 11,
+          "name": "I Ad Thessalonicenses 4:11",
+          "text": "et operam detis ut quieti sitis, et ut vestrum negotium agatis, et operemini manibus vestris, sicut pr\u00e6cepimus vobis : "
+        },
+        {
+          "chapter": 4,
+          "verse": 12,
+          "name": "I Ad Thessalonicenses 4:12",
+          "text": "et ut honeste ambuletis ad eos qui foris sunt : et nullius aliquid desideretis. "
+        },
+        {
+          "chapter": 4,
+          "verse": 13,
+          "name": "I Ad Thessalonicenses 4:13",
+          "text": "Nolumus autem vos ignorare fratres de dormientibus, ut non contristemini sicut et ceteri, qui spem non habent.  "
+        },
+        {
+          "chapter": 4,
+          "verse": 14,
+          "name": "I Ad Thessalonicenses 4:14",
+          "text": " Si enim credimus quod Jesus mortuus est, et resurrexit : ita et Deus eos qui dormierunt per Jesum, adducet cum eo. "
+        },
+        {
+          "chapter": 4,
+          "verse": 15,
+          "name": "I Ad Thessalonicenses 4:15",
+          "text": "Hoc enim vobis dicimus in verbo Domini, quia nos, qui vivimus, qui residui sumus in adventum Domini, non pr\u00e6veniemus eos qui dormierunt. "
+        },
+        {
+          "chapter": 4,
+          "verse": 16,
+          "name": "I Ad Thessalonicenses 4:16",
+          "text": "Quoniam ipse Dominus in jussu, et in voce archangeli, et in tuba Dei descendet de c\u00e6lo : et mortui, qui in Christo sunt, resurgent primi. "
+        },
+        {
+          "chapter": 4,
+          "verse": 17,
+          "name": "I Ad Thessalonicenses 4:17",
+          "text": "Deinde nos, qui vivimus, qui relinquimur, simul rapiemur cum illis in nubibus obviam Christo in a\u00ebra, et sic semper cum Domino erimus. "
+        },
+        {
+          "chapter": 4,
+          "verse": 18,
+          "name": "I Ad Thessalonicenses 4:18",
+          "text": "Itaque consolamini invicem in verbis istis.   "
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "name": "I Ad Thessalonicenses 5",
+      "verses": [
+        {
+          "chapter": 5,
+          "verse": 1,
+          "name": "I Ad Thessalonicenses 5:1",
+          "text": "De temporibus autem, et momentis, fratres, non indigetis ut scribamus vobis. "
+        },
+        {
+          "chapter": 5,
+          "verse": 2,
+          "name": "I Ad Thessalonicenses 5:2",
+          "text": "Ipsi enim diligenter scitis quia dies Domini, sicut fur in nocte, ita veniet : "
+        },
+        {
+          "chapter": 5,
+          "verse": 3,
+          "name": "I Ad Thessalonicenses 5:3",
+          "text": "cum enim dixerint : Pax et securitas : tunc repentinus eis superveniet interitus, sicut dolor in utero habenti, et non effugient. "
+        },
+        {
+          "chapter": 5,
+          "verse": 4,
+          "name": "I Ad Thessalonicenses 5:4",
+          "text": "Vos autem, fratres, non estis in tenebris, ut vos dies illa tamquam fur comprehendat : "
+        },
+        {
+          "chapter": 5,
+          "verse": 5,
+          "name": "I Ad Thessalonicenses 5:5",
+          "text": "omnes enim vos filii lucis estis, et filii diei : non sumus noctis, neque tenebrarum. "
+        },
+        {
+          "chapter": 5,
+          "verse": 6,
+          "name": "I Ad Thessalonicenses 5:6",
+          "text": "Igitur non dormiamus sicut et ceteri, sed vigilemus, et sobrii simus. "
+        },
+        {
+          "chapter": 5,
+          "verse": 7,
+          "name": "I Ad Thessalonicenses 5:7",
+          "text": "Qui enim dormiunt, nocte dormiunt : et qui ebrii sunt, nocte ebrii sunt. "
+        },
+        {
+          "chapter": 5,
+          "verse": 8,
+          "name": "I Ad Thessalonicenses 5:8",
+          "text": "Nos autem, qui diei sumus, sobrii simus, induti loricam fidei et caritatis, et galeam spem salutis : "
+        },
+        {
+          "chapter": 5,
+          "verse": 9,
+          "name": "I Ad Thessalonicenses 5:9",
+          "text": "quoniam non posuit nos Deus in iram, sed in acquisitionem salutis per Dominum nostrum Jesum Christum, "
+        },
+        {
+          "chapter": 5,
+          "verse": 10,
+          "name": "I Ad Thessalonicenses 5:10",
+          "text": "qui mortuus est pro nobis : ut sive vigilemus, sive dormiamus, simul cum illo vivamus. "
+        },
+        {
+          "chapter": 5,
+          "verse": 11,
+          "name": "I Ad Thessalonicenses 5:11",
+          "text": "Propter quod consolamini invicem, et \u00e6dificate alterutrum, sicut et facitis.  "
+        },
+        {
+          "chapter": 5,
+          "verse": 12,
+          "name": "I Ad Thessalonicenses 5:12",
+          "text": " Rogamus autem vos, fratres, ut noveritis eos qui laborant inter vos, et pr\u00e6sunt vobis in Domino, et monent vos, "
+        },
+        {
+          "chapter": 5,
+          "verse": 13,
+          "name": "I Ad Thessalonicenses 5:13",
+          "text": "ut habeatis illos abundantius in caritate propter opus illorum : pacem habete cum eis. "
+        },
+        {
+          "chapter": 5,
+          "verse": 14,
+          "name": "I Ad Thessalonicenses 5:14",
+          "text": "Rogamus autem vos, fratres, corripite inquietos, consolamini pusillanimes, suscipite infirmos, patientes estote ad omnes. "
+        },
+        {
+          "chapter": 5,
+          "verse": 15,
+          "name": "I Ad Thessalonicenses 5:15",
+          "text": "Videte ne quis malum pro malo alicui reddat : sed semper quod bonum est sectamini in invicem, et in omnes. "
+        },
+        {
+          "chapter": 5,
+          "verse": 16,
+          "name": "I Ad Thessalonicenses 5:16",
+          "text": "Semper gaudete. "
+        },
+        {
+          "chapter": 5,
+          "verse": 17,
+          "name": "I Ad Thessalonicenses 5:17",
+          "text": "Sine intermissione orate. "
+        },
+        {
+          "chapter": 5,
+          "verse": 18,
+          "name": "I Ad Thessalonicenses 5:18",
+          "text": "In omnibus gratias agite : h\u00e6c est enim voluntas Dei in Christo Jesu in omnibus vobis. "
+        },
+        {
+          "chapter": 5,
+          "verse": 19,
+          "name": "I Ad Thessalonicenses 5:19",
+          "text": "Spiritum nolite extinguere. "
+        },
+        {
+          "chapter": 5,
+          "verse": 20,
+          "name": "I Ad Thessalonicenses 5:20",
+          "text": "Prophetias nolite spernere. "
+        },
+        {
+          "chapter": 5,
+          "verse": 21,
+          "name": "I Ad Thessalonicenses 5:21",
+          "text": "Omnia autem probate : quod bonum est tenete. "
+        },
+        {
+          "chapter": 5,
+          "verse": 22,
+          "name": "I Ad Thessalonicenses 5:22",
+          "text": "Ab omni specie mala abstinete vos. "
+        },
+        {
+          "chapter": 5,
+          "verse": 23,
+          "name": "I Ad Thessalonicenses 5:23",
+          "text": "Ipse autem Deus pacis sanctificet vos per omnia : ut integer spiritus vester, et anima, et corpus sine querela in adventu Domini nostri Jesu Christi servetur. "
+        },
+        {
+          "chapter": 5,
+          "verse": 24,
+          "name": "I Ad Thessalonicenses 5:24",
+          "text": "Fidelis est, qui vocavit vos : qui etiam faciet.  "
+        },
+        {
+          "chapter": 5,
+          "verse": 25,
+          "name": "I Ad Thessalonicenses 5:25",
+          "text": " Fratres, orate pro nobis. "
+        },
+        {
+          "chapter": 5,
+          "verse": 26,
+          "name": "I Ad Thessalonicenses 5:26",
+          "text": "Salutate fratres omnes in osculo sancto. "
+        },
+        {
+          "chapter": 5,
+          "verse": 27,
+          "name": "I Ad Thessalonicenses 5:27",
+          "text": "Adjuro vos per Dominum ut legatur epistola h\u00e6c omnibus sanctis fratribus. "
+        },
+        {
+          "chapter": 5,
+          "verse": 28,
+          "name": "I Ad Thessalonicenses 5:28",
+          "text": "Gratia Domini nostri Jesu Christi vobiscum. Amen.    "
+        }
+      ]
+    }
+  ]
+}

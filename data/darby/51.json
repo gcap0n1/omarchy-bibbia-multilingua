@@ -1,0 +1,606 @@
+{
+  "translation": "Darby",
+  "abbreviation": "darby",
+  "lang": "fr",
+  "language": "French",
+  "direction": "LTR",
+  "encoding": "UTF-8",
+  "nr": 51,
+  "name": "Colossiens",
+  "chapters": [
+    {
+      "chapter": 1,
+      "name": "Colossiens 1",
+      "verses": [
+        {
+          "chapter": 1,
+          "verse": 1,
+          "name": "Colossiens 1:1",
+          "text": "Paul, ap\u00f4tre du christ J\u00e9sus par la volont\u00e9 de Dieu, et Timoth\u00e9e, le fr\u00e8re, "
+        },
+        {
+          "chapter": 1,
+          "verse": 2,
+          "name": "Colossiens 1:2",
+          "text": "aux saints et fid\u00e8les fr\u00e8res en Christ qui sont \u00e0 Colasses\u00a0: Gr\u00e2ce et paix \u00e0 vous, de la part de Dieu notre P\u00e8re [et du seigneur J\u00e9sus Christ]\u202f!  "
+        },
+        {
+          "chapter": 1,
+          "verse": 3,
+          "name": "Colossiens 1:3",
+          "text": "  Nous rendons gr\u00e2ces au Dieu et P\u00e8re de notre seigneur J\u00e9sus Christ, priant toujours pour vous, "
+        },
+        {
+          "chapter": 1,
+          "verse": 4,
+          "name": "Colossiens 1:4",
+          "text": "ayant entendu parler de votre foi dans le christ J\u00e9sus et de l\u2019amour que vous avez pour tous les saints, "
+        },
+        {
+          "chapter": 1,
+          "verse": 5,
+          "name": "Colossiens 1:5",
+          "text": "\u00e0 cause de l\u2019esp\u00e9rance qui vous est r\u00e9serv\u00e9e dans les cieux et dont vous avez d\u00e9j\u00e0 entendu parler dans la parole de la v\u00e9rit\u00e9 de l\u2019\u00e9vangile, "
+        },
+        {
+          "chapter": 1,
+          "verse": 6,
+          "name": "Colossiens 1:6",
+          "text": "qui est parvenu jusqu\u2019\u00e0 vous, comme aussi [il l\u2019est] dans tout le monde, et qui porte du fruit et cro\u00eet, comme aussi parmi vous, depuis le jour o\u00f9 vous avez entendu et connu la gr\u00e2ce de Dieu en v\u00e9rit\u00e9, "
+        },
+        {
+          "chapter": 1,
+          "verse": 7,
+          "name": "Colossiens 1:7",
+          "text": "\u2009comme vous l\u2019avez entendue d\u2019\u00c9paphras, notre bien-aim\u00e9 compagnon de service, qui est un fid\u00e8le serviteur du Christ pour vous, "
+        },
+        {
+          "chapter": 1,
+          "verse": 8,
+          "name": "Colossiens 1:8",
+          "text": "qui nous a aussi fait conna\u00eetre votre amour dans l\u2019Esprit.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 9,
+          "name": "Colossiens 1:9",
+          "text": "  C\u2019est pourquoi nous aussi, depuis le jour o\u00f9 nous en avons entendu parler, nous ne cessons pas de prier et de demander pour vous que vous soyez remplis de la connaissance de sa volont\u00e9, en toute sagesse et intelligence spirituelle, "
+        },
+        {
+          "chapter": 1,
+          "verse": 10,
+          "name": "Colossiens 1:10",
+          "text": "pour\u2009 marcher d\u2019une mani\u00e8re digne du Seigneur pour lui plaire \u00e0 tous \u00e9gards, portant du fruit en toute bonne \u0153uvre, et croissant par la connaissance de Dieu\u00a0: "
+        },
+        {
+          "chapter": 1,
+          "verse": 11,
+          "name": "Colossiens 1:11",
+          "text": "\u00e9tant fortifi\u00e9s en toute force, selon la puissance de sa gloire, pour toute patience et constance, avec joie, "
+        },
+        {
+          "chapter": 1,
+          "verse": 12,
+          "name": "Colossiens 1:12",
+          "text": "rendant gr\u00e2ces au P\u00e8re qui nous a rendus capables de participer au lot des saints dans la lumi\u00e8re\u202f; "
+        },
+        {
+          "chapter": 1,
+          "verse": 13,
+          "name": "Colossiens 1:13",
+          "text": "qui nous a d\u00e9livr\u00e9s du pouvoir des t\u00e9n\u00e8bres, et nous a transport\u00e9s dans le royaume du Fils de son amour, "
+        },
+        {
+          "chapter": 1,
+          "verse": 14,
+          "name": "Colossiens 1:14",
+          "text": "en qui nous avons la r\u00e9demption, la r\u00e9mission des p\u00e9ch\u00e9s\u202f; "
+        },
+        {
+          "chapter": 1,
+          "verse": 15,
+          "name": "Colossiens 1:15",
+          "text": "qui est [l\u2019]image du Dieu invisible, [le] premier-n\u00e9 de toute [la] cr\u00e9ation\u202f; "
+        },
+        {
+          "chapter": 1,
+          "verse": 16,
+          "name": "Colossiens 1:16",
+          "text": "car par lui ont \u00e9t\u00e9 cr\u00e9\u00e9es toutes choses, les choses qui sont dans les cieux et les choses qui sont sur la terre, les visibles et les invisibles, soit tr\u00f4nes, ou seigneuries, ou principaut\u00e9s, ou autorit\u00e9s\u00a0: toutes choses ont \u00e9t\u00e9 cr\u00e9\u00e9es par lui et pour lui\u202f; "
+        },
+        {
+          "chapter": 1,
+          "verse": 17,
+          "name": "Colossiens 1:17",
+          "text": "et lui est avant toutes choses, et toutes choses subsistent par lui\u202f; "
+        },
+        {
+          "chapter": 1,
+          "verse": 18,
+          "name": "Colossiens 1:18",
+          "text": "et il est le chef du corps, de l\u2019assembl\u00e9e, lui qui est [le] commencement, [le] premier-n\u00e9 d\u2019entre les morts, afin qu\u2019en toutes choses il tienne, lui, la premi\u00e8re place\u202f; "
+        },
+        {
+          "chapter": 1,
+          "verse": 19,
+          "name": "Colossiens 1:19",
+          "text": "car, en lui, toute la pl\u00e9nitude s\u2019est plu \u00e0 habiter, "
+        },
+        {
+          "chapter": 1,
+          "verse": 20,
+          "name": "Colossiens 1:20",
+          "text": "et, par lui, \u00e0 r\u00e9concilier toutes choses avec elle-m\u00eame, ayant fait la paix par le sang de sa croix, par lui, soit les choses qui sont sur la terre, soit les choses qui sont dans les cieux. "
+        },
+        {
+          "chapter": 1,
+          "verse": 21,
+          "name": "Colossiens 1:21",
+          "text": "Et vous qui \u00e9tiez autrefois \u00e9trangers et ennemis quant \u00e0 votre entendement, dans les mauvaises \u0153uvres, "
+        },
+        {
+          "chapter": 1,
+          "verse": 22,
+          "name": "Colossiens 1:22",
+          "text": "il vous a toutefois maintenant r\u00e9concili\u00e9s dans le corps de sa chair, par la mort, pour vous pr\u00e9senter saints et irr\u00e9prochables et irr\u00e9pr\u00e9hensibles devant lui, "
+        },
+        {
+          "chapter": 1,
+          "verse": 23,
+          "name": "Colossiens 1:23",
+          "text": "si du moins vous demeurez dans la foi, fond\u00e9s et fermes, et ne vous laissant pas d\u00e9tourner de l\u2019esp\u00e9rance de l\u2019\u00e9vangile que vous avez entendu, lequel a \u00e9t\u00e9 pr\u00each\u00e9 dans toute la cr\u00e9ation qui est sous le ciel, [et] duquel moi, Paul, je suis devenu serviteur.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 24,
+          "name": "Colossiens 1:24",
+          "text": "  Maintenant, je me r\u00e9jouis dans les souffrances pour vous, et j\u2019accomplis dans ma chair ce qui reste [encore \u00e0 souffrir] des afflictions du Christ pour son corps qui est l\u2019assembl\u00e9e, "
+        },
+        {
+          "chapter": 1,
+          "verse": 25,
+          "name": "Colossiens 1:25",
+          "text": "de laquelle moi je suis devenu serviteur selon l\u2019administration de Dieu qui m\u2019a \u00e9t\u00e9 donn\u00e9e envers vous, pour compl\u00e9ter la parole de Dieu, "
+        },
+        {
+          "chapter": 1,
+          "verse": 26,
+          "name": "Colossiens 1:26",
+          "text": "[savoir] le myst\u00e8re qui avait \u00e9t\u00e9 cach\u00e9 d\u00e8s les si\u00e8cles et d\u00e8s les g\u00e9n\u00e9rations, mais qui a \u00e9t\u00e9 maintenant manifest\u00e9 \u00e0 ses saints, "
+        },
+        {
+          "chapter": 1,
+          "verse": 27,
+          "name": "Colossiens 1:27",
+          "text": "auxquels Dieu a voulu donner \u00e0 conna\u00eetre quelles sont les richesses de la gloire de ce myst\u00e8re parmi les nations, c\u2019est-[\u00e0-dire] Christ en vous l\u2019esp\u00e9rance de la gloire, "
+        },
+        {
+          "chapter": 1,
+          "verse": 28,
+          "name": "Colossiens 1:28",
+          "text": "lequel nous annon\u00e7ons, exhortant tout homme et enseignant tout homme en toute sagesse, afin que nous pr\u00e9sentions tout homme parfait en Christ\u2009\u00a0: "
+        },
+        {
+          "chapter": 1,
+          "verse": 29,
+          "name": "Colossiens 1:29",
+          "text": "\u00e0 quoi aussi je travaille, combattant selon son op\u00e9ration qui op\u00e8re en moi avec puissance.   "
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "name": "Colossiens 2",
+      "verses": [
+        {
+          "chapter": 2,
+          "verse": 1,
+          "name": "Colossiens 2:1",
+          "text": "Car je veux que vous sachiez quel\u2009 combat j\u2019ai pour vous et pour ceux qui sont \u00e0 Laodic\u00e9e, et tous ceux qui n\u2019ont point vu mon visage en la chair, "
+        },
+        {
+          "chapter": 2,
+          "verse": 2,
+          "name": "Colossiens 2:2",
+          "text": "afin que leurs c\u0153urs soient consol\u00e9s, \u00e9tant unis ensemble dans l\u2019amour et pour toutes les richesses de la pleine certitude d\u2019intelligence, pour la connaissance du myst\u00e8re de Dieu\u2009, "
+        },
+        {
+          "chapter": 2,
+          "verse": 3,
+          "name": "Colossiens 2:3",
+          "text": "dans lequel sont cach\u00e9s tous les tr\u00e9sors de la sagesse et de la connaissance. "
+        },
+        {
+          "chapter": 2,
+          "verse": 4,
+          "name": "Colossiens 2:4",
+          "text": "Or je dis ceci, afin que personne\u2009 ne vous s\u00e9duise par des discours sp\u00e9cieux\u202f; "
+        },
+        {
+          "chapter": 2,
+          "verse": 5,
+          "name": "Colossiens 2:5",
+          "text": "car lors m\u00eame que je suis absent de corps, toutefois je suis avec vous en esprit, me r\u00e9jouissant et voyant votre ordre, et la fermet\u00e9 de votre foi en Christ.  "
+        },
+        {
+          "chapter": 2,
+          "verse": 6,
+          "name": "Colossiens 2:6",
+          "text": "  Comme donc vous avez re\u00e7u le christ J\u00e9sus, le Seigneur, marchez en lui, "
+        },
+        {
+          "chapter": 2,
+          "verse": 7,
+          "name": "Colossiens 2:7",
+          "text": "enracin\u00e9s et \u00e9difi\u00e9s en lui, et affermis dans la foi, selon que vous avez \u00e9t\u00e9 enseign\u00e9s, abondant en elle avec des actions de gr\u00e2ces.  "
+        },
+        {
+          "chapter": 2,
+          "verse": 8,
+          "name": "Colossiens 2:8",
+          "text": "  Prenez garde que personne ne fasse de vous sa proie par la philosophie et par de vaines d\u00e9ceptions, selon l\u2019enseignement des hommes, selon les \u00e9l\u00e9ments du monde, et non selon Christ\u202f; "
+        },
+        {
+          "chapter": 2,
+          "verse": 9,
+          "name": "Colossiens 2:9",
+          "text": "car en lui habite toute la pl\u00e9nitude de la d\u00e9it\u00e9 corporellement\u202f; "
+        },
+        {
+          "chapter": 2,
+          "verse": 10,
+          "name": "Colossiens 2:10",
+          "text": "et vous \u00eates accomplis en lui, qui est le chef de toute principaut\u00e9 et autorit\u00e9, "
+        },
+        {
+          "chapter": 2,
+          "verse": 11,
+          "name": "Colossiens 2:11",
+          "text": "en qui aussi vous avez \u00e9t\u00e9 circoncis d\u2019une circoncision qui n\u2019a pas \u00e9t\u00e9 faite de main, dans le d\u00e9pouillement du corps\u2009 de la chair par la circoncision du Christ, "
+        },
+        {
+          "chapter": 2,
+          "verse": 12,
+          "name": "Colossiens 2:12",
+          "text": "\u00e9tant ensevelis avec lui dans le bapt\u00eame, dans lequel aussi vous avez \u00e9t\u00e9 ressuscit\u00e9s ensemble par la foi en l\u2019op\u00e9ration de Dieu qui l\u2019a ressuscit\u00e9 d\u2019entre les morts. "
+        },
+        {
+          "chapter": 2,
+          "verse": 13,
+          "name": "Colossiens 2:13",
+          "text": "Et vous, lorsque vous \u00e9tiez morts dans vos fautes et dans l\u2019incirconcision de votre chair, il vous a vivifi\u00e9s ensemble avec lui, nous ayant pardonn\u00e9 toutes nos fautes, "
+        },
+        {
+          "chapter": 2,
+          "verse": 14,
+          "name": "Colossiens 2:14",
+          "text": "ayant effac\u00e9 l\u2019obligation qui \u00e9tait contre nous, [laquelle consistait] en ordonnances [et] qui nous \u00e9tait contraire, et il l\u2019a \u00f4t\u00e9e en la clouant\u2009 \u00e0 la croix\u00a0: "
+        },
+        {
+          "chapter": 2,
+          "verse": 15,
+          "name": "Colossiens 2:15",
+          "text": "ayant d\u00e9pouill\u00e9 les principaut\u00e9s et les autorit\u00e9s, il les a produites en public, triomphant d\u2019elles en la [croix].  "
+        },
+        {
+          "chapter": 2,
+          "verse": 16,
+          "name": "Colossiens 2:16",
+          "text": "  Que personne donc ne vous juge en ce qui concerne le manger ou\u2009 le boire, ou \u00e0 propos d\u2019un jour de f\u00eate ou de nouvelle lune, ou de sabbats, "
+        },
+        {
+          "chapter": 2,
+          "verse": 17,
+          "name": "Colossiens 2:17",
+          "text": "qui sont une ombre des choses \u00e0 venir\u202f; mais le corps est du Christ. "
+        },
+        {
+          "chapter": 2,
+          "verse": 18,
+          "name": "Colossiens 2:18",
+          "text": "Que personne ne vous frustre du prix [du combat], faisant sa volont\u00e9 propre dans [l\u2019]humilit\u00e9 et dans [le] culte des anges, s\u2019ing\u00e9rant dans les choses qu\u2019il n\u2019a pas vues, enfl\u00e9 d\u2019un vain orgueil par les pens\u00e9es de sa chair, "
+        },
+        {
+          "chapter": 2,
+          "verse": 19,
+          "name": "Colossiens 2:19",
+          "text": "et ne tenant pas ferme le chef, duquel\u2009 tout le corps, aliment\u00e9 et bien uni ensemble par des jointures et des liens, cro\u00eet de l\u2019accroissement de Dieu.  "
+        },
+        {
+          "chapter": 2,
+          "verse": 20,
+          "name": "Colossiens 2:20",
+          "text": "  Si vous \u00eates morts avec Christ aux \u00e9l\u00e9ments du monde, pourquoi, comme si vous \u00e9tiez encore en vie dans le monde, \u00e9tablissez-vous des ordonnances, "
+        },
+        {
+          "chapter": 2,
+          "verse": 21,
+          "name": "Colossiens 2:21",
+          "text": "\u2013 ne prends pas, ne go\u00fbte pas, ne touche pas\u202f! "
+        },
+        {
+          "chapter": 2,
+          "verse": 22,
+          "name": "Colossiens 2:22",
+          "text": "\u2013 (choses qui sont toutes destin\u00e9es \u00e0 p\u00e9rir par l\u2019usage,) selon les commandements et les enseignements des hommes "
+        },
+        {
+          "chapter": 2,
+          "verse": 23,
+          "name": "Colossiens 2:23",
+          "text": "(qui ont bien une apparence\u2009 de sagesse en d\u00e9votion volontaire et en humilit\u00e9, et en ce qu\u2019elles n\u2019\u00e9pargnent pas le corps, ne [lui] rendant pas un certain honneur), pour la satisfaction de la chair\u202f?   "
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "name": "Colossiens 3",
+      "verses": [
+        {
+          "chapter": 3,
+          "verse": 1,
+          "name": "Colossiens 3:1",
+          "text": "Si donc vous avez \u00e9t\u00e9 ressuscit\u00e9s avec le Christ, cherchez les choses qui sont en haut, o\u00f9 le Christ est assis \u00e0 la droite de Dieu\u202f; "
+        },
+        {
+          "chapter": 3,
+          "verse": 2,
+          "name": "Colossiens 3:2",
+          "text": "pensez aux choses qui sont en haut, non pas \u00e0 celles qui sont sur la terre\u202f; "
+        },
+        {
+          "chapter": 3,
+          "verse": 3,
+          "name": "Colossiens 3:3",
+          "text": "car vous \u00eates morts, et votre vie est cach\u00e9e avec le Christ en Dieu. "
+        },
+        {
+          "chapter": 3,
+          "verse": 4,
+          "name": "Colossiens 3:4",
+          "text": "Quand le Christ qui est notre vie, sera manifest\u00e9, alors vous aussi, vous serez manifest\u00e9s avec lui en gloire.  "
+        },
+        {
+          "chapter": 3,
+          "verse": 5,
+          "name": "Colossiens 3:5",
+          "text": "  Mortifiez donc vos membres qui sont sur la terre, la fornication, l\u2019impuret\u00e9, les affections d\u00e9r\u00e9gl\u00e9es, la mauvaise convoitise, et la cupidit\u00e9, qui est de l\u2019idol\u00e2trie\u202f; "
+        },
+        {
+          "chapter": 3,
+          "verse": 6,
+          "name": "Colossiens 3:6",
+          "text": "\u00e0 cause desquelles la col\u00e8re de Dieu vient sur les fils de la d\u00e9sob\u00e9issance\u202f; "
+        },
+        {
+          "chapter": 3,
+          "verse": 7,
+          "name": "Colossiens 3:7",
+          "text": "parmi lesquels vous aussi vous avez march\u00e9 autrefois, quand vous viviez dans ces choses.  "
+        },
+        {
+          "chapter": 3,
+          "verse": 8,
+          "name": "Colossiens 3:8",
+          "text": "  Mais maintenant, renoncez, vous aussi, \u00e0 toutes ces choses\u00a0: col\u00e8re, courroux, malice, injures, paroles honteuses venant de votre bouche. "
+        },
+        {
+          "chapter": 3,
+          "verse": 9,
+          "name": "Colossiens 3:9",
+          "text": "Ne mentez point l\u2019un \u00e0 l\u2019autre, ayant d\u00e9pouill\u00e9 le vieil homme avec ses actions "
+        },
+        {
+          "chapter": 3,
+          "verse": 10,
+          "name": "Colossiens 3:10",
+          "text": "et ayant rev\u00eatu le nouvel [homme] qui est renouvel\u00e9 en connaissance, selon [l\u2019]image de celui qui l\u2019a cr\u00e9\u00e9, "
+        },
+        {
+          "chapter": 3,
+          "verse": 11,
+          "name": "Colossiens 3:11",
+          "text": "o\u00f9 il n\u2019y a pas Grec et Juif, circoncision et incirconcision, barbare, Scythe, esclave, homme libre\u202f; mais o\u00f9 Christ est tout et en tous.  "
+        },
+        {
+          "chapter": 3,
+          "verse": 12,
+          "name": "Colossiens 3:12",
+          "text": "  Rev\u00eatez-vous donc, comme des \u00e9lus de Dieu, saints et bien-aim\u00e9s, d\u2019entrailles de mis\u00e9ricorde, de bont\u00e9, d\u2019humilit\u00e9, de douceur, de longanimit\u00e9, "
+        },
+        {
+          "chapter": 3,
+          "verse": 13,
+          "name": "Colossiens 3:13",
+          "text": "vous supportant l\u2019un l\u2019autre et vous pardonnant les uns aux autres, si l\u2019un a un sujet de plainte contre un autre\u202f; comme aussi le Christ vous a pardonn\u00e9, vous aussi [faites] de m\u00eame. "
+        },
+        {
+          "chapter": 3,
+          "verse": 14,
+          "name": "Colossiens 3:14",
+          "text": "Et par-dessus toutes ces choses, [rev\u00eatez-vous] de l\u2019amour, qui est le lien de la perfection. "
+        },
+        {
+          "chapter": 3,
+          "verse": 15,
+          "name": "Colossiens 3:15",
+          "text": "Et que la paix du Christ, \u00e0 laquelle aussi vous avez \u00e9t\u00e9 appel\u00e9s en un seul corps, pr\u00e9side dans vos c\u0153urs\u202f; et soyez reconnaissants.  "
+        },
+        {
+          "chapter": 3,
+          "verse": 16,
+          "name": "Colossiens 3:16",
+          "text": "  Que la parole du Christ habite en vous richement, \u2013 en toute sagesse vous enseignant et vous exhortant l\u2019un l\u2019autre, par des psaumes,\u2009 des hymnes,\u2009 des cantiques spirituels, chantant de vos c\u0153urs \u00e0 Dieu dans [un esprit de] gr\u00e2ce. "
+        },
+        {
+          "chapter": 3,
+          "verse": 17,
+          "name": "Colossiens 3:17",
+          "text": "Et quelque\u2009 chose que vous fassiez, en parole ou en \u0153uvre, [faites] tout au nom du seigneur J\u00e9sus, rendant gr\u00e2ces par lui \u00e0 Dieu\u2009 le P\u00e8re.  "
+        },
+        {
+          "chapter": 3,
+          "verse": 18,
+          "name": "Colossiens 3:18",
+          "text": "  Femmes, soyez soumises \u00e0 vos maris, comme il convient dans le Seigneur. "
+        },
+        {
+          "chapter": 3,
+          "verse": 19,
+          "name": "Colossiens 3:19",
+          "text": "Maris, aimez vos femmes et ne vous aigrissez pas contre elles. "
+        },
+        {
+          "chapter": 3,
+          "verse": 20,
+          "name": "Colossiens 3:20",
+          "text": "Enfants, ob\u00e9issez \u00e0 vos parents en toutes choses, car cela est agr\u00e9able dans le Seigneur. "
+        },
+        {
+          "chapter": 3,
+          "verse": 21,
+          "name": "Colossiens 3:21",
+          "text": "P\u00e8res, n\u2019irritez pas vos enfants, afin qu\u2019ils ne soient pas d\u00e9courag\u00e9s. "
+        },
+        {
+          "chapter": 3,
+          "verse": 22,
+          "name": "Colossiens 3:22",
+          "text": "Esclaves, ob\u00e9issez en toutes choses \u00e0 vos ma\u00eetres selon la chair, ne servant pas sous leurs yeux seulement, comme voulant plaire aux hommes, mais en simplicit\u00e9 de c\u0153ur, craignant le Seigneur. "
+        },
+        {
+          "chapter": 3,
+          "verse": 23,
+          "name": "Colossiens 3:23",
+          "text": "\u2009Quoi\u2009 que vous fassiez, faites-[le] de c\u0153ur, comme pour le Seigneur et non pour les hommes, "
+        },
+        {
+          "chapter": 3,
+          "verse": 24,
+          "name": "Colossiens 3:24",
+          "text": "sachant que du Seigneur vous recevrez la r\u00e9compense de l\u2019h\u00e9ritage\u00a0:\u2009 vous servez le seigneur Christ. "
+        },
+        {
+          "chapter": 3,
+          "verse": 25,
+          "name": "Colossiens 3:25",
+          "text": "Car celui qui agit injustement, recevra ce qu\u2019il aura fait injustement\u202f; et il n\u2019y a pas d\u2019acception de personnes.   "
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "name": "Colossiens 4",
+      "verses": [
+        {
+          "chapter": 4,
+          "verse": 1,
+          "name": "Colossiens 4:1",
+          "text": "Ma\u00eetres, accordez \u00e0 vos esclaves ce qui est juste et \u00e9quitable, sachant que vous aussi vous avez un ma\u00eetre dans les cieux.  "
+        },
+        {
+          "chapter": 4,
+          "verse": 2,
+          "name": "Colossiens 4:2",
+          "text": "  Pers\u00e9v\u00e9rez dans la pri\u00e8re, veillant en elle avec des actions de gr\u00e2ces\u202f; "
+        },
+        {
+          "chapter": 4,
+          "verse": 3,
+          "name": "Colossiens 4:3",
+          "text": "priant en m\u00eame temps aussi pour nous, afin que Dieu nous ouvre une porte pour la parole, pour annoncer le myst\u00e8re du Christ, [myst\u00e8re] pour lequel aussi je suis li\u00e9, "
+        },
+        {
+          "chapter": 4,
+          "verse": 4,
+          "name": "Colossiens 4:4",
+          "text": "afin que je le manifeste comme je dois parler.  "
+        },
+        {
+          "chapter": 4,
+          "verse": 5,
+          "name": "Colossiens 4:5",
+          "text": "  Marchez dans la sagesse envers ceux de dehors, saisissant l\u2019occasion. "
+        },
+        {
+          "chapter": 4,
+          "verse": 6,
+          "name": "Colossiens 4:6",
+          "text": "Que votre parole soit toujours dans [un esprit de] gr\u00e2ce, assaisonn\u00e9e de sel, afin que vous sachiez comment vous devez r\u00e9pondre \u00e0 chacun\u2009.  "
+        },
+        {
+          "chapter": 4,
+          "verse": 7,
+          "name": "Colossiens 4:7",
+          "text": "  Tychique, le bien-aim\u00e9 fr\u00e8re et fid\u00e8le serviteur et compagnon de service dans le Seigneur, vous fera savoir tout ce qui me concerne\u00a0: "
+        },
+        {
+          "chapter": 4,
+          "verse": 8,
+          "name": "Colossiens 4:8",
+          "text": "je l\u2019ai envoy\u00e9 vers vous tout expr\u00e8s\u2009, afin qu\u2019il connaisse l\u2019\u00e9tat de vos affaires, et qu\u2019il console vos c\u0153urs, "
+        },
+        {
+          "chapter": 4,
+          "verse": 9,
+          "name": "Colossiens 4:9",
+          "text": "avec On\u00e9sime, le fid\u00e8le et bien-aim\u00e9 fr\u00e8re, qui est des v\u00f4tres. Ils vous informeront de toutes les choses d\u2019ici.  "
+        },
+        {
+          "chapter": 4,
+          "verse": 10,
+          "name": "Colossiens 4:10",
+          "text": "  Aristarque, mon compagnon de captivit\u00e9, vous salue, et Marc, le neveu de Barnabas, touchant lequel vous avez re\u00e7u des ordres (s\u2019il vient vers vous, recevez-le), "
+        },
+        {
+          "chapter": 4,
+          "verse": 11,
+          "name": "Colossiens 4:11",
+          "text": "et J\u00e9sus\u2009 appel\u00e9 Juste, \u2013 qui sont de la circoncision. Ceux-ci sont les seuls compagnons d\u2019\u0153uvre pour le royaume de Dieu qui [aussi] m\u2019ont \u00e9t\u00e9 en consolation. "
+        },
+        {
+          "chapter": 4,
+          "verse": 12,
+          "name": "Colossiens 4:12",
+          "text": "\u00c9paphras qui est des v\u00f4tres, esclave du christ J\u00e9sus, vous salue, combattant toujours pour vous par des pri\u00e8res, afin que vous demeuriez parfaits et bien assur\u00e9s dans toute la volont\u00e9 de Dieu\u202f; "
+        },
+        {
+          "chapter": 4,
+          "verse": 13,
+          "name": "Colossiens 4:13",
+          "text": "car je lui rends t\u00e9moignage qu\u2019il est dans un grand travail [de c\u0153ur] pour vous, et pour ceux qui sont \u00e0 Laodic\u00e9e, et pour ceux qui sont \u00e0 Hi\u00e9rapolis. "
+        },
+        {
+          "chapter": 4,
+          "verse": 14,
+          "name": "Colossiens 4:14",
+          "text": "Luc, le m\u00e9decin bien-aim\u00e9, vous salue, et D\u00e9mas. "
+        },
+        {
+          "chapter": 4,
+          "verse": 15,
+          "name": "Colossiens 4:15",
+          "text": "Saluez les fr\u00e8res qui sont \u00e0 Laodic\u00e9e, et Nymphas, et l\u2019assembl\u00e9e qui [se r\u00e9unit] dans sa maison. "
+        },
+        {
+          "chapter": 4,
+          "verse": 16,
+          "name": "Colossiens 4:16",
+          "text": "Et quand la lettre aura \u00e9t\u00e9 lue parmi vous, faites qu\u2019elle soit lue aussi dans l\u2019assembl\u00e9e des Laodic\u00e9ens, et vous aussi lisez celle qui [viendra] de Laodic\u00e9e. "
+        },
+        {
+          "chapter": 4,
+          "verse": 17,
+          "name": "Colossiens 4:17",
+          "text": "Et dites \u00e0 Archippe\u00a0: Prends garde au service que tu as re\u00e7u dans le Seigneur, afin que tu l\u2019accomplisses.  "
+        },
+        {
+          "chapter": 4,
+          "verse": 18,
+          "name": "Colossiens 4:18",
+          "text": "  La salutation, de la propre main de moi, Paul. \u2013 Souvenez-vous de mes liens. La gr\u00e2ce soit avec vous\u202f!    "
+        }
+      ]
+    }
+  ]
+}

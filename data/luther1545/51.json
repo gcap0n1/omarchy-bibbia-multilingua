@@ -1,0 +1,606 @@
+{
+  "translation": "Luther (1545)",
+  "abbreviation": "luther1545",
+  "lang": "de",
+  "language": "German",
+  "direction": "LTR",
+  "encoding": "UTF-8",
+  "nr": 51,
+  "name": "Kolosser",
+  "chapters": [
+    {
+      "chapter": 1,
+      "name": "Kolosser 1",
+      "verses": [
+        {
+          "chapter": 1,
+          "verse": 1,
+          "name": "Kolosser 1:1",
+          "text": "Paulus, ein Apostel JEsu Christi durch den Willen GOttes, und Bruder Timotheus: "
+        },
+        {
+          "chapter": 1,
+          "verse": 2,
+          "name": "Kolosser 1:2",
+          "text": "Den Heiligen zu Koloss\u00e4 und den gl\u00e4ubigen Br\u00fcdern in Christo. Gnade sei mit euch und Friede von GOtt, unserm Vater, und dem HErrn JEsu Christo! "
+        },
+        {
+          "chapter": 1,
+          "verse": 3,
+          "name": "Kolosser 1:3",
+          "text": "Wir danken GOtt und dem Vater unsers HErrn JEsu Christi und beten allezeit f\u00fcr euch, "
+        },
+        {
+          "chapter": 1,
+          "verse": 4,
+          "name": "Kolosser 1:4",
+          "text": "nachdem wir geh\u00f6ret haben von eurem Glauben an Christum JEsum und von der Liebe zu allen Heiligen, "
+        },
+        {
+          "chapter": 1,
+          "verse": 5,
+          "name": "Kolosser 1:5",
+          "text": "um der Hoffnung willen, die euch beigelegt ist im Himmel, von welcher ihr zuvor geh\u00f6ret habt durch das Wort der Wahrheit im Evangelium, "
+        },
+        {
+          "chapter": 1,
+          "verse": 6,
+          "name": "Kolosser 1:6",
+          "text": "das zu euch kommen ist wie auch in alle Welt und ist fruchtbar wie auch in euch von dem Tage an, da ihr's geh\u00f6ret habt und erkannt die Gnade GOttes in der Wahrheit. "
+        },
+        {
+          "chapter": 1,
+          "verse": 7,
+          "name": "Kolosser 1:7",
+          "text": "Wie ihr denn gelernet habt von Epaphras, unserm lieben Mitdiener, welcher ist ein treuer Diener Christi f\u00fcr euch, "
+        },
+        {
+          "chapter": 1,
+          "verse": 8,
+          "name": "Kolosser 1:8",
+          "text": "der uns auch er\u00f6ffnet hat eure Liebe im Geist. "
+        },
+        {
+          "chapter": 1,
+          "verse": 9,
+          "name": "Kolosser 1:9",
+          "text": "Derhalben auch wir von dem Tage an, da wir's geh\u00f6ret haben, h\u00f6ren wir nicht auf, f\u00fcr euch zu beten und zu bitten, da\u00df ihr erf\u00fcllet werdet mit Erkenntnis seines Willens in allerlei geistlicher Weisheit und Verstand, "
+        },
+        {
+          "chapter": 1,
+          "verse": 10,
+          "name": "Kolosser 1:10",
+          "text": "da\u00df ihr wandelt w\u00fcrdiglich dem HErrn zu allem Gefallen und fruchtbar seid in allen guten Werken "
+        },
+        {
+          "chapter": 1,
+          "verse": 11,
+          "name": "Kolosser 1:11",
+          "text": "und wachset in der Erkenntnis GOttes und gest\u00e4rket werdet mit aller Kraft nach seiner herrlichen Macht in aller Geduld und Langm\u00fctigkeit mit Freuden; "
+        },
+        {
+          "chapter": 1,
+          "verse": 12,
+          "name": "Kolosser 1:12",
+          "text": "und danksaget dem Vater, der uns t\u00fcchtig gemacht hat zu dem Erbteil der Heiligen im Licht, "
+        },
+        {
+          "chapter": 1,
+          "verse": 13,
+          "name": "Kolosser 1:13",
+          "text": "welcher uns errettet hat von der Obrigkeit der Finsternis und hat uns versetzt in das Reich seines lieben Sohnes, "
+        },
+        {
+          "chapter": 1,
+          "verse": 14,
+          "name": "Kolosser 1:14",
+          "text": "an welchem wir haben die Erl\u00f6sung durch sein Blut, n\u00e4mlich die Vergebung der S\u00fcnden, "
+        },
+        {
+          "chapter": 1,
+          "verse": 15,
+          "name": "Kolosser 1:15",
+          "text": "welcher ist das Ebenbild des unsichtbaren GOttes, der Erstgeborene vor allen Kreaturen. "
+        },
+        {
+          "chapter": 1,
+          "verse": 16,
+          "name": "Kolosser 1:16",
+          "text": "Denn durch ihn ist alles geschaffen, was im Himmel und auf Erden ist, das Sichtbare und Unsichtbare, beide, die Thronen und Herrschaften und F\u00fcrstent\u00fcmer und Obrigkeiten; es ist alles durch ihn und zu ihm geschaffen. "
+        },
+        {
+          "chapter": 1,
+          "verse": 17,
+          "name": "Kolosser 1:17",
+          "text": "Und er ist vor allen; und es bestehet alles in ihm. "
+        },
+        {
+          "chapter": 1,
+          "verse": 18,
+          "name": "Kolosser 1:18",
+          "text": "Und er ist das Haupt des Leibes, n\u00e4mlich der Gemeinde; welcher ist der Anfang und der Erstgeborene von den Toten, auf da\u00df, er in allen Dingen den Vorrang habe. "
+        },
+        {
+          "chapter": 1,
+          "verse": 19,
+          "name": "Kolosser 1:19",
+          "text": "Denn es ist das Wohlgefallen gewesen, da\u00df in ihm alle F\u00fclle wohnen sollte, "
+        },
+        {
+          "chapter": 1,
+          "verse": 20,
+          "name": "Kolosser 1:20",
+          "text": "und alles durch ihn vers\u00f6hnet w\u00fcrde zu ihm selbst, es sei auf Erden oder im Himmel, damit, da\u00df er Frieden machte durch das Blut an seinem Kreuz durch sich selbst. "
+        },
+        {
+          "chapter": 1,
+          "verse": 21,
+          "name": "Kolosser 1:21",
+          "text": "Und euch, die ihr weiland Fremde und Feinde waret durch die Vernunft in b\u00f6sen Werken, "
+        },
+        {
+          "chapter": 1,
+          "verse": 22,
+          "name": "Kolosser 1:22",
+          "text": "nun aber hat er euch vers\u00f6hnet mit dem Leibe seines Fleisches durch den Tod, auf da\u00df er euch darstellete heilig und unstr\u00e4flich und ohne Tadel vor ihm selbst, "
+        },
+        {
+          "chapter": 1,
+          "verse": 23,
+          "name": "Kolosser 1:23",
+          "text": "so ihr anders bleibet im Glauben gegr\u00fcndet und fest und unbeweglich von der Hoffnung des Evangeliums, welches ihr geh\u00f6ret habt, welches geprediget ist unter aller Kreatur, die unter dem Himmel ist, welches ich, Paulus, Diener worden bin. "
+        },
+        {
+          "chapter": 1,
+          "verse": 24,
+          "name": "Kolosser 1:24",
+          "text": "Nun freue ich mich in meinem Leiden, das ich f\u00fcr euch leide, und erstatte an meinem Fleisch, was noch mangelt an Tr\u00fcbsalen in Christo f\u00fcr seinen Leib, welcher ist die Gemeinde, "
+        },
+        {
+          "chapter": 1,
+          "verse": 25,
+          "name": "Kolosser 1:25",
+          "text": "welcher ich ein Diener worden bin nach dem g\u00f6ttlichen Predigtamt, das mir gegeben ist unter euch, da\u00df ich das Wort GOttes reichlich predigen soll, "
+        },
+        {
+          "chapter": 1,
+          "verse": 26,
+          "name": "Kolosser 1:26",
+          "text": "n\u00e4mlich das Geheimnis, das verborgen gewesen ist von der Welt her und von den Zeiten her, nun aber offenbaret ist seinen Heiligen, "
+        },
+        {
+          "chapter": 1,
+          "verse": 27,
+          "name": "Kolosser 1:27",
+          "text": "welchen GOtt gewollt hat kundtun, welcher da sei der herrliche Reichtum dieses Geheimnisses unter den Heiden, welches ist Christus in euch, der da ist die Hoffnung der Herrlichkeit, "
+        },
+        {
+          "chapter": 1,
+          "verse": 28,
+          "name": "Kolosser 1:28",
+          "text": "den wir verk\u00fcndigen, und vermahnen alle Menschen und lehren alle Menschen mit aller Weisheit, auf da\u00df wir darstellen einen jeglichen Menschen vollkommen in Christo JEsu, "
+        },
+        {
+          "chapter": 1,
+          "verse": 29,
+          "name": "Kolosser 1:29",
+          "text": "daran ich auch arbeite und ringe nach der Wirkung des, der in mir kr\u00e4ftiglich wirket.  "
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "name": "Kolosser 2",
+      "verses": [
+        {
+          "chapter": 2,
+          "verse": 1,
+          "name": "Kolosser 2:1",
+          "text": "Ich lasse euch aber wissen, welch einen Kampf ich habe um euch und um die zu Laodicea und alle, die meine Person im Fleisch nicht gesehen haben, "
+        },
+        {
+          "chapter": 2,
+          "verse": 2,
+          "name": "Kolosser 2:2",
+          "text": "auf da\u00df ihre Herzen ermahnet und zusammengefasset werden in der Liebe zu allem Reichtum des gewissen Verstandes, zu erkennen das Geheimnis GOttes und des Vaters und Christi, "
+        },
+        {
+          "chapter": 2,
+          "verse": 3,
+          "name": "Kolosser 2:3",
+          "text": "in welchem verborgen liegen alle Sch\u00e4tze der Weisheit und der Erkenntnis. "
+        },
+        {
+          "chapter": 2,
+          "verse": 4,
+          "name": "Kolosser 2:4",
+          "text": "Ich sage aber davon, da\u00df euch niemand betr\u00fcge mit vern\u00fcnftigen Reden. "
+        },
+        {
+          "chapter": 2,
+          "verse": 5,
+          "name": "Kolosser 2:5",
+          "text": "Denn ob ich wohl nach dem Fleisch nicht da bin, so bin ich aber im Geist bei euch, freue mich und sehe eure Ordnung und euren festen Glauben an Christum. "
+        },
+        {
+          "chapter": 2,
+          "verse": 6,
+          "name": "Kolosser 2:6",
+          "text": "Wie ihr nun angenommen habt den HErrn Christum JEsum, so wandelt in ihm "
+        },
+        {
+          "chapter": 2,
+          "verse": 7,
+          "name": "Kolosser 2:7",
+          "text": "und seid gewurzelt und erbauet in ihm und seid fest im Glauben, wie ihr gelehret seid, und seid in demselbigen reichlich dankbar. "
+        },
+        {
+          "chapter": 2,
+          "verse": 8,
+          "name": "Kolosser 2:8",
+          "text": "Sehet zu, da\u00df euch niemand beraube durch die Philosophie und lose Verf\u00fchrung nach der Menschen Lehre und nach der Welt Satzungen und nicht nach Christo. "
+        },
+        {
+          "chapter": 2,
+          "verse": 9,
+          "name": "Kolosser 2:9",
+          "text": "Denn in ihm wohnet die ganze F\u00fclle der Gottheit leibhaftig. "
+        },
+        {
+          "chapter": 2,
+          "verse": 10,
+          "name": "Kolosser 2:10",
+          "text": "Und ihr seid vollkommen in ihm, welcher ist das Haupt aller F\u00fcrstent\u00fcmer und Obrigkeit, "
+        },
+        {
+          "chapter": 2,
+          "verse": 11,
+          "name": "Kolosser 2:11",
+          "text": "in welchem ihr auch beschnitten seid mit der Beschneidung ohne H\u00e4nde, durch Ablegung des s\u00fcndlichen Leibes im Fleisch, n\u00e4mlich mit der Beschneidung Christi, "
+        },
+        {
+          "chapter": 2,
+          "verse": 12,
+          "name": "Kolosser 2:12",
+          "text": "in dem, da\u00df ihr mit ihm begraben seid durch die Taufe; in welchem ihr auch seid auferstanden durch den Glauben, den GOtt wirket, welcher ihn auferweckt hat von den Toten "
+        },
+        {
+          "chapter": 2,
+          "verse": 13,
+          "name": "Kolosser 2:13",
+          "text": "und hat euch auch mit ihm lebendig gemacht, da ihr tot waret in den S\u00fcnden und in der Vorhaut eures Fleisches, und hat uns geschenket alle S\u00fcnden "
+        },
+        {
+          "chapter": 2,
+          "verse": 14,
+          "name": "Kolosser 2:14",
+          "text": "und ausgetilget die Handschrift, so wider uns war, welche durch Satzungen entstund und uns entgegen war, und hat sie aus dem Mittel getan und an das Kreuz geheftet. "
+        },
+        {
+          "chapter": 2,
+          "verse": 15,
+          "name": "Kolosser 2:15",
+          "text": "Und hat ausgezogen die F\u00fcrstent\u00fcmer und die Gewaltigen und sie Schau getragen \u00f6ffentlich und einen Triumph aus ihnen gemacht durch sich selbst. "
+        },
+        {
+          "chapter": 2,
+          "verse": 16,
+          "name": "Kolosser 2:16",
+          "text": "So lasset nun niemand euch Gewissen machen \u00fcber Speise oder \u00fcber Trank oder \u00fcber bestimmte Feiertage oder Neumonde oder Sabbate, "
+        },
+        {
+          "chapter": 2,
+          "verse": 17,
+          "name": "Kolosser 2:17",
+          "text": "welches ist der Schatten von dem, was zuk\u00fcnftig war; aber der K\u00f6rper selbst ist in Christo. "
+        },
+        {
+          "chapter": 2,
+          "verse": 18,
+          "name": "Kolosser 2:18",
+          "text": "Lasset euch niemand das Ziel verr\u00fccken, der nach eigener Wahl einhergehet in Demut und Geistlichkeit der Engel, des er nie keines gesehen hat, und ist ohne Sache aufgeblasen in seinem fleischlichen Sinn "
+        },
+        {
+          "chapter": 2,
+          "verse": 19,
+          "name": "Kolosser 2:19",
+          "text": "und h\u00e4lt sich nicht an dem Haupt, aus welchem der ganze Leib durch Gelenk und Fugen Handreichung empf\u00e4nget, und aneinander sich enth\u00e4lt und also w\u00e4chset zur g\u00f6ttlichen Gr\u00f6\u00dfe. "
+        },
+        {
+          "chapter": 2,
+          "verse": 20,
+          "name": "Kolosser 2:20",
+          "text": "So ihr denn nun abgestorben seid mit Christo den Satzungen der Welt, was lasset ihr euch denn fangen mit Satzungen, als lebetet ihr noch in der Welt? "
+        },
+        {
+          "chapter": 2,
+          "verse": 21,
+          "name": "Kolosser 2:21",
+          "text": "Die da sagen: Du sollst das nicht angreifen, du sollst das nicht kosten, du sollst das nicht anr\u00fchren, "
+        },
+        {
+          "chapter": 2,
+          "verse": 22,
+          "name": "Kolosser 2:22",
+          "text": "welches sich doch alles, unter H\u00e4nden verzehret, und ist Menschengebot und - lehre; "
+        },
+        {
+          "chapter": 2,
+          "verse": 23,
+          "name": "Kolosser 2:23",
+          "text": "welche haben einen Schein der Weisheit durch selbsterw\u00e4hlte Geistlichkeit und Demut und dadurch, da\u00df sie des Leibes nicht verschonen und dem Fleisch nicht seine Ehre tun zu seiner Notdurft.  "
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "name": "Kolosser 3",
+      "verses": [
+        {
+          "chapter": 3,
+          "verse": 1,
+          "name": "Kolosser 3:1",
+          "text": "Seid ihr nun mit Christo auferstanden, so suchet, was droben ist, da Christus ist, sitzend zu der Rechten GOttes. "
+        },
+        {
+          "chapter": 3,
+          "verse": 2,
+          "name": "Kolosser 3:2",
+          "text": "Trachtet nach dem, was droben ist, und nicht nach dem, was auf Erden ist! "
+        },
+        {
+          "chapter": 3,
+          "verse": 3,
+          "name": "Kolosser 3:3",
+          "text": "Denn ihr seid gestorben, und euer Leben ist verborgen mit Christo in GOtt. "
+        },
+        {
+          "chapter": 3,
+          "verse": 4,
+          "name": "Kolosser 3:4",
+          "text": "Wenn aber Christus, euer Leben, sich offenbaren wird, dann werdet ihr auch offenbar werden mit ihm in der Herrlichkeit. "
+        },
+        {
+          "chapter": 3,
+          "verse": 5,
+          "name": "Kolosser 3:5",
+          "text": "So t\u00f6tet nun eure Glieder, die auf Erden sind: Hurerei, Unreinigkeit, sch\u00e4ndliche Brunst, b\u00f6se Lust und den Geiz, welcher ist Abg\u00f6tterei, "
+        },
+        {
+          "chapter": 3,
+          "verse": 6,
+          "name": "Kolosser 3:6",
+          "text": "um welcher willen kommt der Zorn GOttes \u00fcber die Kinder des Unglaubens; "
+        },
+        {
+          "chapter": 3,
+          "verse": 7,
+          "name": "Kolosser 3:7",
+          "text": "in welchen auch ihr weiland gewandelt habt, da ihr darin lebetet. "
+        },
+        {
+          "chapter": 3,
+          "verse": 8,
+          "name": "Kolosser 3:8",
+          "text": "Nun aber leget alles ab von euch: den Zorn, Grimm, Bosheit, L\u00e4sterung, schandbare Worte aus eurem Munde. "
+        },
+        {
+          "chapter": 3,
+          "verse": 9,
+          "name": "Kolosser 3:9",
+          "text": "L\u00fcget nicht untereinander! Ziehet den alten Menschen mit seinen Werken aus "
+        },
+        {
+          "chapter": 3,
+          "verse": 10,
+          "name": "Kolosser 3:10",
+          "text": "und ziehet den neuen an, der da erneuert wird zu der Erkenntnis nach dem Ebenbilde des, der ihn geschaffen hat, "
+        },
+        {
+          "chapter": 3,
+          "verse": 11,
+          "name": "Kolosser 3:11",
+          "text": "da nicht ist Grieche, Jude, Beschneidung, Vorhaut, Ungrieche, Scythe, Knecht, Freier, sondern alles und in allen Christus. "
+        },
+        {
+          "chapter": 3,
+          "verse": 12,
+          "name": "Kolosser 3:12",
+          "text": "So ziehet nun an, als die Auserw\u00e4hlten GOttes, Heiligen und Geliebten, herzliches Erbarmen, Freundlichkeit, Demut, Sanftmut, Geduld "
+        },
+        {
+          "chapter": 3,
+          "verse": 13,
+          "name": "Kolosser 3:13",
+          "text": "und vertrage einer den andern, und vergebet euch untereinander, so jemand Klage hat wider den andern; gleichwie Christus euch vergeben hat, also auch ihr. "
+        },
+        {
+          "chapter": 3,
+          "verse": 14,
+          "name": "Kolosser 3:14",
+          "text": "\u00dcber alles aber ziehet an die Liebe, die da ist das Band der Vollkommenheit. "
+        },
+        {
+          "chapter": 3,
+          "verse": 15,
+          "name": "Kolosser 3:15",
+          "text": "Und der Friede GOttes regiere in euren Herzen, zu welchem ihr auch berufen seid in einem Leibe; und seid dankbar. "
+        },
+        {
+          "chapter": 3,
+          "verse": 16,
+          "name": "Kolosser 3:16",
+          "text": "Lasset das Wort Christi unter euch reichlich wohnen in aller Weisheit. Lehret und vermahnet euch selbst mit Psalmen und Lobges\u00e4ngen und geistlichen lieblichen Liedern und singet dem HErrn in eurem Herzen. "
+        },
+        {
+          "chapter": 3,
+          "verse": 17,
+          "name": "Kolosser 3:17",
+          "text": "Und alles, was ihr tut mit Worten oder mit Werken, das tut alles in dem Namen des HErrn JEsu und danket GOtt und dem Vater durch ihn. "
+        },
+        {
+          "chapter": 3,
+          "verse": 18,
+          "name": "Kolosser 3:18",
+          "text": "Ihr Weiber, seid untertan euren M\u00e4nnern in dem HErrn, wie sich's geb\u00fchrt. "
+        },
+        {
+          "chapter": 3,
+          "verse": 19,
+          "name": "Kolosser 3:19",
+          "text": "Ihr M\u00e4nner, liebet eure Weiber und seid nicht bitter gegen sie! "
+        },
+        {
+          "chapter": 3,
+          "verse": 20,
+          "name": "Kolosser 3:20",
+          "text": "Ihr Kinder, seid gehorsam den Eltern in allen Dingen; denn das ist dem HErrn gef\u00e4llig. "
+        },
+        {
+          "chapter": 3,
+          "verse": 21,
+          "name": "Kolosser 3:21",
+          "text": "Ihr V\u00e4ter, erbittert eure Kinder nicht, auf da\u00df sie nicht scheu werden. "
+        },
+        {
+          "chapter": 3,
+          "verse": 22,
+          "name": "Kolosser 3:22",
+          "text": "Ihr Knechte, seid gehorsam in allen Dingen euren leiblichen Herren, nicht mit Dienst vor Augen, als den Menschen zu gefallen, sondern mit Einf\u00e4ltigkeit des Herzens und mit Gottesfurcht. "
+        },
+        {
+          "chapter": 3,
+          "verse": 23,
+          "name": "Kolosser 3:23",
+          "text": "Alles, was ihr tut, das tut von Herzen, als dem HErrn und nicht den Menschen; "
+        },
+        {
+          "chapter": 3,
+          "verse": 24,
+          "name": "Kolosser 3:24",
+          "text": "und wisset, da\u00df ihr von dem HErrn empfangen werdet die Vergeltung des Erbes; denn ihr dienet dem HErrn Christo. "
+        },
+        {
+          "chapter": 3,
+          "verse": 25,
+          "name": "Kolosser 3:25",
+          "text": "Wer aber unrecht tut, der wird empfangen; was er unrecht getan hat; und gilt kein Ansehen der Person.  "
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "name": "Kolosser 4",
+      "verses": [
+        {
+          "chapter": 4,
+          "verse": 1,
+          "name": "Kolosser 4:1",
+          "text": "Ihr Herren, was recht und gleich ist, das beweiset den Knechten und wisset, da\u00df ihr auch einen HErrn im Himmel habt. "
+        },
+        {
+          "chapter": 4,
+          "verse": 2,
+          "name": "Kolosser 4:2",
+          "text": "Haltet an am Gebet und wachet in demselbigen mit Danksagung! "
+        },
+        {
+          "chapter": 4,
+          "verse": 3,
+          "name": "Kolosser 4:3",
+          "text": "Und betet zugleich auch f\u00fcr uns, auf da\u00df GOtt uns die T\u00fcr des Worts auftue, zu reden das Geheimnis Christi, darum ich auch gebunden bin, "
+        },
+        {
+          "chapter": 4,
+          "verse": 4,
+          "name": "Kolosser 4:4",
+          "text": "auf da\u00df ich dasselbige offenbare, wie ich soll reden. "
+        },
+        {
+          "chapter": 4,
+          "verse": 5,
+          "name": "Kolosser 4:5",
+          "text": "Wandelt weislich gegen die, die drau\u00dfen sind, und schicket euch in die Zeit! "
+        },
+        {
+          "chapter": 4,
+          "verse": 6,
+          "name": "Kolosser 4:6",
+          "text": "Eure Rede sei allezeit lieblich und mit Salz gew\u00fcrzet, da\u00df ihr wisset, wie ihr einem jeglichen antworten sollt. "
+        },
+        {
+          "chapter": 4,
+          "verse": 7,
+          "name": "Kolosser 4:7",
+          "text": "Wie es um mich stehet, wird euch alles kundtun Tychikus, der liebe Bruder und getreue Diener und Mitknecht in dem HErrn, "
+        },
+        {
+          "chapter": 4,
+          "verse": 8,
+          "name": "Kolosser 4:8",
+          "text": "welchen ich habe darum zu euch gesandt, da\u00df er erfahre, wie es sich mit euch verh\u00e4lt, und da\u00df er eure Herzen ermahne, "
+        },
+        {
+          "chapter": 4,
+          "verse": 9,
+          "name": "Kolosser 4:9",
+          "text": "samt Onesimus, dem getreuen und lieben Bruder, welcher von den Euren ist. Alles, wie es hier zustehet, werden sie euch kundtun. "
+        },
+        {
+          "chapter": 4,
+          "verse": 10,
+          "name": "Kolosser 4:10",
+          "text": "Es gr\u00fc\u00dfet euch Aristarchus, mein Mitgefangener, und Markus, der Neffe Barnabas, von welchem ihr etliche Befehle empfangen habt (so er zu euch kommt, nehmet ihn auf); "
+        },
+        {
+          "chapter": 4,
+          "verse": 11,
+          "name": "Kolosser 4:11",
+          "text": "Und Jesus, der da hei\u00dft Just, die aus der Beschneidung sind. Diese sind allein meine Gehilfen am Reich GOttes, die mir ein Trost worden sind. "
+        },
+        {
+          "chapter": 4,
+          "verse": 12,
+          "name": "Kolosser 4:12",
+          "text": "Es gr\u00fc\u00dfet euch Epaphras, der von den Euren ist, ein Knecht Christi, und allezeit ringet f\u00fcr euch mit Gebeten, auf da\u00df ihr bestehet vollkommen und erf\u00fcllet mit allem Willen GOttes. "
+        },
+        {
+          "chapter": 4,
+          "verse": 13,
+          "name": "Kolosser 4:13",
+          "text": "Ich gebe ihm Zeugnis, da\u00df er gro\u00dfen Flei\u00df hat um euch und um die zu Laodicea und zu Hierapolis. "
+        },
+        {
+          "chapter": 4,
+          "verse": 14,
+          "name": "Kolosser 4:14",
+          "text": "Es gr\u00fc\u00dfet euch Lukas, der Arzt, der Geliebte, und Demas. "
+        },
+        {
+          "chapter": 4,
+          "verse": 15,
+          "name": "Kolosser 4:15",
+          "text": "Gr\u00fc\u00dfet die Br\u00fcder zu Laodicea und den, Nymphas und die Gemeinde in seinem Hause. "
+        },
+        {
+          "chapter": 4,
+          "verse": 16,
+          "name": "Kolosser 4:16",
+          "text": "Und wenn der Brief bei euch gelesen ist, so schaffet, da\u00df er auch in der Gemeinde zu Laodicea gelesen werde, und da\u00df ihr den von Laodicea leset. "
+        },
+        {
+          "chapter": 4,
+          "verse": 17,
+          "name": "Kolosser 4:17",
+          "text": "Und saget dem Archippus: Siehe auf das Amt, das du empfangen hast in dem HErrn, da\u00df du dasselbige ausrichtest! "
+        },
+        {
+          "chapter": 4,
+          "verse": 18,
+          "name": "Kolosser 4:18",
+          "text": "Mein Gru\u00df mit meiner, des Paulus, Hand. Gedenket meiner Bande! Die Gnade sei mit euch! Amen.  Geschrieben von Rom durch Tychykus und Onesimus.  "
+        }
+      ]
+    }
+  ]
+}

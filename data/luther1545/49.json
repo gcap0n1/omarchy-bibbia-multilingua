@@ -1,0 +1,978 @@
+{
+  "translation": "Luther (1545)",
+  "abbreviation": "luther1545",
+  "lang": "de",
+  "language": "German",
+  "direction": "LTR",
+  "encoding": "UTF-8",
+  "nr": 49,
+  "name": "Epheser",
+  "chapters": [
+    {
+      "chapter": 1,
+      "name": "Epheser 1",
+      "verses": [
+        {
+          "chapter": 1,
+          "verse": 1,
+          "name": "Epheser 1:1",
+          "text": "Paulus, ein Apostel JEsu Christi durch den Willen GOttes: Den Heiligen zu Ephesus und Gl\u00e4ubigen an Christo JEsu. "
+        },
+        {
+          "chapter": 1,
+          "verse": 2,
+          "name": "Epheser 1:2",
+          "text": "Gnade sei mit euch und Friede von GOtt, unserm Vater, und dem HErrn Jesu Christo! "
+        },
+        {
+          "chapter": 1,
+          "verse": 3,
+          "name": "Epheser 1:3",
+          "text": "Gelobet sei GOtt und der Vater unsers HErrn JEsu Christi, der uns gesegnet hat mit allerlei geistlichem Segen in himmlischen G\u00fctern durch Christum; "
+        },
+        {
+          "chapter": 1,
+          "verse": 4,
+          "name": "Epheser 1:4",
+          "text": "wie er uns denn erw\u00e4hlet hat durch denselbigen, ehe der Welt Grund gelegt war, da\u00df wir sollten sein heilig und unstr\u00e4flich vor ihm in der Liebe; "
+        },
+        {
+          "chapter": 1,
+          "verse": 5,
+          "name": "Epheser 1:5",
+          "text": "und hat uns verordnet zur Kindschaft gegen ihn selbst durch JEsum Christum, nach dem Wohlgefallen seines Willens, "
+        },
+        {
+          "chapter": 1,
+          "verse": 6,
+          "name": "Epheser 1:6",
+          "text": "zu Lob seiner herrlichen Gnade, durch welche er uns hat angenehm gemacht in dem Geliebten, "
+        },
+        {
+          "chapter": 1,
+          "verse": 7,
+          "name": "Epheser 1:7",
+          "text": "an welchem wir haben die Erl\u00f6sung durch sein Blut, n\u00e4mlich die Vergebung der S\u00fcnden, nach dem Reichtum seiner Gnade, "
+        },
+        {
+          "chapter": 1,
+          "verse": 8,
+          "name": "Epheser 1:8",
+          "text": "welche uns reichlich widerfahren ist durch allerlei Weisheit und Klugheit. "
+        },
+        {
+          "chapter": 1,
+          "verse": 9,
+          "name": "Epheser 1:9",
+          "text": "Und hat uns wissen lassen das Geheimnis seines Willens nach seinem Wohlgefallen und hat dasselbige hervorgebracht durch ihn, "
+        },
+        {
+          "chapter": 1,
+          "verse": 10,
+          "name": "Epheser 1:10",
+          "text": "da\u00df es geprediget w\u00fcrde, da die Zeit erf\u00fcllet war, auf da\u00df alle Dinge zusammengefasset w\u00fcrden in Christo, beide, das im Himmel und auch auf Erden ist, durch ihn selbst, "
+        },
+        {
+          "chapter": 1,
+          "verse": 11,
+          "name": "Epheser 1:11",
+          "text": "durch welchen wir auch zum Erbteil kommen sind, die wir zuvor verordnet sind nach dem Vorsatz des, der alle Dinge wirket nach dem Rat seines Willens, "
+        },
+        {
+          "chapter": 1,
+          "verse": 12,
+          "name": "Epheser 1:12",
+          "text": "auf da\u00df wir etwas seien zu Lob seiner Herrlichkeit, die wir zuvor auf Christum hoffen; "
+        },
+        {
+          "chapter": 1,
+          "verse": 13,
+          "name": "Epheser 1:13",
+          "text": "durch welchen auch ihr geh\u00f6ret habt das Wort der Wahrheit, n\u00e4mlich das Evangelium von eurer Seligkeit; durch welchen ihr auch, da ihr glaubetet, versiegelt worden seid mit dem Heiligen Geist der Verhei\u00dfung, "
+        },
+        {
+          "chapter": 1,
+          "verse": 14,
+          "name": "Epheser 1:14",
+          "text": "welcher ist das Pfand unsers Erbes zu unserer Erl\u00f6sung, da\u00df wir sein Eigentum w\u00fcrden zu Lob seiner Herrlichkeit. "
+        },
+        {
+          "chapter": 1,
+          "verse": 15,
+          "name": "Epheser 1:15",
+          "text": "Darum auch ich, nachdem ich geh\u00f6ret habe von dem Glauben bei euch an den HErrn JEsum und von eurer Liebe zu allen Heiligen, "
+        },
+        {
+          "chapter": 1,
+          "verse": 16,
+          "name": "Epheser 1:16",
+          "text": "h\u00f6re ich nicht auf, zu danken f\u00fcr euch, und gedenke euer in meinem Gebet, "
+        },
+        {
+          "chapter": 1,
+          "verse": 17,
+          "name": "Epheser 1:17",
+          "text": "da\u00df der GOtt unsers HErrn JEsu Christi, der Vater der Herrlichkeit, gebe euch den Geist der Weisheit und der Offenbarung zu seiner selbst Erkenntnis "
+        },
+        {
+          "chapter": 1,
+          "verse": 18,
+          "name": "Epheser 1:18",
+          "text": "und erleuchtete Augen eures Verst\u00e4ndnisses, da\u00df ihr erkennen m\u00f6get, welche da sei die Hoffnung eurer Berufung, und welcher sei der Reichtum seines herrlichen Erbes an seinen Heiligen, "
+        },
+        {
+          "chapter": 1,
+          "verse": 19,
+          "name": "Epheser 1:19",
+          "text": "und welche da sei die \u00fcberschwengliche Gr\u00f6\u00dfe seiner Kraft an uns, die wir glauben nach der Wirkung seiner m\u00e4chtigen St\u00e4rke, "
+        },
+        {
+          "chapter": 1,
+          "verse": 20,
+          "name": "Epheser 1:20",
+          "text": "welche er gewirket hat in Christo, da er ihn von den Toten auferwecket hat und gesetzt zu seiner Rechten im Himmel "
+        },
+        {
+          "chapter": 1,
+          "verse": 21,
+          "name": "Epheser 1:21",
+          "text": "\u00fcber alle F\u00fcrstent\u00fcmer, Gewalt, Macht, Herrschaft und alles, was genannt mag werden, nicht allein in dieser Welt, sondern auch in der zuk\u00fcnftigen. "
+        },
+        {
+          "chapter": 1,
+          "verse": 22,
+          "name": "Epheser 1:22",
+          "text": "Und hat alle Dinge unter seine F\u00fc\u00dfe getan und hat ihn gesetzt zum Haupt der Gemeinde \u00fcber alles, "
+        },
+        {
+          "chapter": 1,
+          "verse": 23,
+          "name": "Epheser 1:23",
+          "text": "welche da ist sein Leib, n\u00e4mlich die F\u00fclle des, der alles in allen erf\u00fcllet.  "
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "name": "Epheser 2",
+      "verses": [
+        {
+          "chapter": 2,
+          "verse": 1,
+          "name": "Epheser 2:1",
+          "text": "Und auch euch, da ihr tot waret durch \u00dcbertretungen und S\u00fcnden, "
+        },
+        {
+          "chapter": 2,
+          "verse": 2,
+          "name": "Epheser 2:2",
+          "text": "in welchen ihr weiland gewandelt habt nach dem Lauf dieser Welt und nach dem F\u00fcrsten, der in der Luft herrschet, n\u00e4mlich nach dem Geist, der zu dieser Zeit sein Werk hat in den Kindern des Unglaubens, "
+        },
+        {
+          "chapter": 2,
+          "verse": 3,
+          "name": "Epheser 2:3",
+          "text": "unter welchen wir auch alle weiland unsern Wandel gehabt haben in den L\u00fcsten unsers Fleisches, und taten den Willen des Fleisches und der Vernunft und waren auch Kinder des Zorns von Natur, gleichwie auch die andern; "
+        },
+        {
+          "chapter": 2,
+          "verse": 4,
+          "name": "Epheser 2:4",
+          "text": "aber GOtt, der da reich ist von Barmherzigkeit, durch seine gro\u00dfe Liebe, damit er uns geliebet hat: "
+        },
+        {
+          "chapter": 2,
+          "verse": 5,
+          "name": "Epheser 2:5",
+          "text": "da wir tot waren in den S\u00fcnden, hat er uns samt Christo lebendig gemacht (denn aus Gnaden seid ihr selig worden) "
+        },
+        {
+          "chapter": 2,
+          "verse": 6,
+          "name": "Epheser 2:6",
+          "text": "und hat uns samt ihm auferwecket und samt ihm in das himmlische Wesen gesetzt in Christo JEsu, "
+        },
+        {
+          "chapter": 2,
+          "verse": 7,
+          "name": "Epheser 2:7",
+          "text": "auf da\u00df er erzeigete in den zuk\u00fcnftigen Zeiten den \u00fcberschwenglichen Reichtum seiner Gnade durch seine G\u00fcte \u00fcber uns in Christo JEsu. "
+        },
+        {
+          "chapter": 2,
+          "verse": 8,
+          "name": "Epheser 2:8",
+          "text": "Denn aus Gnaden seid ihr selig worden durch den Glauben, und dasselbige nicht aus euch, GOttes Gabe ist es; "
+        },
+        {
+          "chapter": 2,
+          "verse": 9,
+          "name": "Epheser 2:9",
+          "text": "nicht aus den Werken, auf da\u00df sich nicht jemand r\u00fchme. "
+        },
+        {
+          "chapter": 2,
+          "verse": 10,
+          "name": "Epheser 2:10",
+          "text": "Denn wir sind sein Werk, geschaffen in Christo JEsu zu guten Werken, zu welchen GOtt uns zuvor bereitet hat, da\u00df wir darinnen wandeln sollen. "
+        },
+        {
+          "chapter": 2,
+          "verse": 11,
+          "name": "Epheser 2:11",
+          "text": "Darum gedenket daran, da\u00df ihr, die ihr weiland nach dem Fleisch Heiden gewesen seid und die Vorhaut genannt wurdet von denen, die genannt sind die Beschneidung nach dem Fleisch, die mit der Hand geschieht, "
+        },
+        {
+          "chapter": 2,
+          "verse": 12,
+          "name": "Epheser 2:12",
+          "text": "da\u00df ihr zu derselbigen Zeit waret ohne Christum, fremd und au\u00dfer der B\u00fcrgerschaft Israels und fremd von den Testamenten der Verhei\u00dfung; daher ihr keine Hoffnung hattet und waret ohne GOtt in der Welt. "
+        },
+        {
+          "chapter": 2,
+          "verse": 13,
+          "name": "Epheser 2:13",
+          "text": "Nun aber, die ihr in Christo JEsu seid und weiland ferne gewesen, seid nun nahe worden durch das Blut Christo. "
+        },
+        {
+          "chapter": 2,
+          "verse": 14,
+          "name": "Epheser 2:14",
+          "text": "Denn er ist unser Friede, der aus beiden eins hat gemacht und hat abgebrochen den Zaun, der dazwischen war, in dem, da\u00df er durch sein Fleisch wegnahm die Feindschaft, "
+        },
+        {
+          "chapter": 2,
+          "verse": 15,
+          "name": "Epheser 2:15",
+          "text": "n\u00e4mlich das Gesetz, so in Geboten gestellet war, auf da\u00df er aus zweien einen neuen Menschen in ihm selber schaffete und Frieden machete, "
+        },
+        {
+          "chapter": 2,
+          "verse": 16,
+          "name": "Epheser 2:16",
+          "text": "und da\u00df er beide vers\u00f6hnete mit GOtt in einem Leibe durch das Kreuz; und hat die Feindschaft get\u00f6tet durch sich selbst "
+        },
+        {
+          "chapter": 2,
+          "verse": 17,
+          "name": "Epheser 2:17",
+          "text": "und ist kommen, hat verk\u00fcndiget im Evangelium den Frieden euch, die ihr ferne waret, und denen, die nahe waren. "
+        },
+        {
+          "chapter": 2,
+          "verse": 18,
+          "name": "Epheser 2:18",
+          "text": "Denn durch ihn haben wir den Zugang alle beide in einem Geiste zum Vater. "
+        },
+        {
+          "chapter": 2,
+          "verse": 19,
+          "name": "Epheser 2:19",
+          "text": "So seid ihr nun nicht mehr G\u00e4ste und Fremdlinge, sondern B\u00fcrger mit den Heiligen und GOttes Hausgenossen, "
+        },
+        {
+          "chapter": 2,
+          "verse": 20,
+          "name": "Epheser 2:20",
+          "text": "erbauet auf den Grund der Apostel und Propheten, da JEsus Christus der Eckstein ist "
+        },
+        {
+          "chapter": 2,
+          "verse": 21,
+          "name": "Epheser 2:21",
+          "text": "auf welchem der ganze Bau, ineinandergef\u00fcget, w\u00e4chset zu, einem heiligen Tempel in dem HErrn, "
+        },
+        {
+          "chapter": 2,
+          "verse": 22,
+          "name": "Epheser 2:22",
+          "text": "auf welchem auch ihr mit erbauet werdet zu einer Behausung GOttes. im Geist.  "
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "name": "Epheser 3",
+      "verses": [
+        {
+          "chapter": 3,
+          "verse": 1,
+          "name": "Epheser 3:1",
+          "text": "Derhalben ich, Paulus, der Gefangene Christi JEsu f\u00fcr euch Heiden, "
+        },
+        {
+          "chapter": 3,
+          "verse": 2,
+          "name": "Epheser 3:2",
+          "text": "nachdem ihr geh\u00f6ret habt von dem Amt der Gnade GOttes, die mir an euch gegeben ist, "
+        },
+        {
+          "chapter": 3,
+          "verse": 3,
+          "name": "Epheser 3:3",
+          "text": "da\u00df mir ist kund worden dieses Geheimnis durch Offenbarung, wie ich droben aufs k\u00fcrzeste geschrieben habe, "
+        },
+        {
+          "chapter": 3,
+          "verse": 4,
+          "name": "Epheser 3:4",
+          "text": "daran ihr, so ihr's leset, merken k\u00f6nnet meinen Verstand an dem Geheimnis Christi, "
+        },
+        {
+          "chapter": 3,
+          "verse": 5,
+          "name": "Epheser 3:5",
+          "text": "welches nicht kundgetan ist in den vorigen Zeiten den Menschenkindern, als es nun offenbart ist seinen heiligen Aposteln und Propheten durch den Geist, "
+        },
+        {
+          "chapter": 3,
+          "verse": 6,
+          "name": "Epheser 3:6",
+          "text": "n\u00e4mlich da\u00df die Heiden Miterben seien und mit eingeleibet und Mitgenossen seiner Verhei\u00dfung in Christo durch das Evangelium, "
+        },
+        {
+          "chapter": 3,
+          "verse": 7,
+          "name": "Epheser 3:7",
+          "text": "des ich ein Diener worden bin nach der Gabe aus der Gnade GOttes, die mir nach seiner m\u00e4chtigen Kraft gegeben ist: "
+        },
+        {
+          "chapter": 3,
+          "verse": 8,
+          "name": "Epheser 3:8",
+          "text": "mir, dem allergeringsten unter allen Heiligen, ist gegeben diese Gnade, unter den Heiden zu verk\u00fcndigen den unausforschlichen Reichtum Christi "
+        },
+        {
+          "chapter": 3,
+          "verse": 9,
+          "name": "Epheser 3:9",
+          "text": "und zu erleuchten jedermann, welche da sei die Gemeinschaft des Geheimnisses, das von der Welt her in GOtt verborgen gewesen ist, der alle Dinge geschaffen hat durch JEsum Christum, "
+        },
+        {
+          "chapter": 3,
+          "verse": 10,
+          "name": "Epheser 3:10",
+          "text": "auf da\u00df jetzt kund w\u00fcrde den F\u00fcrstent\u00fcmern und Herrschaften in dem Himmel an der Gemeinde die mannigfaltige Weisheit GOttes "
+        },
+        {
+          "chapter": 3,
+          "verse": 11,
+          "name": "Epheser 3:11",
+          "text": "nach dem Vorsatz von der Welt her, welche er beweiset hat in Christo JEsu, unserm HErrn, "
+        },
+        {
+          "chapter": 3,
+          "verse": 12,
+          "name": "Epheser 3:12",
+          "text": "durch welchen wir haben Freudigkeit und Zugang in aller Zuversicht durch den Glauben an ihn. "
+        },
+        {
+          "chapter": 3,
+          "verse": 13,
+          "name": "Epheser 3:13",
+          "text": "Darum bitte ich, da\u00df ihr nicht m\u00fcde werdet um meiner Tr\u00fcbsal willen, die ich f\u00fcr euch leide, welche euch eine Ehre sind. "
+        },
+        {
+          "chapter": 3,
+          "verse": 14,
+          "name": "Epheser 3:14",
+          "text": "Derhalben beuge ich meine Kniee gegen den Vater unsers HErrn JEsu Christi, "
+        },
+        {
+          "chapter": 3,
+          "verse": 15,
+          "name": "Epheser 3:15",
+          "text": "der der rechte Vater ist \u00fcber alles, was da Kinder hei\u00dft im Himmel und auf Erden, "
+        },
+        {
+          "chapter": 3,
+          "verse": 16,
+          "name": "Epheser 3:16",
+          "text": "da\u00df er euch Kraft gebe nach dem Reichtum seiner Herrlichkeit, stark zu werden durch seinen Geist an dem inwendigen Menschen, "
+        },
+        {
+          "chapter": 3,
+          "verse": 17,
+          "name": "Epheser 3:17",
+          "text": "und Christum zu wohnen durch den Glauben in euren Herzen, und durch die Liebe eingewurzelt und gegr\u00fcndet zu werden, "
+        },
+        {
+          "chapter": 3,
+          "verse": 18,
+          "name": "Epheser 3:18",
+          "text": "auf da\u00df ihr begreifen m\u00f6get mit allen Heiligen, welches da sei die Breite und die L\u00e4nge und die Tiefe und die H\u00f6he, "
+        },
+        {
+          "chapter": 3,
+          "verse": 19,
+          "name": "Epheser 3:19",
+          "text": "auch erkennen, da\u00df Christum liebhaben viel besser ist denn alles Wissen, auf da\u00df ihr erf\u00fcllet werdet mit allerlei Gottesf\u00fclle. "
+        },
+        {
+          "chapter": 3,
+          "verse": 20,
+          "name": "Epheser 3:20",
+          "text": "Dem aber, der \u00fcberschwenglich tun kann \u00fcber alles, was wir bitten oder verstehen, nach der Kraft, die da in uns wirket, "
+        },
+        {
+          "chapter": 3,
+          "verse": 21,
+          "name": "Epheser 3:21",
+          "text": "dem sei Ehre in der Gemeinde, die in Christo JEsu ist, zu aller Zeit, von Ewigkeit zu Ewigkeit! Amen.  "
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "name": "Epheser 4",
+      "verses": [
+        {
+          "chapter": 4,
+          "verse": 1,
+          "name": "Epheser 4:1",
+          "text": "So ermahne nun euch ich Gefangener in dem HErrn, da\u00df ihr wandelt, wie sich's geb\u00fchrt eurer Berufung, darinnen ihr berufen seid, "
+        },
+        {
+          "chapter": 4,
+          "verse": 2,
+          "name": "Epheser 4:2",
+          "text": "mit aller Demut und Sanftmut, mit Geduld und vertraget einer den andern in der Liebe "
+        },
+        {
+          "chapter": 4,
+          "verse": 3,
+          "name": "Epheser 4:3",
+          "text": "und seid flei\u00dfig, zu halten die Einigkeit im Geist durch das Band des Friedens. "
+        },
+        {
+          "chapter": 4,
+          "verse": 4,
+          "name": "Epheser 4:4",
+          "text": "Ein Leib und ein Geist, wie ihr auch berufen seid auf einerlei Hoffnung eurer Berufung. "
+        },
+        {
+          "chapter": 4,
+          "verse": 5,
+          "name": "Epheser 4:5",
+          "text": "Ein HErr, ein Glaube, eine Taufe, "
+        },
+        {
+          "chapter": 4,
+          "verse": 6,
+          "name": "Epheser 4:6",
+          "text": "ein GOtt und Vater (unser) aller, der da ist \u00fcber euch alle und durch euch alle und in euch allen. "
+        },
+        {
+          "chapter": 4,
+          "verse": 7,
+          "name": "Epheser 4:7",
+          "text": "Einem jeglichen aber unter uns ist gegeben die Gnade nach dem Ma\u00df der Gabe Christi. "
+        },
+        {
+          "chapter": 4,
+          "verse": 8,
+          "name": "Epheser 4:8",
+          "text": "Darum spricht er: Er ist aufgefahren in die H\u00f6he und hat das Gef\u00e4ngnis gefangen gef\u00fchret und hat den Menschen Gaben gegeben. "
+        },
+        {
+          "chapter": 4,
+          "verse": 9,
+          "name": "Epheser 4:9",
+          "text": "Da\u00df er aber aufgefahren ist, was ist's, denn da\u00df er zuvor ist hinuntergefahren in die untersten \u00d6rter der Erde? "
+        },
+        {
+          "chapter": 4,
+          "verse": 10,
+          "name": "Epheser 4:10",
+          "text": "Der hinuntergefahren ist, das ist derselbige, der aufgefahren ist \u00fcber alle Himmel, auf da\u00df er alles erf\u00fcllete. "
+        },
+        {
+          "chapter": 4,
+          "verse": 11,
+          "name": "Epheser 4:11",
+          "text": "Und er hat etliche zu Aposteln gesetzt, etliche aber zu Propheten, etliche zu Evangelisten, etliche zu Hirten und Lehrern, "
+        },
+        {
+          "chapter": 4,
+          "verse": 12,
+          "name": "Epheser 4:12",
+          "text": "da\u00df die Heiligen zugerichtet werden zum Werk des Amts, dadurch der Leib Christi erbauet werde, "
+        },
+        {
+          "chapter": 4,
+          "verse": 13,
+          "name": "Epheser 4:13",
+          "text": "bis da\u00df wir alle hinankommen zu einerlei Glauben und Erkenntnis des Sohnes GOttes und ein vollkommener Mann werden, der da sei im Ma\u00dfe des vollkommenen Alters Christi, "
+        },
+        {
+          "chapter": 4,
+          "verse": 14,
+          "name": "Epheser 4:14",
+          "text": "auf da\u00df wir nicht mehr Kinder seien und uns w\u00e4gen und wiegen lassen von allerlei Wind der Lehre durch Schalkheit der Menschen und T\u00e4uscherei, damit sie uns erschleichen zu verf\u00fchren. "
+        },
+        {
+          "chapter": 4,
+          "verse": 15,
+          "name": "Epheser 4:15",
+          "text": "Lasset uns aber rechtschaffen sein in der Liebe und wachsen in allen St\u00fccken an dem, der das Haupt ist, Christus, "
+        },
+        {
+          "chapter": 4,
+          "verse": 16,
+          "name": "Epheser 4:16",
+          "text": "aus welchem der ganze Leib zusammengef\u00fcget, und ein Glied am andern hanget durch alle Gelenke, dadurch eines dem andern Handreichung tut nach dem Werk eines jeglichen Gliedes in seinem Ma\u00dfe und machet, da\u00df der Leib w\u00e4chset zu seiner selbst Besserung; und das alles in der Liebe: "
+        },
+        {
+          "chapter": 4,
+          "verse": 17,
+          "name": "Epheser 4:17",
+          "text": "So sage ich nun und zeuge in dem HErrn, da\u00df ihr nicht mehr wandelt, wie die andern Heiden wandeln der Eitelkeit ihres Sinnes, "
+        },
+        {
+          "chapter": 4,
+          "verse": 18,
+          "name": "Epheser 4:18",
+          "text": "welcher Verstand verfinstert ist, und sind entfremdet von dem Leben, das aus GOtt ist, durch die Unwissenheit, so in ihnen ist, durch die Blindheit ihres Herzens. "
+        },
+        {
+          "chapter": 4,
+          "verse": 19,
+          "name": "Epheser 4:19",
+          "text": "welche ruchlos sind und ergeben sich der Unzucht und treiben allerlei Unreinigkeit samt dem Geiz. "
+        },
+        {
+          "chapter": 4,
+          "verse": 20,
+          "name": "Epheser 4:20",
+          "text": "Ihr aber habt Christum nicht also gelernet, "
+        },
+        {
+          "chapter": 4,
+          "verse": 21,
+          "name": "Epheser 4:21",
+          "text": "so ihr anders von ihm geh\u00f6ret habt und in ihm gelehret seid, wie in JEsu ein rechtschaffen Wesen ist. "
+        },
+        {
+          "chapter": 4,
+          "verse": 22,
+          "name": "Epheser 4:22",
+          "text": "So leget nun von euch ab nach dem vorigen Wandel den alten Menschen, der durch L\u00fcste in Irrtum sich verderbet. "
+        },
+        {
+          "chapter": 4,
+          "verse": 23,
+          "name": "Epheser 4:23",
+          "text": "Erneuert euch aber im Geist eures Gem\u00fcts "
+        },
+        {
+          "chapter": 4,
+          "verse": 24,
+          "name": "Epheser 4:24",
+          "text": "und ziehet den neuen Menschen an, der nach GOtt geschaffen ist in rechtschaffener Gerechtigkeit und Heiligkeit. "
+        },
+        {
+          "chapter": 4,
+          "verse": 25,
+          "name": "Epheser 4:25",
+          "text": "Darum leget die L\u00fcge ab und redet die Wahrheit, ein jeglicher mit seinem N\u00e4chsten, sintemal wir untereinander Glieder sind. "
+        },
+        {
+          "chapter": 4,
+          "verse": 26,
+          "name": "Epheser 4:26",
+          "text": "Z\u00fcrnet, und s\u00fcndiget nicht; lasset die Sonne nicht \u00fcber eurem Zorn untergehen. "
+        },
+        {
+          "chapter": 4,
+          "verse": 27,
+          "name": "Epheser 4:27",
+          "text": "Gebet auch nicht Raum dem L\u00e4sterer! "
+        },
+        {
+          "chapter": 4,
+          "verse": 28,
+          "name": "Epheser 4:28",
+          "text": "Wer gestohlen hat, der stehle nicht mehr, sondern arbeite und schaffe mit den H\u00e4nden etwas Gutes, auf da\u00df er habe, zu geben dem D\u00fcrftigen. "
+        },
+        {
+          "chapter": 4,
+          "verse": 29,
+          "name": "Epheser 4:29",
+          "text": "Lasset kein faul Geschw\u00e4tz aus eurem Munde gehen, sondern was n\u00fctzlich zur Besserung ist, da es not tut, da\u00df es holdselig sei zu h\u00f6ren. "
+        },
+        {
+          "chapter": 4,
+          "verse": 30,
+          "name": "Epheser 4:30",
+          "text": "Und betr\u00fcbet nicht den Heiligen Geist GOttes, damit ihr versiegelt seid auf den Tag der Erl\u00f6sung. "
+        },
+        {
+          "chapter": 4,
+          "verse": 31,
+          "name": "Epheser 4:31",
+          "text": "Alle Bitterkeit und Grimm und Zorn und Geschrei und L\u00e4sterung sei ferne von euch samt aller Bosheit. "
+        },
+        {
+          "chapter": 4,
+          "verse": 32,
+          "name": "Epheser 4:32",
+          "text": "Seid aber untereinander freundlich, herzlich und vergebet einer dem andern, gleichwie GOtt euch vergeben hat in Christo.  "
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "name": "Epheser 5",
+      "verses": [
+        {
+          "chapter": 5,
+          "verse": 1,
+          "name": "Epheser 5:1",
+          "text": "So seid nun GOttes Nachfolger als die lieben Kinder! "
+        },
+        {
+          "chapter": 5,
+          "verse": 2,
+          "name": "Epheser 5:2",
+          "text": "Und wandelt in der Liebe, gleichwie Christus uns hat geliebet und sich selbst dargegeben f\u00fcr uns zur Gabe und Opfer, GOtt zu einem s\u00fc\u00dfen Geruch. "
+        },
+        {
+          "chapter": 5,
+          "verse": 3,
+          "name": "Epheser 5:3",
+          "text": "Hurerei aber und alle Unreinigkeit oder Geiz lasset nicht von euch gesagt werden, wie den Heiligen zustehet, "
+        },
+        {
+          "chapter": 5,
+          "verse": 4,
+          "name": "Epheser 5:4",
+          "text": "auch schandbare Worte und Narrenteidinge oder Scherz, welche euch nicht ziemen, sondern vielmehr Danksagung. "
+        },
+        {
+          "chapter": 5,
+          "verse": 5,
+          "name": "Epheser 5:5",
+          "text": "Denn das sollt ihr wissen, da\u00df kein Hurer oder Unreiner oder Geiziger (welcher ist ein G\u00f6tzendiener) Erbe hat an dem Reich Christi und GOttes. "
+        },
+        {
+          "chapter": 5,
+          "verse": 6,
+          "name": "Epheser 5:6",
+          "text": "Lasset euch niemand verf\u00fchren mit vergeblichen Worten! Denn um dieser willen kommt der Zorn GOttes \u00fcber die Kinder des Unglaubens. "
+        },
+        {
+          "chapter": 5,
+          "verse": 7,
+          "name": "Epheser 5:7",
+          "text": "Darum seid nicht ihre Mitgenossen! "
+        },
+        {
+          "chapter": 5,
+          "verse": 8,
+          "name": "Epheser 5:8",
+          "text": "Denn ihr waret weiland Finsternis; nun aber seid ihr ein Licht in, dem HErrn. "
+        },
+        {
+          "chapter": 5,
+          "verse": 9,
+          "name": "Epheser 5:9",
+          "text": "Wandelt wie die Kinder des Lichts! Die Frucht des Geistes ist allerlei G\u00fctigkeit und Gerechtigkeit und Wahrheit. "
+        },
+        {
+          "chapter": 5,
+          "verse": 10,
+          "name": "Epheser 5:10",
+          "text": "Und pr\u00fcfet, was da sei wohlgef\u00e4llig dem HErrn. "
+        },
+        {
+          "chapter": 5,
+          "verse": 11,
+          "name": "Epheser 5:11",
+          "text": "Und habt nicht Gemeinschaft mit den unfruchtbaren Werken der Finsternis; strafet sie aber vielmehr. "
+        },
+        {
+          "chapter": 5,
+          "verse": 12,
+          "name": "Epheser 5:12",
+          "text": "Denn was heimlich von ihnen geschieht, das ist auch sch\u00e4ndlich zu sagen. "
+        },
+        {
+          "chapter": 5,
+          "verse": 13,
+          "name": "Epheser 5:13",
+          "text": "Das alles aber wird offenbar, wenn es vom Licht gestraft wird. Denn alles, was offenbar wird, das ist Licht. "
+        },
+        {
+          "chapter": 5,
+          "verse": 14,
+          "name": "Epheser 5:14",
+          "text": "Darum spricht er: Wache auf, der du schl\u00e4fest, und stehe auf von den Toten, so wird dich Christus erleuchten. "
+        },
+        {
+          "chapter": 5,
+          "verse": 15,
+          "name": "Epheser 5:15",
+          "text": "So sehet nun zu, wie ihr vorsichtiglich wandelt, nicht als die Unweisen, sondern als die Weisen. "
+        },
+        {
+          "chapter": 5,
+          "verse": 16,
+          "name": "Epheser 5:16",
+          "text": "Und schicket euch in die Zeit; denn es ist b\u00f6se Zeit. "
+        },
+        {
+          "chapter": 5,
+          "verse": 17,
+          "name": "Epheser 5:17",
+          "text": "Darum werdet nicht unverst\u00e4ndig, sondern verst\u00e4ndig, was da sei des HErrn Wille. "
+        },
+        {
+          "chapter": 5,
+          "verse": 18,
+          "name": "Epheser 5:18",
+          "text": "Und saufet euch nicht voll Weins, daraus ein unordentlich Wesen folget, sondern werdet voll Geistes "
+        },
+        {
+          "chapter": 5,
+          "verse": 19,
+          "name": "Epheser 5:19",
+          "text": "und redet untereinander von Psalmen und Lobges\u00e4ngen und geistlichen Liedern; singet und spielet dem HErrn in euren Herzen. "
+        },
+        {
+          "chapter": 5,
+          "verse": 20,
+          "name": "Epheser 5:20",
+          "text": "Und saget Dank allezeit f\u00fcr alles GOtt und dem Vater in dem Namen unsers HErrn JEsu Christi. "
+        },
+        {
+          "chapter": 5,
+          "verse": 21,
+          "name": "Epheser 5:21",
+          "text": "Und seid untereinander untertan in der Furcht GOttes. "
+        },
+        {
+          "chapter": 5,
+          "verse": 22,
+          "name": "Epheser 5:22",
+          "text": "Die Weiber seien untertan ihren M\u00e4nnern als dem HErrn. "
+        },
+        {
+          "chapter": 5,
+          "verse": 23,
+          "name": "Epheser 5:23",
+          "text": "Denn der Mann ist des Weibes Haupt, gleichwie auch Christus das Haupt ist der Gemeinde, und er ist seines Leibes Heiland. "
+        },
+        {
+          "chapter": 5,
+          "verse": 24,
+          "name": "Epheser 5:24",
+          "text": "Aber wie nun die Gemeinde ist Christo untertan, also auch die Weiber ihren M\u00e4nnern in allen Dingen. "
+        },
+        {
+          "chapter": 5,
+          "verse": 25,
+          "name": "Epheser 5:25",
+          "text": "Ihr M\u00e4nner, liebet eure Weiber, gleichwie Christus auch geliebet hat die Gemeinde und hat sich selbst f\u00fcr sie gegeben, "
+        },
+        {
+          "chapter": 5,
+          "verse": 26,
+          "name": "Epheser 5:26",
+          "text": "auf da\u00df er sie heiligte, und hat sie gereiniget durch das Wasserbad im Wort, "
+        },
+        {
+          "chapter": 5,
+          "verse": 27,
+          "name": "Epheser 5:27",
+          "text": "auf da\u00df er sie sich selbst darstellete als eine Gemeinde, die herrlich sei, die nicht habe einen Flecken oder Runzel oder des etwas, sondern da\u00df sie heilig sei und unstr\u00e4flich. "
+        },
+        {
+          "chapter": 5,
+          "verse": 28,
+          "name": "Epheser 5:28",
+          "text": "Also sollen auch die M\u00e4nner ihre Weiber lieben als ihre eigenen Leiber. Wer sein Weib liebet, der liebet sich selbst. "
+        },
+        {
+          "chapter": 5,
+          "verse": 29,
+          "name": "Epheser 5:29",
+          "text": "Denn niemand hat jemals sein eigen Fleisch gehasset, sondern er n\u00e4hret es und pfleget sein, gleichwie auch der HErr die Gemeinde. "
+        },
+        {
+          "chapter": 5,
+          "verse": 30,
+          "name": "Epheser 5:30",
+          "text": "Denn wir sind Glieder seines Leibes, von seinem Fleisch und von seinem Gebeine. "
+        },
+        {
+          "chapter": 5,
+          "verse": 31,
+          "name": "Epheser 5:31",
+          "text": "Um deswillen wird ein Mensch verlassen Vater und Mutter und seinem Weibe anhangen, und werden zwei ein Fleisch sein. "
+        },
+        {
+          "chapter": 5,
+          "verse": 32,
+          "name": "Epheser 5:32",
+          "text": "Das Geheimnis ist gro\u00df; ich sage aber von Christo und der Gemeinde; "
+        },
+        {
+          "chapter": 5,
+          "verse": 33,
+          "name": "Epheser 5:33",
+          "text": "Doch auch ihr, ja ein jeglicher habe lieb sein Weib als sich selbst; das Weib aber f\u00fcrchte den Mann.  "
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "name": "Epheser 6",
+      "verses": [
+        {
+          "chapter": 6,
+          "verse": 1,
+          "name": "Epheser 6:1",
+          "text": "Ihr Kinder, seid gehorsam euren Eltern in dem HErrn; denn das ist billig. "
+        },
+        {
+          "chapter": 6,
+          "verse": 2,
+          "name": "Epheser 6:2",
+          "text": "Ehre Vater und Mutter; das ist das erste Gebot, das Verhei\u00dfung hat: "
+        },
+        {
+          "chapter": 6,
+          "verse": 3,
+          "name": "Epheser 6:3",
+          "text": "Auf da\u00df dir's wohl gehe, und du lange lebest auf Erden. "
+        },
+        {
+          "chapter": 6,
+          "verse": 4,
+          "name": "Epheser 6:4",
+          "text": "Und ihr V\u00e4ter, reizet eure Kinder nicht zum Zorn, sondern ziehet sie auf in der Zucht und Vermahnung zu dem HErrn. "
+        },
+        {
+          "chapter": 6,
+          "verse": 5,
+          "name": "Epheser 6:5",
+          "text": "Ihr Knechte, seid gehorsam euren leiblichen Herren mit Furcht und Zittern, in Einf\u00e4ltigkeit eures Herzens, als Christo; "
+        },
+        {
+          "chapter": 6,
+          "verse": 6,
+          "name": "Epheser 6:6",
+          "text": "nicht mit Dienst allein vor Augen, als den Menschen zu gefallen, sondern als die Knechte Christi, da\u00df ihr solchen Willen GOttes tut von Herzen, mit gutem Willen. "
+        },
+        {
+          "chapter": 6,
+          "verse": 7,
+          "name": "Epheser 6:7",
+          "text": "Lasset euch d\u00fcnken, da\u00df ihr dem HErrn dienet und nicht den Menschen; "
+        },
+        {
+          "chapter": 6,
+          "verse": 8,
+          "name": "Epheser 6:8",
+          "text": "und wisset, was ein jeglicher Gutes tun wird, das wird er von dem HErrn empfangen, er sei ein Knecht oder ein Freier. "
+        },
+        {
+          "chapter": 6,
+          "verse": 9,
+          "name": "Epheser 6:9",
+          "text": "Und ihr Herren, tut auch dasselbige gegen sie und lasset das Dr\u00e4uen; und wisset, da\u00df auch euer HErr im Himmel ist, und ist bei ihm kein Ansehen der Person. "
+        },
+        {
+          "chapter": 6,
+          "verse": 10,
+          "name": "Epheser 6:10",
+          "text": "Zuletzt meine Br\u00fcder, seid stark in dem HErrn und in der Macht seiner St\u00e4rke! "
+        },
+        {
+          "chapter": 6,
+          "verse": 11,
+          "name": "Epheser 6:11",
+          "text": "Ziehet an den Harnisch GOttes, da\u00df ihr bestehen k\u00f6nnet gegen die listigen Anl\u00e4ufe des Teufels. "
+        },
+        {
+          "chapter": 6,
+          "verse": 12,
+          "name": "Epheser 6:12",
+          "text": "Denn wir haben nicht mit Fleisch und Blut zu k\u00e4mpfen, sondern mit F\u00fcrsten und Gewaltigen, n\u00e4mlich mit den Herren der Welt, die in der Finsternis dieser Welt herrschen, mit den b\u00f6sen Geistern unter dem Himmel. "
+        },
+        {
+          "chapter": 6,
+          "verse": 13,
+          "name": "Epheser 6:13",
+          "text": "Um deswillen so ergreifet den Harnisch GOttes, auf da\u00df ihr an dem b\u00f6sen Tage Widerstand tun und alles wohl ausrichten und das Feld behalten m\u00f6get. "
+        },
+        {
+          "chapter": 6,
+          "verse": 14,
+          "name": "Epheser 6:14",
+          "text": "So stehet nun, umg\u00fcrtet an euren Lenden mit Wahrheit und angezogen mit dem Krebs der Gerechtigkeit "
+        },
+        {
+          "chapter": 6,
+          "verse": 15,
+          "name": "Epheser 6:15",
+          "text": "und an den Beinen gestiefelt, als fertig, zu treiben das Evangelium des Friedens, damit ihr bereitet seid. "
+        },
+        {
+          "chapter": 6,
+          "verse": 16,
+          "name": "Epheser 6:16",
+          "text": "Vor allen Dingen aber ergreifet den Schild des Glaubens, mit welchem ihr ausl\u00f6schen k\u00f6nnt alle feurigen Pfeile des B\u00f6sewichts. "
+        },
+        {
+          "chapter": 6,
+          "verse": 17,
+          "name": "Epheser 6:17",
+          "text": "Und nehmet den Helm des Heils und das Schwert des Geistes, welches ist das Wort GOttes. "
+        },
+        {
+          "chapter": 6,
+          "verse": 18,
+          "name": "Epheser 6:18",
+          "text": "Und betet stets in allem Anliegen mit Bitten und Flehen im Geist und wachet dazu mit allem Anhalten und Flehen f\u00fcr alle Heiligen "
+        },
+        {
+          "chapter": 6,
+          "verse": 19,
+          "name": "Epheser 6:19",
+          "text": "und f\u00fcr mich, auf da\u00df mir gegeben werde das Wort mit freudigem Auftun meines Mundes, da\u00df ich m\u00f6ge kundmachen das Geheimnis des Evangeliums, "
+        },
+        {
+          "chapter": 6,
+          "verse": 20,
+          "name": "Epheser 6:20",
+          "text": "welches Bote ich bin in der Kette, auf da\u00df ich darinnen freudig handeln m\u00f6ge und reden, wie sich's geb\u00fchrt. "
+        },
+        {
+          "chapter": 6,
+          "verse": 21,
+          "name": "Epheser 6:21",
+          "text": "Auf da\u00df aber ihr auch wisset, wie es um mich stehet, und was ich schaffe, wird's euch alles kundtun Tychikus, mein lieber Bruder und getreuer Diener in dem HErrn "
+        },
+        {
+          "chapter": 6,
+          "verse": 22,
+          "name": "Epheser 6:22",
+          "text": "welchen ich gesandt habe zu euch um desselbigenwillen, da\u00df ihr erfahret, wie es um mich stehet, und da\u00df er eure Herzen tr\u00f6ste. "
+        },
+        {
+          "chapter": 6,
+          "verse": 23,
+          "name": "Epheser 6:23",
+          "text": "Friede sei den Br\u00fcdern und Liebe mit Glauben von GOtt dem Vater und dem HErrn JEsu Christo! "
+        },
+        {
+          "chapter": 6,
+          "verse": 24,
+          "name": "Epheser 6:24",
+          "text": "Gnade sei mit allen, die da liebhaben unsern HErrn JEsum Christum unverr\u00fcckt! Amen.  Geschrieben von Rom an die Epheser durch Tychikus.  "
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,690 @@
+{
+  "translation": "Vulgata Clementina",
+  "abbreviation": "vulgate",
+  "lang": "la",
+  "language": "Latin",
+  "direction": "LTR",
+  "encoding": "UTF-8",
+  "nr": 59,
+  "name": "Iacobus",
+  "chapters": [
+    {
+      "chapter": 1,
+      "name": "Iacobus 1",
+      "verses": [
+        {
+          "chapter": 1,
+          "verse": 1,
+          "name": "Iacobus 1:1",
+          "text": "Jacobus, Dei et Domini nostri Jesu Christi servus, duodecim tribubus, qu\u00e6 sunt in dispersione, salutem.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 2,
+          "name": "Iacobus 1:2",
+          "text": " Omne gaudium existimate fratres mei, cum in tentationes varias incideritis : "
+        },
+        {
+          "chapter": 1,
+          "verse": 3,
+          "name": "Iacobus 1:3",
+          "text": "scientes quod probatio fidei vestr\u00e6 patientiam operatur. "
+        },
+        {
+          "chapter": 1,
+          "verse": 4,
+          "name": "Iacobus 1:4",
+          "text": "Patientia autem opus perfectum habet : ut sitis perfecti et integri in nullo deficientes. "
+        },
+        {
+          "chapter": 1,
+          "verse": 5,
+          "name": "Iacobus 1:5",
+          "text": "Si quis autem vestrum indiget sapientia, postulet a Deo, qui dat omnibus affluenter, et non improperat : et dabitur ei. "
+        },
+        {
+          "chapter": 1,
+          "verse": 6,
+          "name": "Iacobus 1:6",
+          "text": "Postulet autem in fide nihil h\u00e6sitans : qui enim h\u00e6sitat, similis est fluctui maris, qui a vento movetur et circumfertur : "
+        },
+        {
+          "chapter": 1,
+          "verse": 7,
+          "name": "Iacobus 1:7",
+          "text": "non ergo \u00e6stimet homo ille quod accipiat aliquid a Domino. "
+        },
+        {
+          "chapter": 1,
+          "verse": 8,
+          "name": "Iacobus 1:8",
+          "text": "Vir duplex animo inconstans est in omnibus viis suis. "
+        },
+        {
+          "chapter": 1,
+          "verse": 9,
+          "name": "Iacobus 1:9",
+          "text": "Glorietur autem frater humilis in exaltatione sua : "
+        },
+        {
+          "chapter": 1,
+          "verse": 10,
+          "name": "Iacobus 1:10",
+          "text": "dives autem in humilitate sua, quoniam sicut flos f\u0153ni transibit ; "
+        },
+        {
+          "chapter": 1,
+          "verse": 11,
+          "name": "Iacobus 1:11",
+          "text": "exortus est enim sol cum ardore, et arefecit f\u0153num, et flos ejus decidit, et decor vultus ejus deperiit : ita et dives in itineribus suis marcescet. "
+        },
+        {
+          "chapter": 1,
+          "verse": 12,
+          "name": "Iacobus 1:12",
+          "text": "Beatus vir qui suffert tentationem : quoniam cum probatus fuerit, accipiet coronam vit\u00e6, quam repromisit Deus diligentibus se. "
+        },
+        {
+          "chapter": 1,
+          "verse": 13,
+          "name": "Iacobus 1:13",
+          "text": "Nemo cum tentatur, dicat quoniam a Deo tentatur : Deus enim intentator malorum est : ipse autem neminem tentat. "
+        },
+        {
+          "chapter": 1,
+          "verse": 14,
+          "name": "Iacobus 1:14",
+          "text": "Unusquisque vero tentatur a concupiscentia sua abstractus, et illectus. "
+        },
+        {
+          "chapter": 1,
+          "verse": 15,
+          "name": "Iacobus 1:15",
+          "text": "Deinde concupiscentia cum conceperit, parit peccatum : peccatum vero cum consummatum fuerit, generat mortem. "
+        },
+        {
+          "chapter": 1,
+          "verse": 16,
+          "name": "Iacobus 1:16",
+          "text": "Nolite itaque errare, fratres mei dilectissimi. "
+        },
+        {
+          "chapter": 1,
+          "verse": 17,
+          "name": "Iacobus 1:17",
+          "text": "Omne datum optimum, et omne donum perfectum desursum est, descendens a Patre luminum, apud quem non est transmutatio, nec vicissitudinis obumbratio. "
+        },
+        {
+          "chapter": 1,
+          "verse": 18,
+          "name": "Iacobus 1:18",
+          "text": "Voluntarie enim genuit nos verbo veritatis, ut simus initium aliquod creatur\u00e6 ejus.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 19,
+          "name": "Iacobus 1:19",
+          "text": " Scitis, fratres mei dilectissimi. Sit autem omnis homo velox ad audiendum : tardus autem ad loquendum, et tardus ad iram. "
+        },
+        {
+          "chapter": 1,
+          "verse": 20,
+          "name": "Iacobus 1:20",
+          "text": "Ira enim viri justitiam Dei non operatur. "
+        },
+        {
+          "chapter": 1,
+          "verse": 21,
+          "name": "Iacobus 1:21",
+          "text": "Propter quod abjicientes omnem immunditiam, et abundantiam maliti\u00e6, in mansuetudine suscipite insitum verbum, quod potest salvare animas vestras. "
+        },
+        {
+          "chapter": 1,
+          "verse": 22,
+          "name": "Iacobus 1:22",
+          "text": "Estote autem factores verbi, et non auditores tantum : fallentes vosmetipsos. "
+        },
+        {
+          "chapter": 1,
+          "verse": 23,
+          "name": "Iacobus 1:23",
+          "text": "Quia si quis auditor est verbi, et non factor, hic comparabitur viro consideranti vultum nativitatis su\u00e6 in speculo : "
+        },
+        {
+          "chapter": 1,
+          "verse": 24,
+          "name": "Iacobus 1:24",
+          "text": "consideravit enim se, et abiit, et statim oblitus est qualis fuerit. "
+        },
+        {
+          "chapter": 1,
+          "verse": 25,
+          "name": "Iacobus 1:25",
+          "text": "Qui autem perspexerit in legem perfectam libertatis, et permanserit in ea, non auditor obliviosus factus, sed factor operis : hic beatus in facto suo erit. "
+        },
+        {
+          "chapter": 1,
+          "verse": 26,
+          "name": "Iacobus 1:26",
+          "text": "Si quis autem putat se religiosum esse, non refrenans linguam suam, sed seducens cor suum, hujus vana est religio. "
+        },
+        {
+          "chapter": 1,
+          "verse": 27,
+          "name": "Iacobus 1:27",
+          "text": "Religio munda et immaculata apud Deum et Patrem, h\u00e6c est : visitare pupillos et viduas in tribulatione eorum, et immaculatum se custodire ab hoc s\u00e6culo.   "
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "name": "Iacobus 2",
+      "verses": [
+        {
+          "chapter": 2,
+          "verse": 1,
+          "name": "Iacobus 2:1",
+          "text": "Fratres mei, nolite in personarum acceptione habere fidem Domini nostri Jesu Christi glori\u00e6. "
+        },
+        {
+          "chapter": 2,
+          "verse": 2,
+          "name": "Iacobus 2:2",
+          "text": "Etenim si introierit in conventum vestrum vir aureum annulum habens in veste candida, introierit autem et pauper in sordido habitu, "
+        },
+        {
+          "chapter": 2,
+          "verse": 3,
+          "name": "Iacobus 2:3",
+          "text": "et intendatis in eum qui indutus est veste pr\u00e6clara, et dixeritis ei : Tu sede hic bene : pauperi autem dicatis : Tu sta illic ; aut sede sub scabello pedum meorum : "
+        },
+        {
+          "chapter": 2,
+          "verse": 4,
+          "name": "Iacobus 2:4",
+          "text": "nonne judicatis apud vosmetipsos, et facti estis judices cogitationum iniquarum ? "
+        },
+        {
+          "chapter": 2,
+          "verse": 5,
+          "name": "Iacobus 2:5",
+          "text": "Audite, fratres mei dilectissimi : nonne Deus elegit pauperes in hoc mundo, divites in fide, et h\u00e6redes regni, quod repromisit Deus diligentibus se ? "
+        },
+        {
+          "chapter": 2,
+          "verse": 6,
+          "name": "Iacobus 2:6",
+          "text": "vos autem exhonorastis pauperem. Nonne divites per potentiam opprimunt vos, et ipsi trahunt vos ad judicia ? "
+        },
+        {
+          "chapter": 2,
+          "verse": 7,
+          "name": "Iacobus 2:7",
+          "text": "nonne ipsi blasphemant bonum nomen, quod invocatum est super vos ? "
+        },
+        {
+          "chapter": 2,
+          "verse": 8,
+          "name": "Iacobus 2:8",
+          "text": "Si tamen legem perficitis regalem secundum Scripturas : Diliges proximum tuum sicut teipsum : bene facitis : "
+        },
+        {
+          "chapter": 2,
+          "verse": 9,
+          "name": "Iacobus 2:9",
+          "text": "si autem personas accipitis, peccatum operamini, redarguti a lege quasi transgressores. "
+        },
+        {
+          "chapter": 2,
+          "verse": 10,
+          "name": "Iacobus 2:10",
+          "text": "Quicumque autem totam legem servaverit, offendat autem in uno, factus est omnium reus. "
+        },
+        {
+          "chapter": 2,
+          "verse": 11,
+          "name": "Iacobus 2:11",
+          "text": "Qui enim dixit : Non m\u0153chaberis, dixit et : Non occides. Quod si non m\u0153chaberis, occides autem, factus es transgressor legis. "
+        },
+        {
+          "chapter": 2,
+          "verse": 12,
+          "name": "Iacobus 2:12",
+          "text": "Sic loquimini, et sic facite sicut per legem libertatis incipientes judicari. "
+        },
+        {
+          "chapter": 2,
+          "verse": 13,
+          "name": "Iacobus 2:13",
+          "text": "Judicium enim sine misericordia illi qui non fecit misericordiam : superexaltat autem misericordia judicium.  "
+        },
+        {
+          "chapter": 2,
+          "verse": 14,
+          "name": "Iacobus 2:14",
+          "text": " Quid proderit, fratres mei, si fidem quis dicat se habere, opera autem non habeat ? numquid poterit fides salvare eum ? "
+        },
+        {
+          "chapter": 2,
+          "verse": 15,
+          "name": "Iacobus 2:15",
+          "text": "Si autem frater et soror nudi sint, et indigeant victu quotidiano, "
+        },
+        {
+          "chapter": 2,
+          "verse": 16,
+          "name": "Iacobus 2:16",
+          "text": "dicat autem aliquis ex vobis illis : Ite in pace, calefacimini et saturamini : non dederitis autem eis qu\u00e6 necessaria sunt corpori, quid proderit ? "
+        },
+        {
+          "chapter": 2,
+          "verse": 17,
+          "name": "Iacobus 2:17",
+          "text": "Sic et fides, si non habeat opera, mortua est in semetipsa. "
+        },
+        {
+          "chapter": 2,
+          "verse": 18,
+          "name": "Iacobus 2:18",
+          "text": "Sed dicet quis : Tu fidem habes, et ego opera habeo : ostende mihi fidem tuam sine operibus : et ego ostendam tibi ex operibus fidem meam. "
+        },
+        {
+          "chapter": 2,
+          "verse": 19,
+          "name": "Iacobus 2:19",
+          "text": "Tu credis quoniam unus est Deus : bene facis : et d\u00e6mones credunt, et contremiscunt. "
+        },
+        {
+          "chapter": 2,
+          "verse": 20,
+          "name": "Iacobus 2:20",
+          "text": "Vis autem scire, o homo inanis, quoniam fides sine operibus mortua est ? "
+        },
+        {
+          "chapter": 2,
+          "verse": 21,
+          "name": "Iacobus 2:21",
+          "text": "Abraham pater noster nonne ex operibus justificatus est, offerens Isaac filium suum super altare ? "
+        },
+        {
+          "chapter": 2,
+          "verse": 22,
+          "name": "Iacobus 2:22",
+          "text": "Vides quoniam fides cooperabatur operibus illius : et ex operibus fides consummata est ? "
+        },
+        {
+          "chapter": 2,
+          "verse": 23,
+          "name": "Iacobus 2:23",
+          "text": "Et suppleta est Scriptura, dicens : Credidit Abraham Deo, et reputatum est illi ad justitiam, et amicus Dei appellatus est. "
+        },
+        {
+          "chapter": 2,
+          "verse": 24,
+          "name": "Iacobus 2:24",
+          "text": "Videtis quoniam ex operibus justificatur homo, et non ex fide tantum ? "
+        },
+        {
+          "chapter": 2,
+          "verse": 25,
+          "name": "Iacobus 2:25",
+          "text": "Similiter et Rahab meretrix, nonne ex operibus justificata est, suscipiens nuntios, et alia via ejiciens ? "
+        },
+        {
+          "chapter": 2,
+          "verse": 26,
+          "name": "Iacobus 2:26",
+          "text": "Sicut enim corpus sine spiritu mortuum est, ita et fides sine operibus mortua est.   "
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "name": "Iacobus 3",
+      "verses": [
+        {
+          "chapter": 3,
+          "verse": 1,
+          "name": "Iacobus 3:1",
+          "text": "Nolite plures magistri fieri fratres mei, scientes quoniam majus judicium sumitis. "
+        },
+        {
+          "chapter": 3,
+          "verse": 2,
+          "name": "Iacobus 3:2",
+          "text": "In multis enim offendimus omnes. Si quis in verbo non offendit, hic perfectus est vir : potest etiam freno circumducere totum corpus. "
+        },
+        {
+          "chapter": 3,
+          "verse": 3,
+          "name": "Iacobus 3:3",
+          "text": "Si autem equis frena in ora mittimus ad consentiendum nobis, et omne corpus illorum circumferimus. "
+        },
+        {
+          "chapter": 3,
+          "verse": 4,
+          "name": "Iacobus 3:4",
+          "text": "Ecce et naves, cum magn\u00e6 sint, et a ventis validis minentur, circumferuntur a modico gubernaculo ubi impetus dirigentis voluerit. "
+        },
+        {
+          "chapter": 3,
+          "verse": 5,
+          "name": "Iacobus 3:5",
+          "text": "Ita et lingua modicum quidem membrum est, et magna exaltat. Ecce quantus ignis quam magnam silvam incendit ! "
+        },
+        {
+          "chapter": 3,
+          "verse": 6,
+          "name": "Iacobus 3:6",
+          "text": "Et lingua ignis est, universitas iniquitatis. Lingua constituitur in membris nostris, qu\u00e6 maculat totum corpus, et inflammat rotam nativitatis nostr\u00e6 inflammata a gehenna. "
+        },
+        {
+          "chapter": 3,
+          "verse": 7,
+          "name": "Iacobus 3:7",
+          "text": "Omnis enim natura bestiarum, et volucrum, et serpentium, et ceterorum domantur, et domita sunt a natura humana : "
+        },
+        {
+          "chapter": 3,
+          "verse": 8,
+          "name": "Iacobus 3:8",
+          "text": "linguam autem nullus hominum domare potest : inquietum malum, plena veneno mortifero. "
+        },
+        {
+          "chapter": 3,
+          "verse": 9,
+          "name": "Iacobus 3:9",
+          "text": "In ipsa benedicimus Deum et Patrem : et in ipsa maledicimus homines, qui ad similitudinem Dei facti sunt. "
+        },
+        {
+          "chapter": 3,
+          "verse": 10,
+          "name": "Iacobus 3:10",
+          "text": "Ex ipso ore procedit benedictio et maledictio. Non oportet, fratres mei, h\u00e6c ita fieri. "
+        },
+        {
+          "chapter": 3,
+          "verse": 11,
+          "name": "Iacobus 3:11",
+          "text": "Numquid fons de eodem foramine emanat dulcem et amaram aquam ? "
+        },
+        {
+          "chapter": 3,
+          "verse": 12,
+          "name": "Iacobus 3:12",
+          "text": "Numquid potest, fratres mei, ficus uvas facere, aut vitis ficus ? Sic neque salsa dulcem potest facere aquam.  "
+        },
+        {
+          "chapter": 3,
+          "verse": 13,
+          "name": "Iacobus 3:13",
+          "text": " Quis sapiens et disciplinatus inter vos ? Ostendat ex bona conversatione operationem suam in mansuetudine sapienti\u00e6. "
+        },
+        {
+          "chapter": 3,
+          "verse": 14,
+          "name": "Iacobus 3:14",
+          "text": "Quod si zelum amarum habetis, et contentiones sint in cordibus vestris : nolite gloriari, et mendaces esse adversus veritatem : "
+        },
+        {
+          "chapter": 3,
+          "verse": 15,
+          "name": "Iacobus 3:15",
+          "text": "non est enim ista sapientia desursum descendens : sed terrena, animalis, diabolica. "
+        },
+        {
+          "chapter": 3,
+          "verse": 16,
+          "name": "Iacobus 3:16",
+          "text": "Ubi enim zelus et contentio, ibi inconstantia et omne opus pravum. "
+        },
+        {
+          "chapter": 3,
+          "verse": 17,
+          "name": "Iacobus 3:17",
+          "text": "Qu\u00e6 autem desursum est sapientia, primum quidem pudica est, deinde pacifica, modesta, suadibilis, bonis consentiens, plena misericordia et fructibus bonis, non judicans, sine simulatione. "
+        },
+        {
+          "chapter": 3,
+          "verse": 18,
+          "name": "Iacobus 3:18",
+          "text": "Fructus autem justiti\u00e6, in pace seminatur, facientibus pacem.   "
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "name": "Iacobus 4",
+      "verses": [
+        {
+          "chapter": 4,
+          "verse": 1,
+          "name": "Iacobus 4:1",
+          "text": "Unde bella et lites in vobis ? nonne hinc : ex concupiscentiis vestris, qu\u00e6 militant in membris vestris ? "
+        },
+        {
+          "chapter": 4,
+          "verse": 2,
+          "name": "Iacobus 4:2",
+          "text": "concupiscitis, et non habetis : occiditis, et zelatis : et non potestis adipisci : litigatis, et belligeratis, et non habetis, propter quod non postulatis. "
+        },
+        {
+          "chapter": 4,
+          "verse": 3,
+          "name": "Iacobus 4:3",
+          "text": "Petitis, et non accipitis : eo quod male petatis : ut in concupiscentiis vestris insumatis. "
+        },
+        {
+          "chapter": 4,
+          "verse": 4,
+          "name": "Iacobus 4:4",
+          "text": "Adulteri, nescitis quia amicitia hujus mundi inimica est Dei ? quicumque ergo voluerit amicus esse s\u00e6culi hujus, inimicus Dei constituitur. "
+        },
+        {
+          "chapter": 4,
+          "verse": 5,
+          "name": "Iacobus 4:5",
+          "text": "An putatis quia inaniter Scriptura dicat : Ad invidiam concupiscit spiritus qui habitat in vobis ? "
+        },
+        {
+          "chapter": 4,
+          "verse": 6,
+          "name": "Iacobus 4:6",
+          "text": "majorem autem dat gratiam. Propter quod dicit : Deus superbis resistit, humilibus autem dat gratiam. "
+        },
+        {
+          "chapter": 4,
+          "verse": 7,
+          "name": "Iacobus 4:7",
+          "text": "Subditi ergo estote Deo, resistite autem diabolo, et fugiet a vobis. "
+        },
+        {
+          "chapter": 4,
+          "verse": 8,
+          "name": "Iacobus 4:8",
+          "text": "Appropinquate Deo, et appropinquabit vobis. Emundate manus, peccatores : et purificate corda, duplices animo. "
+        },
+        {
+          "chapter": 4,
+          "verse": 9,
+          "name": "Iacobus 4:9",
+          "text": "Miseri estote, et lugete, et plorate : risus vester in luctum convertatur, et gaudium in m\u0153rorem. "
+        },
+        {
+          "chapter": 4,
+          "verse": 10,
+          "name": "Iacobus 4:10",
+          "text": "Humiliamini in conspectu Domini, et exaltabit vos. "
+        },
+        {
+          "chapter": 4,
+          "verse": 11,
+          "name": "Iacobus 4:11",
+          "text": "Nolite detrahere alterutrum fratres. Qui detrahit fratri, aut qui judicat fratrem suum, detrahit legi, et judicat legem. Si autem judicas legem, non es factor legis, sed judex. "
+        },
+        {
+          "chapter": 4,
+          "verse": 12,
+          "name": "Iacobus 4:12",
+          "text": "Unus est legislator et judex, qui potest perdere et liberare.  "
+        },
+        {
+          "chapter": 4,
+          "verse": 13,
+          "name": "Iacobus 4:13",
+          "text": " Tu autem quis es, qui judicas proximum ? Ecce nunc qui dicitis : Hodie, aut crastino ibimus in illam civitatem, et faciemus ibi quidem annum, et mercabimur, et lucrum faciemus : "
+        },
+        {
+          "chapter": 4,
+          "verse": 14,
+          "name": "Iacobus 4:14",
+          "text": "qui ignoratis quid erit in crastino. "
+        },
+        {
+          "chapter": 4,
+          "verse": 15,
+          "name": "Iacobus 4:15",
+          "text": "Qu\u00e6 est enim vita vestra ? vapor est ad modicum parens, et deinceps exterminabitur ; pro eo ut dicatis : Si Dominus voluerit. Et : Si vixerimus, faciemus hoc, aut illud. "
+        },
+        {
+          "chapter": 4,
+          "verse": 16,
+          "name": "Iacobus 4:16",
+          "text": "Nunc autem exsultatis in superbiis vestris. Omnis exsultatio talis, maligna est. "
+        },
+        {
+          "chapter": 4,
+          "verse": 17,
+          "name": "Iacobus 4:17",
+          "text": "Scienti igitur bonum facere, et non facienti, peccatum est illi.   "
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "name": "Iacobus 5",
+      "verses": [
+        {
+          "chapter": 5,
+          "verse": 1,
+          "name": "Iacobus 5:1",
+          "text": "Agite nunc divites, plorate ululantes in miseriis vestris, qu\u00e6 advenient vobis. "
+        },
+        {
+          "chapter": 5,
+          "verse": 2,
+          "name": "Iacobus 5:2",
+          "text": "Diviti\u00e6 vestr\u00e6 putrefact\u00e6 sunt, et vestimenta vestra a tineis comesta sunt. "
+        },
+        {
+          "chapter": 5,
+          "verse": 3,
+          "name": "Iacobus 5:3",
+          "text": "Aurum et argentum vestrum \u00e6ruginavit : et \u00e6rugo eorum in testimonium vobis erit, et manducabit carnes vestras sicut ignis. Thesaurizastis vobis iram in novissimis diebus. "
+        },
+        {
+          "chapter": 5,
+          "verse": 4,
+          "name": "Iacobus 5:4",
+          "text": "Ecce merces operariorum, qui messuerunt regiones vestras, qu\u00e6 fraudata est a vobis, clamat : et clamor eorum in aures Domini sabbaoth introivit. "
+        },
+        {
+          "chapter": 5,
+          "verse": 5,
+          "name": "Iacobus 5:5",
+          "text": "Epulati estis super terram, et in luxuriis enutristis corda vestra in die occisionis. "
+        },
+        {
+          "chapter": 5,
+          "verse": 6,
+          "name": "Iacobus 5:6",
+          "text": "Addixistis, et occidistis justum, et non restitit vobis.  "
+        },
+        {
+          "chapter": 5,
+          "verse": 7,
+          "name": "Iacobus 5:7",
+          "text": " Patientes igitur estote, fratres, usque ad adventum Domini. Ecce agricola exspectat pretiosum fructum terr\u00e6, patienter ferens donec accipiat temporaneum et serotinum. "
+        },
+        {
+          "chapter": 5,
+          "verse": 8,
+          "name": "Iacobus 5:8",
+          "text": "Patientes igitur estote et vos, et confirmate corda vestra : quoniam adventus Domini appropinquavit. "
+        },
+        {
+          "chapter": 5,
+          "verse": 9,
+          "name": "Iacobus 5:9",
+          "text": "Nolite ingemiscere, fratres, in alterutrum, ut non judicemini. Ecce judex ante januam assistit. "
+        },
+        {
+          "chapter": 5,
+          "verse": 10,
+          "name": "Iacobus 5:10",
+          "text": "Exemplum accipite, fratres, exitus mali, laboris, et patienti\u00e6, prophetas qui locuti sunt in nomine Domini. "
+        },
+        {
+          "chapter": 5,
+          "verse": 11,
+          "name": "Iacobus 5:11",
+          "text": "Ecce beatificamus eos qui sustinuerunt. Sufferentiam Job audistis, et finem Domini vidistis, quoniam misericors Dominus est, et miserator.  "
+        },
+        {
+          "chapter": 5,
+          "verse": 12,
+          "name": "Iacobus 5:12",
+          "text": " Ante omnia autem, fratres mei, nolite jurare, neque per c\u00e6lum, neque per terram, neque aliud quodcumque juramentum. Sit autem sermo vester : Est, est : Non, non : ut non sub judicio decidatis.  "
+        },
+        {
+          "chapter": 5,
+          "verse": 13,
+          "name": "Iacobus 5:13",
+          "text": " Tristatur aliquis vestrum ? oret. \u00c6quo animo est ? psallat. "
+        },
+        {
+          "chapter": 5,
+          "verse": 14,
+          "name": "Iacobus 5:14",
+          "text": "Infirmatur quis in vobis ? inducat presbyteros ecclesi\u00e6, et orent super eum, ungentes eum oleo in nomine Domini : "
+        },
+        {
+          "chapter": 5,
+          "verse": 15,
+          "name": "Iacobus 5:15",
+          "text": "et oratio fidei salvabit infirmum, et alleviabit eum Dominus : et si in peccatis sit, remittentur ei. "
+        },
+        {
+          "chapter": 5,
+          "verse": 16,
+          "name": "Iacobus 5:16",
+          "text": "Confitemini ergo alterutrum peccata vestra, et orate pro invicem ut salvemini : multum enim valet deprecatio justi assidua. "
+        },
+        {
+          "chapter": 5,
+          "verse": 17,
+          "name": "Iacobus 5:17",
+          "text": "Elias homo erat similis nobis passibilis : et oratione oravit ut non plueret super terram, et non pluit annos tres, et menses sex. "
+        },
+        {
+          "chapter": 5,
+          "verse": 18,
+          "name": "Iacobus 5:18",
+          "text": "Et rursum oravit : et c\u00e6lum dedit pluviam, et terra dedit fructum suum.  "
+        },
+        {
+          "chapter": 5,
+          "verse": 19,
+          "name": "Iacobus 5:19",
+          "text": " Fratres mei, si quis ex vobis erraverit a veritate, et converterit quis eum : "
+        },
+        {
+          "chapter": 5,
+          "verse": 20,
+          "name": "Iacobus 5:20",
+          "text": "scire debet quoniam qui converti fecerit peccatorem ab errore vi\u00e6 su\u00e6, salvabit animam ejus a morte, et operiet multitudinem peccatorum.    "
+        }
+      ]
+    }
+  ]
+}

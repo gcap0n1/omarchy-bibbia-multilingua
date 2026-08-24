@@ -1,0 +1,4176 @@
+{
+  "translation": "Darby",
+  "abbreviation": "darby",
+  "lang": "fr",
+  "language": "French",
+  "direction": "LTR",
+  "encoding": "UTF-8",
+  "nr": 41,
+  "name": "Marc",
+  "chapters": [
+    {
+      "chapter": 1,
+      "name": "Marc 1",
+      "verses": [
+        {
+          "chapter": 1,
+          "verse": 1,
+          "name": "Marc 1:1",
+          "text": "Commencement de l\u2019\u00e9vangile de J\u00e9sus Christ, Fils de Dieu\u00a0: "
+        },
+        {
+          "chapter": 1,
+          "verse": 2,
+          "name": "Marc 1:2",
+          "text": "comme il est \u00e9crit dans \u00c9sa\u00efe le proph\u00e8te\u00a0: \u00ab\u00a0Voici, moi j\u2019envoie mon messager devant ta face, lequel pr\u00e9parera ton chemin\u2009\u00a0\u00bb. "
+        },
+        {
+          "chapter": 1,
+          "verse": 3,
+          "name": "Marc 1:3",
+          "text": "\u00ab\u00a0Voix de celui qui crie dans le d\u00e9sert\u00a0: Pr\u00e9parez le chemin du \u2736Seigneur, faites droits ses sentiers\u00a0\u00bb.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 4,
+          "name": "Marc 1:4",
+          "text": "  Jean vint, baptisant dans le d\u00e9sert, et pr\u00eachant le bapt\u00eame de repentance en r\u00e9mission de p\u00e9ch\u00e9s. "
+        },
+        {
+          "chapter": 1,
+          "verse": 5,
+          "name": "Marc 1:5",
+          "text": "Et tout le pays de Jud\u00e9e et tous ceux de J\u00e9rusalem sortaient vers lui\u202f; et ils \u00e9taient baptis\u00e9s par lui dans le fleuve du Jourdain, confessant leurs p\u00e9ch\u00e9s. "
+        },
+        {
+          "chapter": 1,
+          "verse": 6,
+          "name": "Marc 1:6",
+          "text": "Or Jean \u00e9tait v\u00eatu de poil de chameau et d\u2019une ceinture de cuir autour des reins, et il mangeait des sauterelles et du miel sauvage. "
+        },
+        {
+          "chapter": 1,
+          "verse": 7,
+          "name": "Marc 1:7",
+          "text": "Et il pr\u00eachait, disant\u00a0: Il vient apr\u00e8s moi, celui qui est plus puissant que moi, duquel je ne suis pas digne de d\u00e9lier, en me baissant, la courroie des sandales. "
+        },
+        {
+          "chapter": 1,
+          "verse": 8,
+          "name": "Marc 1:8",
+          "text": "Moi, je vous ai baptis\u00e9s d\u2019eau\u202f;\u2009 lui, vous baptisera de l\u2019Esprit Saint.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 9,
+          "name": "Marc 1:9",
+          "text": "  Et il arriva, en ces jours-l\u00e0, que J\u00e9sus vint de Nazareth de Galil\u00e9e, et fut baptis\u00e9 par Jean au Jourdain. "
+        },
+        {
+          "chapter": 1,
+          "verse": 10,
+          "name": "Marc 1:10",
+          "text": "Et [s\u2019\u00e9loignant] aussit\u00f4t de l\u2019eau, il monta, et vit les cieux se fendre, et l\u2019Esprit comme une colombe descendre sur lui. "
+        },
+        {
+          "chapter": 1,
+          "verse": 11,
+          "name": "Marc 1:11",
+          "text": "Et il y eut une voix qui venait des cieux\u00a0: Tu es mon Fils bien-aim\u00e9\u202f; en toi j\u2019ai trouv\u00e9 mon plaisir.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 12,
+          "name": "Marc 1:12",
+          "text": "  Et aussit\u00f4t l\u2019Esprit le pousse dans le d\u00e9sert. "
+        },
+        {
+          "chapter": 1,
+          "verse": 13,
+          "name": "Marc 1:13",
+          "text": "Et il fut\u2009 dans le d\u00e9sert 40 jours, tent\u00e9 par Satan\u202f; et il \u00e9tait avec les b\u00eates sauvages\u202f; et les anges le servaient.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 14,
+          "name": "Marc 1:14",
+          "text": "  Mais apr\u00e8s que Jean eut \u00e9t\u00e9 livr\u00e9, J\u00e9sus vint en Galil\u00e9e, pr\u00eachant l\u2019\u00e9vangile du royaume de Dieu, "
+        },
+        {
+          "chapter": 1,
+          "verse": 15,
+          "name": "Marc 1:15",
+          "text": "et disant\u00a0:\u2009 Le temps est accompli, et le royaume de Dieu s\u2019est approch\u00e9\u00a0: repentez-vous et croyez \u00e0 l\u2019\u00e9vangile.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 16,
+          "name": "Marc 1:16",
+          "text": "  Et comme il marchait le long de la mer de Galil\u00e9e, il vit Simon et Andr\u00e9 le fr\u00e8re de Simon, qui jetaient un filet dans la mer\u202f; car ils \u00e9taient p\u00eacheurs. "
+        },
+        {
+          "chapter": 1,
+          "verse": 17,
+          "name": "Marc 1:17",
+          "text": "Et J\u00e9sus leur dit\u00a0: Venez apr\u00e8s moi, et je vous ferai devenir p\u00eacheurs d\u2019hommes. "
+        },
+        {
+          "chapter": 1,
+          "verse": 18,
+          "name": "Marc 1:18",
+          "text": "Et aussit\u00f4t, ayant quitt\u00e9 leurs filets, ils le suivirent. "
+        },
+        {
+          "chapter": 1,
+          "verse": 19,
+          "name": "Marc 1:19",
+          "text": "Et passant de l\u00e0 un peu plus avant, il vit Jacques le [fils] de Z\u00e9b\u00e9d\u00e9e et Jean son fr\u00e8re\u202f; et eux [\u00e9taient] dans le bateau, raccommodant les filets. "
+        },
+        {
+          "chapter": 1,
+          "verse": 20,
+          "name": "Marc 1:20",
+          "text": "Et aussit\u00f4t il les appela\u202f; et laissant leur p\u00e8re Z\u00e9b\u00e9d\u00e9e dans le bateau avec les gens \u00e0 gages, ils s\u2019en all\u00e8rent apr\u00e8s lui.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 21,
+          "name": "Marc 1:21",
+          "text": "  Et ils entrent dans Caperna\u00fcm\u202f; et \u00e9tant entr\u00e9 aussit\u00f4t le jour du sabbat dans la synagogue, il enseignait. "
+        },
+        {
+          "chapter": 1,
+          "verse": 22,
+          "name": "Marc 1:22",
+          "text": "Et ils s\u2019\u00e9tonnaient de sa doctrine\u202f; car il les enseignait comme ayant autorit\u00e9, et non pas comme les scribes. "
+        },
+        {
+          "chapter": 1,
+          "verse": 23,
+          "name": "Marc 1:23",
+          "text": "Et il y avait dans leur synagogue un homme poss\u00e9d\u00e9 d\u2019un esprit immonde\u202f; et il s\u2019\u00e9cria, "
+        },
+        {
+          "chapter": 1,
+          "verse": 24,
+          "name": "Marc 1:24",
+          "text": "disant\u00a0: Ha\u202f! qu\u2019y a-t-il entre nous et toi, J\u00e9sus Nazar\u00e9nien\u202f? Es-tu venu pour nous d\u00e9truire\u202f? Je te connais, qui tu es\u00a0: le Saint de Dieu. "
+        },
+        {
+          "chapter": 1,
+          "verse": 25,
+          "name": "Marc 1:25",
+          "text": "Et J\u00e9sus le tan\u00e7a, disant\u00a0: Tais-toi, et sors de lui. "
+        },
+        {
+          "chapter": 1,
+          "verse": 26,
+          "name": "Marc 1:26",
+          "text": "Et l\u2019esprit immonde, l\u2019ayant d\u00e9chir\u00e9 et ayant cri\u00e9 \u00e0 haute voix, sortit de lui. "
+        },
+        {
+          "chapter": 1,
+          "verse": 27,
+          "name": "Marc 1:27",
+          "text": "Et ils furent tous saisis d\u2019\u00e9tonnement, de sorte qu\u2019ils s\u2019enqu\u00e9raient entre eux, disant\u00a0: Qu\u2019est ceci\u202f? Quelle doctrine nouvelle est celle-ci\u202f? Car il commande avec autorit\u00e9, m\u00eame aux esprits immondes, et ils lui ob\u00e9issent. "
+        },
+        {
+          "chapter": 1,
+          "verse": 28,
+          "name": "Marc 1:28",
+          "text": "Et sa renomm\u00e9e se r\u00e9pandit aussit\u00f4t tout \u00e0 l\u2019entour dans la Galil\u00e9e.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 29,
+          "name": "Marc 1:29",
+          "text": "  Et aussit\u00f4t, sortant de la synagogue, ils all\u00e8rent avec Jacques et Jean dans la maison de Simon et d\u2019Andr\u00e9. "
+        },
+        {
+          "chapter": 1,
+          "verse": 30,
+          "name": "Marc 1:30",
+          "text": "Or la belle-m\u00e8re de Simon \u00e9tait l\u00e0 couch\u00e9e, ayant la fi\u00e8vre\u202f; et aussit\u00f4t ils lui parlent d\u2019elle. "
+        },
+        {
+          "chapter": 1,
+          "verse": 31,
+          "name": "Marc 1:31",
+          "text": "Et s\u2019approchant, il la fit lever en la prenant par la main\u202f; et aussit\u00f4t la fi\u00e8vre la quitta\u202f; et elle les servit. "
+        },
+        {
+          "chapter": 1,
+          "verse": 32,
+          "name": "Marc 1:32",
+          "text": "Et, le soir \u00e9tant venu, comme le soleil se couchait, on lui apporta tous ceux qui se portaient mal, et les d\u00e9moniaques\u202f; "
+        },
+        {
+          "chapter": 1,
+          "verse": 33,
+          "name": "Marc 1:33",
+          "text": "et la ville tout enti\u00e8re \u00e9tait rassembl\u00e9e \u00e0 la porte\u00a0: "
+        },
+        {
+          "chapter": 1,
+          "verse": 34,
+          "name": "Marc 1:34",
+          "text": "et il en gu\u00e9rit plusieurs qui souffraient de diverses maladies, et chassa plusieurs d\u00e9mons, et ne permit pas aux d\u00e9mons de parler parce qu\u2019ils le connaissaient.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 35,
+          "name": "Marc 1:35",
+          "text": "  Et s\u2019\u00e9tant lev\u00e9 sur le matin, longtemps avant le jour, il sortit et s\u2019en alla dans un lieu d\u00e9sert\u202f; et il priait l\u00e0. "
+        },
+        {
+          "chapter": 1,
+          "verse": 36,
+          "name": "Marc 1:36",
+          "text": "Et Simon et ceux qui \u00e9taient avec lui, le suivirent. "
+        },
+        {
+          "chapter": 1,
+          "verse": 37,
+          "name": "Marc 1:37",
+          "text": "Et l\u2019ayant trouv\u00e9, ils lui dirent\u00a0: Tous te cherchent. "
+        },
+        {
+          "chapter": 1,
+          "verse": 38,
+          "name": "Marc 1:38",
+          "text": "Et il leur dit\u00a0: Allons ailleurs dans les bourgades voisines, afin que j\u2019y pr\u00eache aussi\u202f; car c\u2019est pour cela que je suis venu. "
+        },
+        {
+          "chapter": 1,
+          "verse": 39,
+          "name": "Marc 1:39",
+          "text": "Et il pr\u00eachait dans leurs synagogues par toute la Galil\u00e9e, et chassait les d\u00e9mons.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 40,
+          "name": "Marc 1:40",
+          "text": "  Et un l\u00e9preux vient \u00e0 lui, le suppliant et se jetant \u00e0 genoux devant lui, et lui disant\u00a0: Si tu veux, tu peux me rendre net. "
+        },
+        {
+          "chapter": 1,
+          "verse": 41,
+          "name": "Marc 1:41",
+          "text": "Et J\u00e9sus, \u00e9mu de compassion, \u00e9tendant la main, le toucha, et lui dit\u00a0: Je veux, sois net. "
+        },
+        {
+          "chapter": 1,
+          "verse": 42,
+          "name": "Marc 1:42",
+          "text": "Et comme il parlait, aussit\u00f4t la l\u00e8pre se retira de lui\u202f; et il fut net. "
+        },
+        {
+          "chapter": 1,
+          "verse": 43,
+          "name": "Marc 1:43",
+          "text": "Et\u2009 usant de paroles s\u00e9v\u00e8res, il le renvoya aussit\u00f4t, "
+        },
+        {
+          "chapter": 1,
+          "verse": 44,
+          "name": "Marc 1:44",
+          "text": "et lui dit\u00a0: Prends garde de n\u2019en rien dire \u00e0 personne\u202f; mais va, montre-toi au sacrificateur, et offre pour ta purification ce que Mo\u00efse a ordonn\u00e9, pour que cela leur serve de t\u00e9moignage. "
+        },
+        {
+          "chapter": 1,
+          "verse": 45,
+          "name": "Marc 1:45",
+          "text": "Mais lui, \u00e9tant sorti, commen\u00e7a \u00e0 beaucoup publier et \u00e0 divulguer ce\u2009 qui \u00e9tait arriv\u00e9, de sorte que J\u00e9sus ne pouvait plus entrer ouvertement dans la ville\u202f; mais il se tenait dehors dans des lieux d\u00e9serts\u202f; et on venait \u00e0 lui de toutes parts.   "
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "name": "Marc 2",
+      "verses": [
+        {
+          "chapter": 2,
+          "verse": 1,
+          "name": "Marc 2:1",
+          "text": "Et il entra de nouveau dans Caperna\u00fcm, quelques jours apr\u00e8s, et on entendit dire qu\u2019il \u00e9tait \u00e0 la maison. "
+        },
+        {
+          "chapter": 2,
+          "verse": 2,
+          "name": "Marc 2:2",
+          "text": "Et aussit\u00f4t beaucoup de gens s\u2019y assembl\u00e8rent, de sorte qu\u2019il ne se trouva plus de place, m\u00eame aupr\u00e8s de la porte\u202f; et il leur annon\u00e7ait la parole. "
+        },
+        {
+          "chapter": 2,
+          "verse": 3,
+          "name": "Marc 2:3",
+          "text": "Et des gens viennent \u00e0 lui, amenant un paralytique port\u00e9 par quatre personnes. "
+        },
+        {
+          "chapter": 2,
+          "verse": 4,
+          "name": "Marc 2:4",
+          "text": "Et ne pouvant s\u2019approcher de lui, \u00e0 cause de la foule, ils d\u00e9couvrirent le toit [du lieu] o\u00f9 il \u00e9tait\u202f; et l\u2019ayant perc\u00e9, ils descendirent le petit lit sur lequel le paralytique \u00e9tait couch\u00e9. "
+        },
+        {
+          "chapter": 2,
+          "verse": 5,
+          "name": "Marc 2:5",
+          "text": "Et J\u00e9sus, voyant leur foi, dit au paralytique\u00a0: [Mon] enfant, tes p\u00e9ch\u00e9s sont pardonn\u00e9s\u2009. "
+        },
+        {
+          "chapter": 2,
+          "verse": 6,
+          "name": "Marc 2:6",
+          "text": "Et il y avait l\u00e0 quelques-uns des scribes, assis et raisonnant dans leurs c\u0153urs\u00a0: "
+        },
+        {
+          "chapter": 2,
+          "verse": 7,
+          "name": "Marc 2:7",
+          "text": "Pourquoi celui-ci parle-t-il ainsi\u202f? Il blasph\u00e8me. Qui peut pardonner les p\u00e9ch\u00e9s, sinon un [seul], Dieu\u202f? "
+        },
+        {
+          "chapter": 2,
+          "verse": 8,
+          "name": "Marc 2:8",
+          "text": "Et aussit\u00f4t J\u00e9sus, connaissant dans son esprit qu\u2019ils raisonnaient ainsi en eux-m\u00eames, leur dit\u00a0: Pourquoi faites-vous ces raisonnements dans vos c\u0153urs\u202f? "
+        },
+        {
+          "chapter": 2,
+          "verse": 9,
+          "name": "Marc 2:9",
+          "text": "Lequel est le plus facile, de dire au paralytique\u00a0: [Tes] p\u00e9ch\u00e9s te sont pardonn\u00e9s\u202f; ou de dire\u00a0: L\u00e8ve-toi,\u2009 prends ton petit lit, et marche\u202f? "
+        },
+        {
+          "chapter": 2,
+          "verse": 10,
+          "name": "Marc 2:10",
+          "text": "Or, afin que vous sachiez que le fils de l\u2019homme a le pouvoir sur la terre de pardonner les p\u00e9ch\u00e9s (il dit au paralytique)\u00a0: "
+        },
+        {
+          "chapter": 2,
+          "verse": 11,
+          "name": "Marc 2:11",
+          "text": "Je te dis, l\u00e8ve-toi,\u2009 prends ton petit lit, et va dans ta maison. "
+        },
+        {
+          "chapter": 2,
+          "verse": 12,
+          "name": "Marc 2:12",
+          "text": "Et il se leva aussit\u00f4t, et ayant pris son petit lit, il sortit en la pr\u00e9sence de tous\u202f; de sorte qu\u2019ils en furent tous \u00e9tonn\u00e9s et qu\u2019ils glorifiaient Dieu, disant\u00a0:\u2009 Nous n\u2019avons jamais vu pareille chose.  "
+        },
+        {
+          "chapter": 2,
+          "verse": 13,
+          "name": "Marc 2:13",
+          "text": "  Et il sortit encore et longea la mer\u202f; et toute la foule venait \u00e0 lui, et il les enseignait. "
+        },
+        {
+          "chapter": 2,
+          "verse": 14,
+          "name": "Marc 2:14",
+          "text": "Et en passant, il vit L\u00e9vi le [fils] d\u2019Alph\u00e9e assis au bureau de recette, et il lui dit\u00a0: Suis-moi. Et se levant, il le suivit. "
+        },
+        {
+          "chapter": 2,
+          "verse": 15,
+          "name": "Marc 2:15",
+          "text": "Et il arriva, comme il \u00e9tait \u00e0 table dans sa maison, que beaucoup de publicains et de p\u00e9cheurs aussi se trouv\u00e8rent \u00e0 table avec J\u00e9sus et ses disciples\u202f; car ils \u00e9taient nombreux, et ils le suivaient. "
+        },
+        {
+          "chapter": 2,
+          "verse": 16,
+          "name": "Marc 2:16",
+          "text": "Et les scribes et les pharisiens, le voyant manger avec les publicains et les p\u00e9cheurs, dirent \u00e0 ses disciples\u00a0: Pourquoi mange-t-il et boit-il avec les publicains et les p\u00e9cheurs\u202f? "
+        },
+        {
+          "chapter": 2,
+          "verse": 17,
+          "name": "Marc 2:17",
+          "text": "Et J\u00e9sus, l\u2019ayant entendu, leur dit\u00a0: Ceux qui sont en bonne sant\u00e9 n\u2019ont pas besoin de m\u00e9decin, mais ceux qui se portent mal\u202f; je ne suis pas venu appeler des justes, mais des p\u00e9cheurs.  "
+        },
+        {
+          "chapter": 2,
+          "verse": 18,
+          "name": "Marc 2:18",
+          "text": "  Et les disciples de Jean et les pharisiens je\u00fbnaient\u202f; et ils viennent et lui disent\u00a0: Pourquoi les disciples de Jean et ceux des pharisiens je\u00fbnent-ils, mais tes disciples ne je\u00fbnent pas\u202f? "
+        },
+        {
+          "chapter": 2,
+          "verse": 19,
+          "name": "Marc 2:19",
+          "text": "Et J\u00e9sus leur dit\u00a0: Les fils de la chambre nuptiale peuvent-ils je\u00fbner pendant que l\u2019\u00e9poux est avec eux\u202f? Aussi longtemps qu\u2019ils ont l\u2019\u00e9poux avec eux, ils ne peuvent pas je\u00fbner. "
+        },
+        {
+          "chapter": 2,
+          "verse": 20,
+          "name": "Marc 2:20",
+          "text": "Mais des jours viendront, lorsque l\u2019\u00e9poux leur aura \u00e9t\u00e9 \u00f4t\u00e9\u202f; et alors ils je\u00fbneront en ce jour-l\u00e0. "
+        },
+        {
+          "chapter": 2,
+          "verse": 21,
+          "name": "Marc 2:21",
+          "text": "\u2009Personne ne coud un morceau de drap neuf \u00e0 un vieil habit\u202f; autrement la pi\u00e8ce neuve emporte [une partie] du vieil [habit], et la d\u00e9chirure en devient plus mauvaise. "
+        },
+        {
+          "chapter": 2,
+          "verse": 22,
+          "name": "Marc 2:22",
+          "text": "Et personne ne met du vin nouveau dans de vieilles outres\u202f; autrement le vin\u2009 rompt les outres, et le vin se r\u00e9pand, et les outres sont perdues\u202f; mais le vin nouveau doit \u00eatre mis dans des outres neuves.  "
+        },
+        {
+          "chapter": 2,
+          "verse": 23,
+          "name": "Marc 2:23",
+          "text": "  Et il arriva qu\u2019il passait par les bl\u00e9s en un jour de sabbat\u202f; et ses disciples, chemin faisant, se mirent \u00e0 arracher des \u00e9pis. "
+        },
+        {
+          "chapter": 2,
+          "verse": 24,
+          "name": "Marc 2:24",
+          "text": "Et les pharisiens lui dirent\u00a0: Voici, pourquoi font-ils, le jour de sabbat, ce qui n\u2019est pas permis\u202f? "
+        },
+        {
+          "chapter": 2,
+          "verse": 25,
+          "name": "Marc 2:25",
+          "text": "Et lui leur dit\u00a0: N\u2019avez-vous jamais lu ce que fit David quand il fut dans le besoin et qu\u2019il eut faim, lui et ceux qui \u00e9taient avec lui, "
+        },
+        {
+          "chapter": 2,
+          "verse": 26,
+          "name": "Marc 2:26",
+          "text": "comment, au [titre] \u201cAbiathar, souverain sacrificateur\u201d, il entra dans la maison de Dieu, et mangea les pains de proposition, qu\u2019il n\u2019est pas permis de manger, sinon aux sacrificateurs, et en donna aussi \u00e0 ceux qui \u00e9taient avec lui\u202f? "
+        },
+        {
+          "chapter": 2,
+          "verse": 27,
+          "name": "Marc 2:27",
+          "text": "Et il leur dit\u00a0: Le sabbat a \u00e9t\u00e9 fait pour l\u2019homme, non pas l\u2019homme pour le sabbat\u202f; "
+        },
+        {
+          "chapter": 2,
+          "verse": 28,
+          "name": "Marc 2:28",
+          "text": "de sorte que le fils de l\u2019homme est seigneur aussi du sabbat.   "
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "name": "Marc 3",
+      "verses": [
+        {
+          "chapter": 3,
+          "verse": 1,
+          "name": "Marc 3:1",
+          "text": "Et il entra encore dans la synagogue\u202f; et il y avait l\u00e0 un homme qui avait la main dess\u00e9ch\u00e9e. "
+        },
+        {
+          "chapter": 3,
+          "verse": 2,
+          "name": "Marc 3:2",
+          "text": "Et ils l\u2019observaient [pour voir] s\u2019il le gu\u00e9rirait le jour de sabbat, afin de l\u2019accuser. "
+        },
+        {
+          "chapter": 3,
+          "verse": 3,
+          "name": "Marc 3:3",
+          "text": "Et il dit \u00e0 l\u2019homme qui avait la main dess\u00e9ch\u00e9e\u00a0: L\u00e8ve-toi l\u00e0 devant tous. "
+        },
+        {
+          "chapter": 3,
+          "verse": 4,
+          "name": "Marc 3:4",
+          "text": "Et il leur dit\u00a0: Est-il permis de faire du bien le jour de sabbat, ou de faire du mal\u202f? de sauver la vie, ou de tuer\u202f? Mais ils gardaient le silence. "
+        },
+        {
+          "chapter": 3,
+          "verse": 5,
+          "name": "Marc 3:5",
+          "text": "Et les ayant regard\u00e9s \u00e0 l\u2019entour avec col\u00e8re, \u00e9tant attrist\u00e9 de l\u2019endurcissement de leur c\u0153ur, il dit \u00e0 l\u2019homme\u00a0: \u00c9tends ta main. Et il l\u2019\u00e9tendit, et sa main fut r\u00e9tablie\u2009. "
+        },
+        {
+          "chapter": 3,
+          "verse": 6,
+          "name": "Marc 3:6",
+          "text": "Et les pharisiens, sortant aussit\u00f4t avec les h\u00e9rodiens, tinrent conseil contre lui pour le faire p\u00e9rir.  "
+        },
+        {
+          "chapter": 3,
+          "verse": 7,
+          "name": "Marc 3:7",
+          "text": "  Et J\u00e9sus se retira avec ses disciples vers la mer\u202f; et une grande multitude le suivit de la Galil\u00e9e, et de la Jud\u00e9e, "
+        },
+        {
+          "chapter": 3,
+          "verse": 8,
+          "name": "Marc 3:8",
+          "text": "et de J\u00e9rusalem, et de l\u2019Idum\u00e9e, et de par-del\u00e0 le Jourdain. Et ceux des environs de Tyr et de Sidon, une grande multitude, ayant entendu les choses qu\u2019il faisait, vinrent vers lui. "
+        },
+        {
+          "chapter": 3,
+          "verse": 9,
+          "name": "Marc 3:9",
+          "text": "Et il dit \u00e0 ses disciples qu\u2019un petit bateau soit l\u00e0 \u00e0 sa disposition, \u00e0 cause de la foule, afin qu\u2019elle ne le presse pas\u202f; "
+        },
+        {
+          "chapter": 3,
+          "verse": 10,
+          "name": "Marc 3:10",
+          "text": "car il en gu\u00e9rit beaucoup, de sorte que tous ceux qui \u00e9taient afflig\u00e9s de quelque fl\u00e9au se jetaient sur lui afin de le toucher. "
+        },
+        {
+          "chapter": 3,
+          "verse": 11,
+          "name": "Marc 3:11",
+          "text": "Et les esprits\u2009 immondes, quand ils le voyaient, se jetaient devant lui et s\u2019\u00e9criaient, disant\u00a0:\u2009 Tu es le Fils de Dieu. "
+        },
+        {
+          "chapter": 3,
+          "verse": 12,
+          "name": "Marc 3:12",
+          "text": "Et il leur d\u00e9fendait tr\u00e8s express\u00e9ment\u2009 de le faire conna\u00eetre.  "
+        },
+        {
+          "chapter": 3,
+          "verse": 13,
+          "name": "Marc 3:13",
+          "text": "  Et il monte sur une montagne, et il appelle ceux qu\u2019il voulait\u202f; et ils vinrent \u00e0 lui\u202f; "
+        },
+        {
+          "chapter": 3,
+          "verse": 14,
+          "name": "Marc 3:14",
+          "text": "et il en \u00e9tablit douze pour \u00eatre avec lui, et pour les envoyer pr\u00eacher, "
+        },
+        {
+          "chapter": 3,
+          "verse": 15,
+          "name": "Marc 3:15",
+          "text": "et pour avoir autorit\u00e9 [de gu\u00e9rir les maladies et] de chasser les d\u00e9mons\u202f; "
+        },
+        {
+          "chapter": 3,
+          "verse": 16,
+          "name": "Marc 3:16",
+          "text": "et il surnomma Simon, Pierre\u202f; "
+        },
+        {
+          "chapter": 3,
+          "verse": 17,
+          "name": "Marc 3:17",
+          "text": "et Jacques le [fils] de Z\u00e9b\u00e9d\u00e9e et Jean le fr\u00e8re de Jacques, et il les surnomma Boanerg\u00e8s, ce qui est\u00a0: fils de tonnerre\u202f; "
+        },
+        {
+          "chapter": 3,
+          "verse": 18,
+          "name": "Marc 3:18",
+          "text": "et Andr\u00e9, et Philippe, et Barth\u00e9lemy, et Matthieu, et Thomas, et Jacques le [fils] d\u2019Alph\u00e9e, et Thadd\u00e9e, et Simon le Canan\u00e9en, "
+        },
+        {
+          "chapter": 3,
+          "verse": 19,
+          "name": "Marc 3:19",
+          "text": "et Judas Iscariote, qui aussi le livra.  "
+        },
+        {
+          "chapter": 3,
+          "verse": 20,
+          "name": "Marc 3:20",
+          "text": "  Et ils viennent \u00e0 la maison\u202f; et la foule s\u2019assemble de nouveau, en sorte qu\u2019ils ne pouvaient pas m\u00eame manger leur pain. "
+        },
+        {
+          "chapter": 3,
+          "verse": 21,
+          "name": "Marc 3:21",
+          "text": "Et ses proches, ayant entendu cela, sortirent pour se saisir de lui\u202f; car ils disaient\u00a0:\u2009 Il est hors de sens. "
+        },
+        {
+          "chapter": 3,
+          "verse": 22,
+          "name": "Marc 3:22",
+          "text": "Et les scribes qui \u00e9taient descendus de J\u00e9rusalem, dirent\u00a0:\u2009 Il a B\u00e9elz\u00e9bul\u202f; et\u2009\u00a0: Par le chef des d\u00e9mons, il chasse les d\u00e9mons. "
+        },
+        {
+          "chapter": 3,
+          "verse": 23,
+          "name": "Marc 3:23",
+          "text": "Et les ayant appel\u00e9s, il leur dit par des paraboles\u00a0: Comment Satan peut-il chasser Satan\u202f? "
+        },
+        {
+          "chapter": 3,
+          "verse": 24,
+          "name": "Marc 3:24",
+          "text": "Et si un royaume est divis\u00e9 contre lui-m\u00eame, ce royaume-l\u00e0 ne peut pas subsister. "
+        },
+        {
+          "chapter": 3,
+          "verse": 25,
+          "name": "Marc 3:25",
+          "text": "Et si une maison est divis\u00e9e contre elle-m\u00eame, cette maison-l\u00e0 ne peut pas subsister. "
+        },
+        {
+          "chapter": 3,
+          "verse": 26,
+          "name": "Marc 3:26",
+          "text": "Et si Satan s\u2019\u00e9l\u00e8ve contre lui-m\u00eame et est divis\u00e9, il ne peut pas subsister, mais il vient \u00e0 sa fin. "
+        },
+        {
+          "chapter": 3,
+          "verse": 27,
+          "name": "Marc 3:27",
+          "text": "Nul ne peut entrer dans la maison\u2009 de l\u2019homme fort, et piller ses biens, si premi\u00e8rement il n\u2019a li\u00e9 l\u2019homme fort\u202f; et alors il pillera sa maison. "
+        },
+        {
+          "chapter": 3,
+          "verse": 28,
+          "name": "Marc 3:28",
+          "text": "En v\u00e9rit\u00e9, je vous dis que tous les p\u00e9ch\u00e9s seront pardonn\u00e9s aux fils des hommes, et les paroles injurieuses, quelles qu\u2019elles soient, par lesquelles ils blasph\u00e8ment\u202f; "
+        },
+        {
+          "chapter": 3,
+          "verse": 29,
+          "name": "Marc 3:29",
+          "text": "mais quiconque\u2009 prof\u00e9rera des paroles injurieuses contre l\u2019Esprit Saint n\u2019aura jamais de pardon\u202f; mais il est passible du jugement \u00e9ternel. "
+        },
+        {
+          "chapter": 3,
+          "verse": 30,
+          "name": "Marc 3:30",
+          "text": "C\u2019\u00e9tait parce qu\u2019ils disaient\u00a0: Il a un esprit immonde.  "
+        },
+        {
+          "chapter": 3,
+          "verse": 31,
+          "name": "Marc 3:31",
+          "text": "  Ses fr\u00e8res et sa m\u00e8re donc viennent\u202f; et se tenant dehors, ils l\u2019envoy\u00e8rent\u2009 appeler\u202f; "
+        },
+        {
+          "chapter": 3,
+          "verse": 32,
+          "name": "Marc 3:32",
+          "text": "et la foule \u00e9tait assise autour de lui. Et on lui dit\u00a0: Voici, ta m\u00e8re et tes fr\u00e8res\u2009, l\u00e0 dehors, te cherchent. "
+        },
+        {
+          "chapter": 3,
+          "verse": 33,
+          "name": "Marc 3:33",
+          "text": "Et il leur r\u00e9pondit, disant\u00a0: Qui est ma m\u00e8re, ou [qui sont] mes fr\u00e8res\u202f? "
+        },
+        {
+          "chapter": 3,
+          "verse": 34,
+          "name": "Marc 3:34",
+          "text": "Et regardant tout \u00e0 l\u2019entour ceux qui \u00e9taient assis autour de lui, il dit\u00a0: Voici ma m\u00e8re et mes fr\u00e8res\u202f; "
+        },
+        {
+          "chapter": 3,
+          "verse": 35,
+          "name": "Marc 3:35",
+          "text": "car quiconque\u2009 fera la volont\u00e9 de Dieu, celui-l\u00e0 est mon fr\u00e8re, et ma s\u0153ur, et ma m\u00e8re.   "
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "name": "Marc 4",
+      "verses": [
+        {
+          "chapter": 4,
+          "verse": 1,
+          "name": "Marc 4:1",
+          "text": "Et il se mit encore \u00e0 enseigner pr\u00e8s de la mer. Et une grande foule se rassembla aupr\u00e8s de lui\u202f; de sorte que, montant dans un bateau, il s\u2019assit sur la mer\u202f; et toute la foule \u00e9tait \u00e0 terre sur le bord de la mer. "
+        },
+        {
+          "chapter": 4,
+          "verse": 2,
+          "name": "Marc 4:2",
+          "text": "Et il leur enseignait beaucoup de choses par des paraboles\u202f; et il leur disait dans son enseignement\u00a0: "
+        },
+        {
+          "chapter": 4,
+          "verse": 3,
+          "name": "Marc 4:3",
+          "text": "\u00c9coutez\u00a0: Voici, un semeur sortit pour semer. "
+        },
+        {
+          "chapter": 4,
+          "verse": 4,
+          "name": "Marc 4:4",
+          "text": "Et il arriva qu\u2019en semant, quelques [grains] tomb\u00e8rent le long du chemin\u202f; et les oiseaux vinrent et les d\u00e9vor\u00e8rent. "
+        },
+        {
+          "chapter": 4,
+          "verse": 5,
+          "name": "Marc 4:5",
+          "text": "Et d\u2019autres tomb\u00e8rent sur les endroits rocailleux o\u00f9 ils n\u2019avaient pas beaucoup de terre\u202f; et aussit\u00f4t ils lev\u00e8rent, parce qu\u2019ils n\u2019avaient pas une terre profonde\u202f; "
+        },
+        {
+          "chapter": 4,
+          "verse": 6,
+          "name": "Marc 4:6",
+          "text": "et quand le soleil se leva, ils furent br\u00fbl\u00e9s, et, parce qu\u2019ils n\u2019avaient pas de racine, ils furent s\u00e9ch\u00e9s. "
+        },
+        {
+          "chapter": 4,
+          "verse": 7,
+          "name": "Marc 4:7",
+          "text": "Et d\u2019autres tomb\u00e8rent dans les \u00e9pines\u202f; et les \u00e9pines mont\u00e8rent et les \u00e9touff\u00e8rent, et ils ne donn\u00e8rent pas de fruit. "
+        },
+        {
+          "chapter": 4,
+          "verse": 8,
+          "name": "Marc 4:8",
+          "text": "Et d\u2019autres tomb\u00e8rent dans la bonne terre, et donn\u00e8rent du fruit, montant et croissant, et rapport\u00e8rent, l\u2019un 30, et l\u2019un 60, et l\u2019un 100. "
+        },
+        {
+          "chapter": 4,
+          "verse": 9,
+          "name": "Marc 4:9",
+          "text": "Et il dit\u00a0: Qui a des oreilles pour entendre, qu\u2019il entende. "
+        },
+        {
+          "chapter": 4,
+          "verse": 10,
+          "name": "Marc 4:10",
+          "text": "Et quand il fut en particulier, ceux qui \u00e9taient autour de lui, avec les douze, l\u2019interrog\u00e8rent touchant la parabole. "
+        },
+        {
+          "chapter": 4,
+          "verse": 11,
+          "name": "Marc 4:11",
+          "text": "Et il leur dit\u00a0: \u00c0 vous [il] est donn\u00e9 [de conna\u00eetre] le myst\u00e8re du royaume de Dieu\u202f; mais pour ceux qui sont dehors, toutes choses se traitent par des paraboles, "
+        },
+        {
+          "chapter": 4,
+          "verse": 12,
+          "name": "Marc 4:12",
+          "text": "afin qu\u2019en voyant ils voient et n\u2019aper\u00e7oivent pas, et qu\u2019en entendant ils entendent et ne comprennent pas\u00a0: de peur qu\u2019ils ne se convertissent et que leurs p\u00e9ch\u00e9s ne leur soient pardonn\u00e9s. "
+        },
+        {
+          "chapter": 4,
+          "verse": 13,
+          "name": "Marc 4:13",
+          "text": "Et il leur dit\u00a0: Ne connaissez-vous pas cette parabole\u202f? et comment conna\u00eetrez-vous toutes les paraboles\u202f? "
+        },
+        {
+          "chapter": 4,
+          "verse": 14,
+          "name": "Marc 4:14",
+          "text": "Le semeur s\u00e8me la parole. "
+        },
+        {
+          "chapter": 4,
+          "verse": 15,
+          "name": "Marc 4:15",
+          "text": "Et ce sont ici ceux qui sont le long du chemin, l\u00e0 o\u00f9 la parole est sem\u00e9e\u202f; et quand ils ont entendu, Satan vient aussit\u00f4t et ravit la parole sem\u00e9e en eux\u2009. "
+        },
+        {
+          "chapter": 4,
+          "verse": 16,
+          "name": "Marc 4:16",
+          "text": "Et pareillement, ceux qui sont sem\u00e9s sur les endroits rocailleux, ce sont ceux qui, quand ils ont entendu la parole, la re\u00e7oivent aussit\u00f4t avec joie\u202f; "
+        },
+        {
+          "chapter": 4,
+          "verse": 17,
+          "name": "Marc 4:17",
+          "text": "et ils n\u2019ont pas de racine en eux-m\u00eames, mais ne sont que pour un temps\u202f; puis, quand la tribulation ou la pers\u00e9cution survient \u00e0 cause de la parole, ils sont aussit\u00f4t scandalis\u00e9s. "
+        },
+        {
+          "chapter": 4,
+          "verse": 18,
+          "name": "Marc 4:18",
+          "text": "Et d\u2019autres sont ceux qui sont sem\u00e9s dans les \u00e9pines\u00a0: ce sont ceux qui ont entendu la parole\u202f; "
+        },
+        {
+          "chapter": 4,
+          "verse": 19,
+          "name": "Marc 4:19",
+          "text": "et les soucis du si\u00e8cle, et la tromperie des richesses, et les convoitises \u00e0 l\u2019\u00e9gard des autres choses, entrant, \u00e9touffent la parole, et elle est sans fruit. "
+        },
+        {
+          "chapter": 4,
+          "verse": 20,
+          "name": "Marc 4:20",
+          "text": "Et ceux qui sont sem\u00e9s sur la bonne terre, ce sont ceux qui entendent la parole, et la re\u00e7oivent, et portent du fruit\u00a0: l\u2019un 30, et l\u2019un 60, et l\u2019un 100. "
+        },
+        {
+          "chapter": 4,
+          "verse": 21,
+          "name": "Marc 4:21",
+          "text": "Et il leur dit\u00a0:\u2009 La lampe vient-elle pour \u00eatre mise sous le boisseau ou sous le lit\u202f? N\u2019est-ce pas pour \u00eatre mise sur le pied de lampe\u202f? "
+        },
+        {
+          "chapter": 4,
+          "verse": 22,
+          "name": "Marc 4:22",
+          "text": "Car il n\u2019y a rien de secret qui\u2009 ne soit manifest\u00e9, et rien de cach\u00e9 n\u2019arrive, si ce n\u2019est afin de venir en \u00e9vidence. "
+        },
+        {
+          "chapter": 4,
+          "verse": 23,
+          "name": "Marc 4:23",
+          "text": "Si quelqu\u2019un a des oreilles pour entendre, qu\u2019il entende. "
+        },
+        {
+          "chapter": 4,
+          "verse": 24,
+          "name": "Marc 4:24",
+          "text": "Et il leur dit\u00a0: Prenez garde \u00e0 ce que vous entendez\u00a0: de la mesure dont vous mesurerez il vous sera mesur\u00e9\u202f; et \u00e0 vous [qui entendez], il sera ajout\u00e9\u202f; "
+        },
+        {
+          "chapter": 4,
+          "verse": 25,
+          "name": "Marc 4:25",
+          "text": "car \u00e0 quiconque\u2009 a, il sera donn\u00e9\u202f; et \u00e0 celui qui n\u2019a pas, cela m\u00eame qu\u2019il a sera \u00f4t\u00e9.  "
+        },
+        {
+          "chapter": 4,
+          "verse": 26,
+          "name": "Marc 4:26",
+          "text": "  Il dit aussi\u00a0: Ainsi est le royaume de Dieu\u00a0: c\u2019est comme si un homme jetait de la semence sur la terre, "
+        },
+        {
+          "chapter": 4,
+          "verse": 27,
+          "name": "Marc 4:27",
+          "text": "et dormait et se levait de nuit et de jour, et que la semence germe et croisse sans qu\u2019il sache comment. "
+        },
+        {
+          "chapter": 4,
+          "verse": 28,
+          "name": "Marc 4:28",
+          "text": "\u2009La terre produit spontan\u00e9ment du fruit, premi\u00e8rement l\u2019herbe, ensuite l\u2019\u00e9pi, et puis le plein froment dans l\u2019\u00e9pi\u202f; "
+        },
+        {
+          "chapter": 4,
+          "verse": 29,
+          "name": "Marc 4:29",
+          "text": "et quand le fruit est produit, on y met aussit\u00f4t la faucille, parce que la moisson est arriv\u00e9e.  "
+        },
+        {
+          "chapter": 4,
+          "verse": 30,
+          "name": "Marc 4:30",
+          "text": "  Il disait aussi\u00a0: Comment comparerons-nous le royaume de Dieu, ou par quelle parabole le repr\u00e9senterons-nous\u202f? "
+        },
+        {
+          "chapter": 4,
+          "verse": 31,
+          "name": "Marc 4:31",
+          "text": "Il est semblable \u00e0 un grain de moutarde, qui, lorsqu\u2019il est sem\u00e9 sur la terre, est la plus petite de toutes les semences qui sont sur la terre\u202f; "
+        },
+        {
+          "chapter": 4,
+          "verse": 32,
+          "name": "Marc 4:32",
+          "text": "et apr\u00e8s qu\u2019il est sem\u00e9, il monte et devient plus grand que toutes les herbes, et jette de grandes branches, de sorte que les oiseaux du ciel peuvent demeurer sous son ombre. "
+        },
+        {
+          "chapter": 4,
+          "verse": 33,
+          "name": "Marc 4:33",
+          "text": "Et par plusieurs paraboles de cette sorte, il leur annon\u00e7ait la parole, selon qu\u2019ils pouvaient l\u2019entendre\u202f; "
+        },
+        {
+          "chapter": 4,
+          "verse": 34,
+          "name": "Marc 4:34",
+          "text": "mais il ne leur parlait pas sans parabole\u202f; et en particulier il interpr\u00e9tait tout \u00e0 ses disciples.  "
+        },
+        {
+          "chapter": 4,
+          "verse": 35,
+          "name": "Marc 4:35",
+          "text": "  Et en ce jour-l\u00e0, le soir \u00e9tant venu, il leur dit\u00a0: Passons \u00e0 l\u2019autre rive. "
+        },
+        {
+          "chapter": 4,
+          "verse": 36,
+          "name": "Marc 4:36",
+          "text": "Et ayant renvoy\u00e9 la foule, ils le prennent dans un bateau, comme il \u00e9tait\u202f; et d\u2019autres bateaux aussi \u00e9taient avec lui. "
+        },
+        {
+          "chapter": 4,
+          "verse": 37,
+          "name": "Marc 4:37",
+          "text": "Et il se l\u00e8ve un grand tourbillon de vent, et les vagues se jetaient dans le bateau, de sorte qu\u2019il s\u2019emplissait d\u00e9j\u00e0. "
+        },
+        {
+          "chapter": 4,
+          "verse": 38,
+          "name": "Marc 4:38",
+          "text": "Et il \u00e9tait, lui, \u00e0 la poupe, dormant sur un oreiller\u202f; et ils le r\u00e9veillent et lui disent\u00a0: Ma\u00eetre, ne te mets-tu pas en peine que nous p\u00e9rissions\u202f? "
+        },
+        {
+          "chapter": 4,
+          "verse": 39,
+          "name": "Marc 4:39",
+          "text": "Et s\u2019\u00e9tant r\u00e9veill\u00e9, il reprit le vent, et dit \u00e0 la mer\u00a0: Fais silence, tais-toi\u202f! Et le vent tomba, et il se fit un grand calme. "
+        },
+        {
+          "chapter": 4,
+          "verse": 40,
+          "name": "Marc 4:40",
+          "text": "Et il leur dit\u00a0: Pourquoi \u00eates-vous ainsi craintifs\u202f? Comment n\u2019avez-vous pas de foi\u202f? "
+        },
+        {
+          "chapter": 4,
+          "verse": 41,
+          "name": "Marc 4:41",
+          "text": "Et ils furent saisis d\u2019une grande peur, et ils dirent entre eux\u00a0: Qui donc est celui-ci, que le vent m\u00eame et la mer lui ob\u00e9issent\u202f?   "
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "name": "Marc 5",
+      "verses": [
+        {
+          "chapter": 5,
+          "verse": 1,
+          "name": "Marc 5:1",
+          "text": "Et ils arriv\u00e8rent \u00e0 l\u2019autre rive de la mer, dans le pays des Gadar\u00e9niens. "
+        },
+        {
+          "chapter": 5,
+          "verse": 2,
+          "name": "Marc 5:2",
+          "text": "Et aussit\u00f4t, comme il sortait du bateau\u2009, un homme poss\u00e9d\u00e9 d\u2019un esprit immonde, "
+        },
+        {
+          "chapter": 5,
+          "verse": 3,
+          "name": "Marc 5:3",
+          "text": "[et] qui avait sa demeure dans les s\u00e9pulcres, sortant des s\u00e9pulcres, le rencontra\u202f; et personne ne pouvait le lier, pas m\u00eame avec des cha\u00eenes\u202f; "
+        },
+        {
+          "chapter": 5,
+          "verse": 4,
+          "name": "Marc 5:4",
+          "text": "car souvent,\u2009 quand il avait \u00e9t\u00e9 li\u00e9 de fers aux pieds et de cha\u00eenes, il avait rompu\u2009 les cha\u00eenes et mis les fers en pi\u00e8ces, et personne ne pouvait le dompter. "
+        },
+        {
+          "chapter": 5,
+          "verse": 5,
+          "name": "Marc 5:5",
+          "text": "Et il \u00e9tait continuellement, de nuit et de jour, dans les s\u00e9pulcres et dans les montagnes, criant et se meurtrissant avec des pierres. "
+        },
+        {
+          "chapter": 5,
+          "verse": 6,
+          "name": "Marc 5:6",
+          "text": "Et voyant J\u00e9sus de loin, il courut et se prosterna devant lui\u202f; "
+        },
+        {
+          "chapter": 5,
+          "verse": 7,
+          "name": "Marc 5:7",
+          "text": "et, criant avec une voix forte, il dit\u00a0: Qu\u2019y a-t-il entre moi et toi, J\u00e9sus, Fils du Dieu Tr\u00e8s-haut\u202f? Je t\u2019adjure par Dieu, ne me tourmente pas. "
+        },
+        {
+          "chapter": 5,
+          "verse": 8,
+          "name": "Marc 5:8",
+          "text": "Car il lui disait\u00a0: Sors de cet homme, esprit immonde\u202f! "
+        },
+        {
+          "chapter": 5,
+          "verse": 9,
+          "name": "Marc 5:9",
+          "text": "Et il lui demanda\u00a0: Quel est ton nom\u202f? Et il lui dit\u2009\u00a0: J\u2019ai nom L\u00e9gion, car nous sommes plusieurs. "
+        },
+        {
+          "chapter": 5,
+          "verse": 10,
+          "name": "Marc 5:10",
+          "text": "Et il le priait instamment pour qu\u2019il ne les envoie pas hors du pays. "
+        },
+        {
+          "chapter": 5,
+          "verse": 11,
+          "name": "Marc 5:11",
+          "text": "Et il y avait l\u00e0, vers la montagne, un grand troupeau de pourceaux qui paissait. "
+        },
+        {
+          "chapter": 5,
+          "verse": 12,
+          "name": "Marc 5:12",
+          "text": "Et ils le pri\u00e8rent, disant\u00a0: Envoie-nous dans les pourceaux, afin que nous entrions en eux. "
+        },
+        {
+          "chapter": 5,
+          "verse": 13,
+          "name": "Marc 5:13",
+          "text": "Et aussit\u00f4t J\u00e9sus le leur permit. Et les esprits immondes, sortant, entr\u00e8rent dans les pourceaux, et le troupeau se rua du haut de la c\u00f4te dans la mer\u202f; [or ils \u00e9taient] environ 2\u202f000\u202f; et ils furent \u00e9touff\u00e9s dans la mer. "
+        },
+        {
+          "chapter": 5,
+          "verse": 14,
+          "name": "Marc 5:14",
+          "text": "Et ceux qui les\u2009 paissaient s\u2019enfuirent, et port\u00e8rent la nouvelle dans la ville et dans les campagnes. Et ils sortirent pour voir ce qui \u00e9tait arriv\u00e9\u202f; "
+        },
+        {
+          "chapter": 5,
+          "verse": 15,
+          "name": "Marc 5:15",
+          "text": "et ils viennent vers J\u00e9sus, et voient le d\u00e9moniaque, assis,\u2009 v\u00eatu, et dans son bon sens, celui qui avait L\u00e9gion\u202f; et ils eurent peur. "
+        },
+        {
+          "chapter": 5,
+          "verse": 16,
+          "name": "Marc 5:16",
+          "text": "Et ceux qui avaient vu [ce qui s\u2019\u00e9tait pass\u00e9], leur racont\u00e8rent ce qui \u00e9tait arriv\u00e9 au d\u00e9moniaque et ce qui concernait les pourceaux\u202f; "
+        },
+        {
+          "chapter": 5,
+          "verse": 17,
+          "name": "Marc 5:17",
+          "text": "et ils se mirent \u00e0 le prier de s\u2019en aller de leur territoire. "
+        },
+        {
+          "chapter": 5,
+          "verse": 18,
+          "name": "Marc 5:18",
+          "text": "Et comme il montait dans le bateau, celui qui avait \u00e9t\u00e9 d\u00e9moniaque le pria [de permettre] qu\u2019il soit avec lui. "
+        },
+        {
+          "chapter": 5,
+          "verse": 19,
+          "name": "Marc 5:19",
+          "text": "Et il ne le lui permit pas, mais lui dit\u00a0: Va dans ta maison, vers les tiens, et raconte-leur tout ce que le Seigneur t\u2019a fait, et [comment] il a us\u00e9 de mis\u00e9ricorde envers toi. "
+        },
+        {
+          "chapter": 5,
+          "verse": 20,
+          "name": "Marc 5:20",
+          "text": "Et il s\u2019en alla, et se mit \u00e0 publier en D\u00e9capolis tout ce que J\u00e9sus lui avait fait\u202f; et tous s\u2019en \u00e9tonnaient.  "
+        },
+        {
+          "chapter": 5,
+          "verse": 21,
+          "name": "Marc 5:21",
+          "text": "  Et J\u00e9sus, ayant encore repass\u00e9 \u00e0 l\u2019autre rive, dans le bateau, une grande foule se rassembla aupr\u00e8s de lui\u202f; et il \u00e9tait au bord de la mer. "
+        },
+        {
+          "chapter": 5,
+          "verse": 22,
+          "name": "Marc 5:22",
+          "text": "Et\u2009 un des chefs de synagogue, nomm\u00e9 Ja\u00efrus, vient\u202f; et le voyant, il se jette \u00e0 ses pieds\u202f; "
+        },
+        {
+          "chapter": 5,
+          "verse": 23,
+          "name": "Marc 5:23",
+          "text": "et il le suppliait instamment, disant\u00a0: Ma fille est \u00e0 l\u2019extr\u00e9mit\u00e9\u202f; [je te prie] de venir et de lui imposer les mains, afin qu\u2019elle soit sauv\u00e9e, et qu\u2019elle vive. "
+        },
+        {
+          "chapter": 5,
+          "verse": 24,
+          "name": "Marc 5:24",
+          "text": "Et il s\u2019en alla avec lui\u202f; et une grande foule le suivit, et elle le pressait.  "
+        },
+        {
+          "chapter": 5,
+          "verse": 25,
+          "name": "Marc 5:25",
+          "text": "  Et une femme qui avait une perte de sang depuis douze ans, "
+        },
+        {
+          "chapter": 5,
+          "verse": 26,
+          "name": "Marc 5:26",
+          "text": "et qui avait beaucoup souffert d\u2019un grand nombre de m\u00e9decins, et avait d\u00e9pens\u00e9 tout son bien, et n\u2019en avait retir\u00e9 aucun profit, mais plut\u00f4t allait en empirant, "
+        },
+        {
+          "chapter": 5,
+          "verse": 27,
+          "name": "Marc 5:27",
+          "text": "ayant entendu parler de J\u00e9sus, vint dans la foule par-derri\u00e8re, et toucha son v\u00eatement\u202f; "
+        },
+        {
+          "chapter": 5,
+          "verse": 28,
+          "name": "Marc 5:28",
+          "text": "car elle disait\u00a0: Si je touche, ne serait-ce que ses v\u00eatements, je serai gu\u00e9rie. "
+        },
+        {
+          "chapter": 5,
+          "verse": 29,
+          "name": "Marc 5:29",
+          "text": "Et aussit\u00f4t son flux de sang tarit\u202f; et elle connut en son corps qu\u2019elle \u00e9tait gu\u00e9rie du fl\u00e9au. "
+        },
+        {
+          "chapter": 5,
+          "verse": 30,
+          "name": "Marc 5:30",
+          "text": "Et aussit\u00f4t J\u00e9sus, connaissant en lui-m\u00eame la puissance qui \u00e9tait sortie de lui, se retournant dans la foule, dit\u00a0: Qui a touch\u00e9 mes v\u00eatements\u202f? "
+        },
+        {
+          "chapter": 5,
+          "verse": 31,
+          "name": "Marc 5:31",
+          "text": "Et ses disciples lui dirent\u00a0: Tu vois la foule qui te presse, et tu dis\u00a0: Qui m\u2019a touch\u00e9\u202f? "
+        },
+        {
+          "chapter": 5,
+          "verse": 32,
+          "name": "Marc 5:32",
+          "text": "Et il regardait tout \u00e0 l\u2019entour pour voir celle qui avait fait cela. "
+        },
+        {
+          "chapter": 5,
+          "verse": 33,
+          "name": "Marc 5:33",
+          "text": "Et la femme, effray\u00e9e et tremblante, sachant ce qui\u2009 lui \u00e9tait arriv\u00e9, vint et se jeta devant lui, et lui d\u00e9clara toute la v\u00e9rit\u00e9. "
+        },
+        {
+          "chapter": 5,
+          "verse": 34,
+          "name": "Marc 5:34",
+          "text": "Et il lui dit\u00a0: [Ma] fille, ta foi t\u2019a gu\u00e9rie\u202f; va en paix, et sois gu\u00e9rie de ton fl\u00e9au.  "
+        },
+        {
+          "chapter": 5,
+          "verse": 35,
+          "name": "Marc 5:35",
+          "text": "  Comme il parlait encore, il vient des gens de chez le chef de synagogue, disant\u00a0: Ta fille est morte\u202f; pourquoi tourmentes-tu encore le ma\u00eetre\u202f? "
+        },
+        {
+          "chapter": 5,
+          "verse": 36,
+          "name": "Marc 5:36",
+          "text": "Et J\u00e9sus, ayant entendu la parole qui avait \u00e9t\u00e9 dite, dit aussit\u00f4t au chef de synagogue\u00a0: Ne crains pas, crois seulement. "
+        },
+        {
+          "chapter": 5,
+          "verse": 37,
+          "name": "Marc 5:37",
+          "text": "Et il ne permit \u00e0 personne de le suivre, sinon \u00e0 Pierre et \u00e0 Jacques et \u00e0 Jean le fr\u00e8re de Jacques. "
+        },
+        {
+          "chapter": 5,
+          "verse": 38,
+          "name": "Marc 5:38",
+          "text": "Et il vient \u00e0 la maison du chef de synagogue\u202f; et il voit le tumulte, et ceux qui pleuraient et jetaient de grands cris. "
+        },
+        {
+          "chapter": 5,
+          "verse": 39,
+          "name": "Marc 5:39",
+          "text": "Et \u00e9tant entr\u00e9, il leur dit\u00a0: Pourquoi faites-vous ce tumulte, et pourquoi pleurez-vous\u202f? L\u2019enfant n\u2019est pas morte, mais elle dort. "
+        },
+        {
+          "chapter": 5,
+          "verse": 40,
+          "name": "Marc 5:40",
+          "text": "Et ils se riaient de lui. Mais les ayant tous mis dehors, il prend le p\u00e8re de l\u2019enfant et la m\u00e8re, et ceux qui \u00e9taient avec lui, et entre l\u00e0 o\u00f9 l\u2019enfant \u00e9tait couch\u00e9e. "
+        },
+        {
+          "chapter": 5,
+          "verse": 41,
+          "name": "Marc 5:41",
+          "text": "Et ayant pris la main de l\u2019enfant, il lui dit\u00a0: Talitha coumi\u202f; ce qui, interpr\u00e9t\u00e9, est\u00a0: Jeune fille, je te dis, l\u00e8ve-toi. "
+        },
+        {
+          "chapter": 5,
+          "verse": 42,
+          "name": "Marc 5:42",
+          "text": "Et aussit\u00f4t la jeune fille se leva et marcha, car elle avait douze ans\u202f; et ils furent transport\u00e9s d\u2019une grande admiration. "
+        },
+        {
+          "chapter": 5,
+          "verse": 43,
+          "name": "Marc 5:43",
+          "text": "Et il leur enjoignit fort que personne ne le sache\u202f; et il dit qu\u2019on lui donne \u00e0 manger.   "
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "name": "Marc 6",
+      "verses": [
+        {
+          "chapter": 6,
+          "verse": 1,
+          "name": "Marc 6:1",
+          "text": "Et il sortit de l\u00e0, et vint dans son pays\u202f; et ses disciples le suivent. "
+        },
+        {
+          "chapter": 6,
+          "verse": 2,
+          "name": "Marc 6:2",
+          "text": "Et le sabbat \u00e9tant venu, il se mit \u00e0 enseigner dans la synagogue\u202f; et plusieurs, l\u2019ayant entendu, \u00e9taient dans l\u2019\u00e9tonnement, disant\u00a0: D\u2019o\u00f9 [viennent] ces choses \u00e0 celui-ci\u202f? Et quelle est cette sagesse qui lui est donn\u00e9e, et [d\u2019o\u00f9 vient] que de tels miracles s\u2019op\u00e8rent par ses mains\u202f? "
+        },
+        {
+          "chapter": 6,
+          "verse": 3,
+          "name": "Marc 6:3",
+          "text": "Celui-ci n\u2019est-il pas le charpentier, le fils de Marie, et le fr\u00e8re de Jacques et de Joses et de Jude et de Simon\u202f; et ses s\u0153urs ne sont-elles pas ici aupr\u00e8s de nous\u202f? Et ils \u00e9taient scandalis\u00e9s en lui. "
+        },
+        {
+          "chapter": 6,
+          "verse": 4,
+          "name": "Marc 6:4",
+          "text": "Et J\u00e9sus leur dit\u00a0: Un proph\u00e8te n\u2019est pas sans honneur, si ce n\u2019est dans son pays et parmi ses parents et dans sa maison. "
+        },
+        {
+          "chapter": 6,
+          "verse": 5,
+          "name": "Marc 6:5",
+          "text": "Et il ne put faire l\u00e0 aucun miracle, sinon qu\u2019il imposa les mains \u00e0 un petit nombre d\u2019infirmes, et les gu\u00e9rit. "
+        },
+        {
+          "chapter": 6,
+          "verse": 6,
+          "name": "Marc 6:6",
+          "text": "Et il s\u2019\u00e9tonnait de leur incr\u00e9dulit\u00e9\u202f; et il visitait l\u2019un apr\u00e8s l\u2019autre les villages \u00e0 la ronde, en enseignant.  "
+        },
+        {
+          "chapter": 6,
+          "verse": 7,
+          "name": "Marc 6:7",
+          "text": "  Et il appelle les douze\u202f; et il se mit \u00e0 les envoyer deux \u00e0 deux, et leur donna autorit\u00e9 sur les esprits\u2009 immondes. "
+        },
+        {
+          "chapter": 6,
+          "verse": 8,
+          "name": "Marc 6:8",
+          "text": "Et il leur commanda de ne rien prendre pour le chemin, si ce n\u2019est un b\u00e2ton seulement, ni sac, ni pain, ni monnaie dans leur ceinture, "
+        },
+        {
+          "chapter": 6,
+          "verse": 9,
+          "name": "Marc 6:9",
+          "text": "mais d\u2019\u00eatre chauss\u00e9s de sandales\u202f; et ne portez pas deux tuniques. "
+        },
+        {
+          "chapter": 6,
+          "verse": 10,
+          "name": "Marc 6:10",
+          "text": "Et il leur dit\u00a0: Partout o\u00f9 vous entrerez dans une maison, demeurez-y jusqu\u2019\u00e0 ce que vous partiez de l\u00e0\u202f; "
+        },
+        {
+          "chapter": 6,
+          "verse": 11,
+          "name": "Marc 6:11",
+          "text": "et tous ceux qui ne vous recevront pas et ne vous \u00e9couteront pas, quand vous partirez de l\u00e0, secouez la poussi\u00e8re\u2009 de dessous vos pieds, pour leur servir de t\u00e9moignage\u2009. "
+        },
+        {
+          "chapter": 6,
+          "verse": 12,
+          "name": "Marc 6:12",
+          "text": "Et \u00e9tant partis, ils pr\u00each\u00e8rent qu\u2019on se repente, "
+        },
+        {
+          "chapter": 6,
+          "verse": 13,
+          "name": "Marc 6:13",
+          "text": "et chass\u00e8rent beaucoup de d\u00e9mons, et oignirent d\u2019huile beaucoup d\u2019infirmes et les gu\u00e9rirent.  "
+        },
+        {
+          "chapter": 6,
+          "verse": 14,
+          "name": "Marc 6:14",
+          "text": "  Et le roi H\u00e9rode entendit parler [de lui], car son nom \u00e9tait devenu public\u202f; et il dit\u00a0: Jean le baptiseur est ressuscit\u00e9 d\u2019entre les morts\u202f; et c\u2019est pourquoi les miracles s\u2019op\u00e8rent par lui. "
+        },
+        {
+          "chapter": 6,
+          "verse": 15,
+          "name": "Marc 6:15",
+          "text": "Et d\u2019autres disaient\u00a0: C\u2019est \u00c9lie\u202f; et d\u2019autres disaient\u00a0: C\u2019est un proph\u00e8te, comme un des proph\u00e8tes. "
+        },
+        {
+          "chapter": 6,
+          "verse": 16,
+          "name": "Marc 6:16",
+          "text": "Mais H\u00e9rode, ayant appris [ce qu\u2019il faisait], dit\u00a0: C\u2019est Jean que j\u2019ai fait d\u00e9capiter\u202f; il est ressuscit\u00e9 d\u2019entre les morts. "
+        },
+        {
+          "chapter": 6,
+          "verse": 17,
+          "name": "Marc 6:17",
+          "text": "Car H\u00e9rode lui-m\u00eame avait envoy\u00e9 prendre Jean, et l\u2019avait fait lier dans une prison, \u00e0 cause d\u2019H\u00e9rodias, la femme de Philippe son fr\u00e8re\u202f; car il l\u2019avait \u00e9pous\u00e9e. "
+        },
+        {
+          "chapter": 6,
+          "verse": 18,
+          "name": "Marc 6:18",
+          "text": "Car Jean disait \u00e0 H\u00e9rode\u00a0: Il ne t\u2019est pas permis d\u2019avoir la femme de ton fr\u00e8re. "
+        },
+        {
+          "chapter": 6,
+          "verse": 19,
+          "name": "Marc 6:19",
+          "text": "Et H\u00e9rodias lui en voulait, et aurait d\u00e9sir\u00e9 le faire mourir\u202f; et elle ne pouvait pas, "
+        },
+        {
+          "chapter": 6,
+          "verse": 20,
+          "name": "Marc 6:20",
+          "text": "car H\u00e9rode craignait Jean, le sachant homme juste et saint, et il le gardait soigneusement\u202f; et lorsqu\u2019il l\u2019avait entendu, il faisait beaucoup de choses, et il l\u2019\u00e9coutait volontiers. "
+        },
+        {
+          "chapter": 6,
+          "verse": 21,
+          "name": "Marc 6:21",
+          "text": "Et un jour favorable \u00e9tant venu, lorsque H\u00e9rode, le jour anniversaire de sa naissance, donnait un repas \u00e0 ses grands seigneurs, et aux chiliarques, et aux principaux de la Galil\u00e9e\u202f; "
+        },
+        {
+          "chapter": 6,
+          "verse": 22,
+          "name": "Marc 6:22",
+          "text": "et la fille de cette m\u00eame H\u00e9rodias, \u00e9tant entr\u00e9e et ayant dans\u00e9, plut \u00e0 H\u00e9rode et \u00e0 ceux qui \u00e9taient \u00e0 table avec lui. Et le roi dit \u00e0 la jeune fille\u00a0: Demande-moi tout ce que tu voudras, et je te le donnerai. "
+        },
+        {
+          "chapter": 6,
+          "verse": 23,
+          "name": "Marc 6:23",
+          "text": "Et il lui jura\u00a0: Tout ce que tu me demanderas, je te le donnerai, jusqu\u2019\u00e0 la moiti\u00e9 de mon royaume. "
+        },
+        {
+          "chapter": 6,
+          "verse": 24,
+          "name": "Marc 6:24",
+          "text": "Et elle sortit et dit \u00e0 sa m\u00e8re\u00a0: Que dois-je demander\u202f? Et celle-ci dit\u00a0: La t\u00eate de Jean le baptiseur. "
+        },
+        {
+          "chapter": 6,
+          "verse": 25,
+          "name": "Marc 6:25",
+          "text": "Et aussit\u00f4t elle entra avec empressement vers le roi, et fit sa demande, disant\u00a0: Je veux que sur-le-champ tu me donnes dans un plat la t\u00eate de Jean le baptiseur. "
+        },
+        {
+          "chapter": 6,
+          "verse": 26,
+          "name": "Marc 6:26",
+          "text": "Et le roi en fut tr\u00e8s attrist\u00e9, mais, \u00e0 cause des serments et de ceux qui \u00e9taient \u00e0 table avec lui, il ne voulut pas lui manquer de parole. "
+        },
+        {
+          "chapter": 6,
+          "verse": 27,
+          "name": "Marc 6:27",
+          "text": "Et le roi aussit\u00f4t envoya un de ses gardes, et lui commanda d\u2019apporter la t\u00eate de Jean. Et celui-ci, s\u2019en \u00e9tant all\u00e9, le d\u00e9capita dans la prison, "
+        },
+        {
+          "chapter": 6,
+          "verse": 28,
+          "name": "Marc 6:28",
+          "text": "et apporta sa t\u00eate dans un plat, et la donna \u00e0 la jeune fille\u202f; et la jeune fille la donna \u00e0 sa m\u00e8re. "
+        },
+        {
+          "chapter": 6,
+          "verse": 29,
+          "name": "Marc 6:29",
+          "text": "Et ses disciples, l\u2019ayant appris, vinrent et enlev\u00e8rent son corps et le mirent dans un s\u00e9pulcre.  "
+        },
+        {
+          "chapter": 6,
+          "verse": 30,
+          "name": "Marc 6:30",
+          "text": "  Et les ap\u00f4tres se rassemblent aupr\u00e8s de J\u00e9sus\u202f; et ils lui racont\u00e8rent tout\u00a0: et tout ce qu\u2019ils avaient fait, et tout ce qu\u2019ils avaient enseign\u00e9. "
+        },
+        {
+          "chapter": 6,
+          "verse": 31,
+          "name": "Marc 6:31",
+          "text": "Et il leur dit\u00a0: Venez \u00e0 l\u2019\u00e9cart vous-m\u00eames dans un lieu d\u00e9sert, et reposez-vous un peu\u202f; car il y avait beaucoup de gens qui allaient et qui venaient, et ils n\u2019avaient pas m\u00eame le loisir de manger. "
+        },
+        {
+          "chapter": 6,
+          "verse": 32,
+          "name": "Marc 6:32",
+          "text": "Et ils s\u2019en all\u00e8rent dans un bateau en un lieu d\u00e9sert, \u00e0 l\u2019\u00e9cart. "
+        },
+        {
+          "chapter": 6,
+          "verse": 33,
+          "name": "Marc 6:33",
+          "text": "Et plusieurs les virent qui s\u2019en allaient, et les reconnurent, et accoururent l\u00e0, \u00e0 pied, de toutes les villes, et arriv\u00e8rent avant eux, [et se rassembl\u00e8rent aupr\u00e8s de lui].  "
+        },
+        {
+          "chapter": 6,
+          "verse": 34,
+          "name": "Marc 6:34",
+          "text": "  Et J\u00e9sus, \u00e9tant sorti, vit une grande foule\u202f; et il fut \u00e9mu de compassion envers eux, parce qu\u2019ils \u00e9taient comme des brebis qui n\u2019ont pas de berger\u202f; et il se mit \u00e0 leur enseigner beaucoup de choses. "
+        },
+        {
+          "chapter": 6,
+          "verse": 35,
+          "name": "Marc 6:35",
+          "text": "Et comme l\u2019heure \u00e9tait d\u00e9j\u00e0 fort avanc\u00e9e, ses disciples venant \u00e0 lui, disent\u2009\u00a0: Le lieu est d\u00e9sert et l\u2019heure est d\u00e9j\u00e0 fort avanc\u00e9e, "
+        },
+        {
+          "chapter": 6,
+          "verse": 36,
+          "name": "Marc 6:36",
+          "text": "renvoie-les, afin qu\u2019ils s\u2019en aillent dans les campagnes et les villages d\u2019alentour, et qu\u2019ils s\u2019ach\u00e8tent du pain\u202f; car ils n\u2019ont rien \u00e0 manger. "
+        },
+        {
+          "chapter": 6,
+          "verse": 37,
+          "name": "Marc 6:37",
+          "text": "Et lui, r\u00e9pondant, leur dit\u00a0: Vous, donnez-leur \u00e0 manger. Et ils lui disent\u00a0: Irons-nous acheter pour 200 deniers de pain, et leur donnerons-nous \u00e0 manger\u202f? "
+        },
+        {
+          "chapter": 6,
+          "verse": 38,
+          "name": "Marc 6:38",
+          "text": "Mais il leur dit\u00a0: Combien de pains avez-vous\u202f? Allez et regardez. Et quand ils le surent, ils disent\u00a0: Cinq, et deux poissons. "
+        },
+        {
+          "chapter": 6,
+          "verse": 39,
+          "name": "Marc 6:39",
+          "text": "Et il leur commanda de les faire tous asseoir par troupes sur l\u2019herbe verte. "
+        },
+        {
+          "chapter": 6,
+          "verse": 40,
+          "name": "Marc 6:40",
+          "text": "Et ils s\u2019assirent en rangs, les uns de 100, et les autres de 50. "
+        },
+        {
+          "chapter": 6,
+          "verse": 41,
+          "name": "Marc 6:41",
+          "text": "Et ayant pris les cinq pains et les deux poissons, et regardant vers le ciel, il b\u00e9nit, et rompit les pains et les donna \u00e0 ses disciples, afin qu\u2019ils les mettent devant eux\u202f; et il partagea les deux poissons entre tous. "
+        },
+        {
+          "chapter": 6,
+          "verse": 42,
+          "name": "Marc 6:42",
+          "text": "Et ils mang\u00e8rent tous, et furent rassasi\u00e9s. "
+        },
+        {
+          "chapter": 6,
+          "verse": 43,
+          "name": "Marc 6:43",
+          "text": "Et ils ramass\u00e8rent des morceaux douze paniers pleins, et des restes des poissons. "
+        },
+        {
+          "chapter": 6,
+          "verse": 44,
+          "name": "Marc 6:44",
+          "text": "Et ceux qui avaient mang\u00e9 les pains \u00e9taient 5\u202f000 hommes.  "
+        },
+        {
+          "chapter": 6,
+          "verse": 45,
+          "name": "Marc 6:45",
+          "text": "  Et aussit\u00f4t il contraignit ses disciples de monter dans le bateau, et d\u2019aller devant [lui] \u00e0 l\u2019autre rive, vers Bethsa\u00efda, tandis qu\u2019il renvoyait la foule. "
+        },
+        {
+          "chapter": 6,
+          "verse": 46,
+          "name": "Marc 6:46",
+          "text": "Et leur ayant donn\u00e9 cong\u00e9, il s\u2019en alla sur une montagne pour prier.  "
+        },
+        {
+          "chapter": 6,
+          "verse": 47,
+          "name": "Marc 6:47",
+          "text": "  Et le soir \u00e9tant venu, le bateau \u00e9tait au milieu de la mer, et lui, seul \u00e0 terre. "
+        },
+        {
+          "chapter": 6,
+          "verse": 48,
+          "name": "Marc 6:48",
+          "text": "Et les voyant se tourmenter \u00e0 ramer, car le vent leur \u00e9tait contraire,\u2009 vers la quatri\u00e8me veille de la nuit, il vient vers eux, marchant sur la mer\u202f; et il voulait passer \u00e0 c\u00f4t\u00e9 d\u2019eux. "
+        },
+        {
+          "chapter": 6,
+          "verse": 49,
+          "name": "Marc 6:49",
+          "text": "Mais eux, le voyant marcher sur la mer, crurent que c\u2019\u00e9tait un fant\u00f4me, et ils pouss\u00e8rent des cris\u202f; "
+        },
+        {
+          "chapter": 6,
+          "verse": 50,
+          "name": "Marc 6:50",
+          "text": "car ils le virent tous, et ils furent troubl\u00e9s. Et aussit\u00f4t il parla avec eux, et leur dit\u00a0: Ayez bon courage\u202f; c\u2019est moi\u202f; n\u2019ayez point de peur. "
+        },
+        {
+          "chapter": 6,
+          "verse": 51,
+          "name": "Marc 6:51",
+          "text": "Et il monta vers eux dans le bateau, et le vent tomba. Et ils furent excessivement\u2009 frapp\u00e9s\u2009 et \u00e9tonn\u00e9s en eux-m\u00eames\u202f; "
+        },
+        {
+          "chapter": 6,
+          "verse": 52,
+          "name": "Marc 6:52",
+          "text": "car ils n\u2019avaient pas \u00e9t\u00e9 rendus intelligents par les pains, car leur c\u0153ur \u00e9tait endurci.  "
+        },
+        {
+          "chapter": 6,
+          "verse": 53,
+          "name": "Marc 6:53",
+          "text": "  Et ayant pass\u00e9 \u00e0 l\u2019autre rive, ils vinrent dans la contr\u00e9e de G\u00e9n\u00e9sareth, et ils abord\u00e8rent. "
+        },
+        {
+          "chapter": 6,
+          "verse": 54,
+          "name": "Marc 6:54",
+          "text": "Et comme ils sortaient du bateau, ils le reconnurent aussit\u00f4t\u202f; "
+        },
+        {
+          "chapter": 6,
+          "verse": 55,
+          "name": "Marc 6:55",
+          "text": "et ils coururent par tout le pays d\u2019alentour, et se mirent \u00e0 apporter de tous c\u00f4t\u00e9s dans de petits lits ceux qui se portaient mal, l\u00e0 o\u00f9 ils entendaient dire qu\u2019il \u00e9tait. "
+        },
+        {
+          "chapter": 6,
+          "verse": 56,
+          "name": "Marc 6:56",
+          "text": "Et o\u00f9 que ce soit qu\u2019il entrait, dans les villages, ou dans les villes, ou dans les campagnes, ils pla\u00e7aient les infirmes dans les march\u00e9s et le priaient de les laisser toucher ne serait-ce que le bord de son v\u00eatement\u202f; et tous ceux qui le touchaient \u00e9taient gu\u00e9ris.   "
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "name": "Marc 7",
+      "verses": [
+        {
+          "chapter": 7,
+          "verse": 1,
+          "name": "Marc 7:1",
+          "text": "Et les pharisiens et quelques-uns des scribes, qui \u00e9taient venus de J\u00e9rusalem, s\u2019assemblent aupr\u00e8s de lui. "
+        },
+        {
+          "chapter": 7,
+          "verse": 2,
+          "name": "Marc 7:2",
+          "text": "Et voyant quelques-uns de ses disciples mangeant du pain avec des mains souill\u00e9es, c\u2019est-\u00e0-dire non lav\u00e9es\u2009\u2026\u202f; "
+        },
+        {
+          "chapter": 7,
+          "verse": 3,
+          "name": "Marc 7:3",
+          "text": "car les pharisiens et tous les Juifs ne mangent pas qu\u2019ils ne lavent soigneusement leurs mains, retenant la tradition des anciens\u202f; "
+        },
+        {
+          "chapter": 7,
+          "verse": 4,
+          "name": "Marc 7:4",
+          "text": "et [\u00e9tant de retour] du march\u00e9, ils ne mangent pas qu\u2019ils ne soient lav\u00e9s. Et il y a beaucoup d\u2019autres choses qu\u2019ils ont re\u00e7ues traditionnellement pour les observer, [comme] de laver les coupes,\u2009 les pots,\u2009 les vases d\u2019airain, et les lits. "
+        },
+        {
+          "chapter": 7,
+          "verse": 5,
+          "name": "Marc 7:5",
+          "text": "\u2013 Sur cela, les pharisiens et les scribes l\u2019interrogent, [disant]\u00a0: Pourquoi tes disciples ne marchent-ils pas selon la tradition des anciens, mais mangent-ils du pain avec des mains souill\u00e9es\u202f? "
+        },
+        {
+          "chapter": 7,
+          "verse": 6,
+          "name": "Marc 7:6",
+          "text": "Mais lui, r\u00e9pondant, leur dit\u00a0: \u00c9sa\u00efe a bien proph\u00e9tis\u00e9 de vous, hypocrites\u202f; comme il est \u00e9crit\u00a0: \u00ab\u00a0Ce peuple-ci m\u2019honore des l\u00e8vres, mais leur c\u0153ur est fort \u00e9loign\u00e9 de moi\u202f; "
+        },
+        {
+          "chapter": 7,
+          "verse": 7,
+          "name": "Marc 7:7",
+          "text": "mais ils m\u2019honorent en vain, enseignant, comme doctrines, des commandements d\u2019hommes\u00a0\u00bb. "
+        },
+        {
+          "chapter": 7,
+          "verse": 8,
+          "name": "Marc 7:8",
+          "text": "Car, laissant le commandement de Dieu, vous observez la tradition des hommes, de laver les pots et les coupes\u202f; et vous faites beaucoup d\u2019autres choses semblables. "
+        },
+        {
+          "chapter": 7,
+          "verse": 9,
+          "name": "Marc 7:9",
+          "text": "Et il leur dit\u00a0: Vous annulez bien le commandement de Dieu, afin de garder votre tradition. "
+        },
+        {
+          "chapter": 7,
+          "verse": 10,
+          "name": "Marc 7:10",
+          "text": "Car Mo\u00efse a dit\u00a0: \u00ab\u00a0Honore ton p\u00e8re et ta m\u00e8re\u00a0\u00bb\u202f; et\u00a0: \u00ab\u00a0que celui qui m\u00e9dira de p\u00e8re ou de m\u00e8re, meure de mort\u00a0\u00bb\u202f; "
+        },
+        {
+          "chapter": 7,
+          "verse": 11,
+          "name": "Marc 7:11",
+          "text": "mais vous, vous dites\u00a0: Si un homme dit \u00e0 son p\u00e8re ou \u00e0 sa m\u00e8re\u00a0: Tout ce dont tu pourrais tirer profit de ma part est corban, c\u2019est-\u00e0-dire don\u2026 "
+        },
+        {
+          "chapter": 7,
+          "verse": 12,
+          "name": "Marc 7:12",
+          "text": "Et vous ne lui permettez plus de rien faire pour son p\u00e8re ou pour sa m\u00e8re, "
+        },
+        {
+          "chapter": 7,
+          "verse": 13,
+          "name": "Marc 7:13",
+          "text": "annulant la parole de Dieu par votre tradition que vous vous \u00eates transmise [les uns aux autres]\u202f; et vous faites beaucoup de choses semblables. "
+        },
+        {
+          "chapter": 7,
+          "verse": 14,
+          "name": "Marc 7:14",
+          "text": "Et ayant de nouveau appel\u00e9 la foule, il leur dit\u00a0: \u00c9coutez-moi, vous tous, et comprenez\u00a0: "
+        },
+        {
+          "chapter": 7,
+          "verse": 15,
+          "name": "Marc 7:15",
+          "text": "Il n\u2019y a rien en dehors de l\u2019homme, qui, entrant au-dedans de lui, puisse le souiller\u202f; mais les choses qui sortent de lui, ce sont celles qui souillent l\u2019homme. "
+        },
+        {
+          "chapter": 7,
+          "verse": 16,
+          "name": "Marc 7:16",
+          "text": "Si quelqu\u2019un a des oreilles pour entendre, qu\u2019il entende.  "
+        },
+        {
+          "chapter": 7,
+          "verse": 17,
+          "name": "Marc 7:17",
+          "text": "  Et quand il fut entr\u00e9 dans la maison, [s\u2019\u00e9tant retir\u00e9] d\u2019avec la foule, ses disciples l\u2019interrog\u00e8rent touchant cette parabole. "
+        },
+        {
+          "chapter": 7,
+          "verse": 18,
+          "name": "Marc 7:18",
+          "text": "Et il leur dit\u00a0: Vous aussi, \u00eates-vous ainsi sans intelligence\u202f? N\u2019entendez-vous pas que tout ce qui est de dehors, entrant dans l\u2019homme, ne peut pas le souiller, "
+        },
+        {
+          "chapter": 7,
+          "verse": 19,
+          "name": "Marc 7:19",
+          "text": "parce que cela n\u2019entre pas dans son c\u0153ur, mais dans son ventre, et s\u2019en va dans les lieux d\u2019aisances, purifiant toutes les viandes\u202f? "
+        },
+        {
+          "chapter": 7,
+          "verse": 20,
+          "name": "Marc 7:20",
+          "text": "Et il dit\u00a0: Ce qui sort de l\u2019homme, c\u2019est l\u00e0 ce qui souille l\u2019homme\u202f; "
+        },
+        {
+          "chapter": 7,
+          "verse": 21,
+          "name": "Marc 7:21",
+          "text": "car du dedans, du c\u0153ur des hommes, sortent les mauvaises pens\u00e9es, les adult\u00e8res, les fornications, les meurtres, les vols, "
+        },
+        {
+          "chapter": 7,
+          "verse": 22,
+          "name": "Marc 7:22",
+          "text": "la cupidit\u00e9, les m\u00e9chancet\u00e9s, la fraude, l\u2019impudicit\u00e9, l\u2019\u0153il m\u00e9chant, les injures, l\u2019orgueil, la folie. "
+        },
+        {
+          "chapter": 7,
+          "verse": 23,
+          "name": "Marc 7:23",
+          "text": "Toutes ces mauvaises choses sortent du dedans et souillent l\u2019homme.  "
+        },
+        {
+          "chapter": 7,
+          "verse": 24,
+          "name": "Marc 7:24",
+          "text": "  Et se levant, il s\u2019en alla de l\u00e0 vers les fronti\u00e8res de Tyr et de Sidon\u202f; et \u00e9tant entr\u00e9 dans une maison, il ne voulait pas que personne le sache\u00a0: et il ne put \u00eatre cach\u00e9\u202f; "
+        },
+        {
+          "chapter": 7,
+          "verse": 25,
+          "name": "Marc 7:25",
+          "text": "car une femme dont la fille avait un esprit immonde, ayant entendu parler de lui, vint et se jeta \u00e0 ses pieds\u202f; "
+        },
+        {
+          "chapter": 7,
+          "verse": 26,
+          "name": "Marc 7:26",
+          "text": "(or la femme \u00e9tait grecque, syroph\u00e9nicienne de race\u202f;) et elle le pria qu\u2019il chasse le d\u00e9mon hors de sa fille. "
+        },
+        {
+          "chapter": 7,
+          "verse": 27,
+          "name": "Marc 7:27",
+          "text": "Et J\u00e9sus lui dit\u00a0: Laisse premi\u00e8rement rassasier les enfants\u202f; car il ne convient pas de prendre le pain des enfants et de le jeter aux chiens. "
+        },
+        {
+          "chapter": 7,
+          "verse": 28,
+          "name": "Marc 7:28",
+          "text": "Et elle r\u00e9pondit et lui dit\u00a0: Oui, Seigneur\u202f; car m\u00eame les chiens, sous la table, mangent des miettes des enfants. "
+        },
+        {
+          "chapter": 7,
+          "verse": 29,
+          "name": "Marc 7:29",
+          "text": "Et il lui dit\u00a0: \u00c0 cause de cette parole, va, le d\u00e9mon est sorti de ta fille. "
+        },
+        {
+          "chapter": 7,
+          "verse": 30,
+          "name": "Marc 7:30",
+          "text": "Et s\u2019en allant en sa maison, elle trouva le d\u00e9mon sorti, et sa fille couch\u00e9e sur le lit.  "
+        },
+        {
+          "chapter": 7,
+          "verse": 31,
+          "name": "Marc 7:31",
+          "text": "  Et \u00e9tant de nouveau parti des confins de Tyr et de Sidon, il vint vers la mer de Galil\u00e9e, \u00e0 travers le pays de D\u00e9capolis. "
+        },
+        {
+          "chapter": 7,
+          "verse": 32,
+          "name": "Marc 7:32",
+          "text": "Et on lui am\u00e8ne un sourd qui parlait avec peine, et on le prie pour qu\u2019il lui impose la main. "
+        },
+        {
+          "chapter": 7,
+          "verse": 33,
+          "name": "Marc 7:33",
+          "text": "Et l\u2019ayant tir\u00e9 \u00e0 l\u2019\u00e9cart, hors de la foule, il lui mit les doigts dans les oreilles\u202f; et ayant crach\u00e9, il lui toucha la langue\u202f; "
+        },
+        {
+          "chapter": 7,
+          "verse": 34,
+          "name": "Marc 7:34",
+          "text": "et regardant vers le ciel, il soupira, et lui dit\u00a0: Ephphatha, c\u2019est-\u00e0-dire, ouvre-toi. "
+        },
+        {
+          "chapter": 7,
+          "verse": 35,
+          "name": "Marc 7:35",
+          "text": "Et aussit\u00f4t ses oreilles s\u2019ouvrirent, et le lien de sa langue se d\u00e9lia, et il parlait distinctement. "
+        },
+        {
+          "chapter": 7,
+          "verse": 36,
+          "name": "Marc 7:36",
+          "text": "Et J\u00e9sus leur enjoignit de ne le dire \u00e0 personne\u202f; mais plus il le leur d\u00e9fendait, d\u2019autant plus ils le publiaient. "
+        },
+        {
+          "chapter": 7,
+          "verse": 37,
+          "name": "Marc 7:37",
+          "text": "Et ils \u00e9taient extr\u00eamement \u00e9tonn\u00e9s, disant\u00a0: il fait toutes choses bien\u202f;\u2009 il fait entendre les sourds et parler les muets.   "
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "name": "Marc 8",
+      "verses": [
+        {
+          "chapter": 8,
+          "verse": 1,
+          "name": "Marc 8:1",
+          "text": "En ces jours-l\u00e0, comme il y avait l\u00e0 une fort grande foule, et qu\u2019ils n\u2019avaient rien \u00e0 manger, [J\u00e9sus], ayant appel\u00e9 \u00e0 lui ses disciples, leur dit\u00a0: "
+        },
+        {
+          "chapter": 8,
+          "verse": 2,
+          "name": "Marc 8:2",
+          "text": "Je suis \u00e9mu de compassion envers la foule, car voici trois jours d\u00e9j\u00e0 qu\u2019ils demeurent aupr\u00e8s de moi, et ils n\u2019ont rien \u00e0 manger\u202f; "
+        },
+        {
+          "chapter": 8,
+          "verse": 3,
+          "name": "Marc 8:3",
+          "text": "et si je les renvoie \u00e0 jeun dans leurs maisons, ils tomberont en d\u00e9faillance par le chemin\u202f; car quelques-uns d\u2019entre eux sont venus de loin. "
+        },
+        {
+          "chapter": 8,
+          "verse": 4,
+          "name": "Marc 8:4",
+          "text": "Et ses disciples lui r\u00e9pondirent\u00a0: D\u2019o\u00f9 pourra-t-on\u2009 les rassasier de pain, ici, dans le d\u00e9sert\u202f? "
+        },
+        {
+          "chapter": 8,
+          "verse": 5,
+          "name": "Marc 8:5",
+          "text": "Et il leur demanda\u00a0: Combien avez-vous de pains\u202f? Et ils dirent\u00a0: Sept. "
+        },
+        {
+          "chapter": 8,
+          "verse": 6,
+          "name": "Marc 8:6",
+          "text": "Et il commanda \u00e0 la foule de s\u2019asseoir sur la terre. Et ayant pris les sept pains, il rendit gr\u00e2ces et les rompit et les donna \u00e0 ses disciples pour les mettre devant la foule\u00a0: et ils les mirent devant elle. "
+        },
+        {
+          "chapter": 8,
+          "verse": 7,
+          "name": "Marc 8:7",
+          "text": "Ils avaient aussi quelques petits poissons\u202f; et ayant b\u00e9ni, il dit qu\u2019ils les mettent aussi devant [la foule]. "
+        },
+        {
+          "chapter": 8,
+          "verse": 8,
+          "name": "Marc 8:8",
+          "text": "Et ils mang\u00e8rent et furent rassasi\u00e9s\u202f; et ils ramass\u00e8rent, des morceaux qui \u00e9taient de reste, sept corbeilles. "
+        },
+        {
+          "chapter": 8,
+          "verse": 9,
+          "name": "Marc 8:9",
+          "text": "Or ceux qui avaient mang\u00e9 \u00e9taient environ 4\u202f000. Et il les renvoya.  "
+        },
+        {
+          "chapter": 8,
+          "verse": 10,
+          "name": "Marc 8:10",
+          "text": "  Et aussit\u00f4t, montant dans un bateau avec ses disciples, il vint aux quartiers de Dalmanutha. "
+        },
+        {
+          "chapter": 8,
+          "verse": 11,
+          "name": "Marc 8:11",
+          "text": "Et les pharisiens sortirent et se mirent \u00e0 disputer avec lui, demandant de lui un signe du ciel, pour l\u2019\u00e9prouver. "
+        },
+        {
+          "chapter": 8,
+          "verse": 12,
+          "name": "Marc 8:12",
+          "text": "Et, soupirant en son esprit, il dit\u00a0: Pourquoi cette g\u00e9n\u00e9ration demande-t-elle un signe\u202f? En v\u00e9rit\u00e9, je vous dis\u00a0: il ne sera point donn\u00e9 de signe \u00e0 cette g\u00e9n\u00e9ration. "
+        },
+        {
+          "chapter": 8,
+          "verse": 13,
+          "name": "Marc 8:13",
+          "text": "Et les laissant, il remonta de nouveau dans le bateau et s\u2019en alla \u00e0 l\u2019autre rive. "
+        },
+        {
+          "chapter": 8,
+          "verse": 14,
+          "name": "Marc 8:14",
+          "text": "Et ils avaient oubli\u00e9 de prendre des pains, et ils n\u2019avaient qu\u2019\u2009un seul pain avec eux dans le bateau. "
+        },
+        {
+          "chapter": 8,
+          "verse": 15,
+          "name": "Marc 8:15",
+          "text": "Et il leur enjoignit, disant\u00a0: Voyez, gardez-vous du levain des pharisiens et du levain d\u2019H\u00e9rode. "
+        },
+        {
+          "chapter": 8,
+          "verse": 16,
+          "name": "Marc 8:16",
+          "text": "Et ils raisonnaient entre eux, [disant]\u00a0: C\u2019est parce que nous n\u2019avons pas de pains. "
+        },
+        {
+          "chapter": 8,
+          "verse": 17,
+          "name": "Marc 8:17",
+          "text": "Et J\u00e9sus, le sachant, leur dit\u00a0: Pourquoi raisonnez-vous sur ce que vous n\u2019avez pas de pains\u202f? N\u2019entendez-vous pas encore, et ne comprenez-vous pas\u202f? Avez-vous encore votre c\u0153ur endurci\u202f? "
+        },
+        {
+          "chapter": 8,
+          "verse": 18,
+          "name": "Marc 8:18",
+          "text": "Ayant des yeux, ne voyez-vous pas\u202f? et ayant des oreilles, n\u2019entendez-vous pas\u202f? et n\u2019avez-vous point de m\u00e9moire\u202f? "
+        },
+        {
+          "chapter": 8,
+          "verse": 19,
+          "name": "Marc 8:19",
+          "text": "Quand je rompis les cinq pains aux 5\u202f000, combien avez-vous recueilli de paniers pleins de morceaux\u202f? Ils lui disent\u00a0: Douze. "
+        },
+        {
+          "chapter": 8,
+          "verse": 20,
+          "name": "Marc 8:20",
+          "text": "Et quand [je rompis] les sept aux 4\u202f000, combien avez-vous recueilli de corbeilles pleines de morceaux\u202f? Et ils dirent\u00a0: Sept. "
+        },
+        {
+          "chapter": 8,
+          "verse": 21,
+          "name": "Marc 8:21",
+          "text": "Et il leur dit\u00a0: Comment ne comprenez-vous pas\u202f?  "
+        },
+        {
+          "chapter": 8,
+          "verse": 22,
+          "name": "Marc 8:22",
+          "text": "  Et il vient \u00e0 Bethsa\u00efda\u202f; et on lui am\u00e8ne un aveugle, et on le prie pour qu\u2019il le touche. "
+        },
+        {
+          "chapter": 8,
+          "verse": 23,
+          "name": "Marc 8:23",
+          "text": "Et ayant pris la main de l\u2019aveugle, il le mena hors de la bourgade\u202f; et lui ayant crach\u00e9 sur les yeux, il posa les mains sur lui et lui demanda s\u2019il voyait quelque chose. "
+        },
+        {
+          "chapter": 8,
+          "verse": 24,
+          "name": "Marc 8:24",
+          "text": "Et ayant regard\u00e9, [l\u2019homme] dit\u00a0: Je vois des hommes, car je vois comme des arbres qui marchent. "
+        },
+        {
+          "chapter": 8,
+          "verse": 25,
+          "name": "Marc 8:25",
+          "text": "Puis J\u00e9sus lui mit encore les mains sur les yeux et le fit regarder\u202f; et il fut r\u00e9tabli, et voyait tout clairement. "
+        },
+        {
+          "chapter": 8,
+          "verse": 26,
+          "name": "Marc 8:26",
+          "text": "Et il le renvoya dans sa maison, disant\u00a0: N\u2019entre pas dans la bourgade, et ne le dis \u00e0 personne dans la bourgade.  "
+        },
+        {
+          "chapter": 8,
+          "verse": 27,
+          "name": "Marc 8:27",
+          "text": "  Et J\u00e9sus s\u2019en alla, et ses disciples, aux villages de C\u00e9sar\u00e9e de Philippe\u202f; et chemin faisant, il interrogea ses disciples, leur disant\u00a0: Qui disent les hommes que je suis\u202f? "
+        },
+        {
+          "chapter": 8,
+          "verse": 28,
+          "name": "Marc 8:28",
+          "text": "Et ils r\u00e9pondirent\u00a0: Jean le baptiseur\u202f; et d\u2019autres\u00a0: \u00c9lie\u202f; et d\u2019autres\u00a0: L\u2019un des proph\u00e8tes. "
+        },
+        {
+          "chapter": 8,
+          "verse": 29,
+          "name": "Marc 8:29",
+          "text": "Et il leur demanda\u00a0: Et vous, qui dites-vous que je suis\u202f? Et Pierre, r\u00e9pondant, lui dit\u00a0: Tu es le Christ. "
+        },
+        {
+          "chapter": 8,
+          "verse": 30,
+          "name": "Marc 8:30",
+          "text": "Et il leur d\u00e9fendit express\u00e9ment de dire cela de lui \u00e0 personne. "
+        },
+        {
+          "chapter": 8,
+          "verse": 31,
+          "name": "Marc 8:31",
+          "text": "Et il commen\u00e7a \u00e0 les enseigner\u00a0: Il faut que le fils de l\u2019homme souffre beaucoup, et qu\u2019il soit rejet\u00e9 des anciens et des principaux sacrificateurs et des scribes, et qu\u2019il soit mis \u00e0 mort, et qu\u2019il ressuscite apr\u00e8s trois jours. "
+        },
+        {
+          "chapter": 8,
+          "verse": 32,
+          "name": "Marc 8:32",
+          "text": "Et il tenait ce discours ouvertement. Et Pierre, le prenant \u00e0 part, se mit \u00e0 le reprendre. "
+        },
+        {
+          "chapter": 8,
+          "verse": 33,
+          "name": "Marc 8:33",
+          "text": "Mais lui, se retournant et regardant ses disciples, reprit Pierre, disant\u00a0: Va arri\u00e8re de moi, Satan, car tes pens\u00e9es ne sont pas aux choses de Dieu, mais \u00e0 celles des hommes. "
+        },
+        {
+          "chapter": 8,
+          "verse": 34,
+          "name": "Marc 8:34",
+          "text": "Et ayant appel\u00e9 la foule avec ses disciples, il leur dit\u00a0: Quiconque veut venir apr\u00e8s moi, qu\u2019il se renonce soi-m\u00eame, et qu\u2019il prenne sa croix, et me suive\u00a0: "
+        },
+        {
+          "chapter": 8,
+          "verse": 35,
+          "name": "Marc 8:35",
+          "text": "car quiconque\u2009 voudra sauver sa vie la perdra\u202f; et quiconque\u2009 perdra sa propre vie pour l\u2019amour de moi et de l\u2019\u00e9vangile la sauvera. "
+        },
+        {
+          "chapter": 8,
+          "verse": 36,
+          "name": "Marc 8:36",
+          "text": "Car que profitera-t-il \u00e0 un homme s\u2019il gagne le monde entier, et qu\u2019il fasse la perte de son \u00e2me\u202f; "
+        },
+        {
+          "chapter": 8,
+          "verse": 37,
+          "name": "Marc 8:37",
+          "text": "ou que donnera un homme en \u00e9change de son \u00e2me\u202f? "
+        },
+        {
+          "chapter": 8,
+          "verse": 38,
+          "name": "Marc 8:38",
+          "text": "Car\u2009 quiconque aura honte de moi et de mes paroles parmi cette g\u00e9n\u00e9ration adult\u00e8re et p\u00e9cheresse, le fils de l\u2019homme aura aussi honte de lui, quand il viendra dans la gloire de son P\u00e8re, avec les saints anges.   "
+        }
+      ]
+    },
+    {
+      "chapter": 9,
+      "name": "Marc 9",
+      "verses": [
+        {
+          "chapter": 9,
+          "verse": 1,
+          "name": "Marc 9:1",
+          "text": "Et il leur dit\u00a0: En v\u00e9rit\u00e9, je vous dis, que de ceux qui sont ici pr\u00e9sents, il y en a quelques-uns qui ne go\u00fbteront point la mort jusqu\u2019\u00e0 ce qu\u2019ils aient vu le royaume de Dieu venu avec puissance.  "
+        },
+        {
+          "chapter": 9,
+          "verse": 2,
+          "name": "Marc 9:2",
+          "text": "  Et apr\u00e8s six jours, J\u00e9sus prend avec lui Pierre et Jacques et Jean, et les m\u00e8ne seuls \u00e0 l\u2019\u00e9cart, sur une haute montagne. Et il fut transfigur\u00e9 devant eux\u202f; "
+        },
+        {
+          "chapter": 9,
+          "verse": 3,
+          "name": "Marc 9:3",
+          "text": "et ses v\u00eatements devinrent brillants et d\u2019une extr\u00eame blancheur, comme de la neige, tels qu\u2019il n\u2019y a point de foulon sur la terre qui puisse ainsi blanchir. "
+        },
+        {
+          "chapter": 9,
+          "verse": 4,
+          "name": "Marc 9:4",
+          "text": "Et \u00c9lie leur apparut avec Mo\u00efse, et ils parlaient avec J\u00e9sus. "
+        },
+        {
+          "chapter": 9,
+          "verse": 5,
+          "name": "Marc 9:5",
+          "text": "Et Pierre, r\u00e9pondant, dit \u00e0 J\u00e9sus\u00a0: Rabbi, il est bon que nous soyons ici\u202f; et faisons trois tentes\u00a0: une pour toi, et une pour Mo\u00efse, et une pour \u00c9lie. "
+        },
+        {
+          "chapter": 9,
+          "verse": 6,
+          "name": "Marc 9:6",
+          "text": "Car il ne savait que dire\u202f; car ils \u00e9taient \u00e9pouvant\u00e9s. "
+        },
+        {
+          "chapter": 9,
+          "verse": 7,
+          "name": "Marc 9:7",
+          "text": "Et il vint une nu\u00e9e qui les couvrit, et il vint de la nu\u00e9e une voix\u00a0: Celui-ci est mon Fils\u2009 bien-aim\u00e9, \u00e9coutez-le. "
+        },
+        {
+          "chapter": 9,
+          "verse": 8,
+          "name": "Marc 9:8",
+          "text": "Et aussit\u00f4t, ayant regard\u00e9 de tous c\u00f4t\u00e9s, ils ne virent plus personne, sinon J\u00e9sus seul avec eux.  "
+        },
+        {
+          "chapter": 9,
+          "verse": 9,
+          "name": "Marc 9:9",
+          "text": "  Et comme ils descendaient de la montagne, il leur enjoignit de ne raconter \u00e0 personne ce qu\u2019ils avaient vu, sinon lorsque le fils de l\u2019homme serait ressuscit\u00e9 d\u2019entre les morts. "
+        },
+        {
+          "chapter": 9,
+          "verse": 10,
+          "name": "Marc 9:10",
+          "text": "Et ils gard\u00e8rent cette parole, s\u2019entre\u2009-demandant ce que c\u2019\u00e9tait que ressusciter d\u2019entre les morts. "
+        },
+        {
+          "chapter": 9,
+          "verse": 11,
+          "name": "Marc 9:11",
+          "text": "Et ils l\u2019interrog\u00e8rent, disant\u00a0: Pourquoi les scribes disent-ils qu\u2019il faut qu\u2019\u00c9lie vienne premi\u00e8rement\u202f? "
+        },
+        {
+          "chapter": 9,
+          "verse": 12,
+          "name": "Marc 9:12",
+          "text": "Et lui, r\u00e9pondant, leur dit\u00a0: En effet, \u00c9lie vient premi\u00e8rement et r\u00e9tablit toutes choses\u202f; \u2013 et comment il est \u00e9crit du fils de l\u2019homme, qu\u2019il souffrira beaucoup et qu\u2019il sera charg\u00e9 de m\u00e9pris. "
+        },
+        {
+          "chapter": 9,
+          "verse": 13,
+          "name": "Marc 9:13",
+          "text": "Mais je vous dis qu\u2019aussi \u00c9lie est venu, et ils lui ont fait tout ce qu\u2019ils ont voulu, comme il est \u00e9crit de lui.  "
+        },
+        {
+          "chapter": 9,
+          "verse": 14,
+          "name": "Marc 9:14",
+          "text": "  Et venant vers les disciples, il vit autour d\u2019eux une grande foule, et des scribes qui disputaient avec eux. "
+        },
+        {
+          "chapter": 9,
+          "verse": 15,
+          "name": "Marc 9:15",
+          "text": "Et aussit\u00f4t toute la foule, le voyant, fut saisie d\u2019\u00e9tonnement\u202f; et ils accoururent et le salu\u00e8rent. "
+        },
+        {
+          "chapter": 9,
+          "verse": 16,
+          "name": "Marc 9:16",
+          "text": "Et il les interrogea,\u2009 [disant]\u00a0: De quoi disputez-vous avec eux\u202f? "
+        },
+        {
+          "chapter": 9,
+          "verse": 17,
+          "name": "Marc 9:17",
+          "text": "Et quelqu\u2019un de la foule lui r\u00e9pondit\u2009\u00a0: Ma\u00eetre, je t\u2019ai amen\u00e9 mon fils qui a un esprit muet, "
+        },
+        {
+          "chapter": 9,
+          "verse": 18,
+          "name": "Marc 9:18",
+          "text": "et, partout o\u00f9 il le saisit, il l\u2019agite violemment\u202f; et il \u00e9cume, et grince des dents, et il devient sec\u202f; et j\u2019ai dit \u00e0 tes disciples de le chasser, et ils n\u2019ont pas pu. "
+        },
+        {
+          "chapter": 9,
+          "verse": 19,
+          "name": "Marc 9:19",
+          "text": "Et lui, leur r\u00e9pondant, dit\u00a0: \u00d4 g\u00e9n\u00e9ration incr\u00e9dule, jusques \u00e0 quand serai-je avec vous\u202f? jusques \u00e0 quand vous supporterai-je\u202f? Amenez-le-moi\u2009. "
+        },
+        {
+          "chapter": 9,
+          "verse": 20,
+          "name": "Marc 9:20",
+          "text": "Et ils le lui amen\u00e8rent\u202f; et quand il l\u2019eut vu, aussit\u00f4t l\u2019esprit le d\u00e9chira\u202f; et [l\u2019enfant], tombant \u00e0 terre, se roulait en \u00e9cumant. "
+        },
+        {
+          "chapter": 9,
+          "verse": 21,
+          "name": "Marc 9:21",
+          "text": "Et J\u00e9sus demanda au p\u00e8re de l\u2019enfant\u00a0: Combien y a-t-il de temps que ceci lui est arriv\u00e9\u202f? Et il dit\u00a0: D\u00e8s son enfance\u202f; "
+        },
+        {
+          "chapter": 9,
+          "verse": 22,
+          "name": "Marc 9:22",
+          "text": "et souvent\u2009 il l\u2019a jet\u00e9 dans le feu et dans les eaux pour le faire p\u00e9rir\u202f; mais si tu peux quelque chose, assiste-nous, \u00e9tant \u00e9mu de compassion envers nous. "
+        },
+        {
+          "chapter": 9,
+          "verse": 23,
+          "name": "Marc 9:23",
+          "text": "Et J\u00e9sus lui dit\u00a0: Le \u201cSi tu peux\u201d, c\u2019est\u00a0: Crois\u202f! toutes choses sont possibles \u00e0 celui qui croit. "
+        },
+        {
+          "chapter": 9,
+          "verse": 24,
+          "name": "Marc 9:24",
+          "text": "Et aussit\u00f4t le p\u00e8re de l\u2019enfant, s\u2019\u00e9criant, dit avec larmes\u00a0: Je crois\u2009, viens en aide \u00e0 mon incr\u00e9dulit\u00e9. "
+        },
+        {
+          "chapter": 9,
+          "verse": 25,
+          "name": "Marc 9:25",
+          "text": "Et J\u00e9sus, voyant que la foule accourait ensemble, tan\u00e7a l\u2019esprit immonde, lui disant\u00a0: Esprit muet et sourd, je te commande, moi, sors de lui et n\u2019y rentre plus. "
+        },
+        {
+          "chapter": 9,
+          "verse": 26,
+          "name": "Marc 9:26",
+          "text": "Et ayant cri\u00e9 et l\u2019ayant violemment d\u00e9chir\u00e9, il sortit\u202f; et [l\u2019enfant] devint comme mort, de sorte que la plupart disaient\u00a0: Il est mort. "
+        },
+        {
+          "chapter": 9,
+          "verse": 27,
+          "name": "Marc 9:27",
+          "text": "Et J\u00e9sus, l\u2019ayant pris par la main, le redressa\u202f; et il se leva.  "
+        },
+        {
+          "chapter": 9,
+          "verse": 28,
+          "name": "Marc 9:28",
+          "text": "  Et lorsqu\u2019il fut entr\u00e9 dans la maison, ses disciples lui demand\u00e8rent en particulier\u00a0: Pourquoi n\u2019avons-nous pu le chasser\u202f? "
+        },
+        {
+          "chapter": 9,
+          "verse": 29,
+          "name": "Marc 9:29",
+          "text": "Et il leur dit\u00a0: Cette sorte ne peut sortir en aucune fa\u00e7on, si ce n\u2019est par la pri\u00e8re et par le je\u00fbne.  "
+        },
+        {
+          "chapter": 9,
+          "verse": 30,
+          "name": "Marc 9:30",
+          "text": "  Et \u00e9tant sortis de l\u00e0, ils travers\u00e8rent\u2009 la Galil\u00e9e\u202f; et il ne voulut pas que personne le sache. "
+        },
+        {
+          "chapter": 9,
+          "verse": 31,
+          "name": "Marc 9:31",
+          "text": "Car il enseignait ses disciples et leur disait\u00a0: Le fils de l\u2019homme est livr\u00e9 entre les mains des hommes, et ils le feront mourir\u202f; et ayant \u00e9t\u00e9 mis \u00e0 mort, il ressuscitera le troisi\u00e8me jour. "
+        },
+        {
+          "chapter": 9,
+          "verse": 32,
+          "name": "Marc 9:32",
+          "text": "Mais ils ne comprenaient pas ce discours, et ils craignaient de l\u2019interroger.  "
+        },
+        {
+          "chapter": 9,
+          "verse": 33,
+          "name": "Marc 9:33",
+          "text": "  Et il vint \u00e0 Caperna\u00fcm\u202f; et quand il fut dans la maison, il leur demanda\u00a0: Sur quoi raisonniez-vous en chemin\u202f? "
+        },
+        {
+          "chapter": 9,
+          "verse": 34,
+          "name": "Marc 9:34",
+          "text": "Et ils gardaient le silence, car ils avaient disput\u00e9 entre eux, en chemin, qui serait le plus grand. "
+        },
+        {
+          "chapter": 9,
+          "verse": 35,
+          "name": "Marc 9:35",
+          "text": "Et lorsqu\u2019il se fut assis, il appela les douze et leur dit\u00a0: Si quelqu\u2019un veut \u00eatre le premier, il sera le dernier de tous et le serviteur de tous. "
+        },
+        {
+          "chapter": 9,
+          "verse": 36,
+          "name": "Marc 9:36",
+          "text": "Et ayant pris un petit enfant, il le pla\u00e7a au milieu d\u2019eux\u202f; et l\u2019ayant pris entre ses bras, il leur dit\u00a0: "
+        },
+        {
+          "chapter": 9,
+          "verse": 37,
+          "name": "Marc 9:37",
+          "text": "Quiconque\u2009 recevra l\u2019un de tels petits enfants en mon nom, me re\u00e7oit\u202f; et quiconque\u2009 me recevra, ce n\u2019est pas moi qu\u2019il re\u00e7oit, mais c\u2019est celui qui m\u2019a envoy\u00e9. "
+        },
+        {
+          "chapter": 9,
+          "verse": 38,
+          "name": "Marc 9:38",
+          "text": "Et Jean lui r\u00e9pondit, disant\u00a0: Ma\u00eetre, nous avons vu quelqu\u2019un qui chassait des d\u00e9mons en ton nom, qui ne nous suit pas\u202f; et nous le lui avons d\u00e9fendu, parce qu\u2019il ne nous suit pas. "
+        },
+        {
+          "chapter": 9,
+          "verse": 39,
+          "name": "Marc 9:39",
+          "text": "Et J\u00e9sus leur dit\u00a0: Ne le lui d\u00e9fendez pas\u202f; car il n\u2019y a personne qui fasse un miracle en mon nom, et qui puisse aussit\u00f4t mal parler de moi, "
+        },
+        {
+          "chapter": 9,
+          "verse": 40,
+          "name": "Marc 9:40",
+          "text": "car celui qui n\u2019est pas contre nous est pour nous. "
+        },
+        {
+          "chapter": 9,
+          "verse": 41,
+          "name": "Marc 9:41",
+          "text": "Car quiconque\u2009 vous donnera \u00e0 boire une coupe d\u2019eau en [mon] nom, parce que vous \u00eates de Christ, en v\u00e9rit\u00e9, je vous dis qu\u2019il ne perdra point sa r\u00e9compense. "
+        },
+        {
+          "chapter": 9,
+          "verse": 42,
+          "name": "Marc 9:42",
+          "text": "Et quiconque sera une occasion de chute pour un des petits qui croient en moi, mieux\u2009 vaudrait pour lui qu\u2019on lui mette au cou une pierre de meule, et qu\u2019il soit jet\u00e9 dans la mer. "
+        },
+        {
+          "chapter": 9,
+          "verse": 43,
+          "name": "Marc 9:43",
+          "text": "Et si ta main est pour toi une occasion de chute, coupe-la\u00a0: il vaut mieux pour toi d\u2019entrer estropi\u00e9 dans la vie, que d\u2019avoir les deux mains, et d\u2019aller dans la g\u00e9henne, dans le feu inextinguible, "
+        },
+        {
+          "chapter": 9,
+          "verse": 44,
+          "name": "Marc 9:44",
+          "text": "l\u00e0 o\u00f9 leur ver ne meurt pas et o\u00f9 le feu ne s\u2019\u00e9teint pas. "
+        },
+        {
+          "chapter": 9,
+          "verse": 45,
+          "name": "Marc 9:45",
+          "text": "Et si ton pied est pour toi une occasion de chute, coupe-le\u00a0: il vaut mieux pour toi d\u2019entrer boiteux dans la vie, que d\u2019avoir les deux pieds, et d\u2019\u00eatre jet\u00e9 dans la g\u00e9henne, dans le feu inextinguible, "
+        },
+        {
+          "chapter": 9,
+          "verse": 46,
+          "name": "Marc 9:46",
+          "text": "l\u00e0 o\u00f9 leur ver ne meurt pas et o\u00f9 le feu ne s\u2019\u00e9teint pas. "
+        },
+        {
+          "chapter": 9,
+          "verse": 47,
+          "name": "Marc 9:47",
+          "text": "Et si ton \u0153il est pour toi une occasion de chute, arrache-le\u00a0: il vaut mieux pour toi d\u2019entrer dans le royaume de Dieu, n\u2019ayant qu\u2019un \u0153il, que d\u2019avoir deux yeux et d\u2019\u00eatre jet\u00e9 dans la g\u00e9henne de feu, "
+        },
+        {
+          "chapter": 9,
+          "verse": 48,
+          "name": "Marc 9:48",
+          "text": "l\u00e0 o\u00f9 leur ver ne meurt pas et o\u00f9 le feu ne s\u2019\u00e9teint pas. "
+        },
+        {
+          "chapter": 9,
+          "verse": 49,
+          "name": "Marc 9:49",
+          "text": "Car chacun sera sal\u00e9 de feu\u202f; et tout sacrifice sera sal\u00e9 de sel. "
+        },
+        {
+          "chapter": 9,
+          "verse": 50,
+          "name": "Marc 9:50",
+          "text": "Le sel est bon\u202f; mais si le sel devient insipide, avec quoi lui donnerez-vous de la saveur\u202f? Ayez du sel en vous-m\u00eames, et soyez en paix entre vous.   "
+        }
+      ]
+    },
+    {
+      "chapter": 10,
+      "name": "Marc 10",
+      "verses": [
+        {
+          "chapter": 10,
+          "verse": 1,
+          "name": "Marc 10:1",
+          "text": "Et de l\u00e0, se levant, il vient vers les confins de la Jud\u00e9e, et au-del\u00e0 du Jourdain\u202f; et des foules se rassemblent encore aupr\u00e8s de lui\u202f; et il les enseignait encore, comme il avait coutume.  "
+        },
+        {
+          "chapter": 10,
+          "verse": 2,
+          "name": "Marc 10:2",
+          "text": "  Et des pharisiens vinrent \u00e0 lui, et, pour l\u2019\u00e9prouver, lui demand\u00e8rent\u00a0: Est-il permis \u00e0 un homme de r\u00e9pudier sa femme\u202f? "
+        },
+        {
+          "chapter": 10,
+          "verse": 3,
+          "name": "Marc 10:3",
+          "text": "Et lui, r\u00e9pondant, leur dit\u00a0: Qu\u2019est-ce que Mo\u00efse vous a command\u00e9\u202f? "
+        },
+        {
+          "chapter": 10,
+          "verse": 4,
+          "name": "Marc 10:4",
+          "text": "Et ils dirent\u00a0: Mo\u00efse a permis d\u2019\u00e9crire une lettre de divorce, et de r\u00e9pudier [sa femme]. "
+        },
+        {
+          "chapter": 10,
+          "verse": 5,
+          "name": "Marc 10:5",
+          "text": "Et J\u00e9sus, r\u00e9pondant, leur dit\u00a0: Il vous a \u00e9crit ce commandement \u00e0 cause de votre duret\u00e9 de c\u0153ur\u202f; "
+        },
+        {
+          "chapter": 10,
+          "verse": 6,
+          "name": "Marc 10:6",
+          "text": "mais au commencement de la cr\u00e9ation, Dieu les fit m\u00e2le et femelle\u00a0: "
+        },
+        {
+          "chapter": 10,
+          "verse": 7,
+          "name": "Marc 10:7",
+          "text": "c\u2019est pourquoi l\u2019homme laissera son p\u00e8re et sa m\u00e8re et sera uni \u00e0 sa femme, "
+        },
+        {
+          "chapter": 10,
+          "verse": 8,
+          "name": "Marc 10:8",
+          "text": "et les deux seront\u2009 une seule chair\u202f; ainsi ils ne sont plus deux, mais une seule chair. "
+        },
+        {
+          "chapter": 10,
+          "verse": 9,
+          "name": "Marc 10:9",
+          "text": "Ce donc que Dieu a uni, que l\u2019homme ne le s\u00e9pare pas. "
+        },
+        {
+          "chapter": 10,
+          "verse": 10,
+          "name": "Marc 10:10",
+          "text": "Et dans la maison encore, ses disciples l\u2019interrog\u00e8rent sur ce sujet\u202f; "
+        },
+        {
+          "chapter": 10,
+          "verse": 11,
+          "name": "Marc 10:11",
+          "text": "et il leur dit\u00a0: Quiconque r\u00e9pudiera sa femme et en \u00e9pousera une autre, commet adult\u00e8re envers la premi\u00e8re\u202f; "
+        },
+        {
+          "chapter": 10,
+          "verse": 12,
+          "name": "Marc 10:12",
+          "text": "et si une femme r\u00e9pudie son mari, et en \u00e9pouse un autre, elle commet adult\u00e8re.  "
+        },
+        {
+          "chapter": 10,
+          "verse": 13,
+          "name": "Marc 10:13",
+          "text": "  Et on lui apporta de petits enfants, afin qu\u2019il les touche\u202f; et les disciples reprenaient ceux qui les apportaient\u202f; "
+        },
+        {
+          "chapter": 10,
+          "verse": 14,
+          "name": "Marc 10:14",
+          "text": "et J\u00e9sus, voyant [cela], en fut indign\u00e9, et leur dit\u00a0: Laissez venir \u00e0 moi les petits enfants\u202f; ne les en emp\u00eachez pas\u202f; car \u00e0 de tels est le royaume de Dieu. "
+        },
+        {
+          "chapter": 10,
+          "verse": 15,
+          "name": "Marc 10:15",
+          "text": "En v\u00e9rit\u00e9, je vous dis\u00a0: quiconque ne recevra pas le royaume de Dieu comme un petit enfant, n\u2019y entrera point. "
+        },
+        {
+          "chapter": 10,
+          "verse": 16,
+          "name": "Marc 10:16",
+          "text": "Et les ayant pris entre ses bras, il posa les mains sur eux et les b\u00e9nit.  "
+        },
+        {
+          "chapter": 10,
+          "verse": 17,
+          "name": "Marc 10:17",
+          "text": "  Et comme il sortait sur la route, un homme accourut, et, se jetant \u00e0 genoux devant lui, il lui demanda\u00a0: Bon ma\u00eetre, que ferai-je afin que j\u2019h\u00e9rite de la vie \u00e9ternelle\u202f? "
+        },
+        {
+          "chapter": 10,
+          "verse": 18,
+          "name": "Marc 10:18",
+          "text": "Et J\u00e9sus lui dit\u00a0: Pourquoi m\u2019appelles-tu bon\u202f? Nul n\u2019est bon, sinon un [seul], Dieu. "
+        },
+        {
+          "chapter": 10,
+          "verse": 19,
+          "name": "Marc 10:19",
+          "text": "Tu sais les commandements\u00a0: Ne commets point adult\u00e8re\u202f; ne tue point\u202f; ne d\u00e9robe point\u202f; ne dis point de faux t\u00e9moignage\u202f; ne fais tort \u00e0 personne\u202f; honore ton p\u00e8re et ta m\u00e8re. "
+        },
+        {
+          "chapter": 10,
+          "verse": 20,
+          "name": "Marc 10:20",
+          "text": "Et r\u00e9pondant, il lui dit\u00a0: Ma\u00eetre, j\u2019ai gard\u00e9 toutes ces choses d\u00e8s ma jeunesse. "
+        },
+        {
+          "chapter": 10,
+          "verse": 21,
+          "name": "Marc 10:21",
+          "text": "Et J\u00e9sus, l\u2019ayant regard\u00e9, l\u2019aima, et lui dit\u00a0: Une chose te manque\u00a0: va, vends tout ce que tu as et donne aux pauvres, et tu auras un tr\u00e9sor dans le ciel, et viens, suis-moi, ayant charg\u00e9 la croix. "
+        },
+        {
+          "chapter": 10,
+          "verse": 22,
+          "name": "Marc 10:22",
+          "text": "Et lui, afflig\u00e9 de cette parole, s\u2019en alla tout triste, car il avait de grands biens. "
+        },
+        {
+          "chapter": 10,
+          "verse": 23,
+          "name": "Marc 10:23",
+          "text": "Et J\u00e9sus, ayant regard\u00e9 tout \u00e0 l\u2019entour, dit \u00e0 ses disciples\u00a0: Combien difficilement ceux qui ont des biens entreront-ils dans le royaume de Dieu\u202f! "
+        },
+        {
+          "chapter": 10,
+          "verse": 24,
+          "name": "Marc 10:24",
+          "text": "Et les disciples s\u2019\u00e9tonn\u00e8rent de ses paroles\u202f; et J\u00e9sus, r\u00e9pondant encore, leur dit\u00a0: Enfants, combien il est difficile \u00e0 ceux qui se confient aux richesses d\u2019entrer dans le royaume de Dieu\u202f! "
+        },
+        {
+          "chapter": 10,
+          "verse": 25,
+          "name": "Marc 10:25",
+          "text": "Il est plus facile qu\u2019un chameau passe par un trou d\u2019aiguille, qu\u2019un riche n\u2019entre dans le royaume de Dieu. "
+        },
+        {
+          "chapter": 10,
+          "verse": 26,
+          "name": "Marc 10:26",
+          "text": "Et ils s\u2019en \u00e9tonn\u00e8rent excessivement, disant entre eux\u00a0: Et qui peut \u00eatre sauv\u00e9\u202f? "
+        },
+        {
+          "chapter": 10,
+          "verse": 27,
+          "name": "Marc 10:27",
+          "text": "Et J\u00e9sus, les ayant regard\u00e9s, dit\u00a0: Pour les hommes, cela est impossible, mais non pas pour Dieu\u202f; car toutes choses sont possibles pour Dieu.  "
+        },
+        {
+          "chapter": 10,
+          "verse": 28,
+          "name": "Marc 10:28",
+          "text": "  Pierre se mit \u00e0 lui dire\u00a0: Voici, nous avons tout quitt\u00e9 et nous t\u2019avons suivi. "
+        },
+        {
+          "chapter": 10,
+          "verse": 29,
+          "name": "Marc 10:29",
+          "text": "\u2009J\u00e9sus, r\u00e9pondant, dit\u00a0: En v\u00e9rit\u00e9, je vous dis\u00a0: il n\u2019y a personne qui ait quitt\u00e9 maison, ou fr\u00e8res, ou s\u0153urs, ou p\u00e8re, ou m\u00e8re, [ou femme], ou enfants, ou champs, pour l\u2019amour de moi et pour l\u2019amour de l\u2019\u00e9vangile, "
+        },
+        {
+          "chapter": 10,
+          "verse": 30,
+          "name": "Marc 10:30",
+          "text": "qui n\u2019en re\u00e7oive maintenant, en ce temps-ci, 100 fois autant, maisons, et fr\u00e8res, et s\u0153urs, et m\u00e8res, et enfants, et champs, avec des pers\u00e9cutions, et dans le si\u00e8cle qui vient, la vie \u00e9ternelle. "
+        },
+        {
+          "chapter": 10,
+          "verse": 31,
+          "name": "Marc 10:31",
+          "text": "Mais plusieurs qui sont les premiers seront les derniers\u202f; et les derniers seront les premiers.  "
+        },
+        {
+          "chapter": 10,
+          "verse": 32,
+          "name": "Marc 10:32",
+          "text": "  Et ils \u00e9taient en chemin, montant \u00e0 J\u00e9rusalem, et J\u00e9sus allait devant eux\u202f; et ils \u00e9taient stup\u00e9fi\u00e9s et craignaient en le suivant. Et prenant encore une fois les douze avec lui, il se mit \u00e0 leur dire les choses qui devaient lui arriver\u00a0: "
+        },
+        {
+          "chapter": 10,
+          "verse": 33,
+          "name": "Marc 10:33",
+          "text": "\u2009Voici, nous montons \u00e0 J\u00e9rusalem\u202f; et le fils de l\u2019homme sera livr\u00e9 aux principaux sacrificateurs et aux scribes\u202f; et ils le condamneront \u00e0 mort, et le livreront aux nations\u202f; "
+        },
+        {
+          "chapter": 10,
+          "verse": 34,
+          "name": "Marc 10:34",
+          "text": "et ils se moqueront de lui, et le fouetteront, et cracheront contre lui, et le feront mourir\u202f; et il ressuscitera le troisi\u00e8me jour.  "
+        },
+        {
+          "chapter": 10,
+          "verse": 35,
+          "name": "Marc 10:35",
+          "text": "  Et Jacques et Jean, fils de Z\u00e9b\u00e9d\u00e9e, viennent \u00e0 lui, disant\u00a0: Ma\u00eetre, nous voudrions que tu fasses pour nous tout ce que nous te demanderons. "
+        },
+        {
+          "chapter": 10,
+          "verse": 36,
+          "name": "Marc 10:36",
+          "text": "Et il leur dit\u00a0: Que voulez-vous que je fasse pour vous\u202f? "
+        },
+        {
+          "chapter": 10,
+          "verse": 37,
+          "name": "Marc 10:37",
+          "text": "Et ils lui dirent\u00a0: Accorde-nous que nous soyons assis, l\u2019un \u00e0 ta droite et l\u2019un \u00e0 ta gauche, dans ta gloire. "
+        },
+        {
+          "chapter": 10,
+          "verse": 38,
+          "name": "Marc 10:38",
+          "text": "Et J\u00e9sus leur dit\u00a0: Vous ne savez ce que vous demandez. Pouvez-vous boire la coupe que moi je bois, ou \u00eatre baptis\u00e9s du bapt\u00eame dont moi je serai baptis\u00e9\u202f? "
+        },
+        {
+          "chapter": 10,
+          "verse": 39,
+          "name": "Marc 10:39",
+          "text": "Et ils lui dirent\u00a0: Nous le pouvons. Et J\u00e9sus leur dit\u00a0: Vous boirez bien la coupe que moi je bois, et vous serez baptis\u00e9s du bapt\u00eame dont moi je serai baptis\u00e9\u202f; "
+        },
+        {
+          "chapter": 10,
+          "verse": 40,
+          "name": "Marc 10:40",
+          "text": "mais de s\u2019asseoir \u00e0 ma droite ou \u00e0 ma gauche, n\u2019est pas \u00e0 moi pour le donner, sinon \u00e0 ceux pour lesquels cela est pr\u00e9par\u00e9. "
+        },
+        {
+          "chapter": 10,
+          "verse": 41,
+          "name": "Marc 10:41",
+          "text": "Et les dix, l\u2019ayant entendu, en con\u00e7urent de l\u2019indignation \u00e0 l\u2019\u00e9gard de Jacques et de Jean. "
+        },
+        {
+          "chapter": 10,
+          "verse": 42,
+          "name": "Marc 10:42",
+          "text": "Et J\u00e9sus, les ayant appel\u00e9s aupr\u00e8s de lui, leur dit\u00a0: Vous savez que ceux qui sont r\u00e9put\u00e9s gouverner les nations dominent sur elles, et que les grands d\u2019entre eux usent d\u2019autorit\u00e9 sur elles\u202f; "
+        },
+        {
+          "chapter": 10,
+          "verse": 43,
+          "name": "Marc 10:43",
+          "text": "mais il n\u2019en est pas ainsi parmi vous, mais quiconque\u2009 voudra devenir grand parmi vous, sera votre serviteur, "
+        },
+        {
+          "chapter": 10,
+          "verse": 44,
+          "name": "Marc 10:44",
+          "text": "et quiconque\u2009 d\u2019entre vous voudra devenir le premier, sera l\u2019esclave de tous. "
+        },
+        {
+          "chapter": 10,
+          "verse": 45,
+          "name": "Marc 10:45",
+          "text": "Car aussi le fils de l\u2019homme n\u2019est pas venu pour \u00eatre servi, mais pour servir et pour donner sa vie en ran\u00e7on pour plusieurs.  "
+        },
+        {
+          "chapter": 10,
+          "verse": 46,
+          "name": "Marc 10:46",
+          "text": "  Et ils arrivent \u00e0 J\u00e9richo\u202f; et comme il sortait de J\u00e9richo avec ses disciples et une grande foule, Bartim\u00e9e l\u2019aveugle, le fils de Tim\u00e9e, \u00e9tait assis sur le bord du chemin et mendiait. "
+        },
+        {
+          "chapter": 10,
+          "verse": 47,
+          "name": "Marc 10:47",
+          "text": "Et ayant entendu dire que c\u2019\u00e9tait J\u00e9sus le Nazar\u00e9nien, il se mit \u00e0 crier et \u00e0 dire\u00a0: Fils de David, J\u00e9sus, aie piti\u00e9 de moi\u202f! "
+        },
+        {
+          "chapter": 10,
+          "verse": 48,
+          "name": "Marc 10:48",
+          "text": "Et plusieurs le reprirent afin qu\u2019il se taise\u202f; mais il criait d\u2019autant plus fort\u00a0: Fils de David\u202f! aie piti\u00e9 de moi\u202f! "
+        },
+        {
+          "chapter": 10,
+          "verse": 49,
+          "name": "Marc 10:49",
+          "text": "Et J\u00e9sus, s\u2019arr\u00eatant, dit qu\u2019on l\u2019appelle\u202f; et ils appellent l\u2019aveugle, lui disant\u00a0: Aie bon courage, l\u00e8ve-toi, il t\u2019appelle. "
+        },
+        {
+          "chapter": 10,
+          "verse": 50,
+          "name": "Marc 10:50",
+          "text": "Et jetant loin son v\u00eatement, il se leva en h\u00e2te et s\u2019en vint \u00e0 J\u00e9sus. "
+        },
+        {
+          "chapter": 10,
+          "verse": 51,
+          "name": "Marc 10:51",
+          "text": "Et J\u00e9sus, r\u00e9pondant, lui dit\u00a0: Que veux-tu que je te fasse\u202f? Et l\u2019aveugle lui dit\u00a0: Rabboni, que je recouvre la vue. "
+        },
+        {
+          "chapter": 10,
+          "verse": 52,
+          "name": "Marc 10:52",
+          "text": "Et J\u00e9sus lui dit\u00a0: Va, ta foi t\u2019a gu\u00e9ri\u202f; et aussit\u00f4t il recouvra la vue, et il le\u2009 suivit dans le chemin.   "
+        }
+      ]
+    },
+    {
+      "chapter": 11,
+      "name": "Marc 11",
+      "verses": [
+        {
+          "chapter": 11,
+          "verse": 1,
+          "name": "Marc 11:1",
+          "text": "Et comme ils approchent de J\u00e9rusalem, de Bethphag\u00e9 et de B\u00e9thanie, vers la montagne des Oliviers, il envoie deux de ses disciples "
+        },
+        {
+          "chapter": 11,
+          "verse": 2,
+          "name": "Marc 11:2",
+          "text": "et leur dit\u00a0: Allez au village qui est vis-\u00e0-vis de vous\u202f; et aussit\u00f4t, en y entrant, vous trouverez un \u00e2non attach\u00e9, sur lequel jamais aucun homme ne s\u2019est assis\u202f; d\u00e9tachez-le, et amenez-le. "
+        },
+        {
+          "chapter": 11,
+          "verse": 3,
+          "name": "Marc 11:3",
+          "text": "Et si quelqu\u2019un vous dit\u00a0: Pourquoi faites-vous cela\u202f? dites\u00a0: Le Seigneur en a besoin\u202f; et aussit\u00f4t il l\u2019enverra ici. "
+        },
+        {
+          "chapter": 11,
+          "verse": 4,
+          "name": "Marc 11:4",
+          "text": "Et ils s\u2019en all\u00e8rent et trouv\u00e8rent un \u00e2non qui \u00e9tait attach\u00e9 dehors, \u00e0 la porte, au carrefour\u202f; et ils le d\u00e9tachent. "
+        },
+        {
+          "chapter": 11,
+          "verse": 5,
+          "name": "Marc 11:5",
+          "text": "Et quelques-uns de ceux qui \u00e9taient l\u00e0, leur dirent\u00a0: Que faites-vous l\u00e0 \u00e0 d\u00e9tacher l\u2019\u00e2non\u202f? "
+        },
+        {
+          "chapter": 11,
+          "verse": 6,
+          "name": "Marc 11:6",
+          "text": "Et ils leur dirent comme J\u00e9sus avait command\u00e9\u202f; et on les laissa faire. "
+        },
+        {
+          "chapter": 11,
+          "verse": 7,
+          "name": "Marc 11:7",
+          "text": "Et ils amen\u00e8rent l\u2019\u00e2non \u00e0 J\u00e9sus et mirent leurs v\u00eatements sur l\u2019\u00e2non, et il s\u2019assit dessus. "
+        },
+        {
+          "chapter": 11,
+          "verse": 8,
+          "name": "Marc 11:8",
+          "text": "Et plusieurs \u00e9tendaient leurs v\u00eatements sur le chemin, et d\u2019autres coupaient des rameaux des arbres, et les r\u00e9pandaient sur le chemin\u202f; "
+        },
+        {
+          "chapter": 11,
+          "verse": 9,
+          "name": "Marc 11:9",
+          "text": "et ceux qui allaient devant et ceux qui suivaient, criaient\u2009\u00a0: Hosanna, b\u00e9ni soit celui qui vient au nom du \u2736Seigneur\u202f! "
+        },
+        {
+          "chapter": 11,
+          "verse": 10,
+          "name": "Marc 11:10",
+          "text": "B\u00e9ni soit le royaume de\u2009 notre p\u00e8re David, qui vient. Hosanna dans les lieux tr\u00e8s hauts\u202f! "
+        },
+        {
+          "chapter": 11,
+          "verse": 11,
+          "name": "Marc 11:11",
+          "text": "Et il entra dans J\u00e9rusalem, [et] dans le temple\u202f; et apr\u00e8s avoir promen\u00e9 ses regards de tous c\u00f4t\u00e9s sur tout, comme le\u2009 soir \u00e9tait d\u00e9j\u00e0 venu, il sortit [et s\u2019en alla] \u00e0 B\u00e9thanie avec les douze.  "
+        },
+        {
+          "chapter": 11,
+          "verse": 12,
+          "name": "Marc 11:12",
+          "text": "  Et le lendemain, comme ils sortaient de B\u00e9thanie, il eut faim. "
+        },
+        {
+          "chapter": 11,
+          "verse": 13,
+          "name": "Marc 11:13",
+          "text": "Et, voyant de loin un figuier qui avait des feuilles, il s\u2019en approcha pour voir si peut-\u00eatre il y trouverait quelque chose\u202f; mais, y \u00e9tant venu, il n\u2019y trouva rien que des feuilles, car ce n\u2019\u00e9tait pas la saison des figues. "
+        },
+        {
+          "chapter": 11,
+          "verse": 14,
+          "name": "Marc 11:14",
+          "text": "Et r\u00e9pondant, il lui dit\u00a0: Que d\u00e9sormais personne ne mange jamais de fruit de toi. Et ses disciples l\u2019entendirent.  "
+        },
+        {
+          "chapter": 11,
+          "verse": 15,
+          "name": "Marc 11:15",
+          "text": "  Et ils s\u2019en viennent \u00e0 J\u00e9rusalem. Et, entrant au temple, il se mit \u00e0 chasser dehors ceux qui vendaient et ceux qui achetaient dans le temple, et il renversa les tables des changeurs et les si\u00e8ges de ceux qui vendaient les colombes\u202f; "
+        },
+        {
+          "chapter": 11,
+          "verse": 16,
+          "name": "Marc 11:16",
+          "text": "et il ne permettait pas que personne porte aucun vase par le temple. "
+        },
+        {
+          "chapter": 11,
+          "verse": 17,
+          "name": "Marc 11:17",
+          "text": "Et il les enseignait en disant\u00a0: N\u2019est-il pas \u00e9crit\u00a0: \u00ab\u00a0Ma maison sera appel\u00e9e une maison de pri\u00e8re pour toutes les nations\u00a0\u00bb\u202f? mais vous, vous en avez fait une caverne de voleurs. "
+        },
+        {
+          "chapter": 11,
+          "verse": 18,
+          "name": "Marc 11:18",
+          "text": "Et les principaux sacrificateurs et les scribes l\u2019entendirent, et ils cherch\u00e8rent comment ils le feraient mourir, car ils le craignaient, parce que toute la foule \u00e9tait dans l\u2019\u00e9tonnement \u00e0 l\u2019\u00e9gard de sa doctrine. "
+        },
+        {
+          "chapter": 11,
+          "verse": 19,
+          "name": "Marc 11:19",
+          "text": "Et quand le soir fut venu, il sortit de la ville.  "
+        },
+        {
+          "chapter": 11,
+          "verse": 20,
+          "name": "Marc 11:20",
+          "text": "  Et le matin, comme ils passaient, ils virent le figuier s\u00e9ch\u00e9 depuis les racines. "
+        },
+        {
+          "chapter": 11,
+          "verse": 21,
+          "name": "Marc 11:21",
+          "text": "Et Pierre, se ressouvenant [de ce qui s\u2019\u00e9tait pass\u00e9], lui dit\u00a0: Rabbi, voici, le figuier que tu as maudit est sec. "
+        },
+        {
+          "chapter": 11,
+          "verse": 22,
+          "name": "Marc 11:22",
+          "text": "Et J\u00e9sus, r\u00e9pondant, leur dit\u00a0: Ayez foi en Dieu. "
+        },
+        {
+          "chapter": 11,
+          "verse": 23,
+          "name": "Marc 11:23",
+          "text": "En v\u00e9rit\u00e9, je vous dis que quiconque\u2009 dira \u00e0 cette montagne\u00a0: \u00d4te-toi, et jette-toi dans la mer, et qui ne doutera pas dans son c\u0153ur, mais croira que ce qu\u2019il dit se fait, tout ce qu\u2019il aura dit lui sera fait. "
+        },
+        {
+          "chapter": 11,
+          "verse": 24,
+          "name": "Marc 11:24",
+          "text": "C\u2019est pourquoi je vous dis\u00a0: Tout ce que vous demanderez en priant, croyez que vous le recevez, et il vous sera fait. "
+        },
+        {
+          "chapter": 11,
+          "verse": 25,
+          "name": "Marc 11:25",
+          "text": "Et quand vous ferez votre pri\u00e8re, si vous avez quelque chose contre quelqu\u2019un, pardonnez-lui, afin que votre P\u00e8re aussi, qui est dans les cieux, vous pardonne vos fautes. "
+        },
+        {
+          "chapter": 11,
+          "verse": 26,
+          "name": "Marc 11:26",
+          "text": "Mais si vous ne pardonnez pas, votre P\u00e8re qui est dans les cieux ne pardonnera pas non plus vos fautes.  "
+        },
+        {
+          "chapter": 11,
+          "verse": 27,
+          "name": "Marc 11:27",
+          "text": "  Et ils viennent encore \u00e0 J\u00e9rusalem. Et comme il se promenait dans le temple, les principaux sacrificateurs, et les scribes et les anciens viennent \u00e0 lui "
+        },
+        {
+          "chapter": 11,
+          "verse": 28,
+          "name": "Marc 11:28",
+          "text": "et lui disent\u00a0: Par quelle autorit\u00e9 fais-tu ces choses, et qui t\u2019a donn\u00e9 cette autorit\u00e9 pour faire ces choses\u202f? "
+        },
+        {
+          "chapter": 11,
+          "verse": 29,
+          "name": "Marc 11:29",
+          "text": "Et J\u00e9sus, r\u00e9pondant, leur dit\u00a0: Je vous demanderai, moi aussi, une chose, et r\u00e9pondez-moi\u202f; et je vous dirai par quelle autorit\u00e9 je fais ces choses. "
+        },
+        {
+          "chapter": 11,
+          "verse": 30,
+          "name": "Marc 11:30",
+          "text": "Le bapt\u00eame de Jean, \u00e9tait-il du ciel ou des hommes\u202f? r\u00e9pondez-moi. "
+        },
+        {
+          "chapter": 11,
+          "verse": 31,
+          "name": "Marc 11:31",
+          "text": "Et ils raisonnaient entre eux, disant\u00a0: Si nous disons\u00a0: Du ciel, il dira\u00a0: Pourquoi donc ne l\u2019avez-vous pas cru\u202f? "
+        },
+        {
+          "chapter": 11,
+          "verse": 32,
+          "name": "Marc 11:32",
+          "text": "Mais dirions-nous\u00a0: Des hommes\u202f?\u2026 ils craignaient le peuple\u202f; car tous estimaient que Jean \u00e9tait r\u00e9ellement un proph\u00e8te. "
+        },
+        {
+          "chapter": 11,
+          "verse": 33,
+          "name": "Marc 11:33",
+          "text": "Et r\u00e9pondant, ils disent \u00e0 J\u00e9sus\u00a0: Nous ne savons. Et J\u00e9sus leur dit\u00a0: Moi non plus, je ne vous dis pas par quelle autorit\u00e9 je fais ces choses.   "
+        }
+      ]
+    },
+    {
+      "chapter": 12,
+      "name": "Marc 12",
+      "verses": [
+        {
+          "chapter": 12,
+          "verse": 1,
+          "name": "Marc 12:1",
+          "text": "Et il se mit \u00e0 leur dire en paraboles\u00a0: Un homme planta une vigne, et l\u2019environna d\u2019une cl\u00f4ture, et y creusa une fosse pour un pressoir, et y b\u00e2tit une tour\u202f; et il la loua \u00e0 des cultivateurs et s\u2019en alla hors du pays. "
+        },
+        {
+          "chapter": 12,
+          "verse": 2,
+          "name": "Marc 12:2",
+          "text": "Et en la saison, il envoya un esclave aux cultivateurs pour recevoir des cultivateurs du fruit de la vigne\u202f; "
+        },
+        {
+          "chapter": 12,
+          "verse": 3,
+          "name": "Marc 12:3",
+          "text": "mais eux, le prenant, le battirent et le renvoy\u00e8rent \u00e0 vide. "
+        },
+        {
+          "chapter": 12,
+          "verse": 4,
+          "name": "Marc 12:4",
+          "text": "Et il leur envoya encore un autre esclave\u202f; et \u00e0 celui-l\u00e0 ils lui meurtrirent la t\u00eate, et le couvrirent d\u2019outrages. "
+        },
+        {
+          "chapter": 12,
+          "verse": 5,
+          "name": "Marc 12:5",
+          "text": "Et il en envoya\u2009 un autre, et celui-l\u00e0 ils le tu\u00e8rent\u202f; et plusieurs autres, battant les uns, et tuant les autres. "
+        },
+        {
+          "chapter": 12,
+          "verse": 6,
+          "name": "Marc 12:6",
+          "text": "Ayant donc encore un unique fils bien-aim\u00e9, il le leur envoya, lui aussi, le dernier, disant\u00a0: Ils auront du respect pour mon fils. "
+        },
+        {
+          "chapter": 12,
+          "verse": 7,
+          "name": "Marc 12:7",
+          "text": "Mais ces cultivateurs-l\u00e0 dirent entre eux\u00a0: Celui-ci est l\u2019h\u00e9ritier\u202f; venez, tuons-le, et l\u2019h\u00e9ritage sera \u00e0 nous. "
+        },
+        {
+          "chapter": 12,
+          "verse": 8,
+          "name": "Marc 12:8",
+          "text": "Et l\u2019ayant pris, ils le tu\u00e8rent et le jet\u00e8rent hors de la vigne. "
+        },
+        {
+          "chapter": 12,
+          "verse": 9,
+          "name": "Marc 12:9",
+          "text": "Que fera donc le ma\u00eetre de la vigne\u202f? Il viendra et fera p\u00e9rir les cultivateurs et donnera la vigne \u00e0 d\u2019autres. "
+        },
+        {
+          "chapter": 12,
+          "verse": 10,
+          "name": "Marc 12:10",
+          "text": "Et n\u2019avez-vous pas m\u00eame lu cette \u00e9criture\u00a0: \u00ab\u00a0La pierre que ceux qui b\u00e2tissaient ont rejet\u00e9e, celle-l\u00e0 est devenue la ma\u00eetresse pierre du coin\u202f; "
+        },
+        {
+          "chapter": 12,
+          "verse": 11,
+          "name": "Marc 12:11",
+          "text": "celle-ci est de par le \u2736Seigneur, et est merveilleuse devant nos yeux\u00a0\u00bb\u202f? "
+        },
+        {
+          "chapter": 12,
+          "verse": 12,
+          "name": "Marc 12:12",
+          "text": "Et ils cherchaient \u00e0 se saisir de lui\u202f; et ils craignirent la foule, car ils connurent qu\u2019il avait dit cette parabole contre eux\u202f; et le laissant, ils s\u2019en all\u00e8rent.  "
+        },
+        {
+          "chapter": 12,
+          "verse": 13,
+          "name": "Marc 12:13",
+          "text": "  Et ils lui envoient quelques-uns des pharisiens et des h\u00e9rodiens pour le surprendre dans [ses] paroles. "
+        },
+        {
+          "chapter": 12,
+          "verse": 14,
+          "name": "Marc 12:14",
+          "text": "Et \u00e9tant venus, ils lui disent\u00a0: Ma\u00eetre, nous savons que tu es vrai, et que tu ne t\u2019embarrasses de personne\u202f; car tu ne regardes pas \u00e0 l\u2019apparence des hommes, mais tu enseignes la voie de Dieu avec v\u00e9rit\u00e9. Est-il permis de payer le tribut \u00e0 C\u00e9sar, ou non\u202f? Paierons-nous, ou ne paierons-nous pas\u202f? "
+        },
+        {
+          "chapter": 12,
+          "verse": 15,
+          "name": "Marc 12:15",
+          "text": "Et lui, connaissant leur hypocrisie, leur dit\u00a0: Pourquoi me tentez-vous\u202f? Apportez-moi un denier, que je le voie. "
+        },
+        {
+          "chapter": 12,
+          "verse": 16,
+          "name": "Marc 12:16",
+          "text": "Et ils le lui apport\u00e8rent. Et il leur dit\u00a0: De qui est cette image et cette inscription\u202f? Et ils lui dirent\u00a0: De C\u00e9sar. "
+        },
+        {
+          "chapter": 12,
+          "verse": 17,
+          "name": "Marc 12:17",
+          "text": "Et J\u00e9sus, r\u00e9pondant, leur dit\u00a0: Rendez les choses de C\u00e9sar \u00e0 C\u00e9sar, et les choses de Dieu \u00e0 Dieu\u202f! Et ils \u00e9taient dans l\u2019\u00e9tonnement \u00e0 son sujet.  "
+        },
+        {
+          "chapter": 12,
+          "verse": 18,
+          "name": "Marc 12:18",
+          "text": "  Et les sadduc\u00e9ens, qui disent qu\u2019il n\u2019y a pas de r\u00e9surrection, viennent \u00e0 lui\u202f; et ils l\u2019interrog\u00e8rent, disant\u00a0: "
+        },
+        {
+          "chapter": 12,
+          "verse": 19,
+          "name": "Marc 12:19",
+          "text": "Ma\u00eetre\u202f! Mo\u00efse nous a \u00e9crit que si le fr\u00e8re de quelqu\u2019un meurt et laisse une femme, et ne laisse pas d\u2019enfants,\u2009 son fr\u00e8re prenne sa femme et suscite de la post\u00e9rit\u00e9 \u00e0 son fr\u00e8re. "
+        },
+        {
+          "chapter": 12,
+          "verse": 20,
+          "name": "Marc 12:20",
+          "text": "Il y avait sept fr\u00e8res\u202f; et le premier prit une femme, et en mourant ne laissa pas de post\u00e9rit\u00e9\u202f; "
+        },
+        {
+          "chapter": 12,
+          "verse": 21,
+          "name": "Marc 12:21",
+          "text": "et le second la prit et mourut\u202f; et lui non plus ne laissa pas de post\u00e9rit\u00e9\u202f; et le troisi\u00e8me de m\u00eame\u202f; "
+        },
+        {
+          "chapter": 12,
+          "verse": 22,
+          "name": "Marc 12:22",
+          "text": "et les sept la prirent et ne laiss\u00e8rent pas de post\u00e9rit\u00e9. La derni\u00e8re de tous, la femme aussi mourut. "
+        },
+        {
+          "chapter": 12,
+          "verse": 23,
+          "name": "Marc 12:23",
+          "text": "Dans la r\u00e9surrection, quand ils ressusciteront, duquel d\u2019entre eux sera-t-elle la femme, car les sept l\u2019ont eue pour femme\u202f? "
+        },
+        {
+          "chapter": 12,
+          "verse": 24,
+          "name": "Marc 12:24",
+          "text": "Et J\u00e9sus, r\u00e9pondant, leur dit\u00a0: N\u2019est-ce pas \u00e0 cause de ceci que vous errez, c\u2019est que vous ne connaissez pas les \u00e9critures, ni la puissance de Dieu\u202f? "
+        },
+        {
+          "chapter": 12,
+          "verse": 25,
+          "name": "Marc 12:25",
+          "text": "Car, quand on ressuscite d\u2019entre les morts, on ne se marie, ni on n\u2019est donn\u00e9 en mariage, mais on est comme des anges dans les cieux. "
+        },
+        {
+          "chapter": 12,
+          "verse": 26,
+          "name": "Marc 12:26",
+          "text": "Et quant aux morts [et] \u00e0 ce qu\u2019ils ressuscitent, n\u2019avez-vous pas lu dans le livre de Mo\u00efse, au [titre]\u00a0: \u201cDu buisson\u201d, comment Dieu lui parla, disant\u00a0: \u00ab\u00a0Moi, je suis le Dieu d\u2019Abraham, et le Dieu d\u2019Isaac, et le Dieu de Jacob\u00a0\u00bb\u202f? "
+        },
+        {
+          "chapter": 12,
+          "verse": 27,
+          "name": "Marc 12:27",
+          "text": "Il n\u2019est pas le Dieu des morts, mais\u2009 des vivants. Vous \u00eates donc dans une grande erreur.  "
+        },
+        {
+          "chapter": 12,
+          "verse": 28,
+          "name": "Marc 12:28",
+          "text": "  Et l\u2019un des scribes, qui les avait entendus disputer, voyant qu\u2019il leur avait bien r\u00e9pondu, s\u2019approcha et lui demanda\u00a0: Quel est le premier de tous les commandements\u202f? "
+        },
+        {
+          "chapter": 12,
+          "verse": 29,
+          "name": "Marc 12:29",
+          "text": "Et J\u00e9sus lui r\u00e9pondit\u00a0: Le premier de tous les commandements est\u00a0: \u00ab\u00a0\u00c9coute, Isra\u00ebl, le \u2736Seigneur notre Dieu est un seul \u2736Seigneur\u202f; "
+        },
+        {
+          "chapter": 12,
+          "verse": 30,
+          "name": "Marc 12:30",
+          "text": "et tu aimeras le \u2736Seigneur ton Dieu de tout ton c\u0153ur, et de toute ton \u00e2me, et de toute ta pens\u00e9e, et de toute ta force\u00a0\u00bb. C\u2019est l\u00e0 le premier commandement. "
+        },
+        {
+          "chapter": 12,
+          "verse": 31,
+          "name": "Marc 12:31",
+          "text": "Et le second lui est semblable\u00a0: \u00ab\u00a0Tu aimeras ton prochain comme toi-m\u00eame\u00a0\u00bb. Il n\u2019y a point d\u2019autre commandement plus grand que ceux-ci. "
+        },
+        {
+          "chapter": 12,
+          "verse": 32,
+          "name": "Marc 12:32",
+          "text": "Et le scribe lui dit\u00a0: Bien, ma\u00eetre, tu as dit selon la v\u00e9rit\u00e9, car il y en a un, et il n\u2019y en a point d\u2019autre que lui\u202f; "
+        },
+        {
+          "chapter": 12,
+          "verse": 33,
+          "name": "Marc 12:33",
+          "text": "et que de l\u2019aimer de tout son c\u0153ur, et de toute son intelligence, et de toute son \u00e2me, et de toute sa force, et d\u2019aimer son prochain comme soi-m\u00eame, c\u2019est plus que tous les holocaustes et les sacrifices. "
+        },
+        {
+          "chapter": 12,
+          "verse": 34,
+          "name": "Marc 12:34",
+          "text": "Et J\u00e9sus, voyant qu\u2019il avait r\u00e9pondu avec intelligence, lui dit\u00a0: Tu n\u2019es pas loin du royaume de Dieu. Et personne n\u2019osait plus l\u2019interroger.  "
+        },
+        {
+          "chapter": 12,
+          "verse": 35,
+          "name": "Marc 12:35",
+          "text": "  Et comme il enseignait dans le temple, J\u00e9sus r\u00e9pondit et dit\u00a0: Comment disent les scribes que le Christ est fils de David\u202f? "
+        },
+        {
+          "chapter": 12,
+          "verse": 36,
+          "name": "Marc 12:36",
+          "text": "Car David lui-m\u00eame a dit par l\u2019Esprit Saint\u00a0: \u00ab\u00a0Le \u2736Seigneur a dit \u00e0 mon seigneur\u00a0: Assieds-toi \u00e0 ma droite, jusqu\u2019\u00e0 ce que je mette tes ennemis pour marchepied de tes pieds\u00a0\u00bb. "
+        },
+        {
+          "chapter": 12,
+          "verse": 37,
+          "name": "Marc 12:37",
+          "text": "David lui-m\u00eame donc l\u2019appelle seigneur\u202f; et comment est-il son fils\u202f? Et la grande foule prenait plaisir \u00e0 l\u2019entendre.  "
+        },
+        {
+          "chapter": 12,
+          "verse": 38,
+          "name": "Marc 12:38",
+          "text": "  Et il leur disait dans son enseignement\u00a0: Gardez-vous des scribes, qui se plaisent \u00e0 se promener en longues robes et [qui aiment] les salutations dans les places publiques, "
+        },
+        {
+          "chapter": 12,
+          "verse": 39,
+          "name": "Marc 12:39",
+          "text": "et les premiers si\u00e8ges dans les synagogues, et les premi\u00e8res places dans les repas\u202f; "
+        },
+        {
+          "chapter": 12,
+          "verse": 40,
+          "name": "Marc 12:40",
+          "text": "qui d\u00e9vorent les maisons des veuves, et pour pr\u00e9texte font de longues pri\u00e8res\u202f; \u2013 ceux-ci recevront une sentence plus s\u00e9v\u00e8re.  "
+        },
+        {
+          "chapter": 12,
+          "verse": 41,
+          "name": "Marc 12:41",
+          "text": "  Et J\u00e9sus, \u00e9tant assis vis-\u00e0-vis du tr\u00e9sor [du temple], regardait comment la foule jetait de la monnaie au tr\u00e9sor\u202f; et plusieurs riches y jetaient beaucoup. "
+        },
+        {
+          "chapter": 12,
+          "verse": 42,
+          "name": "Marc 12:42",
+          "text": "Et une pauvre veuve vint, et y jeta deux pites, qui font un quadrant. "
+        },
+        {
+          "chapter": 12,
+          "verse": 43,
+          "name": "Marc 12:43",
+          "text": "Et ayant appel\u00e9 ses disciples, il leur dit\u00a0: En v\u00e9rit\u00e9, je vous dis que cette pauvre veuve a plus jet\u00e9 au tr\u00e9sor que tous ceux qui y ont mis\u202f; "
+        },
+        {
+          "chapter": 12,
+          "verse": 44,
+          "name": "Marc 12:44",
+          "text": "car tous y ont mis de leur superflu, mais celle-ci y a mis de son indigence, tout ce qu\u2019elle avait, toute sa subsistance.   "
+        }
+      ]
+    },
+    {
+      "chapter": 13,
+      "name": "Marc 13",
+      "verses": [
+        {
+          "chapter": 13,
+          "verse": 1,
+          "name": "Marc 13:1",
+          "text": "Et comme il sortait du temple, un de ses disciples lui dit\u00a0: Ma\u00eetre, regarde, quelles pierres et quels b\u00e2timents\u202f! "
+        },
+        {
+          "chapter": 13,
+          "verse": 2,
+          "name": "Marc 13:2",
+          "text": "Et J\u00e9sus, r\u00e9pondant, lui dit\u00a0: Tu vois ces grands b\u00e2timents\u202f? il ne sera point laiss\u00e9 pierre sur pierre qui ne soit\u2009 jet\u00e9e \u00e0 bas\u202f! "
+        },
+        {
+          "chapter": 13,
+          "verse": 3,
+          "name": "Marc 13:3",
+          "text": "Et comme il \u00e9tait assis sur la montagne des Oliviers, vis-\u00e0-vis du temple, Pierre, et Jacques, et Jean, et Andr\u00e9, l\u2019interrog\u00e8rent en particulier\u00a0: "
+        },
+        {
+          "chapter": 13,
+          "verse": 4,
+          "name": "Marc 13:4",
+          "text": "Dis-nous quand ces choses auront lieu, et quel sera le signe quand toutes ces choses devront s\u2019accomplir\u202f? "
+        },
+        {
+          "chapter": 13,
+          "verse": 5,
+          "name": "Marc 13:5",
+          "text": "Et J\u00e9sus, leur r\u00e9pondant, se mit \u00e0 dire\u00a0: Prenez garde que personne ne vous s\u00e9duise\u202f; "
+        },
+        {
+          "chapter": 13,
+          "verse": 6,
+          "name": "Marc 13:6",
+          "text": "car plusieurs viendront en mon nom, disant\u2009\u00a0: C\u2019est moi\u202f! et ils en s\u00e9duiront plusieurs. "
+        },
+        {
+          "chapter": 13,
+          "verse": 7,
+          "name": "Marc 13:7",
+          "text": "Et quand vous entendrez parler de guerres et de bruits de guerres, ne soyez pas troubl\u00e9s, car il faut que [ces choses] arrivent\u202f; mais la fin n\u2019est pas encore. "
+        },
+        {
+          "chapter": 13,
+          "verse": 8,
+          "name": "Marc 13:8",
+          "text": "Car nation s\u2019\u00e9l\u00e8vera contre nation, et royaume contre royaume\u202f; et il y aura des tremblements de terre en divers lieux\u202f; et il y aura des famines et des troubles. Ces choses sont des commencements de douleurs. "
+        },
+        {
+          "chapter": 13,
+          "verse": 9,
+          "name": "Marc 13:9",
+          "text": "Mais vous, prenez garde \u00e0 vous-m\u00eames\u202f; car ils vous livreront aux sanh\u00e9drins et aux synagogues\u202f; vous serez battus, et vous serez traduits devant les gouverneurs et les rois \u00e0 cause de moi, pour leur servir de t\u00e9moignage. "
+        },
+        {
+          "chapter": 13,
+          "verse": 10,
+          "name": "Marc 13:10",
+          "text": "Et il faut que l\u2019\u00e9vangile soit auparavant pr\u00each\u00e9 dans toutes les nations. "
+        },
+        {
+          "chapter": 13,
+          "verse": 11,
+          "name": "Marc 13:11",
+          "text": "Et quand ils vous m\u00e8neront pour vous livrer, ne soyez pas \u00e0 l\u2019avance en souci de ce que vous direz, et ne m\u00e9ditez pas [votre discours]\u202f; mais tout ce qui vous sera donn\u00e9 en cette heure-l\u00e0, dites-le\u202f; car ce n\u2019est pas vous qui parlez, mais l\u2019Esprit Saint. "
+        },
+        {
+          "chapter": 13,
+          "verse": 12,
+          "name": "Marc 13:12",
+          "text": "Et le fr\u00e8re livrera son fr\u00e8re \u00e0 la mort, et le p\u00e8re son enfant\u202f; et les enfants s\u2019\u00e9l\u00e8veront contre leurs parents et les feront mourir\u202f; "
+        },
+        {
+          "chapter": 13,
+          "verse": 13,
+          "name": "Marc 13:13",
+          "text": "et vous serez ha\u00efs de tous \u00e0 cause de mon nom\u202f; et celui qui pers\u00e9v\u00e9rera jusqu\u2019\u00e0 la fin, celui-l\u00e0 sera sauv\u00e9.  "
+        },
+        {
+          "chapter": 13,
+          "verse": 14,
+          "name": "Marc 13:14",
+          "text": "  Et quand vous verrez l\u2019abomination de la d\u00e9solation\u2009 \u00e9tablie o\u00f9 elle ne doit pas \u00eatre (que celui qui lit comprenne), alors que ceux qui sont en Jud\u00e9e s\u2019enfuient dans les montagnes\u202f; "
+        },
+        {
+          "chapter": 13,
+          "verse": 15,
+          "name": "Marc 13:15",
+          "text": "et que celui qui est sur le toit ne descende pas dans la maison, et n\u2019y entre pas pour emporter quoi que ce soit hors de sa maison\u202f; "
+        },
+        {
+          "chapter": 13,
+          "verse": 16,
+          "name": "Marc 13:16",
+          "text": "et que celui qui est aux champs ne retourne pas en arri\u00e8re pour emporter son v\u00eatement. "
+        },
+        {
+          "chapter": 13,
+          "verse": 17,
+          "name": "Marc 13:17",
+          "text": "Mais malheur \u00e0 celles qui sont enceintes et \u00e0 celles qui allaitent en ces jours-l\u00e0\u202f! "
+        },
+        {
+          "chapter": 13,
+          "verse": 18,
+          "name": "Marc 13:18",
+          "text": "Et priez que [cela]\u2009 n\u2019ait pas lieu en hiver\u202f; "
+        },
+        {
+          "chapter": 13,
+          "verse": 19,
+          "name": "Marc 13:19",
+          "text": "car ces jours-l\u00e0 seront une tribulation telle qu\u2019il n\u2019y en a point eu de semblable depuis le commencement de la cr\u00e9ation que Dieu a cr\u00e9\u00e9e, jusqu\u2019\u00e0 maintenant, et qu\u2019il n\u2019y en aura jamais. "
+        },
+        {
+          "chapter": 13,
+          "verse": 20,
+          "name": "Marc 13:20",
+          "text": "Et si le \u2736Seigneur n\u2019avait abr\u00e9g\u00e9 ces jours, nulle chair n\u2019aurait \u00e9t\u00e9 sauv\u00e9e\u202f; mais \u00e0 cause des \u00e9lus qu\u2019il a \u00e9lus, il a abr\u00e9g\u00e9 les jours. "
+        },
+        {
+          "chapter": 13,
+          "verse": 21,
+          "name": "Marc 13:21",
+          "text": "Et alors, si quelqu\u2019un vous dit\u00a0: Voici, le Christ est ici, ou\u00a0: Voici, il est l\u00e0, ne le croyez pas. "
+        },
+        {
+          "chapter": 13,
+          "verse": 22,
+          "name": "Marc 13:22",
+          "text": "Car il s\u2019\u00e9l\u00e8vera de faux christs et de faux proph\u00e8tes\u202f; et ils montreront des signes et des prodiges, pour s\u00e9duire, si possible, m\u00eame les \u00e9lus. "
+        },
+        {
+          "chapter": 13,
+          "verse": 23,
+          "name": "Marc 13:23",
+          "text": "Mais vous, soyez sur vos gardes\u202f! voici, je vous ai tout dit \u00e0 l\u2019avance. "
+        },
+        {
+          "chapter": 13,
+          "verse": 24,
+          "name": "Marc 13:24",
+          "text": "Mais en ces jours-l\u00e0, apr\u00e8s cette tribulation, le soleil sera obscurci, et la lune ne donnera pas sa lumi\u00e8re, "
+        },
+        {
+          "chapter": 13,
+          "verse": 25,
+          "name": "Marc 13:25",
+          "text": "et les \u00e9toiles du ciel tomberont, et les puissances qui sont dans les cieux seront \u00e9branl\u00e9es. "
+        },
+        {
+          "chapter": 13,
+          "verse": 26,
+          "name": "Marc 13:26",
+          "text": "Et alors ils verront le fils de l\u2019homme venant sur les nu\u00e9es avec une grande puissance et avec gloire\u00a0: "
+        },
+        {
+          "chapter": 13,
+          "verse": 27,
+          "name": "Marc 13:27",
+          "text": "et alors il enverra ses anges, et il rassemblera ses \u00e9lus des quatre vents, depuis le bout de la terre jusqu\u2019au bout du ciel.  "
+        },
+        {
+          "chapter": 13,
+          "verse": 28,
+          "name": "Marc 13:28",
+          "text": "  Mais apprenez du figuier la parabole [qu\u2019il vous offre]\u00a0: Quand d\u00e9j\u00e0 son rameau est tendre et qu\u2019il pousse des feuilles, vous connaissez que l\u2019\u00e9t\u00e9 est proche. "
+        },
+        {
+          "chapter": 13,
+          "verse": 29,
+          "name": "Marc 13:29",
+          "text": "De m\u00eame aussi vous, quand vous verrez arriver ces choses, sachez que cela est proche, \u00e0 la porte. "
+        },
+        {
+          "chapter": 13,
+          "verse": 30,
+          "name": "Marc 13:30",
+          "text": "En v\u00e9rit\u00e9, je vous dis que cette g\u00e9n\u00e9ration ne passera point que\u2009 toutes ces choses ne soient arriv\u00e9es. "
+        },
+        {
+          "chapter": 13,
+          "verse": 31,
+          "name": "Marc 13:31",
+          "text": "Le ciel et la terre passeront, mais mes paroles ne passeront point. "
+        },
+        {
+          "chapter": 13,
+          "verse": 32,
+          "name": "Marc 13:32",
+          "text": "Mais quant \u00e0 ce jour-l\u00e0, ou \u00e0 l\u2019heure, personne n\u2019en a connaissance, pas m\u00eame les anges qui sont dans le ciel, ni m\u00eame le Fils, mais\u2009 le P\u00e8re. "
+        },
+        {
+          "chapter": 13,
+          "verse": 33,
+          "name": "Marc 13:33",
+          "text": "Prenez garde, veillez et priez, car vous ne savez pas quand ce temps sera. "
+        },
+        {
+          "chapter": 13,
+          "verse": 34,
+          "name": "Marc 13:34",
+          "text": "\u2013 C\u2019est comme un homme allant hors du pays, laissant sa maison, et donnant de l\u2019autorit\u00e9 \u00e0 ses esclaves, et \u00e0 chacun son ouvrage\u2026\u202f; et il commanda au portier de veiller. "
+        },
+        {
+          "chapter": 13,
+          "verse": 35,
+          "name": "Marc 13:35",
+          "text": "Veillez donc\u202f; car vous ne savez pas quand le ma\u00eetre de la maison viendra, le soir, ou \u00e0 minuit, ou au chant du coq, ou au matin\u202f; "
+        },
+        {
+          "chapter": 13,
+          "verse": 36,
+          "name": "Marc 13:36",
+          "text": "de peur qu\u2019arrivant tout \u00e0 coup, il ne vous trouve dormant. "
+        },
+        {
+          "chapter": 13,
+          "verse": 37,
+          "name": "Marc 13:37",
+          "text": "Or ce que je vous dis, \u00e0 vous, je le dis \u00e0 tous\u00a0: Veillez.   "
+        }
+      ]
+    },
+    {
+      "chapter": 14,
+      "name": "Marc 14",
+      "verses": [
+        {
+          "chapter": 14,
+          "verse": 1,
+          "name": "Marc 14:1",
+          "text": "Or, deux jours apr\u00e8s, c\u2019\u00e9tait la P\u00e2que et les Pains sans levain. Et les principaux sacrificateurs et les scribes cherchaient comment ils pourraient se saisir de lui par ruse, et le faire mourir\u202f; "
+        },
+        {
+          "chapter": 14,
+          "verse": 2,
+          "name": "Marc 14:2",
+          "text": "car ils disaient\u00a0: Non pas pendant la f\u00eate, de peur qu\u2019il n\u2019y ait du tumulte parmi le peuple.  "
+        },
+        {
+          "chapter": 14,
+          "verse": 3,
+          "name": "Marc 14:3",
+          "text": "  Et comme il \u00e9tait \u00e0 B\u00e9thanie dans la maison de Simon le l\u00e9preux, et qu\u2019il \u00e9tait \u00e0 table, une femme vint, ayant un vase d\u2019alb\u00e2tre [plein] d\u2019un parfum de nard pur et de grand prix\u202f; et, ayant bris\u00e9 le vase, elle le r\u00e9pandit sur sa t\u00eate. "
+        },
+        {
+          "chapter": 14,
+          "verse": 4,
+          "name": "Marc 14:4",
+          "text": "Et quelques-uns \u00e9taient [l\u00e0], qui s\u2019indignaient en eux-m\u00eames et disaient\u00a0: \u00c0 quoi bon la perte de ce parfum\u202f? "
+        },
+        {
+          "chapter": 14,
+          "verse": 5,
+          "name": "Marc 14:5",
+          "text": "Car ce parfum aurait pu \u00eatre vendu plus de 300 deniers, et \u00eatre donn\u00e9 aux pauvres\u202f; et ils la reprenaient vivement. "
+        },
+        {
+          "chapter": 14,
+          "verse": 6,
+          "name": "Marc 14:6",
+          "text": "Mais J\u00e9sus dit\u00a0: Laissez-la\u202f; pourquoi lui donnez-vous du d\u00e9plaisir\u202f? Elle a fait une bonne \u0153uvre envers moi\u202f; "
+        },
+        {
+          "chapter": 14,
+          "verse": 7,
+          "name": "Marc 14:7",
+          "text": "car vous avez toujours les pauvres avec vous, et quand vous voudrez, vous pourrez leur faire du bien\u202f; mais moi, vous ne m\u2019avez pas toujours. "
+        },
+        {
+          "chapter": 14,
+          "verse": 8,
+          "name": "Marc 14:8",
+          "text": "Ce qui \u00e9tait en son pouvoir, elle l\u2019a fait\u202f; elle a anticip\u00e9 [le moment] d\u2019oindre mon corps pour ma s\u00e9pulture. "
+        },
+        {
+          "chapter": 14,
+          "verse": 9,
+          "name": "Marc 14:9",
+          "text": "Et en v\u00e9rit\u00e9, je vous dis\u00a0: en quelque lieu que cet \u00e9vangile soit pr\u00each\u00e9 dans le monde entier, on parlera aussi de ce que cette femme a fait, en m\u00e9moire d\u2019elle.  "
+        },
+        {
+          "chapter": 14,
+          "verse": 10,
+          "name": "Marc 14:10",
+          "text": "  Et Judas Iscariote, l\u2019un des douze, s\u2019en alla vers les principaux sacrificateurs pour le leur livrer\u202f; "
+        },
+        {
+          "chapter": 14,
+          "verse": 11,
+          "name": "Marc 14:11",
+          "text": "et ceux-ci, l\u2019ayant entendu, s\u2019en r\u00e9jouirent et promirent de lui donner de l\u2019argent\u202f; et il cherchait comment il le livrerait commod\u00e9ment.  "
+        },
+        {
+          "chapter": 14,
+          "verse": 12,
+          "name": "Marc 14:12",
+          "text": "  Et le premier jour des pains sans levain, lorsqu\u2019on sacrifiait la p\u00e2que, ses disciples lui disent\u00a0: O\u00f9 veux-tu que nous allions pr\u00e9parer [ce qu\u2019il faut], afin que tu manges la p\u00e2que\u202f? "
+        },
+        {
+          "chapter": 14,
+          "verse": 13,
+          "name": "Marc 14:13",
+          "text": "Et il envoie deux de ses disciples et leur dit\u00a0: Allez \u00e0 la ville\u202f; et un homme portant une cruche d\u2019eau viendra \u00e0 votre rencontre\u202f; suivez-le. "
+        },
+        {
+          "chapter": 14,
+          "verse": 14,
+          "name": "Marc 14:14",
+          "text": "Et o\u00f9 qu\u2019il entre, dites au ma\u00eetre de la maison\u00a0: Le ma\u00eetre dit\u00a0: O\u00f9 est mon logis o\u00f9 je mangerai la p\u00e2que avec mes disciples\u202f? "
+        },
+        {
+          "chapter": 14,
+          "verse": 15,
+          "name": "Marc 14:15",
+          "text": "Et lui vous montrera une grande chambre garnie, toute pr\u00eate\u202f; appr\u00eatez-nous l\u00e0 [ce qu\u2019il faut]. "
+        },
+        {
+          "chapter": 14,
+          "verse": 16,
+          "name": "Marc 14:16",
+          "text": "Et ses disciples s\u2019en all\u00e8rent et entr\u00e8rent dans la ville, et trouv\u00e8rent [tout] comme il leur avait dit\u202f; et ils appr\u00eat\u00e8rent la p\u00e2que.  "
+        },
+        {
+          "chapter": 14,
+          "verse": 17,
+          "name": "Marc 14:17",
+          "text": "  Et le soir \u00e9tant venu, il vient avec les douze. "
+        },
+        {
+          "chapter": 14,
+          "verse": 18,
+          "name": "Marc 14:18",
+          "text": "Et comme ils \u00e9taient \u00e0 table et qu\u2019ils mangeaient, J\u00e9sus dit\u00a0: En v\u00e9rit\u00e9, je vous dis que l\u2019un d\u2019entre vous qui mange avec moi, me livrera. "
+        },
+        {
+          "chapter": 14,
+          "verse": 19,
+          "name": "Marc 14:19",
+          "text": "Et ils commenc\u00e8rent \u00e0 s\u2019attrister et \u00e0 lui dire l\u2019un apr\u00e8s l\u2019autre\u00a0: Est-ce moi\u202f? Et un autre\u00a0: Est-ce moi\u202f? "
+        },
+        {
+          "chapter": 14,
+          "verse": 20,
+          "name": "Marc 14:20",
+          "text": "Mais r\u00e9pondant, il leur dit\u00a0: C\u2019est l\u2019un d\u2019entre les douze qui trempe avec moi au plat. "
+        },
+        {
+          "chapter": 14,
+          "verse": 21,
+          "name": "Marc 14:21",
+          "text": "Le fils de l\u2019homme s\u2019en va\u2009, selon qu\u2019il est \u00e9crit de lui\u202f; mais malheur \u00e0 cet homme par qui le fils de l\u2019homme est livr\u00e9\u202f! Il aurait \u00e9t\u00e9 bon pour cet homme-l\u00e0 qu\u2019il ne soit pas n\u00e9.  "
+        },
+        {
+          "chapter": 14,
+          "verse": 22,
+          "name": "Marc 14:22",
+          "text": "  Et comme ils mangeaient, J\u00e9sus, ayant pris un pain [et] ayant b\u00e9ni, le rompit et le leur donna, et dit\u00a0: Prenez\u202f; ceci est mon corps. "
+        },
+        {
+          "chapter": 14,
+          "verse": 23,
+          "name": "Marc 14:23",
+          "text": "Et ayant pris la coupe [et] ayant rendu gr\u00e2ces, il la leur donna\u202f; et ils en burent tous. "
+        },
+        {
+          "chapter": 14,
+          "verse": 24,
+          "name": "Marc 14:24",
+          "text": "Et il leur dit\u00a0: Ceci est mon sang, le [sang] de la nouvelle alliance, qui est vers\u00e9 pour plusieurs. "
+        },
+        {
+          "chapter": 14,
+          "verse": 25,
+          "name": "Marc 14:25",
+          "text": "En v\u00e9rit\u00e9, je vous dis que\u2009 je ne boirai plus du fruit de la vigne, jusqu\u2019\u00e0 ce jour o\u00f9 je le boirai nouveau dans le royaume de Dieu. "
+        },
+        {
+          "chapter": 14,
+          "verse": 26,
+          "name": "Marc 14:26",
+          "text": "Et ayant chant\u00e9 une hymne, ils sortirent [et s\u2019en all\u00e8rent] \u00e0 la montagne des Oliviers.  "
+        },
+        {
+          "chapter": 14,
+          "verse": 27,
+          "name": "Marc 14:27",
+          "text": "  Et J\u00e9sus leur dit\u00a0: Vous serez tous scandalis\u00e9s\u202f; car il est \u00e9crit\u00a0: \u00ab\u00a0Je frapperai le berger, et les brebis seront dispers\u00e9es\u00a0\u00bb\u202f; "
+        },
+        {
+          "chapter": 14,
+          "verse": 28,
+          "name": "Marc 14:28",
+          "text": "mais apr\u00e8s que je serai ressuscit\u00e9, j\u2019irai devant vous en Galil\u00e9e. "
+        },
+        {
+          "chapter": 14,
+          "verse": 29,
+          "name": "Marc 14:29",
+          "text": "Et Pierre lui dit\u00a0: Si m\u00eame tous \u00e9taient scandalis\u00e9s, je ne le serai pourtant pas, moi. "
+        },
+        {
+          "chapter": 14,
+          "verse": 30,
+          "name": "Marc 14:30",
+          "text": "Et J\u00e9sus lui dit\u00a0: En v\u00e9rit\u00e9, je te dis qu\u2019aujourd\u2019hui, cette nuit-ci, avant que le coq ait chant\u00e9 deux fois, toi, tu me renieras trois fois. "
+        },
+        {
+          "chapter": 14,
+          "verse": 31,
+          "name": "Marc 14:31",
+          "text": "Mais [Pierre] disait encore plus fortement\u00a0: Quand il me faudrait mourir avec toi, je ne te renierai point. Et ils dirent tous aussi la m\u00eame chose.  "
+        },
+        {
+          "chapter": 14,
+          "verse": 32,
+          "name": "Marc 14:32",
+          "text": "  Et ils viennent en un lieu dont le nom \u00e9tait Geths\u00e9man\u00e9. Et il dit \u00e0 ses disciples\u00a0: Asseyez-vous ici, jusqu\u2019\u00e0 ce que j\u2019aie pri\u00e9. "
+        },
+        {
+          "chapter": 14,
+          "verse": 33,
+          "name": "Marc 14:33",
+          "text": "Et il prend avec lui Pierre et Jacques et Jean\u202f; et il commen\u00e7a \u00e0 \u00eatre saisi d\u2019effroi et fort angoiss\u00e9. "
+        },
+        {
+          "chapter": 14,
+          "verse": 34,
+          "name": "Marc 14:34",
+          "text": "Et il leur dit\u00a0: Mon \u00e2me est saisie de tristesse jusqu\u2019\u00e0 la mort\u202f; demeurez ici et veillez. "
+        },
+        {
+          "chapter": 14,
+          "verse": 35,
+          "name": "Marc 14:35",
+          "text": "Et s\u2019en allant un peu plus avant, il se jeta contre terre, et il priait que, s\u2019il \u00e9tait possible, l\u2019heure passe loin de lui. "
+        },
+        {
+          "chapter": 14,
+          "verse": 36,
+          "name": "Marc 14:36",
+          "text": "Et il disait\u00a0: Abba, P\u00e8re, toutes choses te sont possibles\u202f; fais passer cette coupe loin de moi\u202f; toutefois non pas ce que je veux, moi, mais ce que tu veux, toi\u202f! "
+        },
+        {
+          "chapter": 14,
+          "verse": 37,
+          "name": "Marc 14:37",
+          "text": "Et il vient, et les trouve dormant\u202f; et il dit \u00e0 Pierre\u00a0: Simon, tu dors\u202f? Tu n\u2019as pu veiller une heure\u202f? "
+        },
+        {
+          "chapter": 14,
+          "verse": 38,
+          "name": "Marc 14:38",
+          "text": "Veillez et priez, afin que vous n\u2019entriez pas en tentation\u202f;\u2009 l\u2019esprit est prompt, mais la chair est faible. "
+        },
+        {
+          "chapter": 14,
+          "verse": 39,
+          "name": "Marc 14:39",
+          "text": "Et il s\u2019en alla de nouveau, et il pria, disant les m\u00eames paroles. "
+        },
+        {
+          "chapter": 14,
+          "verse": 40,
+          "name": "Marc 14:40",
+          "text": "Et s\u2019en \u00e9tant retourn\u00e9, il les trouva de nouveau dormant (car leurs yeux \u00e9taient appesantis)\u202f; et ils ne savaient que lui r\u00e9pondre. "
+        },
+        {
+          "chapter": 14,
+          "verse": 41,
+          "name": "Marc 14:41",
+          "text": "Et il vient pour la troisi\u00e8me fois et leur dit\u00a0: Dormez dor\u00e9navant et reposez-vous\u202f; il suffit, l\u2019heure est venue\u202f; voici, le fils de l\u2019homme est livr\u00e9 entre les mains des p\u00e9cheurs. "
+        },
+        {
+          "chapter": 14,
+          "verse": 42,
+          "name": "Marc 14:42",
+          "text": "Levez-vous, allons\u202f; voici, celui qui me livre s\u2019est approch\u00e9.  "
+        },
+        {
+          "chapter": 14,
+          "verse": 43,
+          "name": "Marc 14:43",
+          "text": "  Et aussit\u00f4t, comme il parlait encore, Judas, l\u2019un des douze, se trouve l\u00e0, et avec lui une grande foule avec des \u00e9p\u00e9es et des b\u00e2tons, de la part des principaux sacrificateurs et des scribes et des anciens. "
+        },
+        {
+          "chapter": 14,
+          "verse": 44,
+          "name": "Marc 14:44",
+          "text": "Et celui qui le livrait leur avait donn\u00e9 un signe, disant\u00a0: Celui que j\u2019embrasserai, c\u2019est lui\u202f; saisissez-le, et emmenez-le s\u00fbrement. "
+        },
+        {
+          "chapter": 14,
+          "verse": 45,
+          "name": "Marc 14:45",
+          "text": "Et quand il fut venu, aussit\u00f4t s\u2019approchant de lui, il dit\u00a0: Rabbi, Rabbi\u202f! et il l\u2019embrassa avec empressement. "
+        },
+        {
+          "chapter": 14,
+          "verse": 46,
+          "name": "Marc 14:46",
+          "text": "Et ils mirent les mains sur lui et se saisirent de lui. "
+        },
+        {
+          "chapter": 14,
+          "verse": 47,
+          "name": "Marc 14:47",
+          "text": "Et l\u2019un de ceux qui \u00e9taient l\u00e0 pr\u00e9sents, ayant tir\u00e9 l\u2019\u00e9p\u00e9e, frappa l\u2019esclave du souverain sacrificateur, et lui emporta l\u2019oreille. "
+        },
+        {
+          "chapter": 14,
+          "verse": 48,
+          "name": "Marc 14:48",
+          "text": "Et J\u00e9sus, r\u00e9pondant, leur dit\u00a0: \u00cates-vous sortis comme apr\u00e8s un brigand, avec des \u00e9p\u00e9es et des b\u00e2tons, pour me prendre\u202f? "
+        },
+        {
+          "chapter": 14,
+          "verse": 49,
+          "name": "Marc 14:49",
+          "text": "J\u2019\u00e9tais tous les jours avec vous, enseignant dans le temple, et vous ne vous \u00eates pas saisis de moi\u202f; mais c\u2019est afin que les \u00e9critures soient accomplies. "
+        },
+        {
+          "chapter": 14,
+          "verse": 50,
+          "name": "Marc 14:50",
+          "text": "Et tous le laiss\u00e8rent et s\u2019enfuirent. "
+        },
+        {
+          "chapter": 14,
+          "verse": 51,
+          "name": "Marc 14:51",
+          "text": "Et un certain jeune homme le suivit, envelopp\u00e9 d\u2019une toile de fin lin sur le corps nu\u202f; et ils le saisissent\u202f; "
+        },
+        {
+          "chapter": 14,
+          "verse": 52,
+          "name": "Marc 14:52",
+          "text": "et, abandonnant la toile de fin lin, il leur \u00e9chappa tout nu.  "
+        },
+        {
+          "chapter": 14,
+          "verse": 53,
+          "name": "Marc 14:53",
+          "text": "  Et ils amen\u00e8rent J\u00e9sus au souverain sacrificateur\u202f; et tous les principaux sacrificateurs et les anciens et les scribes s\u2019assemblent aupr\u00e8s de lui. "
+        },
+        {
+          "chapter": 14,
+          "verse": 54,
+          "name": "Marc 14:54",
+          "text": "Et Pierre le suivit de loin, jusque dans l\u2019int\u00e9rieur du palais du souverain sacrificateur, et il\u2009 s\u2019assit avec les huissiers, et se chauffait pr\u00e8s du feu.  "
+        },
+        {
+          "chapter": 14,
+          "verse": 55,
+          "name": "Marc 14:55",
+          "text": "  Or les principaux sacrificateurs et tout le sanh\u00e9drin cherchaient [quelque] t\u00e9moignage contre J\u00e9sus, pour le faire mourir\u202f; et ils n\u2019en trouvaient point. "
+        },
+        {
+          "chapter": 14,
+          "verse": 56,
+          "name": "Marc 14:56",
+          "text": "Car plusieurs portaient de faux t\u00e9moignages contre lui\u202f; et les t\u00e9moignages ne s\u2019accordaient pas. "
+        },
+        {
+          "chapter": 14,
+          "verse": 57,
+          "name": "Marc 14:57",
+          "text": "Et quelques-uns s\u2019\u00e9lev\u00e8rent et port\u00e8rent un faux t\u00e9moignage contre lui, disant\u00a0: "
+        },
+        {
+          "chapter": 14,
+          "verse": 58,
+          "name": "Marc 14:58",
+          "text": "\u2009Nous l\u2019avons entendu disant\u00a0: Moi, je d\u00e9truirai ce temple qui est fait de main, et en trois jours j\u2019en b\u00e2tirai un autre qui ne sera pas fait de main. "
+        },
+        {
+          "chapter": 14,
+          "verse": 59,
+          "name": "Marc 14:59",
+          "text": "Et ainsi non plus leur t\u00e9moignage ne s\u2019accordait pas. "
+        },
+        {
+          "chapter": 14,
+          "verse": 60,
+          "name": "Marc 14:60",
+          "text": "Et le souverain sacrificateur, se levant devant tous, interrogea J\u00e9sus, disant\u00a0: Ne r\u00e9ponds-tu rien\u202f? De quoi ceux-ci t\u00e9moignent-ils contre toi\u202f? "
+        },
+        {
+          "chapter": 14,
+          "verse": 61,
+          "name": "Marc 14:61",
+          "text": "Et il garda le silence, et ne r\u00e9pondit rien. Le souverain sacrificateur l\u2019interrogea encore, et lui dit\u00a0: Toi, tu es le Christ, le Fils du B\u00e9ni\u202f? "
+        },
+        {
+          "chapter": 14,
+          "verse": 62,
+          "name": "Marc 14:62",
+          "text": "Et J\u00e9sus dit\u00a0: Je le suis\u202f; et vous verrez le fils de l\u2019homme assis \u00e0 la droite de la puissance, et venant avec les nu\u00e9es du ciel. "
+        },
+        {
+          "chapter": 14,
+          "verse": 63,
+          "name": "Marc 14:63",
+          "text": "Et le souverain sacrificateur, ayant d\u00e9chir\u00e9 ses v\u00eatements, dit\u00a0: Qu\u2019avons-nous encore besoin de t\u00e9moins\u202f? "
+        },
+        {
+          "chapter": 14,
+          "verse": 64,
+          "name": "Marc 14:64",
+          "text": "Vous avez entendu le blasph\u00e8me\u00a0: que vous en semble\u202f? Et tous le condamn\u00e8rent comme m\u00e9ritant\u2009 la mort. "
+        },
+        {
+          "chapter": 14,
+          "verse": 65,
+          "name": "Marc 14:65",
+          "text": "Et quelques-uns se mirent \u00e0 cracher contre lui, et \u00e0 lui couvrir le visage, et \u00e0 lui donner des soufflets, et \u00e0 lui dire\u00a0: Proph\u00e9tise. Et les huissiers le frappaient de leurs mains.  "
+        },
+        {
+          "chapter": 14,
+          "verse": 66,
+          "name": "Marc 14:66",
+          "text": "  Et comme Pierre \u00e9tait en bas, dans la cour, une des servantes du souverain sacrificateur vient, "
+        },
+        {
+          "chapter": 14,
+          "verse": 67,
+          "name": "Marc 14:67",
+          "text": "et, apercevant Pierre qui se chauffait, elle le regarda et dit\u00a0: Et toi, tu \u00e9tais avec le Nazar\u00e9nien J\u00e9sus. "
+        },
+        {
+          "chapter": 14,
+          "verse": 68,
+          "name": "Marc 14:68",
+          "text": "Et il le nia, disant\u00a0: Je ne sais ni n\u2019entends ce que tu dis. Et il sortit dehors dans le vestibule\u202f; et le coq chanta. "
+        },
+        {
+          "chapter": 14,
+          "verse": 69,
+          "name": "Marc 14:69",
+          "text": "Et la servante, l\u2019apercevant encore, se mit \u00e0 dire \u00e0 ceux qui \u00e9taient l\u00e0\u2009\u00a0: Celui-ci est de ces gens-l\u00e0. "
+        },
+        {
+          "chapter": 14,
+          "verse": 70,
+          "name": "Marc 14:70",
+          "text": "Et il le nia de nouveau. Et encore un peu apr\u00e8s, ceux qui \u00e9taient l\u00e0 pr\u00e9sents dirent \u00e0 Pierre\u00a0: Certainement tu es de ces gens-l\u00e0\u202f; car aussi tu es Galil\u00e9en. "
+        },
+        {
+          "chapter": 14,
+          "verse": 71,
+          "name": "Marc 14:71",
+          "text": "Et il se mit \u00e0 faire des impr\u00e9cations et \u00e0 jurer\u00a0: Je ne connais pas cet homme dont vous parlez. "
+        },
+        {
+          "chapter": 14,
+          "verse": 72,
+          "name": "Marc 14:72",
+          "text": "Et le coq chanta pour la seconde fois. Et Pierre se ressouvint de la parole que J\u00e9sus lui avait dite\u00a0: Avant que le coq chante deux fois, tu me renieras trois fois. Et en y pensant, il pleura.   "
+        }
+      ]
+    },
+    {
+      "chapter": 15,
+      "name": "Marc 15",
+      "verses": [
+        {
+          "chapter": 15,
+          "verse": 1,
+          "name": "Marc 15:1",
+          "text": "Et aussit\u00f4t, au matin, les principaux sacrificateurs avec les anciens et les scribes et tout le sanh\u00e9drin, ayant tenu conseil, li\u00e8rent J\u00e9sus et l\u2019emmen\u00e8rent et le livr\u00e8rent \u00e0 Pilate. "
+        },
+        {
+          "chapter": 15,
+          "verse": 2,
+          "name": "Marc 15:2",
+          "text": "Et Pilate l\u2019interrogea\u00a0: Toi, tu es le roi des Juifs\u202f? Et r\u00e9pondant, il lui dit\u00a0: Tu le dis. "
+        },
+        {
+          "chapter": 15,
+          "verse": 3,
+          "name": "Marc 15:3",
+          "text": "Et les principaux sacrificateurs l\u2019accusaient de beaucoup de choses. "
+        },
+        {
+          "chapter": 15,
+          "verse": 4,
+          "name": "Marc 15:4",
+          "text": "Et Pilate l\u2019interrogea encore, disant\u00a0: Ne r\u00e9ponds-tu rien\u202f? Vois de combien de choses ils portent t\u00e9moignage contre toi. "
+        },
+        {
+          "chapter": 15,
+          "verse": 5,
+          "name": "Marc 15:5",
+          "text": "Mais encore J\u00e9sus ne r\u00e9pondit rien, de sorte que Pilate s\u2019en \u00e9tonnait. "
+        },
+        {
+          "chapter": 15,
+          "verse": 6,
+          "name": "Marc 15:6",
+          "text": "Or il leur rel\u00e2chait \u00e0 la f\u00eate un prisonnier, lequel que ce soit qu\u2019ils demandent. "
+        },
+        {
+          "chapter": 15,
+          "verse": 7,
+          "name": "Marc 15:7",
+          "text": "Et il y avait le nomm\u00e9 Barabbas qui \u00e9tait d\u00e9tenu avec ses compagnons de s\u00e9dition, lesquels, dans la s\u00e9dition, avaient commis un meurtre. "
+        },
+        {
+          "chapter": 15,
+          "verse": 8,
+          "name": "Marc 15:8",
+          "text": "Et la foule, poussant des cris, se mit \u00e0 lui demander [de faire] comme il leur avait toujours fait. "
+        },
+        {
+          "chapter": 15,
+          "verse": 9,
+          "name": "Marc 15:9",
+          "text": "Et Pilate leur r\u00e9pondit, disant\u00a0: Voulez-vous que je vous rel\u00e2che le roi des Juifs\u202f? "
+        },
+        {
+          "chapter": 15,
+          "verse": 10,
+          "name": "Marc 15:10",
+          "text": "Car il savait que les principaux sacrificateurs l\u2019avaient livr\u00e9 par envie. "
+        },
+        {
+          "chapter": 15,
+          "verse": 11,
+          "name": "Marc 15:11",
+          "text": "Mais les principaux sacrificateurs excit\u00e8rent le peuple [\u00e0 demander] que plut\u00f4t il leur rel\u00e2che Barabbas. "
+        },
+        {
+          "chapter": 15,
+          "verse": 12,
+          "name": "Marc 15:12",
+          "text": "Et Pilate, r\u00e9pondant, leur dit encore\u00a0: Que voulez-vous donc que je fasse de celui que vous appelez roi des Juifs\u202f? "
+        },
+        {
+          "chapter": 15,
+          "verse": 13,
+          "name": "Marc 15:13",
+          "text": "Et ils s\u2019\u00e9cri\u00e8rent encore\u00a0: Crucifie-le\u202f! "
+        },
+        {
+          "chapter": 15,
+          "verse": 14,
+          "name": "Marc 15:14",
+          "text": "Et Pilate leur dit\u00a0: Mais quel mal a-t-il fait\u202f? Et ils s\u2019\u00e9cri\u00e8rent encore plus fort\u00a0: Crucifie-le\u202f! "
+        },
+        {
+          "chapter": 15,
+          "verse": 15,
+          "name": "Marc 15:15",
+          "text": "Et Pilate, voulant contenter la foule, leur rel\u00e2cha Barabbas\u202f; et, ayant fait fouetter J\u00e9sus, il le livra pour \u00eatre crucifi\u00e9.  "
+        },
+        {
+          "chapter": 15,
+          "verse": 16,
+          "name": "Marc 15:16",
+          "text": "  Et les soldats l\u2019emmen\u00e8rent dans la cour, qui est le pr\u00e9toire. Et ils assemblent toute la cohorte\u202f; "
+        },
+        {
+          "chapter": 15,
+          "verse": 17,
+          "name": "Marc 15:17",
+          "text": "et ils le rev\u00eatent de pourpre, et ayant tress\u00e9 une couronne d\u2019\u00e9pines, ils la lui mettent autour [de la t\u00eate]. "
+        },
+        {
+          "chapter": 15,
+          "verse": 18,
+          "name": "Marc 15:18",
+          "text": "Et ils se mirent \u00e0 le saluer, [disant]\u00a0: Salut, roi des Juifs\u202f! "
+        },
+        {
+          "chapter": 15,
+          "verse": 19,
+          "name": "Marc 15:19",
+          "text": "Et ils lui frappaient la t\u00eate avec un roseau et crachaient contre lui, et, se mettant \u00e0 genoux, ils lui rendaient hommage. "
+        },
+        {
+          "chapter": 15,
+          "verse": 20,
+          "name": "Marc 15:20",
+          "text": "Et apr\u00e8s qu\u2019ils se furent moqu\u00e9s de lui, ils le d\u00e9pouill\u00e8rent de la pourpre et le rev\u00eatirent de ses propres v\u00eatements\u202f; et ils l\u2019emm\u00e8nent dehors pour le crucifier. "
+        },
+        {
+          "chapter": 15,
+          "verse": 21,
+          "name": "Marc 15:21",
+          "text": "Et ils contraignent un certain homme, Simon, Cyr\u00e9n\u00e9en, p\u00e8re d\u2019Alexandre et de Rufus, qui passait par l\u00e0, venant des champs, de porter sa croix.  "
+        },
+        {
+          "chapter": 15,
+          "verse": 22,
+          "name": "Marc 15:22",
+          "text": "  Et ils le m\u00e8nent au lieu [appel\u00e9] Golgotha, ce qui, interpr\u00e9t\u00e9, est\u00a0: lieu du cr\u00e2ne. "
+        },
+        {
+          "chapter": 15,
+          "verse": 23,
+          "name": "Marc 15:23",
+          "text": "Et ils lui donn\u00e8rent \u00e0 boire du vin mixtionn\u00e9 de myrrhe\u202f; mais il ne le prit pas. "
+        },
+        {
+          "chapter": 15,
+          "verse": 24,
+          "name": "Marc 15:24",
+          "text": "Et l\u2019ayant crucifi\u00e9, ils partagent ses v\u00eatements, en tirant au sort [pour savoir] ce que chacun en prendrait. "
+        },
+        {
+          "chapter": 15,
+          "verse": 25,
+          "name": "Marc 15:25",
+          "text": "Et c\u2019\u00e9tait la troisi\u00e8me heure, et ils le crucifi\u00e8rent. "
+        },
+        {
+          "chapter": 15,
+          "verse": 26,
+          "name": "Marc 15:26",
+          "text": "Et l\u2019\u00e9criteau concernant le sujet de son accusation portait \u00e9crit\u00a0: Le roi des Juifs. "
+        },
+        {
+          "chapter": 15,
+          "verse": 27,
+          "name": "Marc 15:27",
+          "text": "Et, avec lui, ils crucifient deux brigands, un \u00e0 sa droite, et un \u00e0 sa gauche. "
+        },
+        {
+          "chapter": 15,
+          "verse": 28,
+          "name": "Marc 15:28",
+          "text": "[Et l\u2019\u00e9criture fut accomplie, qui dit\u00a0: \u00ab\u00a0Et il a \u00e9t\u00e9 compt\u00e9 parmi les iniques\u00a0\u00bb].  "
+        },
+        {
+          "chapter": 15,
+          "verse": 29,
+          "name": "Marc 15:29",
+          "text": "  Et ceux qui passaient par l\u00e0, l\u2019injuriaient, hochant la t\u00eate et disant\u00a0: H\u00e9\u202f! toi qui d\u00e9truis le temple et qui le b\u00e2tis en trois jours, "
+        },
+        {
+          "chapter": 15,
+          "verse": 30,
+          "name": "Marc 15:30",
+          "text": "sauve-toi toi-m\u00eame, et descends de la croix\u202f! "
+        },
+        {
+          "chapter": 15,
+          "verse": 31,
+          "name": "Marc 15:31",
+          "text": "Pareillement aussi les principaux sacrificateurs, se moquant entre eux avec les scribes, disaient\u00a0: Il a sauv\u00e9 les autres, il ne peut se sauver lui-m\u00eame. "
+        },
+        {
+          "chapter": 15,
+          "verse": 32,
+          "name": "Marc 15:32",
+          "text": "Que le Christ, le roi d\u2019Isra\u00ebl, descende maintenant de la croix, afin que nous voyions et que nous croyions\u202f! Ceux aussi qui \u00e9taient crucifi\u00e9s avec lui l\u2019insultaient.  "
+        },
+        {
+          "chapter": 15,
+          "verse": 33,
+          "name": "Marc 15:33",
+          "text": "  Et quand la sixi\u00e8me heure fut venue, il y eut des t\u00e9n\u00e8bres sur tout le pays jusqu\u2019\u00e0 la neuvi\u00e8me heure. "
+        },
+        {
+          "chapter": 15,
+          "verse": 34,
+          "name": "Marc 15:34",
+          "text": "Et \u00e0 la neuvi\u00e8me heure, J\u00e9sus s\u2019\u00e9cria d\u2019une forte voix, disant\u00a0: \u00c9lo\u00ef, \u00c9lo\u00ef, lama sabachthani\u202f? ce qui, interpr\u00e9t\u00e9, est\u00a0: Mon Dieu, mon Dieu, pourquoi m\u2019as-tu abandonn\u00e9\u202f? "
+        },
+        {
+          "chapter": 15,
+          "verse": 35,
+          "name": "Marc 15:35",
+          "text": "Et quelques-uns de ceux qui \u00e9taient l\u00e0 pr\u00e9sents, ayant entendu cela, disaient\u00a0: Voici, il appelle \u00c9lie. "
+        },
+        {
+          "chapter": 15,
+          "verse": 36,
+          "name": "Marc 15:36",
+          "text": "Et l\u2019un d\u2019eux courut, et ayant rempli une \u00e9ponge de vinaigre et l\u2019ayant mise au bout d\u2019un roseau, il lui donna \u00e0 boire, disant\u00a0: Laissez, voyons si \u00c9lie vient pour le faire descendre.  "
+        },
+        {
+          "chapter": 15,
+          "verse": 37,
+          "name": "Marc 15:37",
+          "text": "  Et J\u00e9sus, ayant jet\u00e9 un grand cri, expira. "
+        },
+        {
+          "chapter": 15,
+          "verse": 38,
+          "name": "Marc 15:38",
+          "text": "Et le voile du temple se d\u00e9chira en deux, depuis le haut jusqu\u2019en bas. "
+        },
+        {
+          "chapter": 15,
+          "verse": 39,
+          "name": "Marc 15:39",
+          "text": "Et le centurion qui \u00e9tait l\u00e0 vis-\u00e0-vis de lui, voyant qu\u2019il avait expir\u00e9 en criant ainsi, dit\u00a0: Certainement, cet homme \u00e9tait Fils de Dieu. "
+        },
+        {
+          "chapter": 15,
+          "verse": 40,
+          "name": "Marc 15:40",
+          "text": "Et il y avait aussi des femmes qui regardaient de loin, entre lesquelles \u00e9taient aussi Marie de Magdala, et Marie, la m\u00e8re de Jacques le mineur et de Joses, et Salom\u00e9, "
+        },
+        {
+          "chapter": 15,
+          "verse": 41,
+          "name": "Marc 15:41",
+          "text": "\u2009qui, lorsqu\u2019il \u00e9tait en Galil\u00e9e, l\u2019avaient suivi et l\u2019avaient servi, et plusieurs autres qui \u00e9taient mont\u00e9es avec lui \u00e0 J\u00e9rusalem.  "
+        },
+        {
+          "chapter": 15,
+          "verse": 42,
+          "name": "Marc 15:42",
+          "text": "  Et le soir \u00e9tant d\u00e9j\u00e0 venu, puisque c\u2019\u00e9tait la Pr\u00e9paration, ce qui est le jour qui pr\u00e9c\u00e8de un sabbat, "
+        },
+        {
+          "chapter": 15,
+          "verse": 43,
+          "name": "Marc 15:43",
+          "text": "Joseph qui \u00e9tait d\u2019Arimath\u00e9e, conseiller honorable, qui aussi lui-m\u00eame attendait le royaume de Dieu, vint et prit sur lui d\u2019entrer aupr\u00e8s de Pilate, et lui demanda le corps de J\u00e9sus. "
+        },
+        {
+          "chapter": 15,
+          "verse": 44,
+          "name": "Marc 15:44",
+          "text": "Et Pilate s\u2019\u00e9tonna, [ayant peine \u00e0 croire] qu\u2019il soit d\u00e9j\u00e0 mort\u202f; et ayant appel\u00e9 le centurion, il lui demanda s\u2019il y avait longtemps qu\u2019il \u00e9tait mort. "
+        },
+        {
+          "chapter": 15,
+          "verse": 45,
+          "name": "Marc 15:45",
+          "text": "Et l\u2019ayant appris du centurion, il donna le corps \u00e0 Joseph. "
+        },
+        {
+          "chapter": 15,
+          "verse": 46,
+          "name": "Marc 15:46",
+          "text": "Et Joseph, ayant achet\u00e9 un linceul, le descendit, et l\u2019enveloppa du linceul, et le mit dans un s\u00e9pulcre qui \u00e9tait taill\u00e9 dans le roc, et roula une pierre contre la porte du s\u00e9pulcre. "
+        },
+        {
+          "chapter": 15,
+          "verse": 47,
+          "name": "Marc 15:47",
+          "text": "Et Marie de Magdala, et Marie, la [m\u00e8re] de Joses, regardaient o\u00f9 on le mettait.   "
+        }
+      ]
+    },
+    {
+      "chapter": 16,
+      "name": "Marc 16",
+      "verses": [
+        {
+          "chapter": 16,
+          "verse": 1,
+          "name": "Marc 16:1",
+          "text": "Et le sabbat \u00e9tant pass\u00e9, Marie de Magdala, et Marie, la [m\u00e8re] de Jacques, et Salom\u00e9, achet\u00e8rent des aromates pour venir l\u2019embaumer. "
+        },
+        {
+          "chapter": 16,
+          "verse": 2,
+          "name": "Marc 16:2",
+          "text": "Et de fort grand matin, le premier jour de la semaine, elles viennent au s\u00e9pulcre, comme le soleil se levait. "
+        },
+        {
+          "chapter": 16,
+          "verse": 3,
+          "name": "Marc 16:3",
+          "text": "Et elles disaient entre elles\u00a0: Qui nous roulera la pierre de devant la porte du s\u00e9pulcre\u202f? "
+        },
+        {
+          "chapter": 16,
+          "verse": 4,
+          "name": "Marc 16:4",
+          "text": "Et ayant regard\u00e9, elles voient que la pierre \u00e9tait roul\u00e9e\u202f; car elle \u00e9tait fort grande. "
+        },
+        {
+          "chapter": 16,
+          "verse": 5,
+          "name": "Marc 16:5",
+          "text": "Et \u00e9tant entr\u00e9es dans le s\u00e9pulcre, elles virent un jeune homme assis du c\u00f4t\u00e9 droit, v\u00eatu d\u2019une robe blanche, et elles s\u2019\u00e9pouvant\u00e8rent. "
+        },
+        {
+          "chapter": 16,
+          "verse": 6,
+          "name": "Marc 16:6",
+          "text": "Et lui leur dit\u00a0: Ne vous \u00e9pouvantez point\u202f; vous cherchez J\u00e9sus le Nazar\u00e9nien, le crucifi\u00e9\u00a0: il est ressuscit\u00e9, il n\u2019est pas ici\u202f; voici le lieu o\u00f9 on l\u2019avait mis. "
+        },
+        {
+          "chapter": 16,
+          "verse": 7,
+          "name": "Marc 16:7",
+          "text": "Mais allez, dites \u00e0 ses disciples et \u00e0 Pierre\u00a0:\u2009 Il s\u2019en va devant vous en Galil\u00e9e\u202f; l\u00e0 vous le verrez, comme il vous l\u2019a dit. "
+        },
+        {
+          "chapter": 16,
+          "verse": 8,
+          "name": "Marc 16:8",
+          "text": "Et sortant, elles s\u2019enfuirent du s\u00e9pulcre. Et le tremblement et le trouble les avaient saisies\u202f; et elles ne dirent rien \u00e0 personne, car elles avaient peur.  "
+        },
+        {
+          "chapter": 16,
+          "verse": 9,
+          "name": "Marc 16:9",
+          "text": "  Et \u00e9tant ressuscit\u00e9 le matin, le premier jour de la semaine, il apparut premi\u00e8rement \u00e0 Marie de Magdala, de laquelle il avait chass\u00e9 sept d\u00e9mons. "
+        },
+        {
+          "chapter": 16,
+          "verse": 10,
+          "name": "Marc 16:10",
+          "text": "Elle, s\u2019en allant, l\u2019annon\u00e7a \u00e0 ceux qui avaient \u00e9t\u00e9 avec lui, qui \u00e9taient dans le deuil et pleuraient. "
+        },
+        {
+          "chapter": 16,
+          "verse": 11,
+          "name": "Marc 16:11",
+          "text": "Et ceux-ci, apprenant qu\u2019il \u00e9tait vivant et qu\u2019il avait \u00e9t\u00e9 vu d\u2019elle, ne le crurent point. "
+        },
+        {
+          "chapter": 16,
+          "verse": 12,
+          "name": "Marc 16:12",
+          "text": "Et apr\u00e8s ces choses, il apparut sous une autre forme \u00e0 deux d\u2019entre eux qui \u00e9taient en chemin, allant aux champs. "
+        },
+        {
+          "chapter": 16,
+          "verse": 13,
+          "name": "Marc 16:13",
+          "text": "Et ceux-ci s\u2019en all\u00e8rent et l\u2019annonc\u00e8rent aux autres\u202f; mais ils ne crurent pas ceux-l\u00e0 non plus. "
+        },
+        {
+          "chapter": 16,
+          "verse": 14,
+          "name": "Marc 16:14",
+          "text": "Plus tard, il apparut aux onze, comme ils \u00e9taient \u00e0 table, et leur reprocha leur incr\u00e9dulit\u00e9 et leur duret\u00e9 de c\u0153ur, parce qu\u2019ils n\u2019avaient pas cru ceux qui l\u2019avaient vu ressuscit\u00e9. "
+        },
+        {
+          "chapter": 16,
+          "verse": 15,
+          "name": "Marc 16:15",
+          "text": "Et il leur dit\u00a0: Allez dans tout le monde, et pr\u00eachez l\u2019\u00e9vangile \u00e0 toute la cr\u00e9ation. "
+        },
+        {
+          "chapter": 16,
+          "verse": 16,
+          "name": "Marc 16:16",
+          "text": "Celui qui aura cru et qui aura \u00e9t\u00e9 baptis\u00e9 sera sauv\u00e9\u202f; et celui qui n\u2019aura pas cru sera condamn\u00e9. "
+        },
+        {
+          "chapter": 16,
+          "verse": 17,
+          "name": "Marc 16:17",
+          "text": "Et ce sont ici les signes qui accompagneront ceux qui auront cru\u00a0: en mon nom ils chasseront les d\u00e9mons\u202f; ils parleront de nouvelles langues\u202f; "
+        },
+        {
+          "chapter": 16,
+          "verse": 18,
+          "name": "Marc 16:18",
+          "text": "ils prendront des serpents\u202f; et quand ils auront bu quelque chose de mortel, cela ne leur nuira point\u202f; ils imposeront les mains aux infirmes, et ceux-ci se porteront bien.  "
+        },
+        {
+          "chapter": 16,
+          "verse": 19,
+          "name": "Marc 16:19",
+          "text": "  \u2009Le Seigneur donc, apr\u00e8s leur avoir parl\u00e9, fut \u00e9lev\u00e9 en haut dans le ciel, et s\u2019assit \u00e0 la droite de Dieu. "
+        },
+        {
+          "chapter": 16,
+          "verse": 20,
+          "name": "Marc 16:20",
+          "text": "\u2013 Et eux, \u00e9tant partis, pr\u00each\u00e8rent partout, le Seigneur coop\u00e9rant avec eux, et confirmant la parole par les signes qui l\u2019accompagnaient\u2009.    "
+        }
+      ]
+    }
+  ]
+}

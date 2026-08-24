@@ -1,0 +1,534 @@
+{
+  "translation": "Luther (1545)",
+  "abbreviation": "luther1545",
+  "lang": "de",
+  "language": "German",
+  "direction": "LTR",
+  "encoding": "UTF-8",
+  "nr": 55,
+  "name": "2. Timotheus",
+  "chapters": [
+    {
+      "chapter": 1,
+      "name": "2. Timotheus 1",
+      "verses": [
+        {
+          "chapter": 1,
+          "verse": 1,
+          "name": "2. Timotheus 1:1",
+          "text": "Paulus, ein Apostel JEsu Christi durch den Willen GOttes nach der Verhei\u00dfung des Lebens in Christo JEsu: "
+        },
+        {
+          "chapter": 1,
+          "verse": 2,
+          "name": "2. Timotheus 1:2",
+          "text": "Meinem lieben Sohn Timotheus Gnade, Barmherzigkeit, Friede von GOtt dem Vater und Christo JEsu, unserm HErrn. "
+        },
+        {
+          "chapter": 1,
+          "verse": 3,
+          "name": "2. Timotheus 1:3",
+          "text": "Ich danke GOtt dem ich diene von meinen Voreltern her in reinem Gewissen, da\u00df ich ohne Unterla\u00df dein gedenke in meinem Gebet Tag und Nacht. "
+        },
+        {
+          "chapter": 1,
+          "verse": 4,
+          "name": "2. Timotheus 1:4",
+          "text": "Und mich verlanget, dich zu sehen, wenn ich denke an deine Tr\u00e4nen, auf da\u00df ich mit Freuden erf\u00fcllet werde. "
+        },
+        {
+          "chapter": 1,
+          "verse": 5,
+          "name": "2. Timotheus 1:5",
+          "text": "Und erinnere mich des ungef\u00e4rbten Glaubens in dir, welcher zuvor gewohnet hat in deiner Gro\u00dfmutter Lois und in deiner Mutter Eunike, bin aber gewi\u00df, da\u00df auch in dir. "
+        },
+        {
+          "chapter": 1,
+          "verse": 6,
+          "name": "2. Timotheus 1:6",
+          "text": "Um welcher Sache willen ich dich erinnere, da\u00df du erweckest die Gabe GOttes, die in dir ist durch die Auflegung meiner H\u00e4nde. "
+        },
+        {
+          "chapter": 1,
+          "verse": 7,
+          "name": "2. Timotheus 1:7",
+          "text": "Denn GOtt hat uns nicht gegeben den Geist der Furcht, sondern der Kraft und der Liebe und der Zucht. "
+        },
+        {
+          "chapter": 1,
+          "verse": 8,
+          "name": "2. Timotheus 1:8",
+          "text": "Darum so sch\u00e4me dich nicht des Zeugnisses unsers HErrn noch meiner, der ich sein Gebundener bin, sondern leide dich mit dem Evangelium wie ich nach der Kraft GOttes, "
+        },
+        {
+          "chapter": 1,
+          "verse": 9,
+          "name": "2. Timotheus 1:9",
+          "text": "der uns hat selig gemacht und berufen mit einem heiligen Ruf, nicht nach unsern Werken, sondern nach seinem Vorsatz und Gnade, die uns gegeben ist in Christo JEsu vor der Zeit der Welt, "
+        },
+        {
+          "chapter": 1,
+          "verse": 10,
+          "name": "2. Timotheus 1:10",
+          "text": "jetzt aber offenbart durch die Erscheinung unsers Heilandes JEsu Christi, der dem Tode die Macht hat genommen und das Leben und ein unverg\u00e4nglich Wesen ans Licht gebracht durch das Evangelium, "
+        },
+        {
+          "chapter": 1,
+          "verse": 11,
+          "name": "2. Timotheus 1:11",
+          "text": "zu welchem ich gesetzt bin ein Prediger und Apostel und Lehrer der Heiden. "
+        },
+        {
+          "chapter": 1,
+          "verse": 12,
+          "name": "2. Timotheus 1:12",
+          "text": "Um welcher Sache willen ich solches leide, aber ich sch\u00e4me mich's nicht; denn ich wei\u00df, an wen ich glaube, und bin gewi\u00df, da\u00df er kann mir meine Beilage bewahren bis an jenen Tag. "
+        },
+        {
+          "chapter": 1,
+          "verse": 13,
+          "name": "2. Timotheus 1:13",
+          "text": "Halt an dem Vorbilde der heilsamen Worte, die du von mir geh\u00f6rt hast, vom Glauben und von der Liebe in Christo JEsu. "
+        },
+        {
+          "chapter": 1,
+          "verse": 14,
+          "name": "2. Timotheus 1:14",
+          "text": "Diese gute Beilage bewahre durch den Heiligen Geist, der in uns wohnet. "
+        },
+        {
+          "chapter": 1,
+          "verse": 15,
+          "name": "2. Timotheus 1:15",
+          "text": "Das wei\u00dft du, da\u00df sich gewendet haben von mir alle, die in Asien sind, unter welchen ist Phygellus und Hermogenes. "
+        },
+        {
+          "chapter": 1,
+          "verse": 16,
+          "name": "2. Timotheus 1:16",
+          "text": "Der HErr gebe Barmherzigkeit dem Hause Onesiphorus; denn er hat mich oft erquicket und hat sich meiner Ketten nicht gesch\u00e4met, "
+        },
+        {
+          "chapter": 1,
+          "verse": 17,
+          "name": "2. Timotheus 1:17",
+          "text": "sondern da er zu Rom war, suchte er mich aufs flei\u00dfigste und fand mich. "
+        },
+        {
+          "chapter": 1,
+          "verse": 18,
+          "name": "2. Timotheus 1:18",
+          "text": "Der HErr gebe ihm, da\u00df er finde Barmherzigkeit bei dem HErrn an jenem Tage! Und wieviel er mir zu Ephesus gedienet hat, wei\u00dft du am besten.  "
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "name": "2. Timotheus 2",
+      "verses": [
+        {
+          "chapter": 2,
+          "verse": 1,
+          "name": "2. Timotheus 2:1",
+          "text": "So sei nun stark, mein Sohn, durch die Gnade in Christo JEsu! "
+        },
+        {
+          "chapter": 2,
+          "verse": 2,
+          "name": "2. Timotheus 2:2",
+          "text": "Und was du von mir geh\u00f6ret hast durch viel Zeugen, das befiehl treuen Menschen, die da t\u00fcchtig sind, auch andere zu lehren. "
+        },
+        {
+          "chapter": 2,
+          "verse": 3,
+          "name": "2. Timotheus 2:3",
+          "text": "Leide dich als ein guter Streiter JEsu Christi! "
+        },
+        {
+          "chapter": 2,
+          "verse": 4,
+          "name": "2. Timotheus 2:4",
+          "text": "Kein Kriegsmann flicht sich in H\u00e4ndel der Nahrung, auf da\u00df er gefalle dem, der ihn angenommen hat. "
+        },
+        {
+          "chapter": 2,
+          "verse": 5,
+          "name": "2. Timotheus 2:5",
+          "text": "Und so jemand auch k\u00e4mpfet, wird er doch nicht gekr\u00f6net, er k\u00e4mpfe denn recht. "
+        },
+        {
+          "chapter": 2,
+          "verse": 6,
+          "name": "2. Timotheus 2:6",
+          "text": "Es soll aber der Ackermann, der den Acker bauet, der Fr\u00fcchte am ersten genie\u00dfen. Merke, was ich sage! "
+        },
+        {
+          "chapter": 2,
+          "verse": 7,
+          "name": "2. Timotheus 2:7",
+          "text": "Der HErr aber wird dir in allen Dingen Verstand geben. "
+        },
+        {
+          "chapter": 2,
+          "verse": 8,
+          "name": "2. Timotheus 2:8",
+          "text": "Halt im Ged\u00e4chtnis JEsum Christum, der auferstanden ist von den Toten, aus dem Samen Davids, nach meinem Evangelium, "
+        },
+        {
+          "chapter": 2,
+          "verse": 9,
+          "name": "2. Timotheus 2:9",
+          "text": "\u00fcber welchem ich leide bis an die Bande als ein \u00dcbelt\u00e4ter. Aber GOttes Wort ist nicht gebunden. "
+        },
+        {
+          "chapter": 2,
+          "verse": 10,
+          "name": "2. Timotheus 2:10",
+          "text": "Darum dulde ich alles um der Auserw\u00e4hlten willen, auf da\u00df auch sie die Seligkeit erlangen in Christo JEsu mit ewiger Herrlichkeit. "
+        },
+        {
+          "chapter": 2,
+          "verse": 11,
+          "name": "2. Timotheus 2:11",
+          "text": "Das ist je gewi\u00dflich wahr: Sterben wir mit, so werden wir mitleben; "
+        },
+        {
+          "chapter": 2,
+          "verse": 12,
+          "name": "2. Timotheus 2:12",
+          "text": "dulden wir, so werden wir mitherrschen; verleugnen wir, so wird er uns auch verleugnen. "
+        },
+        {
+          "chapter": 2,
+          "verse": 13,
+          "name": "2. Timotheus 2:13",
+          "text": "Glauben wir nicht, so bleibet er treu; er kann sich selbst nicht leugnen. "
+        },
+        {
+          "chapter": 2,
+          "verse": 14,
+          "name": "2. Timotheus 2:14",
+          "text": "Solches erinnere sie und bezeuge vor dem HErrn, da\u00df sie nicht um Worte zanken, welches nichts n\u00fctze ist, denn zu verkehren, die da zuh\u00f6ren. "
+        },
+        {
+          "chapter": 2,
+          "verse": 15,
+          "name": "2. Timotheus 2:15",
+          "text": "Beflei\u00dfige dich, GOtt zu erzeigen einen rechtschaffenen, unstr\u00e4flichen Arbeiter, der da recht teile das Wort der Wahrheit. "
+        },
+        {
+          "chapter": 2,
+          "verse": 16,
+          "name": "2. Timotheus 2:16",
+          "text": "Des ungeistlichen; losen Geschw\u00e4tzes entschlage dich; denn es hilft viel zum ung\u00f6ttlichen Wesen. "
+        },
+        {
+          "chapter": 2,
+          "verse": 17,
+          "name": "2. Timotheus 2:17",
+          "text": "Und ihr Wort fri\u00dft um sich wie der Krebs, unter welchen ist Hymen\u00e4us und Philetus, "
+        },
+        {
+          "chapter": 2,
+          "verse": 18,
+          "name": "2. Timotheus 2:18",
+          "text": "welche der Wahrheit gefehlet haben und sagen, die Auferstehung sei schon geschehen, und haben etlicher Glauben verkehret. "
+        },
+        {
+          "chapter": 2,
+          "verse": 19,
+          "name": "2. Timotheus 2:19",
+          "text": "Aber der feste Grund GOttes bestehet und hat dieses Siegel: Der HErr kennet die Seinen, und: Es trete ab von Ungerechtigkeit, wer den Namen Christi nennet. "
+        },
+        {
+          "chapter": 2,
+          "verse": 20,
+          "name": "2. Timotheus 2:20",
+          "text": "In einem gro\u00dfen Hause aber sind nicht allein g\u00fcldene und silberne Gef\u00e4\u00dfe, sondern auch h\u00f6lzerne und irdene und etliche zu Ehren, etliche aber zu Unehren. "
+        },
+        {
+          "chapter": 2,
+          "verse": 21,
+          "name": "2. Timotheus 2:21",
+          "text": "So nun jemand sich reiniget von solchen Leuten, der wird ein geheiliget Fa\u00df sein zu Ehren, dem Hausherrn br\u00e4uchlich und zu allem guten Werk bereitet. "
+        },
+        {
+          "chapter": 2,
+          "verse": 22,
+          "name": "2. Timotheus 2:22",
+          "text": "Flieh die L\u00fcste der Jugend! Jage aber nach der Gerechtigkeit, dem Glauben, der Liebe, dem Frieden mit allen, die den HErrn anrufen von reinem Herzen. "
+        },
+        {
+          "chapter": 2,
+          "verse": 23,
+          "name": "2. Timotheus 2:23",
+          "text": "Aber der t\u00f6richten und unn\u00fctzen Fragen entschlage dich; denn du wei\u00dft, da\u00df sie nur Zank geb\u00e4ren. "
+        },
+        {
+          "chapter": 2,
+          "verse": 24,
+          "name": "2. Timotheus 2:24",
+          "text": "Ein Knecht aber des HErrn soll nicht z\u00e4nkisch sein, sondern freundlich gegen jedermann, lehrhaftig, der die B\u00f6sen tragen kann mit Sanftmut "
+        },
+        {
+          "chapter": 2,
+          "verse": 25,
+          "name": "2. Timotheus 2:25",
+          "text": "und strafe die Widerspenstigen, ob ihnen GOtt dermaleinst Bu\u00dfe g\u00e4be die Wahrheit zu erkennen, "
+        },
+        {
+          "chapter": 2,
+          "verse": 26,
+          "name": "2. Timotheus 2:26",
+          "text": "und wieder n\u00fcchtern w\u00fcrden aus des Teufels Strick, von dem sie gefangen sind zu seinem Willen.  "
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "name": "2. Timotheus 3",
+      "verses": [
+        {
+          "chapter": 3,
+          "verse": 1,
+          "name": "2. Timotheus 3:1",
+          "text": "Das sollst du aber wissen, da\u00df in den letzten Tagen werden greuliche Zeiten kommen. "
+        },
+        {
+          "chapter": 3,
+          "verse": 2,
+          "name": "2. Timotheus 3:2",
+          "text": "Denn es werden Menschen sein, die von sich selbst halten, geizig, ruhmredig, hoff\u00e4rtig, L\u00e4sterer, den Eltern ungehorsam, undankbar, ungeistlich, "
+        },
+        {
+          "chapter": 3,
+          "verse": 3,
+          "name": "2. Timotheus 3:3",
+          "text": "st\u00f6rrig, unvers\u00f6hnlich, Sch\u00e4nder, unkeusch, wild, ung\u00fctig, "
+        },
+        {
+          "chapter": 3,
+          "verse": 4,
+          "name": "2. Timotheus 3:4",
+          "text": "Verr\u00e4ter, Frevler, aufgeblasen, die mehr lieben Wollust denn GOtt, "
+        },
+        {
+          "chapter": 3,
+          "verse": 5,
+          "name": "2. Timotheus 3:5",
+          "text": "die da haben den Schein eines gottseligen Wesens, aber seine Kraft verleugnen sie. Und solche meide! "
+        },
+        {
+          "chapter": 3,
+          "verse": 6,
+          "name": "2. Timotheus 3:6",
+          "text": "Aus denselbigen sind, die hin und her in die H\u00e4user schleichen und f\u00fchren die Weiblein gefangen, die mit S\u00fcnden beladen sind und mit mancherlei L\u00fcsten fahren, "
+        },
+        {
+          "chapter": 3,
+          "verse": 7,
+          "name": "2. Timotheus 3:7",
+          "text": "lernen immerdar und k\u00f6nnen nimmer zur Erkenntnis der Wahrheit kommen. "
+        },
+        {
+          "chapter": 3,
+          "verse": 8,
+          "name": "2. Timotheus 3:8",
+          "text": "Gleicherweise aber, wie Jannes und Jambres dem Mose widerstunden, also widerstehen auch diese der Wahrheit; es sind Menschen von zerr\u00fctteten Sinnen, unt\u00fcchtig zum Glauben. "
+        },
+        {
+          "chapter": 3,
+          "verse": 9,
+          "name": "2. Timotheus 3:9",
+          "text": "Aber sie werden's die L\u00e4nge nicht treiben; denn ihre Torheit wird offenbar werden jedermann, gleichwie auch jener war. "
+        },
+        {
+          "chapter": 3,
+          "verse": 10,
+          "name": "2. Timotheus 3:10",
+          "text": "Du aber hast erfahren meine Lehre, meine Weise, meine Meinung, meinen Glauben, meine Langmut, meine Liebe, meine Geduld, "
+        },
+        {
+          "chapter": 3,
+          "verse": 11,
+          "name": "2. Timotheus 3:11",
+          "text": "meine Verfolgung, meine Leiden, welche mir widerfahren sind zu Antiochien, zu Ikonien, zu Lystra, welche Verfolgung ich da ertrug: und aus allen hat mich der HErr erl\u00f6set. "
+        },
+        {
+          "chapter": 3,
+          "verse": 12,
+          "name": "2. Timotheus 3:12",
+          "text": "Und alle, die gottselig leben wollen in Christo JEsu, m\u00fcssen Verfolgung leiden. "
+        },
+        {
+          "chapter": 3,
+          "verse": 13,
+          "name": "2. Timotheus 3:13",
+          "text": "Mit den b\u00f6sen Menschen aber und verf\u00fchrerischen wird's je l\u00e4nger, je \u00e4rger, verf\u00fchren und werden verf\u00fchret. "
+        },
+        {
+          "chapter": 3,
+          "verse": 14,
+          "name": "2. Timotheus 3:14",
+          "text": "Du aber bleibe in dem, was du gelernet hast und dir vertrauet ist, sintemal du wei\u00dft, von wem du gelernet hast. "
+        },
+        {
+          "chapter": 3,
+          "verse": 15,
+          "name": "2. Timotheus 3:15",
+          "text": "Und weil du von Kind auf die Heilige Schrift wei\u00dft, kann dich dieselbige unterweisen zur Seligkeit durch den Glauben an Christum JEsum. "
+        },
+        {
+          "chapter": 3,
+          "verse": 16,
+          "name": "2. Timotheus 3:16",
+          "text": "Denn alle Schrift, von GOtt eingegeben, ist nutze zur Lehre, zur Strafe, zur Besserung, zur Z\u00fcchtigung in der Gerechtigkeit, "
+        },
+        {
+          "chapter": 3,
+          "verse": 17,
+          "name": "2. Timotheus 3:17",
+          "text": "da\u00df ein Mensch GOttes sei vollkommen, zu allem guten Werk geschickt.  "
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "name": "2. Timotheus 4",
+      "verses": [
+        {
+          "chapter": 4,
+          "verse": 1,
+          "name": "2. Timotheus 4:1",
+          "text": "So bezeuge ich nun vor GOtt und dem HErrn JEsu Christo, der da zuk\u00fcnftig ist, zu richten die Lebendigen und die Toten, mit seiner Erscheinung und mit seinem Reich: "
+        },
+        {
+          "chapter": 4,
+          "verse": 2,
+          "name": "2. Timotheus 4:2",
+          "text": "Predige das Wort; halt an, es sei zu rechter Zeit oder zur Unzeit; strafe, dr\u00e4ue, ermahne mit aller Geduld und Lehre! "
+        },
+        {
+          "chapter": 4,
+          "verse": 3,
+          "name": "2. Timotheus 4:3",
+          "text": "Denn es wird eine Zeit sein, da sie die heilsame Lehre nicht leiden werden, sondern nach ihren eigenen L\u00fcsten werden sie sich selbst Lehrer aufladen, nach dem ihnen die Ohren jucken; "
+        },
+        {
+          "chapter": 4,
+          "verse": 4,
+          "name": "2. Timotheus 4:4",
+          "text": "und werden die Ohren von der Wahrheit wenden und sich zu den Fabeln kehren. "
+        },
+        {
+          "chapter": 4,
+          "verse": 5,
+          "name": "2. Timotheus 4:5",
+          "text": "Du aber sei n\u00fcchtern allenthalben. Leide dich, tu das Werk eines evangelischen Predigers, richte dein Amt redlich aus. "
+        },
+        {
+          "chapter": 4,
+          "verse": 6,
+          "name": "2. Timotheus 4:6",
+          "text": "Denn ich werde schon geopfert, und die Zeit meines Abscheidens ist vorhanden. "
+        },
+        {
+          "chapter": 4,
+          "verse": 7,
+          "name": "2. Timotheus 4:7",
+          "text": "Ich habe einen guten Kampf gek\u00e4mpfet; ich habe den Lauf vollendet; ich habe Glauben gehalten. "
+        },
+        {
+          "chapter": 4,
+          "verse": 8,
+          "name": "2. Timotheus 4:8",
+          "text": "Hinfort ist mir beigelegt die Krone der Gerechtigkeit, welche mir der HErr an jenem Tage, der gerechte Richter, geben wird, nicht mir aber allein, sondern auch allen, die seine Erscheinung liebhaben. "
+        },
+        {
+          "chapter": 4,
+          "verse": 9,
+          "name": "2. Timotheus 4:9",
+          "text": "Flei\u00dfige dich, da\u00df du bald zu mir kommest. "
+        },
+        {
+          "chapter": 4,
+          "verse": 10,
+          "name": "2. Timotheus 4:10",
+          "text": "Denn Demas hat mich verlassen und diese Welt liebgewonnen und ist gen Thessalonich gezogen, Krescens nach Galatien, Titus nach Dalmatien. "
+        },
+        {
+          "chapter": 4,
+          "verse": 11,
+          "name": "2. Timotheus 4:11",
+          "text": "Lukas ist allein bei mir. Markus nimm zu dir und bringe ihn mit dir; denn er ist mir n\u00fctzlich zum Dienst. "
+        },
+        {
+          "chapter": 4,
+          "verse": 12,
+          "name": "2. Timotheus 4:12",
+          "text": "Tychikus habe ich gen Ephesus gesandt. "
+        },
+        {
+          "chapter": 4,
+          "verse": 13,
+          "name": "2. Timotheus 4:13",
+          "text": "Den Mantel, den ich zu Troas lie\u00df bei Karpo, bringe mit, wenn du kommst und die B\u00fccher, sonderlich aber das Pergament. "
+        },
+        {
+          "chapter": 4,
+          "verse": 14,
+          "name": "2. Timotheus 4:14",
+          "text": "Alexander, der Schmied hat mir viel B\u00f6ses beweiset; der HErr bezahle ihm nach seinen Werken! "
+        },
+        {
+          "chapter": 4,
+          "verse": 15,
+          "name": "2. Timotheus 4:15",
+          "text": "Vor welchem h\u00fcte du dich auch; denn er hat unsern Worten sehr widerstanden. "
+        },
+        {
+          "chapter": 4,
+          "verse": 16,
+          "name": "2. Timotheus 4:16",
+          "text": "In meiner ersten Verantwortung stund niemand bei mir, sondern sie verlie\u00dfen mich alle. Es sei ihnen nicht zugerechnet! "
+        },
+        {
+          "chapter": 4,
+          "verse": 17,
+          "name": "2. Timotheus 4:17",
+          "text": "Der HErr aber stund mir bei und st\u00e4rkte mich, auf da\u00df durch mich die Predigt best\u00e4tiget w\u00fcrde, und alle Heiden h\u00f6reten. Und ich bin erl\u00f6set von des L\u00f6wen Rachen. "
+        },
+        {
+          "chapter": 4,
+          "verse": 18,
+          "name": "2. Timotheus 4:18",
+          "text": "Der HErr aber wird mich erl\u00f6sen von allem \u00dcbel und aushelfen zu seinem himmlischen Reich; welchem sei Ehre von Ewigkeit zu Ewigkeit! Amen. "
+        },
+        {
+          "chapter": 4,
+          "verse": 19,
+          "name": "2. Timotheus 4:19",
+          "text": "Gr\u00fc\u00dfe Priska und Aquila und das Haus Onesiphorus. "
+        },
+        {
+          "chapter": 4,
+          "verse": 20,
+          "name": "2. Timotheus 4:20",
+          "text": "Erastus blieb zu Korinth; Trophimus aber lie\u00df ich zu Milet krank. "
+        },
+        {
+          "chapter": 4,
+          "verse": 21,
+          "name": "2. Timotheus 4:21",
+          "text": "Tu Flei\u00df, da\u00df du vor dem Winter kommest. Es gr\u00fc\u00dfet dich Eubulus und Pudens und Linus und Klaudia und alle Br\u00fcder. "
+        },
+        {
+          "chapter": 4,
+          "verse": 22,
+          "name": "2. Timotheus 4:22",
+          "text": "Der HErr JEsus Christus sei mit deinem Geiste! Die Gnade sei mit euch! Amen.   Geschrieben von Rom, die andere Epistel an Timotheus, da Paulus zum andernmal vor den Kaiser Nero ward dargestellt.  "
+        }
+      ]
+    }
+  ]
+}

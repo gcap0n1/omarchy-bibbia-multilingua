@@ -1,0 +1,4104 @@
+{
+  "translation": "Vulgata Clementina",
+  "abbreviation": "vulgate",
+  "lang": "la",
+  "language": "Latin",
+  "direction": "LTR",
+  "encoding": "UTF-8",
+  "nr": 6,
+  "name": "Iosue",
+  "chapters": [
+    {
+      "chapter": 1,
+      "name": "Iosue 1",
+      "verses": [
+        {
+          "chapter": 1,
+          "verse": 1,
+          "name": "Iosue 1:1",
+          "text": "Et factum est post mortem Moysi servi Domini, ut loqueretur Dominus ad Josue filium Nun, ministrum Moysi, et diceret ei : "
+        },
+        {
+          "chapter": 1,
+          "verse": 2,
+          "name": "Iosue 1:2",
+          "text": "Moyses servus meus mortuus est : surge, et transi Jordanem istum tu, et omnis populus tecum, in terram quam ego dabo filiis Isra\u00ebl. "
+        },
+        {
+          "chapter": 1,
+          "verse": 3,
+          "name": "Iosue 1:3",
+          "text": "Omnem locum, quem calcaverit vestigium pedis vestri, vobis tradam, sicut locutus sum Moysi. "
+        },
+        {
+          "chapter": 1,
+          "verse": 4,
+          "name": "Iosue 1:4",
+          "text": "A deserto et Libano usque ad fluvium magnum Euphraten, omnis terra Heth\u00e6orum usque ad mare magnum contra solis occasum erit terminus vester. "
+        },
+        {
+          "chapter": 1,
+          "verse": 5,
+          "name": "Iosue 1:5",
+          "text": "Nullus poterit vobis resistere cunctis diebus vit\u00e6 tu\u00e6 : sicut fui cum Moyse, ita ero tecum : non dimittam, nec derelinquam te. "
+        },
+        {
+          "chapter": 1,
+          "verse": 6,
+          "name": "Iosue 1:6",
+          "text": "Confortare, et esto robustus : tu enim sorte divides populo huic terram, pro qua juravi patribus suis, ut traderem eam illis. "
+        },
+        {
+          "chapter": 1,
+          "verse": 7,
+          "name": "Iosue 1:7",
+          "text": "Confortare igitur, et esto robustus valde, ut custodias, et facias omnem legem, quam pr\u00e6cepit tibi Moyses servus meus : ne declines ab ea ad dexteram vel ad sinistram, ut intelligas cuncta qu\u00e6 agis. "
+        },
+        {
+          "chapter": 1,
+          "verse": 8,
+          "name": "Iosue 1:8",
+          "text": "Non recedat volumen legis hujus ab ore tuo : sed meditaberis in eo diebus ac noctibus, ut custodias et facias omnia qu\u00e6 scripta sunt in eo : tunc diriges viam tuam, et intelliges eam. "
+        },
+        {
+          "chapter": 1,
+          "verse": 9,
+          "name": "Iosue 1:9",
+          "text": "Ecce pr\u00e6cipio tibi : confortare, et esto robustus. Noli metuere, et noli timere : quoniam tecum est Dominus Deus tuus in omnibus ad qu\u00e6cumque perrexeris.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 10,
+          "name": "Iosue 1:10",
+          "text": " Pr\u00e6cepitque Josue principibus populi, dicens : Transite per medium castrorum, et imperate populo, ac dicite : "
+        },
+        {
+          "chapter": 1,
+          "verse": 11,
+          "name": "Iosue 1:11",
+          "text": "Pr\u00e6parate vobis cibaria : quoniam post diem tertium transibitis Jordanem, et intrabitis ad possidendam terram quam Dominus Deus vester daturus est vobis. "
+        },
+        {
+          "chapter": 1,
+          "verse": 12,
+          "name": "Iosue 1:12",
+          "text": "Rubenitis quoque et Gaditis, et dimidi\u00e6 tribui Manasse, ait : "
+        },
+        {
+          "chapter": 1,
+          "verse": 13,
+          "name": "Iosue 1:13",
+          "text": "Mementote sermonis, quem pr\u00e6cepit vobis Moyses famulus Domini, dicens : Dominus Deus vester dedit vobis requiem, et omnem terram. "
+        },
+        {
+          "chapter": 1,
+          "verse": 14,
+          "name": "Iosue 1:14",
+          "text": "Uxores vestr\u00e6, et filii, ac jumenta manebunt in terra, quam tradidit vobis Moyses trans Jordanem : vos autem transite armati ante fratres vestros, omnes fortes manu, et pugnate pro eis, "
+        },
+        {
+          "chapter": 1,
+          "verse": 15,
+          "name": "Iosue 1:15",
+          "text": "donec det Dominus requiem fratribus vestris sicut et vobis dedit, et possideant ipsi quoque terram quam Dominus Deus vester daturus est eis : et sic revertimini in terram possessionis vestr\u00e6, et habitabitis in ea, quam vobis dedit Moyses famulus Domini trans Jordanem contra solis ortum.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 16,
+          "name": "Iosue 1:16",
+          "text": " Responderuntque ad Josue, atque dixerunt : Omnia qu\u00e6 pr\u00e6cepisti nobis, faciemus : et quocumque miseris, ibimus. "
+        },
+        {
+          "chapter": 1,
+          "verse": 17,
+          "name": "Iosue 1:17",
+          "text": "Sicut obedivimus in cunctis Moysi, ita obediemus et tibi : tantum sit Dominus Deus tuus tecum, sicut fuit cum Moyse. "
+        },
+        {
+          "chapter": 1,
+          "verse": 18,
+          "name": "Iosue 1:18",
+          "text": "Qui contradixerit ori tuo, et non obedierit cunctis sermonibus, quos pr\u00e6ceperis ei, moriatur. Tu tantum confortare, et viriliter age.   "
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "name": "Iosue 2",
+      "verses": [
+        {
+          "chapter": 2,
+          "verse": 1,
+          "name": "Iosue 2:1",
+          "text": "Misit igitur Josue filius Nun de Setim duos viros exploratores in abscondito : et dixit eis : Ite, et considerate terram, urbemque Jericho. Qui pergentes ingressi sunt domum mulieris meretricis, nomine Rahab, et quieverunt apud eam. "
+        },
+        {
+          "chapter": 2,
+          "verse": 2,
+          "name": "Iosue 2:2",
+          "text": "Nuntiatumque est regi Jericho, et dictum : Ecce viri ingressi sunt huc per noctem de filiis Isra\u00ebl, ut explorarent terram. "
+        },
+        {
+          "chapter": 2,
+          "verse": 3,
+          "name": "Iosue 2:3",
+          "text": "Misitque rex Jericho ad Rahab, dicens : Educ viros, qui venerunt ad te, et ingressi sunt domum tuam : exploratores quippe sunt, et omnem terram considerare venerunt. "
+        },
+        {
+          "chapter": 2,
+          "verse": 4,
+          "name": "Iosue 2:4",
+          "text": "Tollensque mulier viros, abscondit, et ait : Fateor, venerunt ad me, sed nesciebam unde essent : "
+        },
+        {
+          "chapter": 2,
+          "verse": 5,
+          "name": "Iosue 2:5",
+          "text": "cumque porta clauderetur in tenebris, et illi pariter exierunt ; nescio quo abierunt : persequimini cito, et comprehendetis eos. "
+        },
+        {
+          "chapter": 2,
+          "verse": 6,
+          "name": "Iosue 2:6",
+          "text": "Ipsa autem fecit ascendere viros in solarium domus su\u00e6, operuitque eos stipula lini, qu\u00e6 ibi erat. "
+        },
+        {
+          "chapter": 2,
+          "verse": 7,
+          "name": "Iosue 2:7",
+          "text": "Hi autem, qui missi fuerant, secuti sunt eos per viam, qu\u00e6 ducit ad vadum Jordanis : illisque egressis statim porta clausa est.  "
+        },
+        {
+          "chapter": 2,
+          "verse": 8,
+          "name": "Iosue 2:8",
+          "text": " Necdum obdormierant qui latebant, et ecce mulier ascendit ad eos, et ait : "
+        },
+        {
+          "chapter": 2,
+          "verse": 9,
+          "name": "Iosue 2:9",
+          "text": "Novi quod Dominus tradiderit vobis terram : etenim irruit in nos terror vester, et elanguerunt omnes habitatores terr\u00e6. "
+        },
+        {
+          "chapter": 2,
+          "verse": 10,
+          "name": "Iosue 2:10",
+          "text": "Audivimus quod siccaverit Dominus aquas maris Rubri ad vestrum introitum, quando egressi estis ex \u00c6gypto : et qu\u00e6 feceritis duobus Amorrh\u00e6orum regibus, qui erant trans Jordanem, Sehon et Og, quos interfecistis. "
+        },
+        {
+          "chapter": 2,
+          "verse": 11,
+          "name": "Iosue 2:11",
+          "text": "Et h\u00e6c audientes pertimuimus, et elanguit cor nostrum, nec remansit in nobis spiritus ad introitum vestrum : Dominus enim Deus vester ipse est Deus in c\u00e6lo sursum et in terra deorsum. "
+        },
+        {
+          "chapter": 2,
+          "verse": 12,
+          "name": "Iosue 2:12",
+          "text": "Nunc ergo jurate mihi per Dominum, ut quomodo ego misericordiam feci vobiscum, ita et vos faciatis cum domo patris mei : detisque mihi verum signum, "
+        },
+        {
+          "chapter": 2,
+          "verse": 13,
+          "name": "Iosue 2:13",
+          "text": "ut salvetis patrem meum et matrem, et fratres ac sorores meas, et omnia qu\u00e6 illorum sunt, et eruatis animas nostras a morte. "
+        },
+        {
+          "chapter": 2,
+          "verse": 14,
+          "name": "Iosue 2:14",
+          "text": "Qui responderunt ei : Anima nostra sit pro vobis in mortem, si tamen non prodideris nos : cumque tradiderit nobis Dominus terram, faciemus in te misericordiam et veritatem. "
+        },
+        {
+          "chapter": 2,
+          "verse": 15,
+          "name": "Iosue 2:15",
+          "text": "Demisit ergo eos per funem de fenestra : domus enim ejus h\u00e6rebat muro. "
+        },
+        {
+          "chapter": 2,
+          "verse": 16,
+          "name": "Iosue 2:16",
+          "text": "Dixitque ad eos : Ad montana conscendite, ne forte occurrant vobis revertentes : ibique latitate tribus diebus, donec redeant, et sic ibitis per viam vestram. "
+        },
+        {
+          "chapter": 2,
+          "verse": 17,
+          "name": "Iosue 2:17",
+          "text": "Qui dixerunt ad eam : Innoxii erimus a juramento hoc, quo adjurasti nos : "
+        },
+        {
+          "chapter": 2,
+          "verse": 18,
+          "name": "Iosue 2:18",
+          "text": "si ingredientibus nobis terram, signum fuerit funiculus iste coccineus, et ligaveris eum in fenestra, per quam demisisti nos : et patrem tuum ac matrem, fratresque et omnem cognationem tuam congregaveris in domum tuam. "
+        },
+        {
+          "chapter": 2,
+          "verse": 19,
+          "name": "Iosue 2:19",
+          "text": "Qui ostium domus tu\u00e6 egressus fuerit, sanguis ipsius erit in caput ejus, et nos erimus alieni. Cunctorum autem sanguis, qui tecum in domo fuerint, redundabit in caput nostrum, si eos aliquis tetigerit. "
+        },
+        {
+          "chapter": 2,
+          "verse": 20,
+          "name": "Iosue 2:20",
+          "text": "Quod si nos prodere volueris, et sermonem istum proferre in medium, erimus mundi ab hoc juramento, quo adjurasti nos. "
+        },
+        {
+          "chapter": 2,
+          "verse": 21,
+          "name": "Iosue 2:21",
+          "text": "Et illa respondit : Sicut locuti estis, ita fiat : dimittensque eos ut pergerent, appendit funiculum coccineum in fenestra.  "
+        },
+        {
+          "chapter": 2,
+          "verse": 22,
+          "name": "Iosue 2:22",
+          "text": " Illi vero ambulantes pervenerunt ad montana, et manserunt ibi tres dies, donec reverterentur qui fuerant persecuti : qu\u00e6rentes enim per omnem viam, non repererunt eos. "
+        },
+        {
+          "chapter": 2,
+          "verse": 23,
+          "name": "Iosue 2:23",
+          "text": "Quibus urbem ingressis, reversi sunt, et descenderunt exploratores de monte : et, transmisso Jordane, venerunt ad Josue filium Nun, narraveruntque ei omnia qu\u00e6 acciderant sibi, "
+        },
+        {
+          "chapter": 2,
+          "verse": 24,
+          "name": "Iosue 2:24",
+          "text": "atque dixerunt : Tradidit Dominus omnem terram hanc in manus nostras, et timore prostrati sunt cuncti habitatores ejus.   "
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "name": "Iosue 3",
+      "verses": [
+        {
+          "chapter": 3,
+          "verse": 1,
+          "name": "Iosue 3:1",
+          "text": "Igitur Josue de nocte consurgens movit castra : egredientesque de Setim, venerunt ad Jordanem ipse et omnes filii Isra\u00ebl, et morati sunt ibi tres dies. "
+        },
+        {
+          "chapter": 3,
+          "verse": 2,
+          "name": "Iosue 3:2",
+          "text": "Quibus evolutis transierunt pr\u00e6cones per castrorum medium, "
+        },
+        {
+          "chapter": 3,
+          "verse": 3,
+          "name": "Iosue 3:3",
+          "text": "et clamare c\u0153perunt : Quando videritis arcam f\u0153deris Domini Dei vestri, et sacerdotes stirpis Levitic\u00e6 portantes eam, vos quoque consurgite, et sequimini pr\u00e6cedentes : "
+        },
+        {
+          "chapter": 3,
+          "verse": 4,
+          "name": "Iosue 3:4",
+          "text": "sitque inter vos et arcam spatium cubitorum duum millium : ut procul videre possitis, et nosse per quam viam ingrediamini : quia prius non ambulastis per eam : et cavete ne appropinquetis ad arcam. "
+        },
+        {
+          "chapter": 3,
+          "verse": 5,
+          "name": "Iosue 3:5",
+          "text": "Dixitque Josue ad populum : Sanctificamini : cras enim faciet Dominus inter vos mirabilia. "
+        },
+        {
+          "chapter": 3,
+          "verse": 6,
+          "name": "Iosue 3:6",
+          "text": "Et ait ad sacerdotes : Tollite arcam f\u0153deris, et pr\u00e6cedite populum. Qui jussa complentes, tulerunt, et ambulaverunt ante eos. "
+        },
+        {
+          "chapter": 3,
+          "verse": 7,
+          "name": "Iosue 3:7",
+          "text": "Dixitque Dominus ad Josue : Hodie incipiam exaltare te coram omni Isra\u00ebl : ut sciant quod sicut cum Moyse fui, ita et tecum sim. "
+        },
+        {
+          "chapter": 3,
+          "verse": 8,
+          "name": "Iosue 3:8",
+          "text": "Tu autem pr\u00e6cipe sacerdotibus, qui portant arcam f\u0153deris, et dic eis : Cum ingressi fueritis partem aqu\u00e6 Jordanis, state in ea. "
+        },
+        {
+          "chapter": 3,
+          "verse": 9,
+          "name": "Iosue 3:9",
+          "text": "Dixitque Josue ad filios Isra\u00ebl : Accedite huc, et audite verbum Domini Dei vestri. "
+        },
+        {
+          "chapter": 3,
+          "verse": 10,
+          "name": "Iosue 3:10",
+          "text": "Et rursum : In hoc, inquit, scietis quod Dominus Deus vivens in medio vestri est, et disperdet in conspectu vestro Chanan\u00e6um et Heth\u00e6um, Hev\u00e6um et Pherez\u00e6um, Gerges\u00e6um quoque et Jebus\u00e6um, et Amorrh\u00e6um. "
+        },
+        {
+          "chapter": 3,
+          "verse": 11,
+          "name": "Iosue 3:11",
+          "text": "Ecce arca f\u0153deris Domini omnis terr\u00e6 antecedet vos per Jordanem. "
+        },
+        {
+          "chapter": 3,
+          "verse": 12,
+          "name": "Iosue 3:12",
+          "text": "Parate duodecim viros de tribubus Isra\u00ebl, singulos per singulas tribus. "
+        },
+        {
+          "chapter": 3,
+          "verse": 13,
+          "name": "Iosue 3:13",
+          "text": "Et cum posuerint vestigia pedum suorum sacerdotes qui portant arcam Domini Dei univers\u00e6 terr\u00e6 in aquis Jordanis, aqu\u00e6 qu\u00e6 inferiores sunt, decurrent atque deficient : qu\u00e6 autem desuper veniunt, in una mole consistent.  "
+        },
+        {
+          "chapter": 3,
+          "verse": 14,
+          "name": "Iosue 3:14",
+          "text": " Igitur egressus est populus de tabernaculis suis, ut transiret Jordanem : et sacerdotes, qui portabant arcam f\u0153deris, pergebant ante eum. "
+        },
+        {
+          "chapter": 3,
+          "verse": 15,
+          "name": "Iosue 3:15",
+          "text": "Ingressisque eis Jordanem, et pedibus eorum in parte aqu\u00e6 tinctis (Jordanis autem ripas alvei sui tempore messis impleverat), "
+        },
+        {
+          "chapter": 3,
+          "verse": 16,
+          "name": "Iosue 3:16",
+          "text": "steterunt aqu\u00e6 descendentes in loco uno, et ad instar montis intumescentes apparebant procul, ab urbe qu\u00e6 vocatur Adom usque ad locum Sarthan : qu\u00e6 autem inferiores erant, in mare Solitudinis (quod nunc vocatur Mortuum) descenderunt, usquequo omnino deficerent. "
+        },
+        {
+          "chapter": 3,
+          "verse": 17,
+          "name": "Iosue 3:17",
+          "text": "Populus autem incedebat contra Jericho : et sacerdotes qui portabant arcam f\u0153deris Domini, stabant super siccam humum in medio Jordanis accincti, omnisque populus per arentem alveum transibat.   "
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "name": "Iosue 4",
+      "verses": [
+        {
+          "chapter": 4,
+          "verse": 1,
+          "name": "Iosue 4:1",
+          "text": "Quibus transgressis, dixit Dominus ad Josue : "
+        },
+        {
+          "chapter": 4,
+          "verse": 2,
+          "name": "Iosue 4:2",
+          "text": "Elige duodecim viros singulos per singulas tribus : "
+        },
+        {
+          "chapter": 4,
+          "verse": 3,
+          "name": "Iosue 4:3",
+          "text": "et pr\u00e6cipe eis ut tollant de medio Jordanis alveo, ubi steterunt pedes sacerdotum, duodecim durissimos lapides, quos ponetis in loco castrorum, ubi fixeritis hac nocte tentoria. "
+        },
+        {
+          "chapter": 4,
+          "verse": 4,
+          "name": "Iosue 4:4",
+          "text": "Vocavitque Josue duodecim viros, quos elegerat de filiis Isra\u00ebl, singulos de singulis tribubus, "
+        },
+        {
+          "chapter": 4,
+          "verse": 5,
+          "name": "Iosue 4:5",
+          "text": "et ait ad eos : Ite ante arcam Domini Dei vestri ad Jordanis medium, et portate inde singuli singulos lapides in humeris vestris, juxta numerum filiorum Isra\u00ebl, "
+        },
+        {
+          "chapter": 4,
+          "verse": 6,
+          "name": "Iosue 4:6",
+          "text": "ut sit signum inter vos : et quando interrogaverint vos filii vestri cras, dicentes : Quid sibi volunt isti lapides ? "
+        },
+        {
+          "chapter": 4,
+          "verse": 7,
+          "name": "Iosue 4:7",
+          "text": "respondebitis eis : Defecerunt aqu\u00e6 Jordanis ante arcam f\u0153deris Domini, cum transiret eum : idcirco positi sunt lapides isti in monimentum filiorum Isra\u00ebl usque in \u00e6ternum. "
+        },
+        {
+          "chapter": 4,
+          "verse": 8,
+          "name": "Iosue 4:8",
+          "text": "Fecerunt ergo filii Isra\u00ebl sicut pr\u00e6cepit eis Josue, portantes de medio Jordanis alveo duodecim lapides, ut Dominus ei imperarat, juxta numerum filiorum Isra\u00ebl, usque ad locum in quo castrametati sunt, ibique posuerunt eos. "
+        },
+        {
+          "chapter": 4,
+          "verse": 9,
+          "name": "Iosue 4:9",
+          "text": "Alios quoque duodecim lapides posuit Josue in medio Jordanis alveo, ubi steterunt sacerdotes qui portabant arcam f\u0153deris : et sunt ibi usque in pr\u00e6sentem diem.  "
+        },
+        {
+          "chapter": 4,
+          "verse": 10,
+          "name": "Iosue 4:10",
+          "text": " Sacerdotes autem qui portabant arcam, stabant in Jordanis medio, donec omnia complerentur, qu\u00e6 Josue, ut loqueretur ad populum, pr\u00e6ceperat Dominus, et dixerat ei Moyses. Festinavitque populus, et transiit. "
+        },
+        {
+          "chapter": 4,
+          "verse": 11,
+          "name": "Iosue 4:11",
+          "text": "Cumque transissent omnes, transivit et arca Domini, sacerdotesque pergebant ante populum. "
+        },
+        {
+          "chapter": 4,
+          "verse": 12,
+          "name": "Iosue 4:12",
+          "text": "Filii quoque Ruben, et Gad, et dimidia tribus Manasse, armati pr\u00e6cedebant filios Isra\u00ebl, sicut eis pr\u00e6ceperat Moyses : "
+        },
+        {
+          "chapter": 4,
+          "verse": 13,
+          "name": "Iosue 4:13",
+          "text": "et quadraginta pugnatorum millia per turmas, et cuneos, incedebant per plana atque campestria urbis Jericho. "
+        },
+        {
+          "chapter": 4,
+          "verse": 14,
+          "name": "Iosue 4:14",
+          "text": "In die illo magnificavit Dominus Josue coram omni Isra\u00ebl, ut timerent eum, sicut timuerant Moysen, dum adviveret. "
+        },
+        {
+          "chapter": 4,
+          "verse": 15,
+          "name": "Iosue 4:15",
+          "text": "Dixitque ad eum : "
+        },
+        {
+          "chapter": 4,
+          "verse": 16,
+          "name": "Iosue 4:16",
+          "text": "Pr\u00e6cipe sacerdotibus, qui portant arcam f\u0153deris, ut ascendant de Jordane. "
+        },
+        {
+          "chapter": 4,
+          "verse": 17,
+          "name": "Iosue 4:17",
+          "text": "Qui pr\u00e6cepit eis, dicens : Ascendite de Jordane. "
+        },
+        {
+          "chapter": 4,
+          "verse": 18,
+          "name": "Iosue 4:18",
+          "text": "Cumque ascendissent portantes arcam f\u0153deris Domini, et siccam humum calcare c\u0153pissent, revers\u00e6 sunt aqu\u00e6 in alveum suum, et fluebant sicut ante consueverant.  "
+        },
+        {
+          "chapter": 4,
+          "verse": 19,
+          "name": "Iosue 4:19",
+          "text": " Populus autem ascendit de Jordane decimo die mensis primi, et castrametati sunt in Galgalis contra orientalem plagam urbis Jericho. "
+        },
+        {
+          "chapter": 4,
+          "verse": 20,
+          "name": "Iosue 4:20",
+          "text": "Duodecim quoque lapides, quos de Jordanis alveo sumpserant, posuit Josue in Galgalis, "
+        },
+        {
+          "chapter": 4,
+          "verse": 21,
+          "name": "Iosue 4:21",
+          "text": "et dixit ad filios Isra\u00ebl : Quando interrogaverint filii vestri cras patres suos, et dixerint eis : Quid sibi volunt lapides isti ? "
+        },
+        {
+          "chapter": 4,
+          "verse": 22,
+          "name": "Iosue 4:22",
+          "text": "docebitis eos, atque dicetis : Per arentem alveum transivit Isra\u00ebl Jordanem istum, "
+        },
+        {
+          "chapter": 4,
+          "verse": 23,
+          "name": "Iosue 4:23",
+          "text": "siccante Domino Deo vestro aquas ejus in conspectu vestro, donec transiretis, "
+        },
+        {
+          "chapter": 4,
+          "verse": 24,
+          "name": "Iosue 4:24",
+          "text": "sicut fecerat prius in mari Rubro, quod siccavit donec transiremus : "
+        },
+        {
+          "chapter": 4,
+          "verse": 25,
+          "name": "Iosue 4:25",
+          "text": "ut discant omnes terrarum populi fortissimam Domini manum, ut et vos timeatis Dominum Deum vestrum omni tempore.   "
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "name": "Iosue 5",
+      "verses": [
+        {
+          "chapter": 5,
+          "verse": 1,
+          "name": "Iosue 5:1",
+          "text": "Postquam ergo audierunt omnes reges Amorrh\u00e6orum, qui habitabant trans Jordanem ad occidentalem plagam, et cuncti reges Chanaan, qui propinqua possidebant magni maris loca, quod siccasset Dominus fluenta Jordanis coram filiis Isra\u00ebl donec transirent, dissolutum est cor eorum, et non remansit in eis spiritus, timentium introitum filiorum Isra\u00ebl.  "
+        },
+        {
+          "chapter": 5,
+          "verse": 2,
+          "name": "Iosue 5:2",
+          "text": " Eo tempore ait Dominus ad Josue : Fac tibi cultros lapideos, et circumcide secundo filios Isra\u00ebl. "
+        },
+        {
+          "chapter": 5,
+          "verse": 3,
+          "name": "Iosue 5:3",
+          "text": "Fecit quod jusserat Dominus, et circumcidit filios Isra\u00ebl in colle pr\u00e6putiorum. "
+        },
+        {
+          "chapter": 5,
+          "verse": 4,
+          "name": "Iosue 5:4",
+          "text": "H\u00e6c autem causa est secund\u00e6 circumcisionis : omnis populus, qui egressus est de \u00c6gypto generis masculini, universi bellatores viri, mortui sunt in deserto per longissimos vi\u00e6 circuitus, "
+        },
+        {
+          "chapter": 5,
+          "verse": 5,
+          "name": "Iosue 5:5",
+          "text": "qui omnes circumcisi erant. Populus autem qui natus est in deserto, "
+        },
+        {
+          "chapter": 5,
+          "verse": 6,
+          "name": "Iosue 5:6",
+          "text": "per quadraginta annos itineris latissim\u00e6 solitudinis incircumcisus fuit : donec consumerentur qui non audierant vocem Domini, et quibus ante juraverat ut non ostenderet eis terram lacte et melle manantem. "
+        },
+        {
+          "chapter": 5,
+          "verse": 7,
+          "name": "Iosue 5:7",
+          "text": "Horum filii in locum successerunt patrum, et circumcisi sunt a Josue : quia sicut nati fuerant, in pr\u00e6putio erant, nec eos in via aliquis circumciderat. "
+        },
+        {
+          "chapter": 5,
+          "verse": 8,
+          "name": "Iosue 5:8",
+          "text": "Postquam autem omnes circumcisi sunt, manserunt in eodem castrorum loco, donec sanarentur. "
+        },
+        {
+          "chapter": 5,
+          "verse": 9,
+          "name": "Iosue 5:9",
+          "text": "Dixitque Dominus ad Josue : Hodie abstuli opprobrium \u00c6gypti a vobis. Vocatumque est nomen loci illius Galgala, usque in pr\u00e6sentem diem.  "
+        },
+        {
+          "chapter": 5,
+          "verse": 10,
+          "name": "Iosue 5:10",
+          "text": " Manseruntque filii Isra\u00ebl in Galgalis, et fecerunt Phase quartadecima die mensis ad vesperum in campestribus Jericho : "
+        },
+        {
+          "chapter": 5,
+          "verse": 11,
+          "name": "Iosue 5:11",
+          "text": "et comederunt de frugibus terr\u00e6 die altero, azymos panes, et polentam ejusdem anni. "
+        },
+        {
+          "chapter": 5,
+          "verse": 12,
+          "name": "Iosue 5:12",
+          "text": "Defecitque manna postquam comederunt de frugibus terr\u00e6, nec usi sunt ultra cibo illo filii Isra\u00ebl, sed comederunt de frugibus pr\u00e6sentis anni terr\u00e6 Chanaan.  "
+        },
+        {
+          "chapter": 5,
+          "verse": 13,
+          "name": "Iosue 5:13",
+          "text": " Cum autem esset Josue in agro urbis Jericho, levavit oculos, et vidit virum stantem contra se, evaginatum tenentem gladium : perrexitque ad eum, et ait : Noster es, an adversariorum ? "
+        },
+        {
+          "chapter": 5,
+          "verse": 14,
+          "name": "Iosue 5:14",
+          "text": "Qui respondit : Nequaquam : sed sum princeps exercitus Domini, et nunc venio. "
+        },
+        {
+          "chapter": 5,
+          "verse": 15,
+          "name": "Iosue 5:15",
+          "text": "Cecidit Josue pronus in terram, et adorans ait : Quid dominus meus loquitur ad servum suum ? "
+        },
+        {
+          "chapter": 5,
+          "verse": 16,
+          "name": "Iosue 5:16",
+          "text": "Solve, inquit, calceamentum tuum de pedibus tuis : locus enim, in quo stas, sanctus est. Fecitque Josue ut sibi fuerat imperatum.   "
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "name": "Iosue 6",
+      "verses": [
+        {
+          "chapter": 6,
+          "verse": 1,
+          "name": "Iosue 6:1",
+          "text": "Jericho autem clausa erat atque munita, timore filiorum Isra\u00ebl, et nullus egredi audebat aut ingredi. "
+        },
+        {
+          "chapter": 6,
+          "verse": 2,
+          "name": "Iosue 6:2",
+          "text": "Dixitque Dominus ad Josue : Ecce dedi in manu tua Jericho, et regem ejus, omnesque fortes viros. "
+        },
+        {
+          "chapter": 6,
+          "verse": 3,
+          "name": "Iosue 6:3",
+          "text": "Circuite urbem cuncti bellatores semel per diem : sic facietis sex diebus. "
+        },
+        {
+          "chapter": 6,
+          "verse": 4,
+          "name": "Iosue 6:4",
+          "text": "Septimo autem die, sacerdotes tollant septem buccinas, quarum usus est in jubil\u00e6o, et pr\u00e6cedant arcam f\u0153deris : septiesque circuibitis civitatem, et sacerdotes clangent buccinis. "
+        },
+        {
+          "chapter": 6,
+          "verse": 5,
+          "name": "Iosue 6:5",
+          "text": "Cumque insonuerit vox tub\u00e6 longior atque concisior, et in auribus vestris increpuerit, conclamabit omnis populus vociferatione maxima, et muri funditus corruent civitatis, ingredienturque singuli per locum contra quem steterint. "
+        },
+        {
+          "chapter": 6,
+          "verse": 6,
+          "name": "Iosue 6:6",
+          "text": "Vocavit ergo Josue filius Nun sacerdotes, et dixit ad eos : Tollite arcam f\u0153deris : et septem alii sacerdotes tollant septem jubil\u00e6orum buccinas, et incedant ante arcam Domini. "
+        },
+        {
+          "chapter": 6,
+          "verse": 7,
+          "name": "Iosue 6:7",
+          "text": "Ad populum quoque ait : Ite, et circuite civitatem, armati, pr\u00e6cedentes arcam Domini.  "
+        },
+        {
+          "chapter": 6,
+          "verse": 8,
+          "name": "Iosue 6:8",
+          "text": " Cumque Josue verba finisset, et septem sacerdotes septem buccinis clangerent ante arcam f\u0153deris Domini, "
+        },
+        {
+          "chapter": 6,
+          "verse": 9,
+          "name": "Iosue 6:9",
+          "text": "omnisque pr\u00e6cederet armatus exercitus, reliquum vulgus arcam sequebatur, ac buccinis omnia concrepabant. "
+        },
+        {
+          "chapter": 6,
+          "verse": 10,
+          "name": "Iosue 6:10",
+          "text": "Pr\u00e6ceperat autem Josue populo, dicens : Non clamabitis, nec audietur vox vestra, neque ullus sermo ex ore vestro egredietur, donec veniat dies in quo dicam vobis : Clamate, et vociferamini. "
+        },
+        {
+          "chapter": 6,
+          "verse": 11,
+          "name": "Iosue 6:11",
+          "text": "Circuivit ergo arca Domini civitatem semel per diem, et reversa in castra mansit ibi. "
+        },
+        {
+          "chapter": 6,
+          "verse": 12,
+          "name": "Iosue 6:12",
+          "text": "Igitur Josue de nocte consurgente, tulerunt sacerdotes arcam Domini, "
+        },
+        {
+          "chapter": 6,
+          "verse": 13,
+          "name": "Iosue 6:13",
+          "text": "et septem ex eis septem buccinas, quarum in jubil\u00e6o usus est : pr\u00e6cedebantque arcam Domini ambulantes atque clangentes : et armatus populus ibat ante eos, vulgus autem reliquum sequebatur arcam, et buccinis personabat. "
+        },
+        {
+          "chapter": 6,
+          "verse": 14,
+          "name": "Iosue 6:14",
+          "text": "Circuieruntque civitatem secundo die semel, et reversi sunt in castra. Sic fecerunt sex diebus.  "
+        },
+        {
+          "chapter": 6,
+          "verse": 15,
+          "name": "Iosue 6:15",
+          "text": " Dies autem septimo, diluculo consurgentes, circuierunt urbem, sicut dispositum erat, septies. "
+        },
+        {
+          "chapter": 6,
+          "verse": 16,
+          "name": "Iosue 6:16",
+          "text": "Cumque septimo circuitu clangerent buccinis sacerdotes, dixit Josue ad omnem Isra\u00ebl : Vociferamini : tradidit enim vobis Dominus civitatem. "
+        },
+        {
+          "chapter": 6,
+          "verse": 17,
+          "name": "Iosue 6:17",
+          "text": "Sitque civitas h\u00e6c anathema, et omnia qu\u00e6 in ea sunt, Domino : sola Rahab meretrix vivat, cum universis qui cum ea in domo sunt : abscondit enim nuntios quos direximus. "
+        },
+        {
+          "chapter": 6,
+          "verse": 18,
+          "name": "Iosue 6:18",
+          "text": "Vos autem cavete ne de his, qu\u00e6 pr\u00e6cepta sunt, quippiam contingatis, et sitis pr\u00e6varicationis rei, et omnia castra Isra\u00ebl sub peccato sint atque turbentur. "
+        },
+        {
+          "chapter": 6,
+          "verse": 19,
+          "name": "Iosue 6:19",
+          "text": "Quidquid autem auri et argenti fuerit, et vasorum \u00e6neorum ac ferri, Domino consecretur, repositum in thesauris ejus. "
+        },
+        {
+          "chapter": 6,
+          "verse": 20,
+          "name": "Iosue 6:20",
+          "text": "Igitur omni populo vociferante, et clangentibus tubis, postquam in aures multitudinis vox sonitusque increpuit, muri illico corruerunt : et ascendit unusquisque per locum qui contra se erat : ceperuntque civitatem, "
+        },
+        {
+          "chapter": 6,
+          "verse": 21,
+          "name": "Iosue 6:21",
+          "text": "et interfecerunt omnia qu\u00e6 erant in ea, a viro usque ad mulierem, ab infante usque ad senem. Boves quoque et oves et asinos in ore gladii percusserunt.  "
+        },
+        {
+          "chapter": 6,
+          "verse": 22,
+          "name": "Iosue 6:22",
+          "text": " Duobus autem viris, qui exploratores missi fuerant, dixit Josue : Ingredimini domum mulieris meretricis, et producite eam, et omnia qu\u00e6 illius sunt, sicut illi juramento firmastis. "
+        },
+        {
+          "chapter": 6,
+          "verse": 23,
+          "name": "Iosue 6:23",
+          "text": "Ingressique juvenes eduxerunt Rahab, et parentes ejus, fratres quoque, et cunctam supellectilem ac cognationem illius, et extra castra Isra\u00ebl manere fecerunt. "
+        },
+        {
+          "chapter": 6,
+          "verse": 24,
+          "name": "Iosue 6:24",
+          "text": "Urbem autem, et omnia qu\u00e6 erant in ea, succenderunt, absque auro et argento, et vasis \u00e6neis, ac ferro, qu\u00e6 in \u00e6rarium Domini consecrarunt. "
+        },
+        {
+          "chapter": 6,
+          "verse": 25,
+          "name": "Iosue 6:25",
+          "text": "Rahab vero meretricem, et domum patris ejus, et omnia qu\u00e6 habebat, fecit Josue vivere, et habitaverunt in medio Isra\u00ebl, usque in pr\u00e6sentem diem : eo quod absconderit nuntios, quos miserat ut explorarent Jericho. In tempore illo, imprecatus est Josue, dicens : "
+        },
+        {
+          "chapter": 6,
+          "verse": 26,
+          "name": "Iosue 6:26",
+          "text": "Maledictus vir coram Domino, qui suscitaverit et \u00e6dificaverit civitatem Jericho. In primogenito suo fundamenta illius jaciat, et in novissimo liberorum ponat portas ejus. "
+        },
+        {
+          "chapter": 6,
+          "verse": 27,
+          "name": "Iosue 6:27",
+          "text": "Fuit ergo Dominus cum Josue, et nomen ejus vulgatum est in omni terra.   "
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "name": "Iosue 7",
+      "verses": [
+        {
+          "chapter": 7,
+          "verse": 1,
+          "name": "Iosue 7:1",
+          "text": "Filii autem Isra\u00ebl pr\u00e6varicati sunt mandatum, et usurpaverunt de anathemate. Nam Achan filius Charmi filii Zabdi filii Zare de tribu Juda tulit aliquid de anathemate : iratusque est Dominus contra filios Isra\u00ebl. "
+        },
+        {
+          "chapter": 7,
+          "verse": 2,
+          "name": "Iosue 7:2",
+          "text": "Cumque mitteret Josue de Jericho viros contra Hai, qu\u00e6 est juxta Bethaven, ad orientalem plagam oppidi Bethel, dixit eis : Ascendite, et explorate terram. Qui pr\u00e6cepta complentes exploraverunt Hai. "
+        },
+        {
+          "chapter": 7,
+          "verse": 3,
+          "name": "Iosue 7:3",
+          "text": "Et reversi dixerunt ei : Non ascendat omnis populus, sed duo vel tria millia virorum pergant, et deleant civitatem : quare omnis populus frustra vexabitur contra hostes paucissimos ? "
+        },
+        {
+          "chapter": 7,
+          "verse": 4,
+          "name": "Iosue 7:4",
+          "text": "Ascenderunt ergo tria millia pugnatorum. Qui statim terga vertentes, "
+        },
+        {
+          "chapter": 7,
+          "verse": 5,
+          "name": "Iosue 7:5",
+          "text": "percussi sunt a viris urbis Hai, et corruerunt ex eis triginta sex homines : persecutique sunt eos adversarii de porta usque ad Sabarim, et ceciderunt per prona fugientes : pertimuitque cor populi, et instar aqu\u00e6 liquefactum est.  "
+        },
+        {
+          "chapter": 7,
+          "verse": 6,
+          "name": "Iosue 7:6",
+          "text": " Josue vero scidit vestimenta sua, et pronus cecidit in terram coram arca Domini usque ad vesperam, tam ipse quam omnes senes Isra\u00ebl : miseruntque pulverem super capita sua, "
+        },
+        {
+          "chapter": 7,
+          "verse": 7,
+          "name": "Iosue 7:7",
+          "text": "et dixit Josue : Heu Domine Deus, quid voluisti traducere populum istum Jordanem fluvium, ut traderes nos in manus Amorrh\u00e6i, et perderes ? utinam ut c\u0153pimus, mansissemus trans Jordanem. "
+        },
+        {
+          "chapter": 7,
+          "verse": 8,
+          "name": "Iosue 7:8",
+          "text": "Mi Domine Deus, quid dicam, videns Isra\u00eblem hostibus suis terga vertentem ? "
+        },
+        {
+          "chapter": 7,
+          "verse": 9,
+          "name": "Iosue 7:9",
+          "text": "Audient Chanan\u00e6i, et omnes habitatores terr\u00e6, et pariter conglobati circumdabunt nos, atque delebunt nomen nostrum de terra : et quid facies magno nomini tuo ?  "
+        },
+        {
+          "chapter": 7,
+          "verse": 10,
+          "name": "Iosue 7:10",
+          "text": " Dixitque Dominus ad Josue : Surge : cur jaces pronus in terra ? "
+        },
+        {
+          "chapter": 7,
+          "verse": 11,
+          "name": "Iosue 7:11",
+          "text": "Peccavit Isra\u00ebl, et pr\u00e6varicatus est pactum meum : tuleruntque de anathemate, et furati sunt atque mentiti, et absconderunt inter vasa sua. "
+        },
+        {
+          "chapter": 7,
+          "verse": 12,
+          "name": "Iosue 7:12",
+          "text": "Nec poterit Isra\u00ebl stare ante hostes suos, eosque fugiet : quia pollutus est anathemate. Non ero ultra vobiscum, donec conteratis eum qui hujus sceleris reus est. "
+        },
+        {
+          "chapter": 7,
+          "verse": 13,
+          "name": "Iosue 7:13",
+          "text": "Surge, sanctifica populum, et dic eis : Sanctificamini in crastinum : h\u00e6c enim dicit Dominus Deus Isra\u00ebl : Anathema in medio tui est, Isra\u00ebl : non poteris stare coram hostibus tuis, donec deleatur ex te qui hoc contaminatus est scelere. "
+        },
+        {
+          "chapter": 7,
+          "verse": 14,
+          "name": "Iosue 7:14",
+          "text": "Accedetisque mane singuli per tribus vestras : et quamcumque tribum sors invenerit, accedet per cognationes suas, et cognatio per domos, domusque per viros. "
+        },
+        {
+          "chapter": 7,
+          "verse": 15,
+          "name": "Iosue 7:15",
+          "text": "Et quicumque ille in hoc facinore fuerit deprehensus, comburetur igni cum omni substantia sua : quoniam pr\u00e6varicatus est pactum Domini, et fecit nefas in Isra\u00ebl.  "
+        },
+        {
+          "chapter": 7,
+          "verse": 16,
+          "name": "Iosue 7:16",
+          "text": " Surgens itaque Josue mane, applicuit Isra\u00ebl per tribus suas, et inventa est tribus Juda. "
+        },
+        {
+          "chapter": 7,
+          "verse": 17,
+          "name": "Iosue 7:17",
+          "text": "Qu\u00e6 cum juxta familias suas esset oblata, inventa est familia Zare. Illam quoque per domos offerens, reperit Zabdi : "
+        },
+        {
+          "chapter": 7,
+          "verse": 18,
+          "name": "Iosue 7:18",
+          "text": "cujus domum in singulos dividens viros, invenit Achan filium Charmi filii Zabdi filii Zare de tribu Juda. "
+        },
+        {
+          "chapter": 7,
+          "verse": 19,
+          "name": "Iosue 7:19",
+          "text": "Et ait Josue ad Achan : Fili mi, da gloriam Domino Deo Isra\u00ebl, et confitere, atque indica mihi quid feceris, ne abscondas. "
+        },
+        {
+          "chapter": 7,
+          "verse": 20,
+          "name": "Iosue 7:20",
+          "text": "Responditque Achan Josue, et dixit ei : Vere ego peccavi Domino Deo Isra\u00ebl, et sic et sic feci. "
+        },
+        {
+          "chapter": 7,
+          "verse": 21,
+          "name": "Iosue 7:21",
+          "text": "Vidi enim inter spolia pallium coccineum valde bonum, et ducentos siclos argenti, regulamque auream quinquaginta siclorum : et concupiscens abstuli, et abscondi in terra contra medium tabernaculi mei, argentumque fossa humo operui. "
+        },
+        {
+          "chapter": 7,
+          "verse": 22,
+          "name": "Iosue 7:22",
+          "text": "Misit ergo Josue ministros : qui currentes ad tabernaculum illius, repererunt cuncta abscondita in eodem loco, et argentum simul. "
+        },
+        {
+          "chapter": 7,
+          "verse": 23,
+          "name": "Iosue 7:23",
+          "text": "Auferentesque de tentorio, tulerunt ea ad Josue, et ad omnes filios Isra\u00ebl, projeceruntque ante Dominum. "
+        },
+        {
+          "chapter": 7,
+          "verse": 24,
+          "name": "Iosue 7:24",
+          "text": "Tollens itaque Josue Achan filium Zare, argentumque et pallium, et auream regulam, filios quoque et filias ejus, boves et asinos et oves, ipsumque tabernaculum, et cunctam supellectilem (et omnis Isra\u00ebl cum eo), duxerunt eos ad vallem Achor : "
+        },
+        {
+          "chapter": 7,
+          "verse": 25,
+          "name": "Iosue 7:25",
+          "text": "ubi dixit Josue : Quia turbasti nos, exturbet te Dominus in die hac. Lapidavitque eum omnis Isra\u00ebl : et cuncta qu\u00e6 illius erant, igne consumpta sunt. "
+        },
+        {
+          "chapter": 7,
+          "verse": 26,
+          "name": "Iosue 7:26",
+          "text": "Congregaveruntque super eum acervum magnum lapidum, qui permanet usque in pr\u00e6sentem diem. Et aversus est furor Domini ab eis. Vocatumque est nomen loci illius, vallis Achor, usque hodie.   "
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "name": "Iosue 8",
+      "verses": [
+        {
+          "chapter": 8,
+          "verse": 1,
+          "name": "Iosue 8:1",
+          "text": "Dixit autem Dominus ad Josue : Ne timeas, neque formides : tolle tecum omnem multitudinem pugnatorum, et consurgens ascende in oppidum Hai. Ecce tradidi in manu tua regem ejus et populum, urbemque et terram. "
+        },
+        {
+          "chapter": 8,
+          "verse": 2,
+          "name": "Iosue 8:2",
+          "text": "Faciesque urbi Hai, et regi ejus, sicut fecisti Jericho, et regi illius : pr\u00e6dam vero, et omnia animantia diripietis vobis : pone insidias urbi post eam. "
+        },
+        {
+          "chapter": 8,
+          "verse": 3,
+          "name": "Iosue 8:3",
+          "text": "Surrexitque Josue, et omnis exercitus bellatorum cum eo, ut ascenderent in Hai : et electa triginta millia virorum fortium misit nocte, "
+        },
+        {
+          "chapter": 8,
+          "verse": 4,
+          "name": "Iosue 8:4",
+          "text": "pr\u00e6cepitque eis, dicens : Ponite insidias post civitatem, nec longius recedatis : et eritis omnes parati. "
+        },
+        {
+          "chapter": 8,
+          "verse": 5,
+          "name": "Iosue 8:5",
+          "text": "Ego autem, et reliqua multitudo, qu\u00e6 mecum est, accedemus ex adverso contra urbem. Cumque exierint contra nos, sicut ante fecimus, fugiemus, et terga vertemus, "
+        },
+        {
+          "chapter": 8,
+          "verse": 6,
+          "name": "Iosue 8:6",
+          "text": "donec persequentes ab urbe longius protrahantur : putabunt enim nos fugere sicut prius. "
+        },
+        {
+          "chapter": 8,
+          "verse": 7,
+          "name": "Iosue 8:7",
+          "text": "Nobis ergo fugientibus, et illis persequentibus, consurgetis de insidiis, et vastabitis civitatem : tradetque eam Dominus Deus vester in manus vestras. "
+        },
+        {
+          "chapter": 8,
+          "verse": 8,
+          "name": "Iosue 8:8",
+          "text": "Cumque ceperitis, succendite eam, et sic omnia facietis, ut jussi.  "
+        },
+        {
+          "chapter": 8,
+          "verse": 9,
+          "name": "Iosue 8:9",
+          "text": " Dimisitque eos, et perrexerunt ad locum insidiarum, sederuntque inter Bethel et Hai, ad occidentalem plagam urbis Hai : Josue autem nocte illa in medio mansit populi, "
+        },
+        {
+          "chapter": 8,
+          "verse": 10,
+          "name": "Iosue 8:10",
+          "text": "surgensque diluculo recensuit socios, et ascendit cum senioribus in fronte exercitus, vallatus auxilio pugnatorum. "
+        },
+        {
+          "chapter": 8,
+          "verse": 11,
+          "name": "Iosue 8:11",
+          "text": "Cumque venissent et ascendissent ex adverso civitatis, steterunt ad septentrionalem urbis plagam, inter quam et eos erat vallis media. "
+        },
+        {
+          "chapter": 8,
+          "verse": 12,
+          "name": "Iosue 8:12",
+          "text": "Quinque autem millia viros elegerat, et posuerat in insidiis inter Bethel et Hai ex occidentali parte ejusdem civitatis : "
+        },
+        {
+          "chapter": 8,
+          "verse": 13,
+          "name": "Iosue 8:13",
+          "text": "omnis vero reliquus exercitus ad aquilonem aciem dirigebat, ita ut novissimi illius multitudinis occidentalem plagam urbis attingerent. Abiit ergo Josue nocte illa, et stetit in vallis medio.  "
+        },
+        {
+          "chapter": 8,
+          "verse": 14,
+          "name": "Iosue 8:14",
+          "text": " Quod cum vidisset rex Hai, festinavit mane, et egressus est cum omni exercitu civitatis, direxitque aciem contra desertum, ignorans quod post tergum laterent insidi\u00e6. "
+        },
+        {
+          "chapter": 8,
+          "verse": 15,
+          "name": "Iosue 8:15",
+          "text": "Josue vero et omnis Isra\u00ebl cesserunt loco, simulantes metum, et fugientes per solitudinis viam. "
+        },
+        {
+          "chapter": 8,
+          "verse": 16,
+          "name": "Iosue 8:16",
+          "text": "At illi vociferantes pariter, et se mutuo cohortantes, persecuti sunt eos. Cumque recessissent a civitate, "
+        },
+        {
+          "chapter": 8,
+          "verse": 17,
+          "name": "Iosue 8:17",
+          "text": "et ne unus quidem in urbe Hai et Bethel remansisset qui non persequeretur Isra\u00ebl (sicut eruperant aperta oppida relinquentes), "
+        },
+        {
+          "chapter": 8,
+          "verse": 18,
+          "name": "Iosue 8:18",
+          "text": "dixit Dominus ad Josue : Leva clypeum, qui in manu tua est, contra urbem Hai, quoniam tibi tradam eam. "
+        },
+        {
+          "chapter": 8,
+          "verse": 19,
+          "name": "Iosue 8:19",
+          "text": "Cumque elevasset clypeum ex adverso civitatis, insidi\u00e6, qu\u00e6 latebant, surrexerunt confestim : et pergentes ad civitatem, ceperunt, et succenderunt eam. "
+        },
+        {
+          "chapter": 8,
+          "verse": 20,
+          "name": "Iosue 8:20",
+          "text": "Viri autem civitatis, qui persequebantur Josue, respicientes et videntes fumum urbis ad c\u00e6lum usque conscendere, non potuerunt ultra huc illucque diffugere : pr\u00e6sertim cum hi qui simulaverant fugam, et tendebant ad solitudinem, contra persequentes fortissime restitissent. "
+        },
+        {
+          "chapter": 8,
+          "verse": 21,
+          "name": "Iosue 8:21",
+          "text": "Vidensque Josue et omnis Isra\u00ebl quod capta esset civitas, et fumus urbis ascenderet, reversus percussit viros Hai. "
+        },
+        {
+          "chapter": 8,
+          "verse": 22,
+          "name": "Iosue 8:22",
+          "text": "Siquidem et illi qui ceperant et succenderant civitatem, egressi ex urbe contra suos, medios hostium ferire c\u0153perunt. Cum ergo ex utraque parte adversarii c\u00e6derentur, ita ut nullus de tanta multitudine salvaretur, "
+        },
+        {
+          "chapter": 8,
+          "verse": 23,
+          "name": "Iosue 8:23",
+          "text": "regem quoque urbis Hai apprehenderunt viventem, et obtulerunt Josue.  "
+        },
+        {
+          "chapter": 8,
+          "verse": 24,
+          "name": "Iosue 8:24",
+          "text": " Igitur omnibus interfectis, qui Isra\u00eblem ad deserta tendentem fuerant persecuti, et in eodem loco gladio corruentibus, reversi filii Isra\u00ebl percusserunt civitatem. "
+        },
+        {
+          "chapter": 8,
+          "verse": 25,
+          "name": "Iosue 8:25",
+          "text": "Erant autem qui in eodem die conciderant a viro usque ad mulierem, duodecim millia hominum, omnes urbis Hai. "
+        },
+        {
+          "chapter": 8,
+          "verse": 26,
+          "name": "Iosue 8:26",
+          "text": "Josue vero non contraxit manum, quam in sublime porrexerat, tenens clypeum donec interficerentur omnes habitatores Hai. "
+        },
+        {
+          "chapter": 8,
+          "verse": 27,
+          "name": "Iosue 8:27",
+          "text": "Jumenta autem et pr\u00e6dam civitatis diviserunt sibi filii Isra\u00ebl, sicut pr\u00e6ceperat Dominus Josue. "
+        },
+        {
+          "chapter": 8,
+          "verse": 28,
+          "name": "Iosue 8:28",
+          "text": "Qui succendit urbem, et fecit eam tumulum sempiternum : "
+        },
+        {
+          "chapter": 8,
+          "verse": 29,
+          "name": "Iosue 8:29",
+          "text": "regem quoque ejus suspendit in patibulo usque ad vesperam et solis occasum. Pr\u00e6cepitque Josue, et deposuerunt cadaver ejus de cruce : projeceruntque in ipso introitu civitatis, congesto super eum magno acervo lapidum, qui permanet usque in pr\u00e6sentem diem.  "
+        },
+        {
+          "chapter": 8,
+          "verse": 30,
+          "name": "Iosue 8:30",
+          "text": " Tunc \u00e6dificavit Josue altare Domino Deo Isra\u00ebl in monte Hebal, "
+        },
+        {
+          "chapter": 8,
+          "verse": 31,
+          "name": "Iosue 8:31",
+          "text": "sicut pr\u00e6ceperat Moyses famulus Domini filiis Isra\u00ebl, et scriptum est in volumine legis Moysi : altare vero de lapidibus impolitis, quos ferrum non tetigit : et obtulit super eo holocausta Domino, immolavitque pacificas victimas. "
+        },
+        {
+          "chapter": 8,
+          "verse": 32,
+          "name": "Iosue 8:32",
+          "text": "Et scripsit super lapides Deuteronomium legis Moysi, quod ille digesserat coram filiis Isra\u00ebl. "
+        },
+        {
+          "chapter": 8,
+          "verse": 33,
+          "name": "Iosue 8:33",
+          "text": "Omnis autem populus, et majores natu, ducesque ac judices, stabant ex utraque parte arc\u00e6, in conspectu sacerdotum qui portabant arcam f\u0153deris Domini, ut advena, ita et indigena. Media pars eorum juxta montem Garizim, et media juxta montem Hebal, sicut pr\u00e6ceperat Moyses famulus Domini. Et primum quidem benedixit populo Isra\u00ebl. "
+        },
+        {
+          "chapter": 8,
+          "verse": 34,
+          "name": "Iosue 8:34",
+          "text": "Post h\u00e6c legit omnia verba benedictionis et maledictionis, et cuncta qu\u00e6 scripta erant in legis volumine. "
+        },
+        {
+          "chapter": 8,
+          "verse": 35,
+          "name": "Iosue 8:35",
+          "text": "Nihil ex his qu\u00e6 Moyses jusserat, reliquit intactum, sed universa replicavit coram omni multitudine Isra\u00ebl, mulieribus ac parvulis, et advenis qui inter eos morabantur.   "
+        }
+      ]
+    },
+    {
+      "chapter": 9,
+      "name": "Iosue 9",
+      "verses": [
+        {
+          "chapter": 9,
+          "verse": 1,
+          "name": "Iosue 9:1",
+          "text": "Quibus auditis, cuncti reges trans Jordanem, qui versabantur in montanis et campestribus, in maritimis ac littore magni maris, hi quoque qui habitabant juxta Libanum, Heth\u00e6us et Amorrh\u00e6us, Chanan\u00e6us, Pherez\u00e6us, et Hev\u00e6us, et Jebus\u00e6us, "
+        },
+        {
+          "chapter": 9,
+          "verse": 2,
+          "name": "Iosue 9:2",
+          "text": "congregati sunt pariter, ut pugnarent contra Josue et Isra\u00ebl uno animo, eademque sententia.  "
+        },
+        {
+          "chapter": 9,
+          "verse": 3,
+          "name": "Iosue 9:3",
+          "text": " At hi qui habitabant in Gabaon, audientes cuncta qu\u00e6 fecerat Josue Jericho, et Hai, "
+        },
+        {
+          "chapter": 9,
+          "verse": 4,
+          "name": "Iosue 9:4",
+          "text": "et callide cogitantes, tulerunt sibi cibaria, saccos veteres asinis imponentes, et utres vinarios scissos atque consutos, "
+        },
+        {
+          "chapter": 9,
+          "verse": 5,
+          "name": "Iosue 9:5",
+          "text": "calceamentaque perantiqua qu\u00e6 ad indicium vetustatis pittaciis consuta erant, induti veteribus vestimentis : panes quoque, quos portabant ob viaticum, duri erant, et in frustra comminuti : "
+        },
+        {
+          "chapter": 9,
+          "verse": 6,
+          "name": "Iosue 9:6",
+          "text": "perrexeruntque ad Josue, qui tunc morabatur in castris Galgal\u00e6, et dixerunt ei, atque simul omni Isra\u00ebli : De terra longinqua venimus, pacem vobiscum facere cupientes. Responderuntque viri Isra\u00ebl ad eos, atque dixerunt : "
+        },
+        {
+          "chapter": 9,
+          "verse": 7,
+          "name": "Iosue 9:7",
+          "text": "Ne forte in terra, qu\u00e6 nobis sorte debetur, habitetis, et non possimus f\u0153dus inire vobiscum. "
+        },
+        {
+          "chapter": 9,
+          "verse": 8,
+          "name": "Iosue 9:8",
+          "text": "At illi ad Josue : Servi, inquiunt, tui sumus. Quibus Josue ait : Quinam estis vos ? et unde venistis ? "
+        },
+        {
+          "chapter": 9,
+          "verse": 9,
+          "name": "Iosue 9:9",
+          "text": "Responderunt : De terra longinqua valde venerunt servi tui in nomine Domini Dei tui. Audivimus enim famam potenti\u00e6 ejus, cuncta qu\u00e6 fecit in \u00c6gypto, "
+        },
+        {
+          "chapter": 9,
+          "verse": 10,
+          "name": "Iosue 9:10",
+          "text": "et duobus regibus Amorrh\u00e6orum qui fuerunt trans Jordanem, Sehon regi Hesebon, et Og regi Basan, qui erat in Astaroth : "
+        },
+        {
+          "chapter": 9,
+          "verse": 11,
+          "name": "Iosue 9:11",
+          "text": "dixeruntque nobis seniores, et omnes habitatores terr\u00e6 nostr\u00e6 : Tollite in manibus cibaria ob longissimam viam, et occurrite eis, et dicite : Servi vestri sumus : f\u0153dus inite nobiscum. "
+        },
+        {
+          "chapter": 9,
+          "verse": 12,
+          "name": "Iosue 9:12",
+          "text": "En panes quando egressi sumus de domibus nostris, ut veniremus ad vos, calidos sumpsimus ; nunc sicci facti sunt, et vetustate nimia comminuti. "
+        },
+        {
+          "chapter": 9,
+          "verse": 13,
+          "name": "Iosue 9:13",
+          "text": "Utres vini novos implevimus ; nunc rupti sunt et soluti. Vestes et calceamenta quibus induimur, et qu\u00e6 habemus in pedibus, ob longitudinem longioris vi\u00e6 trita sunt, et pene consumpta. "
+        },
+        {
+          "chapter": 9,
+          "verse": 14,
+          "name": "Iosue 9:14",
+          "text": "Susceperunt igitur de cibariis eorum, et os Domini non interrogaverunt. "
+        },
+        {
+          "chapter": 9,
+          "verse": 15,
+          "name": "Iosue 9:15",
+          "text": "Fecitque Josue cum eis pacem, et inito f\u0153dere pollicitus est quod non occiderentur : principes quoque multitudinis juraverunt eis.  "
+        },
+        {
+          "chapter": 9,
+          "verse": 16,
+          "name": "Iosue 9:16",
+          "text": " Post dies autem tres initi f\u0153deris, audierunt quod in vicino habitarent, et inter eos futuri essent. "
+        },
+        {
+          "chapter": 9,
+          "verse": 17,
+          "name": "Iosue 9:17",
+          "text": "Moveruntque castra filii Isra\u00ebl, et venerunt in civitates eorum die tertio, quarum h\u00e6c vocabula sunt : Gabaon, et Caphira, et Beroth, et Cariathiarim. "
+        },
+        {
+          "chapter": 9,
+          "verse": 18,
+          "name": "Iosue 9:18",
+          "text": "Et non percusserunt eos, eo quod jurassent eis principes multitudinis in nomine Domini Dei Isra\u00ebl. Murmuravit itaque omne vulgus contra principes. "
+        },
+        {
+          "chapter": 9,
+          "verse": 19,
+          "name": "Iosue 9:19",
+          "text": "Qui responderunt eis : Juravimus illis in nomine Domini Dei Isra\u00ebl, et idcirco non possumus eos contingere. "
+        },
+        {
+          "chapter": 9,
+          "verse": 20,
+          "name": "Iosue 9:20",
+          "text": "Sed hoc faciemus eis : reserventur quidem ut vivant, ne contra nos ira Domini concitetur, si pejeraverimus : "
+        },
+        {
+          "chapter": 9,
+          "verse": 21,
+          "name": "Iosue 9:21",
+          "text": "sed sic vivant, ut in usus univers\u00e6 multitudinis ligna c\u00e6dant, aquasque comportent. Quibus h\u00e6c loquentibus, "
+        },
+        {
+          "chapter": 9,
+          "verse": 22,
+          "name": "Iosue 9:22",
+          "text": "vocavit Gabaonitas Josue, et dixit eis : Cur nos decipere fraude voluistis, ut diceretis : Procul valde habitamus a vobis, cum in medio nostri sitis ? "
+        },
+        {
+          "chapter": 9,
+          "verse": 23,
+          "name": "Iosue 9:23",
+          "text": "itaque sub maledictione eritis, et non deficiet de stirpe vestra ligna c\u00e6dens, aquasque comportans in domum Dei mei. "
+        },
+        {
+          "chapter": 9,
+          "verse": 24,
+          "name": "Iosue 9:24",
+          "text": "Qui responderunt : Nuntiatum est nobis servis tuis, quod promisisset Dominus Deus tuus Moysi servo suo ut traderet vobis omnem terram, et disperderet cunctos habitatores ejus. Timuimus igitur valde, et providimus animabus nostris, vestro terrore compulsi, et hoc consilium inivimus. "
+        },
+        {
+          "chapter": 9,
+          "verse": 25,
+          "name": "Iosue 9:25",
+          "text": "Nunc autem in manu tua sumus : quod tibi bonum et rectum videtur, fac nobis. "
+        },
+        {
+          "chapter": 9,
+          "verse": 26,
+          "name": "Iosue 9:26",
+          "text": "Fecit ergo Josue ut dixerat, et liberavit eos de manu filiorum Isra\u00ebl, ut non occiderentur. "
+        },
+        {
+          "chapter": 9,
+          "verse": 27,
+          "name": "Iosue 9:27",
+          "text": "Decrevitque in illo die eos esse in ministerio cuncti populi, et altaris Domini, c\u00e6dentes ligna, et aquas comportantes, usque in pr\u00e6sens tempus, in loco quem Dominus elegisset.   "
+        }
+      ]
+    },
+    {
+      "chapter": 10,
+      "name": "Iosue 10",
+      "verses": [
+        {
+          "chapter": 10,
+          "verse": 1,
+          "name": "Iosue 10:1",
+          "text": "Qu\u00e6 cum audisset Adonisedec rex Jerusalem, quod scilicet cepisset Josue Hai, et subvertisset eam (sicut enim fecerat Jericho et regi ejus, sic fecit Hai et regi illius), et quod transfugissent Gabaonit\u00e6 ad Isra\u00ebl, et essent f\u0153derati eorum, "
+        },
+        {
+          "chapter": 10,
+          "verse": 2,
+          "name": "Iosue 10:2",
+          "text": "timuit valde. Urbs enim magna erat Gabaon, et una civitatum regalium, et major oppido Hai, omnesque bellatores ejus fortissimi. "
+        },
+        {
+          "chapter": 10,
+          "verse": 3,
+          "name": "Iosue 10:3",
+          "text": "Misit ergo Adonisedec rex Jerusalem ad Oham regem Hebron, et ad Pharam regem Jerimoth, ad Japhia quoque regem Lachis, et ad Dabir regem Eglon, dicens : "
+        },
+        {
+          "chapter": 10,
+          "verse": 4,
+          "name": "Iosue 10:4",
+          "text": "Ad me ascendite, et ferte pr\u00e6sidium, ut expugnemus Gabaon, quare transfugerit ad Josue, et ad filios Isra\u00ebl. "
+        },
+        {
+          "chapter": 10,
+          "verse": 5,
+          "name": "Iosue 10:5",
+          "text": "Congregati igitur ascenderunt quinque reges Amorrh\u00e6orum : rex Jerusalem, rex Hebron, rex Jerimoth, rex Lachis, rex Eglon, simul cum exercitibus suis : et castrametati sunt circa Gabaon, oppugnantes eam.  "
+        },
+        {
+          "chapter": 10,
+          "verse": 6,
+          "name": "Iosue 10:6",
+          "text": " Habitatores autem Gabaon urbis obsess\u00e6 miserunt ad Josue, qui tunc morabatur in castris apud Galgalam, et dixerunt ei : Ne retrahas manus tuas ab auxilio servorum tuorum : ascende cito, et libera nos, ferque pr\u00e6sidium : convenerunt enim adversum nos omnes reges Amorrh\u00e6orum, qui habitant in montanis. "
+        },
+        {
+          "chapter": 10,
+          "verse": 7,
+          "name": "Iosue 10:7",
+          "text": "Ascenditque Josue de Galgalis, et omnis exercitus bellatorum cum eo, viri fortissimi. "
+        },
+        {
+          "chapter": 10,
+          "verse": 8,
+          "name": "Iosue 10:8",
+          "text": "Dixitque Dominus ad Josue : Ne timeas eos : in manus enim tuas tradidi illos : nullus ex eis tibi resistere poterit. "
+        },
+        {
+          "chapter": 10,
+          "verse": 9,
+          "name": "Iosue 10:9",
+          "text": "Irruit itaque Josue super eos repente, tota nocte ascendens de Galgalis. "
+        },
+        {
+          "chapter": 10,
+          "verse": 10,
+          "name": "Iosue 10:10",
+          "text": "Et conturbavit eos Dominus a facie Isra\u00ebl : contrivitque plaga magna in Gabaon, ac persecutus est eos per viam ascensus Bethoron, et percussit usque Azeca et Maceda. "
+        },
+        {
+          "chapter": 10,
+          "verse": 11,
+          "name": "Iosue 10:11",
+          "text": "Cumque fugerent filios Isra\u00ebl, et essent in descensu Bethoron, Dominus misit super eos lapides magnos de c\u00e6lo usque ad Azeca : et mortui sunt multo plures lapidibus grandinis, quam quos gladio percusserant filii Isra\u00ebl. "
+        },
+        {
+          "chapter": 10,
+          "verse": 12,
+          "name": "Iosue 10:12",
+          "text": "Tunc locutus est Josue Domino, in die qua tradidit Amorrh\u00e6um in conspectu filiorum Isra\u00ebl, dixitque coram eis :   Sol, contra Gabaon ne movearis,  et luna contra vallem Ajalon. "
+        },
+        {
+          "chapter": 10,
+          "verse": 13,
+          "name": "Iosue 10:13",
+          "text": " Steteruntque sol et luna,  donec ulcisceretur se gens de inimicis suis. Nonne scriptum est hoc in libro justorum ? Stetit itaque sol in medio c\u00e6li, et non festinavit occumbere spatio unius diei. "
+        },
+        {
+          "chapter": 10,
+          "verse": 14,
+          "name": "Iosue 10:14",
+          "text": "Non fuit antea nec postea tam longa dies, obediente Domino voci hominis, et pugnante pro Isra\u00ebl. "
+        },
+        {
+          "chapter": 10,
+          "verse": 15,
+          "name": "Iosue 10:15",
+          "text": "Reversusque est Josue cum omni Isra\u00ebl in castra Galgal\u00e6.  "
+        },
+        {
+          "chapter": 10,
+          "verse": 16,
+          "name": "Iosue 10:16",
+          "text": " Fugerant enim quinque reges et se absconderant in spelunca urbis Maceda. "
+        },
+        {
+          "chapter": 10,
+          "verse": 17,
+          "name": "Iosue 10:17",
+          "text": "Nuntiatumque est Josue quod inventi essent quinque reges latentes in spelunca urbis Maceda. "
+        },
+        {
+          "chapter": 10,
+          "verse": 18,
+          "name": "Iosue 10:18",
+          "text": "Qui pr\u00e6cepit sociis, et ait : Volvite saxa ingentia ad os spelunc\u00e6, et ponite viros industrios, qui clausos custodiant : "
+        },
+        {
+          "chapter": 10,
+          "verse": 19,
+          "name": "Iosue 10:19",
+          "text": "vos autem nolite stare, sed persequimini hostes, et extremos quosque fugientium c\u00e6dite : nec dimittatis eos urbium suarum intrare pr\u00e6sidia, quos tradidit Dominus Deus in manus vestras. "
+        },
+        {
+          "chapter": 10,
+          "verse": 20,
+          "name": "Iosue 10:20",
+          "text": "C\u00e6sis ergo adversariis plaga magna, et usque ad internecionem pene consumptis, hi qui Isra\u00ebl effugere potuerunt, ingressi sunt civitates munitas. "
+        },
+        {
+          "chapter": 10,
+          "verse": 21,
+          "name": "Iosue 10:21",
+          "text": "Reversusque est omnis exercitus ad Josue in Maceda, ubi tunc erant castra, sani et integro numero : nullusque contra filios Isra\u00ebl mutire ausus est. "
+        },
+        {
+          "chapter": 10,
+          "verse": 22,
+          "name": "Iosue 10:22",
+          "text": "Pr\u00e6cepitque Josue, dicens : Aperite os spelunc\u00e6, et producite ad me quinque reges, qui in ea latitant. "
+        },
+        {
+          "chapter": 10,
+          "verse": 23,
+          "name": "Iosue 10:23",
+          "text": "Feceruntque ministri ut sibi fuerat imperatum : et eduxerunt ad eum quinque reges de spelunca, regem Jerusalem, regem Hebron, regem Jerimoth, regem Lachis, regem Eglon. "
+        },
+        {
+          "chapter": 10,
+          "verse": 24,
+          "name": "Iosue 10:24",
+          "text": "Cumque educti essent ad eum, vocavit omnes viros Isra\u00ebl, et ait ad principes exercitus qui secum erant : Ite, et ponite pedes super colla regum istorum. Qui cum perrexissent, et subjectorum colla pedibus calcarent, "
+        },
+        {
+          "chapter": 10,
+          "verse": 25,
+          "name": "Iosue 10:25",
+          "text": "rursum ait ad eos : Nolite timere, nec paveatis : confortamini, et estote robusti : sic enim faciet Dominus cunctis hostibus vestris, adversum quos dimicatis. "
+        },
+        {
+          "chapter": 10,
+          "verse": 26,
+          "name": "Iosue 10:26",
+          "text": "Percussitque Josue, et interfecit eos, atque suspendit super quinque stipites : fueruntque suspensi usque ad vesperum. "
+        },
+        {
+          "chapter": 10,
+          "verse": 27,
+          "name": "Iosue 10:27",
+          "text": "Cumque occumberet sol, pr\u00e6cepit sociis ut deponerent eos de patibulis. Qui depositos projecerunt in speluncam in qua latuerant, et posuerunt super os ejus saxa ingentia, qu\u00e6 permanent usque in pr\u00e6sens.  "
+        },
+        {
+          "chapter": 10,
+          "verse": 28,
+          "name": "Iosue 10:28",
+          "text": " Eodem quoque die, Macedam cepit Josue, et percussit eam in ore gladii, regemque illius interfecit, et omnes habitatores ejus : non dimisit in ea saltem parvas reliquias. Fecitque regi Maceda sicut fecerat regi Jericho. "
+        },
+        {
+          "chapter": 10,
+          "verse": 29,
+          "name": "Iosue 10:29",
+          "text": "Transivit autem cum omni Isra\u00ebl de Maceda in Lebna, et pugnabat contra eam : "
+        },
+        {
+          "chapter": 10,
+          "verse": 30,
+          "name": "Iosue 10:30",
+          "text": "quam tradidit Dominus cum rege suo in manus Isra\u00ebl : percusseruntque urbem in ore gladii, et omnes habitatores ejus : non dimiserunt in ea ullas reliquias. Feceruntque regi Lebna sicut fecerant regi Jericho. "
+        },
+        {
+          "chapter": 10,
+          "verse": 31,
+          "name": "Iosue 10:31",
+          "text": "De Lebna transivit in Lachis cum omni Isra\u00ebl : et exercitu per gyrum disposito, oppugnabat eam. "
+        },
+        {
+          "chapter": 10,
+          "verse": 32,
+          "name": "Iosue 10:32",
+          "text": "Tradiditque Dominus Lachis in manus Isra\u00ebl, et cepit eam die altero, atque percussit in ore gladii, omnemque animam qu\u00e6 fuerat in ea, sicut fecerat Lebna. "
+        },
+        {
+          "chapter": 10,
+          "verse": 33,
+          "name": "Iosue 10:33",
+          "text": "Eo tempore ascendit Horam rex Gazer, ut auxiliaretur Lachis : quem percussit Josue cum omni populo ejus usque ad internecionem. "
+        },
+        {
+          "chapter": 10,
+          "verse": 34,
+          "name": "Iosue 10:34",
+          "text": "Transivitque de Lachis in Eglon, et circumdedit, "
+        },
+        {
+          "chapter": 10,
+          "verse": 35,
+          "name": "Iosue 10:35",
+          "text": "atque expugnavit eam eadem die : percussitque in ore gladii omnes animas qu\u00e6 erant in ea, juxta omnia qu\u00e6 fecerat Lachis. "
+        },
+        {
+          "chapter": 10,
+          "verse": 36,
+          "name": "Iosue 10:36",
+          "text": "Ascendit quoque cum omni Isra\u00ebl de Eglon in Hebron, et pugnavit contra eam : "
+        },
+        {
+          "chapter": 10,
+          "verse": 37,
+          "name": "Iosue 10:37",
+          "text": "cepit eam, et percussit in ore gladii, regem quoque ejus, et omnia oppida regionis illius, universasque animas qu\u00e6 in ea fuerant commorat\u00e6 : non reliquit in ea ullas reliquias : sicut fecerat Eglon, sic fecit et Hebron, cuncta qu\u00e6 in ea reperit consumens gladio. "
+        },
+        {
+          "chapter": 10,
+          "verse": 38,
+          "name": "Iosue 10:38",
+          "text": "Inde reversus in Dabir, "
+        },
+        {
+          "chapter": 10,
+          "verse": 39,
+          "name": "Iosue 10:39",
+          "text": "cepit eam atque vastavit : regem quoque ejus atque omnia per circuitum oppida percussit in ore gladii : non dimisit in ea ullas reliquias : sicut fecerat Hebron et Lebna et regibus earum, sic fecit Dabir et regi illius. "
+        },
+        {
+          "chapter": 10,
+          "verse": 40,
+          "name": "Iosue 10:40",
+          "text": "Percussit itaque Josue omnem terram montanam et meridianam atque campestrem, et Asedoth, cum regibus suis : non dimisit in ea ullas reliquias, sed omne quod spirare poterat interfecit, sicut pr\u00e6ceperat ei Dominus Deus Isra\u00ebl, "
+        },
+        {
+          "chapter": 10,
+          "verse": 41,
+          "name": "Iosue 10:41",
+          "text": "a Cadesbarne usque Gazam. Omnem terram Gosen usque Gabaon, "
+        },
+        {
+          "chapter": 10,
+          "verse": 42,
+          "name": "Iosue 10:42",
+          "text": "universosque reges, et regiones eorum uno impetu cepit atque vastavit : Dominus enim Deus Isra\u00ebl pugnavit pro eo. "
+        },
+        {
+          "chapter": 10,
+          "verse": 43,
+          "name": "Iosue 10:43",
+          "text": "Reversusque est cum omni Isra\u00ebl ad locum castrorum in Galgala.   "
+        }
+      ]
+    },
+    {
+      "chapter": 11,
+      "name": "Iosue 11",
+      "verses": [
+        {
+          "chapter": 11,
+          "verse": 1,
+          "name": "Iosue 11:1",
+          "text": "Qu\u00e6 cum audisset Jabin rex Asor, misit ad Jobab regem Madon, et ad regem Semeron, atque ad regem Achsaph : "
+        },
+        {
+          "chapter": 11,
+          "verse": 2,
+          "name": "Iosue 11:2",
+          "text": "ad reges quoque aquilonis, qui habitabant in montanis et in planitie contra meridiem Ceneroth, in campestribus quoque et in regionibus Dor juxta mare : "
+        },
+        {
+          "chapter": 11,
+          "verse": 3,
+          "name": "Iosue 11:3",
+          "text": "Chanan\u00e6um quoque ab oriente et occidente, et Amorrh\u00e6um atque Heth\u00e6um ac Pherez\u00e6um et Jebus\u00e6um in montanis : Hev\u00e6um quoque qui habitabat ad radices Hermon in terra Maspha. "
+        },
+        {
+          "chapter": 11,
+          "verse": 4,
+          "name": "Iosue 11:4",
+          "text": "Egressique sunt omnes cum turmis suis, populus multus nimis sicut arena qu\u00e6 est in littore maris, equi quoque et currus immens\u00e6 multitudinis. "
+        },
+        {
+          "chapter": 11,
+          "verse": 5,
+          "name": "Iosue 11:5",
+          "text": "Conveneruntque omnes reges isti in unum ad aquas Merom, ut pugnarent contra Isra\u00ebl.  "
+        },
+        {
+          "chapter": 11,
+          "verse": 6,
+          "name": "Iosue 11:6",
+          "text": " Dixitque Dominus ad Josue : Ne timeas eos : cras enim hac eadem hora ego tradam omnes istos vulnerandos in conspectu Isra\u00ebl : equos eorum subnervabis, et currus igne combures. "
+        },
+        {
+          "chapter": 11,
+          "verse": 7,
+          "name": "Iosue 11:7",
+          "text": "Venitque Josue, et omnis exercitus cum eo, adversus illos ad aquas Merom subito, et irruerunt super eos, "
+        },
+        {
+          "chapter": 11,
+          "verse": 8,
+          "name": "Iosue 11:8",
+          "text": "tradiditque illos Dominus in manus Isra\u00ebl. Qui percusserunt eos, et persecuti sunt usque ad Sidonem magnam, et aquas Maserephoth, campumque Masphe, qui est ad orientalem illius partem. Ita percussit omnes, ut nullas dimitteret ex eis reliquias : "
+        },
+        {
+          "chapter": 11,
+          "verse": 9,
+          "name": "Iosue 11:9",
+          "text": "fecitque sicut pr\u00e6ceperat ei Dominus : equos eorum subnervavit, currusque combussit igni. "
+        },
+        {
+          "chapter": 11,
+          "verse": 10,
+          "name": "Iosue 11:10",
+          "text": "Reversusque statim cepit Asor, et regem ejus percussit gladio. Asor enim antiquitus inter omnia regna h\u00e6c principatum tenebat. "
+        },
+        {
+          "chapter": 11,
+          "verse": 11,
+          "name": "Iosue 11:11",
+          "text": "Percussitque omnes animas qu\u00e6 ibidem morabantur : non dimisit in ea ullas reliquias, sed usque ad internecionem universa vastavit, ipsamque urbem peremit incendio. "
+        },
+        {
+          "chapter": 11,
+          "verse": 12,
+          "name": "Iosue 11:12",
+          "text": "Et omnes per circuitum civitates, regesque earum, cepit, percussit atque delevit, sicut pr\u00e6ceperat ei Moyses famulus Domini. "
+        },
+        {
+          "chapter": 11,
+          "verse": 13,
+          "name": "Iosue 11:13",
+          "text": "Absque urbibus, qu\u00e6 erant in collibus et in tumulis sit\u00e6, ceteras succendit Isra\u00ebl : unam tantum Asor munitissimam flamma consumpsit. "
+        },
+        {
+          "chapter": 11,
+          "verse": 14,
+          "name": "Iosue 11:14",
+          "text": "Omnemque pr\u00e6dam istarum urbium ac jumenta diviserunt sibi filii Isra\u00ebl, cunctis hominibus interfectis. "
+        },
+        {
+          "chapter": 11,
+          "verse": 15,
+          "name": "Iosue 11:15",
+          "text": "Sicut pr\u00e6ceperat Dominus Moysi servo suo, ita pr\u00e6cepit Moyses Josue, et ille universa complevit : non pr\u00e6teriit de universis mandatis, nec unum quidem verbum quod jusserat Dominus Moysi. "
+        },
+        {
+          "chapter": 11,
+          "verse": 16,
+          "name": "Iosue 11:16",
+          "text": "Cepit itaque Josue omnem terram montanam et meridianam, terramque Gosen, et planitiem, et occidentalem plagam, montemque Isra\u00ebl, et campestria ejus, "
+        },
+        {
+          "chapter": 11,
+          "verse": 17,
+          "name": "Iosue 11:17",
+          "text": "et partem montis, qu\u00e6 ascendit Seir usque Baalgad, per planitiem Libani subter montem Hermon : omnes reges eorum cepit, percussit, et occidit. "
+        },
+        {
+          "chapter": 11,
+          "verse": 18,
+          "name": "Iosue 11:18",
+          "text": "Multo tempore pugnavit Josue contra reges istos. "
+        },
+        {
+          "chapter": 11,
+          "verse": 19,
+          "name": "Iosue 11:19",
+          "text": "Non fuit civitas qu\u00e6 se traderet filiis Isra\u00ebl, pr\u00e6ter Hev\u00e6um, qui habitabat in Gabaon : omnes enim bellando cepit. "
+        },
+        {
+          "chapter": 11,
+          "verse": 20,
+          "name": "Iosue 11:20",
+          "text": "Domini enim sententia fuerat, ut indurarentur corda eorum, et pugnarent contra Isra\u00ebl, et caderent, et non mererentur ullam clementiam, ac perirent, sicut pr\u00e6ceperat Dominus Moysi. "
+        },
+        {
+          "chapter": 11,
+          "verse": 21,
+          "name": "Iosue 11:21",
+          "text": "In illo tempore venit Josue, et interfecit Enacim de montanis, Hebron, et Dabir, et Anab, et de omni monte Juda et Isra\u00ebl, urbesque eorum delevit. "
+        },
+        {
+          "chapter": 11,
+          "verse": 22,
+          "name": "Iosue 11:22",
+          "text": "Non reliquit ullum de stirpe Enacim, in terra filiorum Isra\u00ebl : absque civitatibus Gaza, et Geth, et Azoto, in quibus solis relicti sunt. "
+        },
+        {
+          "chapter": 11,
+          "verse": 23,
+          "name": "Iosue 11:23",
+          "text": "Cepit ergo Josue omnem terram, sicut locutus est Dominus ad Moysen, et tradidit eam in possessionem filiis Isra\u00ebl secundum partes et tribus suas : quievitque terra a pr\u00e6liis.   "
+        }
+      ]
+    },
+    {
+      "chapter": 12,
+      "name": "Iosue 12",
+      "verses": [
+        {
+          "chapter": 12,
+          "verse": 1,
+          "name": "Iosue 12:1",
+          "text": "Hi sunt reges, quos percusserunt filii Isra\u00ebl, et possederunt terram eorum trans Jordanem ad solis ortum, a torrente Arnon usque ad montem Hermon, et omnem orientalem plagam, qu\u00e6 respicit solitudinem. "
+        },
+        {
+          "chapter": 12,
+          "verse": 2,
+          "name": "Iosue 12:2",
+          "text": "Sehon rex Amorrh\u00e6orum, qui habitavit in Hesebon, dominatus est ab Aro\u00ebr, qu\u00e6 sita est super ripam torrentis Arnon, et medi\u00e6 partis in valle, dimidi\u00e6que Galaad, usque ad torrentem Jaboc, qui est terminus filiorum Ammon. "
+        },
+        {
+          "chapter": 12,
+          "verse": 3,
+          "name": "Iosue 12:3",
+          "text": "Et a solitudine usque ad mare Ceneroth contra orientem, et usque ad mare deserti, quod est mare salsissimum, ad orientalem plagam per viam qu\u00e6 ducit Bethsimoth : et ab australi parte, qu\u00e6 subjacet Asedoth, Phasga. "
+        },
+        {
+          "chapter": 12,
+          "verse": 4,
+          "name": "Iosue 12:4",
+          "text": "Terminus Og regis Basan, de reliquiis Raphaim, qui habitavit in Astaroth, et in Edrai, et dominatus est in monte Hermon, et in Salecha, atque in universa Basan, usque ad terminos "
+        },
+        {
+          "chapter": 12,
+          "verse": 5,
+          "name": "Iosue 12:5",
+          "text": "Gessuri, et Machati, et dimidi\u00e6 partis Galaad : terminos Sehon regis Hesebon. "
+        },
+        {
+          "chapter": 12,
+          "verse": 6,
+          "name": "Iosue 12:6",
+          "text": "Moyses famulus Domini et filii Isra\u00ebl percusserunt eos, tradiditque terram eorum Moyses in possessionem Rubenitis, et Gaditis, et dimidi\u00e6 tribui Manasse. "
+        },
+        {
+          "chapter": 12,
+          "verse": 7,
+          "name": "Iosue 12:7",
+          "text": "Hi sunt reges terr\u00e6, quos percussit Josue et filii Isra\u00ebl trans Jordanem ad occidentalem plagam, a Baalgad in campo Libani, usque ad montem cujus pars ascendit in Seir : tradiditque eam Josue in possessionem tribubus Isra\u00ebl, singulis partes suas, "
+        },
+        {
+          "chapter": 12,
+          "verse": 8,
+          "name": "Iosue 12:8",
+          "text": "tam in montanis quam in planis atque campestribus. In Asedoth, et in solitudine, ac in meridie, Heth\u00e6us fuit et Amorrh\u00e6us, Chanan\u00e6us, et Pherez\u00e6us, Hev\u00e6us et Jebus\u00e6us. "
+        },
+        {
+          "chapter": 12,
+          "verse": 9,
+          "name": "Iosue 12:9",
+          "text": "Rex Jericho unus : rex Hai, qu\u00e6 est ex latere Bethel, unus : "
+        },
+        {
+          "chapter": 12,
+          "verse": 10,
+          "name": "Iosue 12:10",
+          "text": "rex Jerusalem unus, rex Hebron unus, "
+        },
+        {
+          "chapter": 12,
+          "verse": 11,
+          "name": "Iosue 12:11",
+          "text": "rex Jerimoth unus, rex Lachis unus, "
+        },
+        {
+          "chapter": 12,
+          "verse": 12,
+          "name": "Iosue 12:12",
+          "text": "rex Eglon unus, rex Gazer unus, "
+        },
+        {
+          "chapter": 12,
+          "verse": 13,
+          "name": "Iosue 12:13",
+          "text": "rex Dabir unus, rex Gader unus, "
+        },
+        {
+          "chapter": 12,
+          "verse": 14,
+          "name": "Iosue 12:14",
+          "text": "rex Herma unus, rex Hered unus, "
+        },
+        {
+          "chapter": 12,
+          "verse": 15,
+          "name": "Iosue 12:15",
+          "text": "rex Lebna unus, rex Odullam unus, "
+        },
+        {
+          "chapter": 12,
+          "verse": 16,
+          "name": "Iosue 12:16",
+          "text": "rex Maceda unus, rex Bethel unus, "
+        },
+        {
+          "chapter": 12,
+          "verse": 17,
+          "name": "Iosue 12:17",
+          "text": "rex Taphua unus, rex Opher unus, "
+        },
+        {
+          "chapter": 12,
+          "verse": 18,
+          "name": "Iosue 12:18",
+          "text": "rex Aphec unus, rex Saron unus, "
+        },
+        {
+          "chapter": 12,
+          "verse": 19,
+          "name": "Iosue 12:19",
+          "text": "rex Madon unus, rex Asor unus, "
+        },
+        {
+          "chapter": 12,
+          "verse": 20,
+          "name": "Iosue 12:20",
+          "text": "rex Semeron unus, rex Achsaph unus, "
+        },
+        {
+          "chapter": 12,
+          "verse": 21,
+          "name": "Iosue 12:21",
+          "text": "rex Thenac unus, rex Mageddo unus, "
+        },
+        {
+          "chapter": 12,
+          "verse": 22,
+          "name": "Iosue 12:22",
+          "text": "rex Cades unus, rex Jachanan Carmeli unus, "
+        },
+        {
+          "chapter": 12,
+          "verse": 23,
+          "name": "Iosue 12:23",
+          "text": "rex Dor et provinci\u00e6 Dor unus, rex gentium Galgal unus, "
+        },
+        {
+          "chapter": 12,
+          "verse": 24,
+          "name": "Iosue 12:24",
+          "text": "rex Thersa unus : omnes reges triginta unus.   "
+        }
+      ]
+    },
+    {
+      "chapter": 13,
+      "name": "Iosue 13",
+      "verses": [
+        {
+          "chapter": 13,
+          "verse": 1,
+          "name": "Iosue 13:1",
+          "text": "Josue senex provect\u00e6que \u00e6tatis erat, et dixit Dominus ad eum : Senuisti, et long\u00e6vus es, terraque latissima derelicta est, qu\u00e6 necdum sorte divisa est : "
+        },
+        {
+          "chapter": 13,
+          "verse": 2,
+          "name": "Iosue 13:2",
+          "text": "omnis videlicet Galil\u00e6a, Philisthiim, et universa Gessuri. "
+        },
+        {
+          "chapter": 13,
+          "verse": 3,
+          "name": "Iosue 13:3",
+          "text": "A fluvio turbido, qui irrigat \u00c6gyptum, usque ad terminos Accaron contra aquilonem : terra Chanaan, qu\u00e6 in quinque regulos Philisthiim dividitur, Gaz\u00e6os, et Azotios, Ascalonitas, Geth\u00e6os, et Accaronitas. "
+        },
+        {
+          "chapter": 13,
+          "verse": 4,
+          "name": "Iosue 13:4",
+          "text": "Ad meridiem vero sunt Hev\u00e6i, omnis terra Chanaan, et Maara Sidoniorum, usque Apheca et terminos Amorrh\u00e6i, "
+        },
+        {
+          "chapter": 13,
+          "verse": 5,
+          "name": "Iosue 13:5",
+          "text": "ejusque confinia. Libani quoque regio contra orientem, a Baalgad sub monte Hermon, donec ingrediaris Emath ; "
+        },
+        {
+          "chapter": 13,
+          "verse": 6,
+          "name": "Iosue 13:6",
+          "text": "omnium qui habitant in monte a Libano usque ad aquas Maserephoth, universique Sidonii. Ego sum qui delebo eos a facie filiorum Isra\u00ebl. Veniat ergo in partem h\u00e6reditatis Isra\u00ebl, sicut pr\u00e6cepi tibi. "
+        },
+        {
+          "chapter": 13,
+          "verse": 7,
+          "name": "Iosue 13:7",
+          "text": "Et nunc divide terram in possessionem novem tribubus, et dimidi\u00e6 tribui Manasse, "
+        },
+        {
+          "chapter": 13,
+          "verse": 8,
+          "name": "Iosue 13:8",
+          "text": "cum qua Ruben et Gad possederunt terram, quam tradidit eis Moyses famulus Domini trans fluenta Jordanis, ad orientalem plagam. "
+        },
+        {
+          "chapter": 13,
+          "verse": 9,
+          "name": "Iosue 13:9",
+          "text": "Ab Aro\u00ebr, qu\u00e6 sita est in ripa torrentis Arnon, et in vallis medio, universaque campestria Medaba, usque Dibon, "
+        },
+        {
+          "chapter": 13,
+          "verse": 10,
+          "name": "Iosue 13:10",
+          "text": "et cunctas civitates Sehon regis Amorrh\u00e6i, qui regnavit in Hesebon, usque ad terminos filiorum Ammon, "
+        },
+        {
+          "chapter": 13,
+          "verse": 11,
+          "name": "Iosue 13:11",
+          "text": "et Galaad, ac terminum Gessuri et Machati, et omnem montem Hermon, et universam Basan, usque ad Salecha, "
+        },
+        {
+          "chapter": 13,
+          "verse": 12,
+          "name": "Iosue 13:12",
+          "text": "omne regnum Og in Basan, qui regnavit in Astaroth et Edrai, ipse fuit de reliquiis Raphaim : percussitque eos Moyses, atque delevit. "
+        },
+        {
+          "chapter": 13,
+          "verse": 13,
+          "name": "Iosue 13:13",
+          "text": "Nolueruntque disperdere filii Isra\u00ebl Gessuri et Machati : et habitaverunt in medio Isra\u00ebl usque in pr\u00e6sentem diem. "
+        },
+        {
+          "chapter": 13,
+          "verse": 14,
+          "name": "Iosue 13:14",
+          "text": "Tribui autem Levi non dedit possessionem : sed sacrificia et victim\u00e6 Domini Dei Isra\u00ebl, ipsa est ejus h\u00e6reditas, sicut locutus est illi.  "
+        },
+        {
+          "chapter": 13,
+          "verse": 15,
+          "name": "Iosue 13:15",
+          "text": " Dedit ergo Moyses possessionem tribui filiorum Ruben juxta cognationes suas. "
+        },
+        {
+          "chapter": 13,
+          "verse": 16,
+          "name": "Iosue 13:16",
+          "text": "Fuitque terminus eorum ab Aro\u00ebr, qu\u00e6 sita est in ripa torrentis Arnon, et in valle ejusdem torrentis media : universam planitiem, qu\u00e6 ducit Medaba, "
+        },
+        {
+          "chapter": 13,
+          "verse": 17,
+          "name": "Iosue 13:17",
+          "text": "et Hesebon, cunctosque viculos earum, qui sunt in campestribus : Dibon quoque et Bamothbaal, et oppidum Baalmaon, "
+        },
+        {
+          "chapter": 13,
+          "verse": 18,
+          "name": "Iosue 13:18",
+          "text": "et Jassa, et Cedimoth, et Mephaath, "
+        },
+        {
+          "chapter": 13,
+          "verse": 19,
+          "name": "Iosue 13:19",
+          "text": "et Cariathaim, et Sabama, et Sarathasar in monte convallis. "
+        },
+        {
+          "chapter": 13,
+          "verse": 20,
+          "name": "Iosue 13:20",
+          "text": "Bethphogor et Asedoth, Phasga et Bethiesimoth, "
+        },
+        {
+          "chapter": 13,
+          "verse": 21,
+          "name": "Iosue 13:21",
+          "text": "et omnes urbes campestres, universaque regna Sehon regis Amorrh\u00e6i, qui regnavit in Hesebon, quem percussit Moyses cum principibus Madian : Hev\u00e6um, et Recem, et Sur, et Hur, et Rebe duces Sehon habitatores terr\u00e6. "
+        },
+        {
+          "chapter": 13,
+          "verse": 22,
+          "name": "Iosue 13:22",
+          "text": "Et Balaam filium Beor ariolum occiderunt filii Isra\u00ebl gladio cum ceteris interfectis. "
+        },
+        {
+          "chapter": 13,
+          "verse": 23,
+          "name": "Iosue 13:23",
+          "text": "Factusque est terminus filiorum Ruben Jordanis fluvius. H\u00e6c est possessio Rubenitarum per cognationes suas urbium et viculorum.  "
+        },
+        {
+          "chapter": 13,
+          "verse": 24,
+          "name": "Iosue 13:24",
+          "text": " Deditque Moyses tribui Gad et filiis ejus per cognationes suas possessionem, cujus h\u00e6c divisio est. "
+        },
+        {
+          "chapter": 13,
+          "verse": 25,
+          "name": "Iosue 13:25",
+          "text": "Terminus Jaser, et omnes civitates Galaad, et dimidiam partem terr\u00e6 filiorum Ammon, usque ad Aro\u00ebr, qu\u00e6 est contra Rabba, "
+        },
+        {
+          "chapter": 13,
+          "verse": 26,
+          "name": "Iosue 13:26",
+          "text": "et ab Hesebon usque Ramoth, Masphe et Betonim : et a Manaim usque ad terminos Dabir. "
+        },
+        {
+          "chapter": 13,
+          "verse": 27,
+          "name": "Iosue 13:27",
+          "text": "In valle quoque Betharan, et Bethnemra, et Socoth, et Saphon reliquam partem regni Sehon regis Hesebon : hujus quoque finis, Jordanis est, usque ad extremam partem maris Cenereth trans Jordanem ad orientalem plagam. "
+        },
+        {
+          "chapter": 13,
+          "verse": 28,
+          "name": "Iosue 13:28",
+          "text": "H\u00e6c est possessio filiorum Gad per familias suas, civitates et vill\u00e6 earum.  "
+        },
+        {
+          "chapter": 13,
+          "verse": 29,
+          "name": "Iosue 13:29",
+          "text": " Dedit et dimidi\u00e6 tribui Manasse, filiisque ejus juxta cognationes suas, possessionem, "
+        },
+        {
+          "chapter": 13,
+          "verse": 30,
+          "name": "Iosue 13:30",
+          "text": "cujus hoc principium est : a Manaim universam Basan, et cuncta regna Og regis Basan, omnesque vicos Jair, qui sunt in Basan, sexaginta oppida : "
+        },
+        {
+          "chapter": 13,
+          "verse": 31,
+          "name": "Iosue 13:31",
+          "text": "et dimidiam partem Galaad, et Astaroth, et Edrai, urbes regni Og in Basan : filiis Machir, filii Manasse, dimidi\u00e6 parti filiorum Machir juxta cognationes suas. "
+        },
+        {
+          "chapter": 13,
+          "verse": 32,
+          "name": "Iosue 13:32",
+          "text": "Hanc possessionem divisit Moyses in campestribus Moab trans Jordanem contra Jericho ad orientalem plagam. "
+        },
+        {
+          "chapter": 13,
+          "verse": 33,
+          "name": "Iosue 13:33",
+          "text": "Tribui autem Levi non dedit possessionem : quoniam Dominus Deus Isra\u00ebl ipse est possessio ejus, ut locutus est illi.   "
+        }
+      ]
+    },
+    {
+      "chapter": 14,
+      "name": "Iosue 14",
+      "verses": [
+        {
+          "chapter": 14,
+          "verse": 1,
+          "name": "Iosue 14:1",
+          "text": "Hoc est quod possederunt filii Isra\u00ebl in terra Chanaan, quam dederunt eis Eleazar sacerdos, et Josue filius Nun, et principes familiarum per tribus Isra\u00ebl : "
+        },
+        {
+          "chapter": 14,
+          "verse": 2,
+          "name": "Iosue 14:2",
+          "text": "sorte omnia dividentes, sicut pr\u00e6ceperat Dominus in manu Moysi, novem tribubus, et dimidi\u00e6 tribui. "
+        },
+        {
+          "chapter": 14,
+          "verse": 3,
+          "name": "Iosue 14:3",
+          "text": "Duabus enim tribubus, et dimidi\u00e6, dederat Moyses trans Jordanem possessionem : absque Levitis, qui nihil terr\u00e6 acceperunt inter fratres suos : "
+        },
+        {
+          "chapter": 14,
+          "verse": 4,
+          "name": "Iosue 14:4",
+          "text": "sed in eorum successerunt locum filii Joseph in duas divisi tribus, Manasse et Ephraim : nec acceperunt Levit\u00e6 aliam in terra partem, nisi urbes ad habitandum, et suburbana earum ad alenda jumenta et pecora sua. "
+        },
+        {
+          "chapter": 14,
+          "verse": 5,
+          "name": "Iosue 14:5",
+          "text": "Sicut pr\u00e6ceperat Dominus Moysi, ita fecerunt filii Isra\u00ebl, et diviserunt terram.  "
+        },
+        {
+          "chapter": 14,
+          "verse": 6,
+          "name": "Iosue 14:6",
+          "text": " Accesserunt itaque filii Juda ad Josue in Galgala, locutusque est ad eum Caleb filius Jephone Cenez\u00e6us : Nosti quid locutus sit Dominus ad Moysen hominem Dei de me et te in Cadesbarne. "
+        },
+        {
+          "chapter": 14,
+          "verse": 7,
+          "name": "Iosue 14:7",
+          "text": "Quadraginta annorum eram quando misit me Moyses famulus Domini de Cadesbarne, ut considerarem terram, nuntiavique ei quod mihi verum videbatur. "
+        },
+        {
+          "chapter": 14,
+          "verse": 8,
+          "name": "Iosue 14:8",
+          "text": "Fratres autem mei, qui ascenderant mecum, dissolverunt cor populi : et nihilominus ego secutus sum Dominum Deum meum. "
+        },
+        {
+          "chapter": 14,
+          "verse": 9,
+          "name": "Iosue 14:9",
+          "text": "Juravitque Moyses in die illo, dicens : Terra, quam calcavit pes tuus, erit possessio tua, et filiorum tuorum in \u00e6ternum : quia secutus es Dominum Deum meum. "
+        },
+        {
+          "chapter": 14,
+          "verse": 10,
+          "name": "Iosue 14:10",
+          "text": "Concessit ergo Dominus vitam mihi, sicut pollicitus est, usque in pr\u00e6sentem diem. Quadraginta et quinque anni sunt, ex quo locutus est Dominus verbum istud ad Moysen, quando ambulabat Isra\u00ebl per solitudinem : hodie octoginta quinque annorum sum, "
+        },
+        {
+          "chapter": 14,
+          "verse": 11,
+          "name": "Iosue 14:11",
+          "text": "sic valens ut eo valebam tempore quando ad explorandum missus sum : illius in me temporis fortitudo usque hodie perseverat, tam ad bellandum quam ad gradiendum. "
+        },
+        {
+          "chapter": 14,
+          "verse": 12,
+          "name": "Iosue 14:12",
+          "text": "Da ergo mihi montem istum, quem pollicitus est Dominus, te quoque audiente, in quo Enacim sunt, et urbes magn\u00e6 atque munit\u00e6 : si forte sit Dominus mecum, et potuero delere eos, sicut promisit mihi. "
+        },
+        {
+          "chapter": 14,
+          "verse": 13,
+          "name": "Iosue 14:13",
+          "text": "Benedixitque ei Josue, et tradidit ei Hebron in possessionem : "
+        },
+        {
+          "chapter": 14,
+          "verse": 14,
+          "name": "Iosue 14:14",
+          "text": "atque ex eo fuit Hebron Caleb filio Jephone Cenez\u00e6o usque in pr\u00e6sentem diem, quia secutus est Dominum Deum Isra\u00ebl. "
+        },
+        {
+          "chapter": 14,
+          "verse": 15,
+          "name": "Iosue 14:15",
+          "text": "Nomen Hebron ante vocabatur Cariath Arbe : Adam maximus ibi inter Enacim situs est : et terra cessavit a pr\u00e6liis.   "
+        }
+      ]
+    },
+    {
+      "chapter": 15,
+      "name": "Iosue 15",
+      "verses": [
+        {
+          "chapter": 15,
+          "verse": 1,
+          "name": "Iosue 15:1",
+          "text": "Igitur sors filiorum Jud\u00e6 per cognationes suas ista fuit : a termino Edom, desertum Sin, contra meridiem, et usque ad extremam partem australis plag\u00e6. "
+        },
+        {
+          "chapter": 15,
+          "verse": 2,
+          "name": "Iosue 15:2",
+          "text": "Initium ejus a summitate maris salsissimi, et a lingua ejus, qu\u00e6 respicit meridiem. "
+        },
+        {
+          "chapter": 15,
+          "verse": 3,
+          "name": "Iosue 15:3",
+          "text": "Egrediturque contra ascensum Scorpionis, et pertransit in Sina : ascenditque in Cadesbarne, et pervenit in Esron, ascendens ad Addar, et circuiens Carcaa, "
+        },
+        {
+          "chapter": 15,
+          "verse": 4,
+          "name": "Iosue 15:4",
+          "text": "atque inde pertransiens in Asemona, et perveniens ad torrentem \u00c6gypti : eruntque termini ejus mare magnum. Hic erit finis meridian\u00e6 plag\u00e6. "
+        },
+        {
+          "chapter": 15,
+          "verse": 5,
+          "name": "Iosue 15:5",
+          "text": "Ab oriente vero erit initium, mare salsissimum usque ad extrema Jordanis : et ea qu\u00e6 respiciunt ad aquilonem, a lingua maris usque ad eumdem Jordanis fluvium. "
+        },
+        {
+          "chapter": 15,
+          "verse": 6,
+          "name": "Iosue 15:6",
+          "text": "Ascenditque terminus in Beth Hagla, et transit ab aquilone in Beth Araba, ascendens ad lapidem Bo\u00ebn filii Ruben : "
+        },
+        {
+          "chapter": 15,
+          "verse": 7,
+          "name": "Iosue 15:7",
+          "text": "et tendens usque ad terminos Debera de valle Achor, contra aquilonem respiciens Galgala, qu\u00e6 est ex adverso ascensionis Adommim, ab australi parte torrentis : transitque aquas, qu\u00e6 vocantur fons solis : et erunt exitus ejus ad fontem Rogel. "
+        },
+        {
+          "chapter": 15,
+          "verse": 8,
+          "name": "Iosue 15:8",
+          "text": "Ascenditque per convallem filii Ennom ex latere Jebus\u00e6i ad meridiem, h\u00e6c est Jerusalem : et inde se erigens ad verticem montis, qui est contra Geennom ad occidentem in summitate vallis Raphaim contra aquilonem : "
+        },
+        {
+          "chapter": 15,
+          "verse": 9,
+          "name": "Iosue 15:9",
+          "text": "pertransitque a vertice montis usque ad fontem aqu\u00e6 Nephtoa : et pervenit usque ad vicos montis Ephron : inclinaturque in Baala, qu\u00e6 est Cariathiarim, id est, urbs silvarum. "
+        },
+        {
+          "chapter": 15,
+          "verse": 10,
+          "name": "Iosue 15:10",
+          "text": "Et circuit de Baala contra occidentem, usque ad montem Seir : transitque juxta latus montis Jarim ad aquilonem in Cheslon : et descendit in Bethsames, transitque in Thamna. "
+        },
+        {
+          "chapter": 15,
+          "verse": 11,
+          "name": "Iosue 15:11",
+          "text": "Et pervenit contra aquilonem partis Accaron ex latere : inclinaturque Sechrona, et transit montem Baala : pervenitque in Jebneel, et magni maris contra occidentem fine concluditur. "
+        },
+        {
+          "chapter": 15,
+          "verse": 12,
+          "name": "Iosue 15:12",
+          "text": "Hi sunt termini filiorum Juda per circuitum in cognationibus suis.  "
+        },
+        {
+          "chapter": 15,
+          "verse": 13,
+          "name": "Iosue 15:13",
+          "text": " Caleb vero filio Jephone dedit partem in medio filiorum Juda, sicut pr\u00e6ceperat ei Dominus : Cariath Arbe patris Enac, ipsa est Hebron. "
+        },
+        {
+          "chapter": 15,
+          "verse": 14,
+          "name": "Iosue 15:14",
+          "text": "Delevitque ex ea Caleb tres filios Enac, Sesai et Ahiman et Tholmai de stirpe Enac. "
+        },
+        {
+          "chapter": 15,
+          "verse": 15,
+          "name": "Iosue 15:15",
+          "text": "Atque inde conscendens venit ad habitatores Dabir, qu\u00e6 prius vocabatur Cariath Sepher, id est, civitas litterarum. "
+        },
+        {
+          "chapter": 15,
+          "verse": 16,
+          "name": "Iosue 15:16",
+          "text": "Dixitque Caleb : Qui percusserit Cariath Sepher, et ceperit eam, dabo ei Axam filiam meam uxorem. "
+        },
+        {
+          "chapter": 15,
+          "verse": 17,
+          "name": "Iosue 15:17",
+          "text": "Cepitque eam Othoniel filius Cenez frater Caleb junior : deditque ei Axam filiam suam uxorem. "
+        },
+        {
+          "chapter": 15,
+          "verse": 18,
+          "name": "Iosue 15:18",
+          "text": "Qu\u00e6, cum pergerent simul, suasa est a viro suo ut peteret a patre suo agrum. Suspiravitque ut sedebat in asino : cui Caleb : Quid habes ? inquit. "
+        },
+        {
+          "chapter": 15,
+          "verse": 19,
+          "name": "Iosue 15:19",
+          "text": "At illa respondit : Da mihi benedictionem : terram australem et arentem dedisti mihi ; junge et irriguam. Dedit itaque ei Caleb irriguum superius et inferius.  "
+        },
+        {
+          "chapter": 15,
+          "verse": 20,
+          "name": "Iosue 15:20",
+          "text": " H\u00e6c est possessio tribus filiorum Juda per cognationes suas. "
+        },
+        {
+          "chapter": 15,
+          "verse": 21,
+          "name": "Iosue 15:21",
+          "text": "Erantque civitates ab extremis partibus filiorum Juda juxta terminos Edom a meridie : Cabseel et Eder et Jagur, "
+        },
+        {
+          "chapter": 15,
+          "verse": 22,
+          "name": "Iosue 15:22",
+          "text": "et Cyna et Dimona et Adada, "
+        },
+        {
+          "chapter": 15,
+          "verse": 23,
+          "name": "Iosue 15:23",
+          "text": "et Cades et Asor et Jethnam, "
+        },
+        {
+          "chapter": 15,
+          "verse": 24,
+          "name": "Iosue 15:24",
+          "text": "Ziph et Telem et Baloth, "
+        },
+        {
+          "chapter": 15,
+          "verse": 25,
+          "name": "Iosue 15:25",
+          "text": "Asor nova et Carioth, Hesron, h\u00e6c est Asor ; "
+        },
+        {
+          "chapter": 15,
+          "verse": 26,
+          "name": "Iosue 15:26",
+          "text": "Amam, Sama, et Molada, "
+        },
+        {
+          "chapter": 15,
+          "verse": 27,
+          "name": "Iosue 15:27",
+          "text": "et Asergadda et Hassemon et Bethphelet, "
+        },
+        {
+          "chapter": 15,
+          "verse": 28,
+          "name": "Iosue 15:28",
+          "text": "et Hasersual et Bersabee et Baziothia, "
+        },
+        {
+          "chapter": 15,
+          "verse": 29,
+          "name": "Iosue 15:29",
+          "text": "et Baala et Jim et Esem, "
+        },
+        {
+          "chapter": 15,
+          "verse": 30,
+          "name": "Iosue 15:30",
+          "text": "et Eltholad et Cesil et Harma, "
+        },
+        {
+          "chapter": 15,
+          "verse": 31,
+          "name": "Iosue 15:31",
+          "text": "et Siceleg et Medemena et Sensenna, "
+        },
+        {
+          "chapter": 15,
+          "verse": 32,
+          "name": "Iosue 15:32",
+          "text": "Lebaoth et Selim et A\u00ebn et Remon. Omnes civitates viginti novem, et vill\u00e6 earum. "
+        },
+        {
+          "chapter": 15,
+          "verse": 33,
+          "name": "Iosue 15:33",
+          "text": "In campestribus vero : Estaol et Sarea et Asena, "
+        },
+        {
+          "chapter": 15,
+          "verse": 34,
+          "name": "Iosue 15:34",
+          "text": "et Zano\u00eb et \u00c6ngannim et Taphua et Enaim, "
+        },
+        {
+          "chapter": 15,
+          "verse": 35,
+          "name": "Iosue 15:35",
+          "text": "et Jerimoth et Adullam, Socho et Azeca, "
+        },
+        {
+          "chapter": 15,
+          "verse": 36,
+          "name": "Iosue 15:36",
+          "text": "et Saraim et Adithaim et Gedera et Gederothaim : urbes quatuordecim, et vill\u00e6 earum. "
+        },
+        {
+          "chapter": 15,
+          "verse": 37,
+          "name": "Iosue 15:37",
+          "text": "Sanan et Hadassa et Magdalgad, "
+        },
+        {
+          "chapter": 15,
+          "verse": 38,
+          "name": "Iosue 15:38",
+          "text": "Delean et Masepha et Jecthel, "
+        },
+        {
+          "chapter": 15,
+          "verse": 39,
+          "name": "Iosue 15:39",
+          "text": "Lachis et Bascath et Eglon, "
+        },
+        {
+          "chapter": 15,
+          "verse": 40,
+          "name": "Iosue 15:40",
+          "text": "Chebbon et Leheman et Cethlis, "
+        },
+        {
+          "chapter": 15,
+          "verse": 41,
+          "name": "Iosue 15:41",
+          "text": "et Gideroth et Bethdagon et Naama et Maceda : civitates sedecim, et vill\u00e6 earum. "
+        },
+        {
+          "chapter": 15,
+          "verse": 42,
+          "name": "Iosue 15:42",
+          "text": "Labana et Ether et Asan, "
+        },
+        {
+          "chapter": 15,
+          "verse": 43,
+          "name": "Iosue 15:43",
+          "text": "Jephtha et Esna et Nesib, "
+        },
+        {
+          "chapter": 15,
+          "verse": 44,
+          "name": "Iosue 15:44",
+          "text": "et Ceila et Achzib et Maresa : civitates novem, et vill\u00e6 earum. "
+        },
+        {
+          "chapter": 15,
+          "verse": 45,
+          "name": "Iosue 15:45",
+          "text": "Accaron cum vicis et villulis suis. "
+        },
+        {
+          "chapter": 15,
+          "verse": 46,
+          "name": "Iosue 15:46",
+          "text": "Ab Accaron usque ad mare : omnia qu\u00e6 vergunt ad Azotum et viculos ejus. "
+        },
+        {
+          "chapter": 15,
+          "verse": 47,
+          "name": "Iosue 15:47",
+          "text": "Azotus cum vicis et villulis suis. Gaza cum vicis et villulis suis, usque ad torrentem \u00c6gypti, et mare magnum terminus ejus. "
+        },
+        {
+          "chapter": 15,
+          "verse": 48,
+          "name": "Iosue 15:48",
+          "text": "Et in monte : Samir et Jether et Socoth "
+        },
+        {
+          "chapter": 15,
+          "verse": 49,
+          "name": "Iosue 15:49",
+          "text": "et Danna et Cariathsenna, h\u00e6c est Dabir : "
+        },
+        {
+          "chapter": 15,
+          "verse": 50,
+          "name": "Iosue 15:50",
+          "text": "Anab et Istemo et Anim, "
+        },
+        {
+          "chapter": 15,
+          "verse": 51,
+          "name": "Iosue 15:51",
+          "text": "Gosen et Olon et Gilo : civitates undecim et vill\u00e6 earum. "
+        },
+        {
+          "chapter": 15,
+          "verse": 52,
+          "name": "Iosue 15:52",
+          "text": "Arab et Ruma et Esaan, "
+        },
+        {
+          "chapter": 15,
+          "verse": 53,
+          "name": "Iosue 15:53",
+          "text": "et Janum et Beththaphua et Apheca, "
+        },
+        {
+          "chapter": 15,
+          "verse": 54,
+          "name": "Iosue 15:54",
+          "text": "Athmatha, et Cariath Arbe, h\u00e6c est Hebron, et Sior : civitates novem, et vill\u00e6 earum. "
+        },
+        {
+          "chapter": 15,
+          "verse": 55,
+          "name": "Iosue 15:55",
+          "text": "Maon et Carmel et Ziph et Jota, "
+        },
+        {
+          "chapter": 15,
+          "verse": 56,
+          "name": "Iosue 15:56",
+          "text": "Jezra\u00ebl et Jucadam et Zano\u00eb, "
+        },
+        {
+          "chapter": 15,
+          "verse": 57,
+          "name": "Iosue 15:57",
+          "text": "Accain, Gabaa et Thamna : civitates decem et vill\u00e6 earum. "
+        },
+        {
+          "chapter": 15,
+          "verse": 58,
+          "name": "Iosue 15:58",
+          "text": "Halhul, et Besur, et Gedor, "
+        },
+        {
+          "chapter": 15,
+          "verse": 59,
+          "name": "Iosue 15:59",
+          "text": "Mareth, et Bethanoth, et Eltecon : civitates sex et vill\u00e6 earum. "
+        },
+        {
+          "chapter": 15,
+          "verse": 60,
+          "name": "Iosue 15:60",
+          "text": "Cariathbaal, h\u00e6c est Cariathiarim urbs silvarum, et Arebba : civitates du\u00e6, et vill\u00e6 earum. "
+        },
+        {
+          "chapter": 15,
+          "verse": 61,
+          "name": "Iosue 15:61",
+          "text": "In deserto Betharaba, Meddin, et Sachacha, "
+        },
+        {
+          "chapter": 15,
+          "verse": 62,
+          "name": "Iosue 15:62",
+          "text": "et Nebsan, et civitas salis, et Engaddi : civitates sex, et vill\u00e6 earum. "
+        },
+        {
+          "chapter": 15,
+          "verse": 63,
+          "name": "Iosue 15:63",
+          "text": "Jebus\u00e6um autem habitatorem Jerusalem non potuerunt filii Juda delere : habitavitque Jebus\u00e6us cum filiis Juda in Jerusalem usque in pr\u00e6sentem diem.   "
+        }
+      ]
+    },
+    {
+      "chapter": 16,
+      "name": "Iosue 16",
+      "verses": [
+        {
+          "chapter": 16,
+          "verse": 1,
+          "name": "Iosue 16:1",
+          "text": "Cecidit quoque sors filiorum Joseph ab Jordane contra Jericho et aquas ejus ab oriente : solitudo qu\u00e6 ascendit de Jericho ad montem Bethel : "
+        },
+        {
+          "chapter": 16,
+          "verse": 2,
+          "name": "Iosue 16:2",
+          "text": "et egreditur de Bethel Luza : transitque terminum Archi, Ataroth : "
+        },
+        {
+          "chapter": 16,
+          "verse": 3,
+          "name": "Iosue 16:3",
+          "text": "et descendit ad occidentem juxta terminum Jephleti, usque ad terminos Beth-horon inferioris, et Gazer : finiunturque regiones ejus mari magno : "
+        },
+        {
+          "chapter": 16,
+          "verse": 4,
+          "name": "Iosue 16:4",
+          "text": "possederuntque filii Joseph, Manasses et Ephraim.  "
+        },
+        {
+          "chapter": 16,
+          "verse": 5,
+          "name": "Iosue 16:5",
+          "text": " Et factus est terminus filiorum Ephraim per cognationes suas : et possessio eorum contra orientem Ataroth Addar usque Beth-horon superiorem. "
+        },
+        {
+          "chapter": 16,
+          "verse": 6,
+          "name": "Iosue 16:6",
+          "text": "Egrediunturque confinia in mare : Machmethath vero aquilonem respicit, et circuit terminos contra orientem in Thanathselo : et pertransit ab oriente Jano\u00eb. "
+        },
+        {
+          "chapter": 16,
+          "verse": 7,
+          "name": "Iosue 16:7",
+          "text": "Descenditque de Jano\u00eb in Ataroth et Naaratha : et pervenit in Jericho, egrediturque ad Jordanem. "
+        },
+        {
+          "chapter": 16,
+          "verse": 8,
+          "name": "Iosue 16:8",
+          "text": "De Taphua pertransit contra mare in vallem arundineti, suntque egressus ejus in mare salsissimum. H\u00e6c est possessio tribus filiorum Ephraim per familias suas. "
+        },
+        {
+          "chapter": 16,
+          "verse": 9,
+          "name": "Iosue 16:9",
+          "text": "Urbesque separat\u00e6 sunt filiis Ephraim in medio possessionis filiorum Manasse, et vill\u00e6 earum. "
+        },
+        {
+          "chapter": 16,
+          "verse": 10,
+          "name": "Iosue 16:10",
+          "text": "Et non interfecerunt filii Ephraim Chanan\u00e6um, qui habitabat in Gazer : habitavitque Chanan\u00e6us in medio Ephraim usque in diem hanc tributarius.   "
+        }
+      ]
+    },
+    {
+      "chapter": 17,
+      "name": "Iosue 17",
+      "verses": [
+        {
+          "chapter": 17,
+          "verse": 1,
+          "name": "Iosue 17:1",
+          "text": "Cecidit autem sors tribui Manasse (ipse enim est primogenitus Joseph) : Machir primogenito Manasse patri Galaad, qui fuit vir pugnator, habuitque possessionem Galaad et Basan : "
+        },
+        {
+          "chapter": 17,
+          "verse": 2,
+          "name": "Iosue 17:2",
+          "text": "et reliquis filiorum Manasse juxta familias suas, filiis Abiezer, et filiis Helec, et filiis Esriel, et filiis Sechem, et filiis Hepher, et filiis Semida. Isti sunt filii Manasse filii Joseph, mares, per cognationes suas.  "
+        },
+        {
+          "chapter": 17,
+          "verse": 3,
+          "name": "Iosue 17:3",
+          "text": " Salphaad vero filio Hepher filii Galaad filii Machir filii Manasse non erant filii, sed sol\u00e6 fili\u00e6 : quarum ista sunt nomina : Maala et Noa et Hegla et Melcha et Thersa. "
+        },
+        {
+          "chapter": 17,
+          "verse": 4,
+          "name": "Iosue 17:4",
+          "text": "Veneruntque in conspectu Eleazari sacerdotis, et Josue filii Nun, et principum, dicentes : Dominus pr\u00e6cepit per manum Moysi, ut daretur nobis possessio in medio fratrum nostrorum. Deditque eis juxta imperium Domini possessionem in medio fratrum patris earum. "
+        },
+        {
+          "chapter": 17,
+          "verse": 5,
+          "name": "Iosue 17:5",
+          "text": "Et ceciderunt funiculi Manasse, decem, absque terra Galaad et Basan trans Jordanem. "
+        },
+        {
+          "chapter": 17,
+          "verse": 6,
+          "name": "Iosue 17:6",
+          "text": "Fili\u00e6 enim Manasse possederunt h\u00e6reditatem in medio filiorum ejus. Terra autem Galaad cecidit in sortem filiorum Manasse qui reliqui erant. "
+        },
+        {
+          "chapter": 17,
+          "verse": 7,
+          "name": "Iosue 17:7",
+          "text": "Fuitque terminus Manasse ab Aser, Machmethath qu\u00e6 respicit Sichem : et egreditur ad dexteram juxta habitatores fontis Taphu\u00e6. "
+        },
+        {
+          "chapter": 17,
+          "verse": 8,
+          "name": "Iosue 17:8",
+          "text": "Etenim in sorte Manasse ceciderat terra Taphu\u00e6, qu\u00e6 est juxta terminos Manasse filiorum Ephraim. "
+        },
+        {
+          "chapter": 17,
+          "verse": 9,
+          "name": "Iosue 17:9",
+          "text": "Descenditque terminus vallis arundineti in meridiem torrentis civitatum Ephraim, qu\u00e6 in medio sunt urbium Manasse : terminus Manasse ab aquilone torrentis, et exitus ejus pergit ad mare : "
+        },
+        {
+          "chapter": 17,
+          "verse": 10,
+          "name": "Iosue 17:10",
+          "text": "ita ut possessio Ephraim sit ab austro, et ab aquilone Manasse, et utramque claudat mare, et conjungantur sibi in tribu Aser ab aquilone, et in tribu Issachar ab oriente. "
+        },
+        {
+          "chapter": 17,
+          "verse": 11,
+          "name": "Iosue 17:11",
+          "text": "Fuitque h\u00e6reditas Manasse in Issachar et in Aser, Bethsan et viculi ejus, et Jeblaam cum viculis suis, et habitatores Dor cum oppidis suis, habitatores quoque Endor cum viculis suis : similiterque habitatores Thenac cum viculis suis, et habitatores Mageddo cum viculis suis, et tertia pars urbis Nopheth. "
+        },
+        {
+          "chapter": 17,
+          "verse": 12,
+          "name": "Iosue 17:12",
+          "text": "Nec potuerunt filii Manasse has civitates subvertere, sed c\u0153pit Chanan\u00e6us habitare in terra sua. "
+        },
+        {
+          "chapter": 17,
+          "verse": 13,
+          "name": "Iosue 17:13",
+          "text": "Postquam autem convaluerunt filii Isra\u00ebl, subjecerunt Chanan\u00e6os, et fecerunt sibi tributarios, nec interfecerunt eos.  "
+        },
+        {
+          "chapter": 17,
+          "verse": 14,
+          "name": "Iosue 17:14",
+          "text": " Locutique sunt filii Joseph ad Josue, et dixerunt : Quare dedisti mihi possessionem sortis et funiculi unius, cum sim tant\u00e6 multitudinis, et benedixerit mihi Dominus ? "
+        },
+        {
+          "chapter": 17,
+          "verse": 15,
+          "name": "Iosue 17:15",
+          "text": "Ad quos Josue ait : Si populus multus es, ascende in silvam, et succide tibi spatia in terra Pherez\u00e6i et Raphaim : quia angusta est tibi possessio montis Ephraim. "
+        },
+        {
+          "chapter": 17,
+          "verse": 16,
+          "name": "Iosue 17:16",
+          "text": "Cui responderunt filii Joseph : Non poterimus ad montana conscendere, cum ferreis curribus utantur Chanan\u00e6i, qui habitant in terra campestri, in qua sit\u00e6 sunt Bethsan cum viculis suis, et Jezra\u00ebl mediam possidens vallem. "
+        },
+        {
+          "chapter": 17,
+          "verse": 17,
+          "name": "Iosue 17:17",
+          "text": "Dixitque Josue ad domum Joseph, Ephraim et Manasse : Populus multus es, et magn\u00e6 fortitudinis : non habebis sortem unam, "
+        },
+        {
+          "chapter": 17,
+          "verse": 18,
+          "name": "Iosue 17:18",
+          "text": "sed transibis ad montem, et succides tibi, atque purgabis ad habitandum spatia : et poteris ultra procedere cum subverteris Chanan\u00e6um, quem dicis ferreos habere currus, et esse fortissimum.   "
+        }
+      ]
+    },
+    {
+      "chapter": 18,
+      "name": "Iosue 18",
+      "verses": [
+        {
+          "chapter": 18,
+          "verse": 1,
+          "name": "Iosue 18:1",
+          "text": "Congregatique sunt omnes filii Isra\u00ebl in Silo, ibique fixerunt tabernaculum testimonii, et fuit eis terra subjecta. "
+        },
+        {
+          "chapter": 18,
+          "verse": 2,
+          "name": "Iosue 18:2",
+          "text": "Remanserant autem filiorum Isra\u00ebl septem tribus, qu\u00e6 necdum acceperant possessiones suas. "
+        },
+        {
+          "chapter": 18,
+          "verse": 3,
+          "name": "Iosue 18:3",
+          "text": "Ad quos Josue ait : Usquequo marcetis ignavia, et non intratis ad possidendam terram, quam Dominus Deus patrum vestrorum dedit vobis ? "
+        },
+        {
+          "chapter": 18,
+          "verse": 4,
+          "name": "Iosue 18:4",
+          "text": "Eligite de singulis tribubus ternos viros, ut mittam eos, et pergant atque circumeant terram, et describant eam juxta numerum uniuscujusque multitudinis : referantque ad me quod descripserint. "
+        },
+        {
+          "chapter": 18,
+          "verse": 5,
+          "name": "Iosue 18:5",
+          "text": "Dividite vobis terram in septem partes : Judas sit in terminis suis ab australi plaga, et domus Joseph ab aquilone. "
+        },
+        {
+          "chapter": 18,
+          "verse": 6,
+          "name": "Iosue 18:6",
+          "text": "Mediam inter hos terram in septem partes describite : et huc venietis ad me, ut coram Domino Deo vestro mittam vobis hic sortem : "
+        },
+        {
+          "chapter": 18,
+          "verse": 7,
+          "name": "Iosue 18:7",
+          "text": "quia non est inter vos pars Levitarum, sed sacerdotium Domini est eorum h\u00e6reditas. Gad autem et Ruben, et dimidia tribus Manasse, jam acceperant possessiones suas trans Jordanem ad orientalem plagam, quas dedit eis Moyses famulus Domini. "
+        },
+        {
+          "chapter": 18,
+          "verse": 8,
+          "name": "Iosue 18:8",
+          "text": "Cumque surrexissent viri, ut pergerent ad describendam terram, pr\u00e6cepit eis Josue, dicens : Circuite terram, et describite eam, ac revertimini ad me : ut hic coram Domino, in Silo, mittam vobis sortem. "
+        },
+        {
+          "chapter": 18,
+          "verse": 9,
+          "name": "Iosue 18:9",
+          "text": "Itaque perrexerunt : et lustrantes eam, in septem partes diviserunt, scribentes in volumine. Reversique sunt ad Josue in castra Silo. "
+        },
+        {
+          "chapter": 18,
+          "verse": 10,
+          "name": "Iosue 18:10",
+          "text": "Qui misit sortes coram Domino in Silo, divisitque terram filiis Isra\u00ebl in septem partes.  "
+        },
+        {
+          "chapter": 18,
+          "verse": 11,
+          "name": "Iosue 18:11",
+          "text": " Et ascendit sors prima filiorum Benjamin per familias suas, ut possiderent terram inter filios Juda et filios Joseph. "
+        },
+        {
+          "chapter": 18,
+          "verse": 12,
+          "name": "Iosue 18:12",
+          "text": "Fuitque terminus eorum contra aquilonem a Jordane : pergens juxta latus Jericho septentrionalis plag\u00e6, et inde contra occidentem ad montana conscendens et perveniens ad solitudinem Bethaven, "
+        },
+        {
+          "chapter": 18,
+          "verse": 13,
+          "name": "Iosue 18:13",
+          "text": "atque pertransiens juxta Luzam ad meridiem, ipsa est Bethel : descenditque in Ataroth Addar, in montem qui est ad meridiem Beth-horon inferioris : "
+        },
+        {
+          "chapter": 18,
+          "verse": 14,
+          "name": "Iosue 18:14",
+          "text": "et inclinatur circuiens contra mare ad meridiem montis qui respicit Beth-horon contra Africum : suntque exitus ejus in Cariath-baal, qu\u00e6 vocatur et Cariathiarim, urbem filiorum Juda. H\u00e6c est plaga contra mare, ad occidentem. "
+        },
+        {
+          "chapter": 18,
+          "verse": 15,
+          "name": "Iosue 18:15",
+          "text": "A meridie autem ex parte Cariathiarim egreditur terminus contra mare, et pervenit usque ad fontem aquarum Nephtoa. "
+        },
+        {
+          "chapter": 18,
+          "verse": 16,
+          "name": "Iosue 18:16",
+          "text": "Descenditque in partem montis, qui respicit vallem filiorum Ennom : et est contra septentrionalem plagam in extrema parte vallis Raphaim. Descenditque in Geennom (id est, vallem Ennom) juxta latus Jebus\u00e6i ad austrum : et pervenit ad fontem Rogel, "
+        },
+        {
+          "chapter": 18,
+          "verse": 17,
+          "name": "Iosue 18:17",
+          "text": "transiens ad aquilonem, et egrediens ad Ensemes, id est, fontem solis : "
+        },
+        {
+          "chapter": 18,
+          "verse": 18,
+          "name": "Iosue 18:18",
+          "text": "et pertransit usque ad tumulos, qui sunt e regione ascensus Adommim : descenditque ad Abenbo\u00ebn, id est, lapidem Bo\u00ebn filii Ruben : et pertransit ex latere aquilonis ad campestria : descenditque in planitiem, "
+        },
+        {
+          "chapter": 18,
+          "verse": 19,
+          "name": "Iosue 18:19",
+          "text": "et pr\u00e6tergreditur contra aquilonem Beth Hagla : suntque exitus ejus contra linguam maris salsissimi ab aquilone in fine Jordanis ad australem plagam : "
+        },
+        {
+          "chapter": 18,
+          "verse": 20,
+          "name": "Iosue 18:20",
+          "text": "qui est terminus illius ab oriente. H\u00e6c est possessio filiorum Benjamin per terminos suos in circuitu, et familias suas.  "
+        },
+        {
+          "chapter": 18,
+          "verse": 21,
+          "name": "Iosue 18:21",
+          "text": " Fueruntque civitates ejus, Jericho et Beth Hagla et vallis Casis, "
+        },
+        {
+          "chapter": 18,
+          "verse": 22,
+          "name": "Iosue 18:22",
+          "text": "Beth Araba et Samaraim et Bethel "
+        },
+        {
+          "chapter": 18,
+          "verse": 23,
+          "name": "Iosue 18:23",
+          "text": "et Avim et Aphara et Ophera, "
+        },
+        {
+          "chapter": 18,
+          "verse": 24,
+          "name": "Iosue 18:24",
+          "text": "villa Emona et Ophni et Gabee : civitates duodecim, et vill\u00e6 earum. "
+        },
+        {
+          "chapter": 18,
+          "verse": 25,
+          "name": "Iosue 18:25",
+          "text": "Gabaon et Rama et Beroth, "
+        },
+        {
+          "chapter": 18,
+          "verse": 26,
+          "name": "Iosue 18:26",
+          "text": "et Mesphe et Caphara, et Amosa "
+        },
+        {
+          "chapter": 18,
+          "verse": 27,
+          "name": "Iosue 18:27",
+          "text": "et Recem, Jarephel et Tharela, "
+        },
+        {
+          "chapter": 18,
+          "verse": 28,
+          "name": "Iosue 18:28",
+          "text": "et Sela, Eleph, et Jebus, qu\u00e6 est Jerusalem, Gabaath et Cariath : civitates quatuordecim, et vill\u00e6 earum. H\u00e6c est possessio filiorum Benjamin juxta familias suas.   "
+        }
+      ]
+    },
+    {
+      "chapter": 19,
+      "name": "Iosue 19",
+      "verses": [
+        {
+          "chapter": 19,
+          "verse": 1,
+          "name": "Iosue 19:1",
+          "text": "Et egressa est sors secunda filiorum Simeon per cognationes suas : fuitque h\u00e6reditas "
+        },
+        {
+          "chapter": 19,
+          "verse": 2,
+          "name": "Iosue 19:2",
+          "text": "eorum in medio possessionis filiorum Juda : Bersabee et Sabee et Molada "
+        },
+        {
+          "chapter": 19,
+          "verse": 3,
+          "name": "Iosue 19:3",
+          "text": "et Hasersual, Bala et Asem "
+        },
+        {
+          "chapter": 19,
+          "verse": 4,
+          "name": "Iosue 19:4",
+          "text": "et Eltholad, Bethul et Harma "
+        },
+        {
+          "chapter": 19,
+          "verse": 5,
+          "name": "Iosue 19:5",
+          "text": "et Siceleg et Bethmarchaboth et Hasersusa "
+        },
+        {
+          "chapter": 19,
+          "verse": 6,
+          "name": "Iosue 19:6",
+          "text": "et Bethlebaoth et Sarohen : civitates tredecim, et vill\u00e6 earum. "
+        },
+        {
+          "chapter": 19,
+          "verse": 7,
+          "name": "Iosue 19:7",
+          "text": "Ain et Remmon et Athar et Asan : civitates quatuor, et vill\u00e6 earum : "
+        },
+        {
+          "chapter": 19,
+          "verse": 8,
+          "name": "Iosue 19:8",
+          "text": "omnes viculi per circuitum urbium istarum usque ad Baalath Beer Ramath contra australem plagam. H\u00e6c est h\u00e6reditas filiorum Simeon juxta cognationes suas, "
+        },
+        {
+          "chapter": 19,
+          "verse": 9,
+          "name": "Iosue 19:9",
+          "text": "in possessione et funiculo filiorum Juda : quia major erat, et idcirco filii Simeon possederunt in medio h\u00e6reditatis eorum.  "
+        },
+        {
+          "chapter": 19,
+          "verse": 10,
+          "name": "Iosue 19:10",
+          "text": " Ceciditque sors tertia filiorum Zabulon per cognationes suas : factus est terminus possessionis eorum usque Sarid. "
+        },
+        {
+          "chapter": 19,
+          "verse": 11,
+          "name": "Iosue 19:11",
+          "text": "Ascenditque de mari et Merala, et pervenit in Debbaseth, usque ad torrentem qui est contra Jeconam. "
+        },
+        {
+          "chapter": 19,
+          "verse": 12,
+          "name": "Iosue 19:12",
+          "text": "Et revertitur de Sared contra orientem in fines Ceseleththabor : et egreditur ad Dabereth, ascenditque contra Japhie. "
+        },
+        {
+          "chapter": 19,
+          "verse": 13,
+          "name": "Iosue 19:13",
+          "text": "Et inde pertransit usque ad orientalem plagam Gethepher et Thacasin : et egreditur in Remmon, Amthar et Noa. "
+        },
+        {
+          "chapter": 19,
+          "verse": 14,
+          "name": "Iosue 19:14",
+          "text": "Et circuit ad aquilonem Hanathon : suntque egressus ejus vallis Jephtha\u00ebl, "
+        },
+        {
+          "chapter": 19,
+          "verse": 15,
+          "name": "Iosue 19:15",
+          "text": "et Cateth et Naalol et Semeron et Jerala et Bethlehem : civitates duodecim, et vill\u00e6 earum. "
+        },
+        {
+          "chapter": 19,
+          "verse": 16,
+          "name": "Iosue 19:16",
+          "text": "H\u00e6c est h\u00e6reditas tribus filiorum Zabulon per cognationes suas, urbes et viculi earum.  "
+        },
+        {
+          "chapter": 19,
+          "verse": 17,
+          "name": "Iosue 19:17",
+          "text": " Issachar egressa est sors quarta per cognationes suas : "
+        },
+        {
+          "chapter": 19,
+          "verse": 18,
+          "name": "Iosue 19:18",
+          "text": "fuitque ejus h\u00e6reditas Jezra\u00ebl et Casaloth et Sunem "
+        },
+        {
+          "chapter": 19,
+          "verse": 19,
+          "name": "Iosue 19:19",
+          "text": "et Hapharaim et Seon, et Anaharath "
+        },
+        {
+          "chapter": 19,
+          "verse": 20,
+          "name": "Iosue 19:20",
+          "text": "et Rabboth et Cesion, Abes, "
+        },
+        {
+          "chapter": 19,
+          "verse": 21,
+          "name": "Iosue 19:21",
+          "text": "et Rameth, et Engannim, et Enhadda et Bethpheses. "
+        },
+        {
+          "chapter": 19,
+          "verse": 22,
+          "name": "Iosue 19:22",
+          "text": "Et pervenit terminus ejus usque Thabor et Sehesima et Bethsames, eruntque exitus ejus Jordanis : civitates sedecim, et vill\u00e6 earum. "
+        },
+        {
+          "chapter": 19,
+          "verse": 23,
+          "name": "Iosue 19:23",
+          "text": "H\u00e6c est possessio filiorum Issachar per cognationes suas, urbes et viculi earum.  "
+        },
+        {
+          "chapter": 19,
+          "verse": 24,
+          "name": "Iosue 19:24",
+          "text": " Ceciditque sors quinta tribui filiorum Aser per cognationes suas : "
+        },
+        {
+          "chapter": 19,
+          "verse": 25,
+          "name": "Iosue 19:25",
+          "text": "fuitque terminus eorum Halcath et Chali et Beten et Axaph "
+        },
+        {
+          "chapter": 19,
+          "verse": 26,
+          "name": "Iosue 19:26",
+          "text": "et Elmelech et Amaad et Messal : et pervenit usque ad Carmelum maris et Sihor et Labanath, "
+        },
+        {
+          "chapter": 19,
+          "verse": 27,
+          "name": "Iosue 19:27",
+          "text": "ac revertitur contra orientem Bethdagon : et pertransit usque Zabulon et vallem Jephtha\u00ebl contra aquilonem in Bethemec et Nehiel. Egrediturque ad l\u00e6vam Cabul, "
+        },
+        {
+          "chapter": 19,
+          "verse": 28,
+          "name": "Iosue 19:28",
+          "text": "et Abran et Rohob et Hamon et Cana, usque ad Sidonem magnam. "
+        },
+        {
+          "chapter": 19,
+          "verse": 29,
+          "name": "Iosue 19:29",
+          "text": "Revertiturque in Horma usque ad civitatem munitissimam Tyrum, et usque Hosa : eruntque exitus ejus in mare de funiculo Achziba : "
+        },
+        {
+          "chapter": 19,
+          "verse": 30,
+          "name": "Iosue 19:30",
+          "text": "et Amma et Aphec et Rohob : civitates viginti du\u00e6, et vill\u00e6 earum. "
+        },
+        {
+          "chapter": 19,
+          "verse": 31,
+          "name": "Iosue 19:31",
+          "text": "H\u00e6c est possessio filiorum Aser per cognationes suas, urbesque et viculi earum.  "
+        },
+        {
+          "chapter": 19,
+          "verse": 32,
+          "name": "Iosue 19:32",
+          "text": " Filiorum Nephthali sexta sors cecidit per familias suas : "
+        },
+        {
+          "chapter": 19,
+          "verse": 33,
+          "name": "Iosue 19:33",
+          "text": "et c\u0153pit terminus de Heleph et Elon in Saananim, et Adami, qu\u00e6 est Neceb, et Jebna\u00ebl usque Lecum : et egressus eorum usque ad Jordanem : "
+        },
+        {
+          "chapter": 19,
+          "verse": 34,
+          "name": "Iosue 19:34",
+          "text": "revertiturque terminus contra occidentem in Azanotthabor, atque inde egreditur in Hucuca, et pertransit in Zabulon contra meridiem, et in Aser contra occidentem, et in Juda ad Jordanem contra ortum solis : "
+        },
+        {
+          "chapter": 19,
+          "verse": 35,
+          "name": "Iosue 19:35",
+          "text": "civitates munitissim\u00e6, Assedim, Ser, et Emath, et Reccath et Cenereth, "
+        },
+        {
+          "chapter": 19,
+          "verse": 36,
+          "name": "Iosue 19:36",
+          "text": "et Edema et Arama, Asor "
+        },
+        {
+          "chapter": 19,
+          "verse": 37,
+          "name": "Iosue 19:37",
+          "text": "et Cedes et Edrai, Enhasor, "
+        },
+        {
+          "chapter": 19,
+          "verse": 38,
+          "name": "Iosue 19:38",
+          "text": "et Jeron et Magdalel, Horem et Bethanath et Bethsames : civitates decem et novem, et vill\u00e6 earum. "
+        },
+        {
+          "chapter": 19,
+          "verse": 39,
+          "name": "Iosue 19:39",
+          "text": "H\u00e6c est possessio tribus filiorum Nephthali per cognationes suas, urbes et viculi earum.  "
+        },
+        {
+          "chapter": 19,
+          "verse": 40,
+          "name": "Iosue 19:40",
+          "text": " Tribui filiorum Dan per familias suas egressa est sors septima : "
+        },
+        {
+          "chapter": 19,
+          "verse": 41,
+          "name": "Iosue 19:41",
+          "text": "et fuit terminus possessionis ejus Sara et Esthaol, et Hirsemes, id est, civitas solis. "
+        },
+        {
+          "chapter": 19,
+          "verse": 42,
+          "name": "Iosue 19:42",
+          "text": "Selebin et Ajalon et Jethela, "
+        },
+        {
+          "chapter": 19,
+          "verse": 43,
+          "name": "Iosue 19:43",
+          "text": "Elon et Themna et Acron, "
+        },
+        {
+          "chapter": 19,
+          "verse": 44,
+          "name": "Iosue 19:44",
+          "text": "Elthece, Gebbethon et Balaath, "
+        },
+        {
+          "chapter": 19,
+          "verse": 45,
+          "name": "Iosue 19:45",
+          "text": "et Jud et Bane et Barach et Gethremmon : "
+        },
+        {
+          "chapter": 19,
+          "verse": 46,
+          "name": "Iosue 19:46",
+          "text": "et Mejarcon et Arecon, cum termino qui respicit Joppen, "
+        },
+        {
+          "chapter": 19,
+          "verse": 47,
+          "name": "Iosue 19:47",
+          "text": "et ipso fine concluditur. Ascenderuntque filii Dan, et pugnaverunt contra Lesem, ceperuntque eam : et percusserunt eam in ore gladii, et possederunt, et habitaverunt in ea, vocantes nomen ejus Lesem Dan, ex nomine Dan patris sui. "
+        },
+        {
+          "chapter": 19,
+          "verse": 48,
+          "name": "Iosue 19:48",
+          "text": "H\u00e6c est possessio tribus filiorum Dan, per cognationes suas, urbes et viculi earum.  "
+        },
+        {
+          "chapter": 19,
+          "verse": 49,
+          "name": "Iosue 19:49",
+          "text": " Cumque complesset sorte dividere terram singulis per tribus suas, dederunt filii Isra\u00ebl possessionem Josue filio Nun in medio sui, "
+        },
+        {
+          "chapter": 19,
+          "verse": 50,
+          "name": "Iosue 19:50",
+          "text": "juxta pr\u00e6ceptum Domini, urbem quam postulavit Thamnath Saraa in monte Ephraim : et \u00e6dificavit civitatem, habitavitque in ea. "
+        },
+        {
+          "chapter": 19,
+          "verse": 51,
+          "name": "Iosue 19:51",
+          "text": "H\u00e6 sunt possessiones, quas sorte diviserunt Eleazar sacerdos, et Josue filius Nun, et principes familiarum ac tribuum filiorum Isra\u00ebl in Silo, coram Domino ad ostium tabernaculi testimonii : partitique sunt terram.   "
+        }
+      ]
+    },
+    {
+      "chapter": 20,
+      "name": "Iosue 20",
+      "verses": [
+        {
+          "chapter": 20,
+          "verse": 1,
+          "name": "Iosue 20:1",
+          "text": "Et locutus est Dominus ad Josue, dicens : Loquere filiis Isra\u00ebl, et dic eis : "
+        },
+        {
+          "chapter": 20,
+          "verse": 2,
+          "name": "Iosue 20:2",
+          "text": "Separate urbes fugitivorum, de quibus locutus sum ad vos per manum Moysi : "
+        },
+        {
+          "chapter": 20,
+          "verse": 3,
+          "name": "Iosue 20:3",
+          "text": "ut confugiat ad eas quicumque animam percusserit nescius, et possit evadere iram proximi, qui ultor est sanguinis : "
+        },
+        {
+          "chapter": 20,
+          "verse": 4,
+          "name": "Iosue 20:4",
+          "text": "cum ad unam harum confugerit civitatum, stabit ante portam civitatis, et loquetur senioribus urbis illius ea qu\u00e6 se comprobent innocentem : sicque suscipient eum, et dabunt ei locum ad habitandum. "
+        },
+        {
+          "chapter": 20,
+          "verse": 5,
+          "name": "Iosue 20:5",
+          "text": "Cumque ultor sanguinis eum fuerit persecutus, non tradent in manus ejus : quia ignorans percussit proximum ejus, nec ante biduum triduumve ejus probatur inimicus. "
+        },
+        {
+          "chapter": 20,
+          "verse": 6,
+          "name": "Iosue 20:6",
+          "text": "Et habitabit in civitate illa, donec stet ante judicium, causam reddens facti sui, et moriatur sacerdos magnus, qui fuerit in illo tempore : tunc revertetur homicida, et ingredietur civitatem et domum suam de qua fugerat. "
+        },
+        {
+          "chapter": 20,
+          "verse": 7,
+          "name": "Iosue 20:7",
+          "text": "Decreveruntque Cedes in Galil\u00e6a montis Nephthali, et Sichem in monte Ephraim, et Cariatharbe, ipsa est Hebron in monte Juda. "
+        },
+        {
+          "chapter": 20,
+          "verse": 8,
+          "name": "Iosue 20:8",
+          "text": "Et trans Jordanem contra orientalem plagam Jericho, statuerunt Bosor, qu\u00e6 sita est in campestri solitudine de tribu Ruben, et Ramoth in Galaad de tribu Gad, et Gaulon in Basan de tribu Manasse. "
+        },
+        {
+          "chapter": 20,
+          "verse": 9,
+          "name": "Iosue 20:9",
+          "text": "H\u00e6 civitates constitut\u00e6 sunt cunctis filiis Isra\u00ebl, et advenis qui habitabant inter eos, ut fugeret ad eas qui animam nescius percussisset, et non moreretur in manu proximi, effusum sanguinem vindicare cupientis, donec staret ante populum expositurus causam suam.   "
+        }
+      ]
+    },
+    {
+      "chapter": 21,
+      "name": "Iosue 21",
+      "verses": [
+        {
+          "chapter": 21,
+          "verse": 1,
+          "name": "Iosue 21:1",
+          "text": "Accesseruntque principes familiarum Levi ad Eleazarum sacerdotem, et Josue filium Nun, et ad duces cognationum per singulas tribus filiorum Isra\u00ebl : "
+        },
+        {
+          "chapter": 21,
+          "verse": 2,
+          "name": "Iosue 21:2",
+          "text": "locutique sunt ad eos in Silo terr\u00e6 Chanaan, atque dixerunt : Dominus pr\u00e6cepit per manum Moysi, ut darentur nobis urbes ad habitandum, et suburbana earum ad alenda jumenta. "
+        },
+        {
+          "chapter": 21,
+          "verse": 3,
+          "name": "Iosue 21:3",
+          "text": "Dederuntque filii Isra\u00ebl de possessionibus suis juxta imperium Domini, civitates et suburbana earum. "
+        },
+        {
+          "chapter": 21,
+          "verse": 4,
+          "name": "Iosue 21:4",
+          "text": "Egressaque est sors in familiam Caath filiorum Aaron sacerdotis, de tribubus Juda, et Simeon, et Benjamin, civitates tredecim : "
+        },
+        {
+          "chapter": 21,
+          "verse": 5,
+          "name": "Iosue 21:5",
+          "text": "et reliquis filiorum Caath, id est Levitis, qui superfuerant, de tribubus Ephraim, et Dan, et dimidia tribu Manasse, civitates decem. "
+        },
+        {
+          "chapter": 21,
+          "verse": 6,
+          "name": "Iosue 21:6",
+          "text": "Porro filii Gerson egressa est sors, ut acciperent de tribubus Issachar et Aser et Nephthali, dimidiaque tribu Manasse in Basan, civitates numero tredecim. "
+        },
+        {
+          "chapter": 21,
+          "verse": 7,
+          "name": "Iosue 21:7",
+          "text": "Et filiis Merari per cognationes suas de tribubus Ruben et Gad et Zabulon urbes duodecim. "
+        },
+        {
+          "chapter": 21,
+          "verse": 8,
+          "name": "Iosue 21:8",
+          "text": "Dederuntque filii Isra\u00ebl Levitis civitates et suburbana earum, sicut pr\u00e6cepit Dominus per manum Moysi, singulis sorte tribuentes. "
+        },
+        {
+          "chapter": 21,
+          "verse": 9,
+          "name": "Iosue 21:9",
+          "text": "De tribubus filiorum Juda et Simeon dedit Josue civitates, quarum ista sunt nomina, "
+        },
+        {
+          "chapter": 21,
+          "verse": 10,
+          "name": "Iosue 21:10",
+          "text": "filiis Aaron per familias Caath Levitici generis (prima enim sors illis egressa est), "
+        },
+        {
+          "chapter": 21,
+          "verse": 11,
+          "name": "Iosue 21:11",
+          "text": "Cariatharbe patris Enac, qu\u00e6 vocatur Hebron, in monte Juda, et suburbana ejus per circuitum. "
+        },
+        {
+          "chapter": 21,
+          "verse": 12,
+          "name": "Iosue 21:12",
+          "text": "Agros vero et villas ejus dederat Caleb filio Jephone ad possidendum. "
+        },
+        {
+          "chapter": 21,
+          "verse": 13,
+          "name": "Iosue 21:13",
+          "text": "Dedit ergo filiis Aaron sacerdotis Hebron confugii civitatem, ac suburbana ejus : et Lobnam cum suburbanis suis : "
+        },
+        {
+          "chapter": 21,
+          "verse": 14,
+          "name": "Iosue 21:14",
+          "text": "et Jether, et Esthemo, "
+        },
+        {
+          "chapter": 21,
+          "verse": 15,
+          "name": "Iosue 21:15",
+          "text": "et Holon, et Dabir, "
+        },
+        {
+          "chapter": 21,
+          "verse": 16,
+          "name": "Iosue 21:16",
+          "text": "et Ain, et Jeta, et Bethsames, cum suburbanis suis : civitates novem de tribubus, ut dictum est, duabus. "
+        },
+        {
+          "chapter": 21,
+          "verse": 17,
+          "name": "Iosue 21:17",
+          "text": "De tribu autem filiorum Benjamin, Gabaon, et Gab\u00e6, "
+        },
+        {
+          "chapter": 21,
+          "verse": 18,
+          "name": "Iosue 21:18",
+          "text": "et Anathoth et Almon, cum suburbanis suis : civitates quatuor. "
+        },
+        {
+          "chapter": 21,
+          "verse": 19,
+          "name": "Iosue 21:19",
+          "text": "Omnes simul civitates filiorum Aaron sacerdotis, tredecim, cum suburbanis suis. "
+        },
+        {
+          "chapter": 21,
+          "verse": 20,
+          "name": "Iosue 21:20",
+          "text": "Reliquis vero per familias filiorum Caath Levitici generis, h\u00e6c est data possessio. "
+        },
+        {
+          "chapter": 21,
+          "verse": 21,
+          "name": "Iosue 21:21",
+          "text": "De tribu Ephraim urbes confugii, Sichem cum suburbanis suis in monte Ephraim, et Gazer "
+        },
+        {
+          "chapter": 21,
+          "verse": 22,
+          "name": "Iosue 21:22",
+          "text": "et Cibsaim et Beth-horon, cum suburbanis suis, civitates quatuor. "
+        },
+        {
+          "chapter": 21,
+          "verse": 23,
+          "name": "Iosue 21:23",
+          "text": "De tribu quoque Dan, Eltheco et Gabathon, "
+        },
+        {
+          "chapter": 21,
+          "verse": 24,
+          "name": "Iosue 21:24",
+          "text": "et Ajalon et Gethremmon, cum suburbanis suis, civitates quatuor. "
+        },
+        {
+          "chapter": 21,
+          "verse": 25,
+          "name": "Iosue 21:25",
+          "text": "Porro de dimidia tribu Manasse, Thanach et Gethremmon, cum suburbanis suis, civitates du\u00e6. "
+        },
+        {
+          "chapter": 21,
+          "verse": 26,
+          "name": "Iosue 21:26",
+          "text": "Omnes civitates decem, et suburbana earum, dat\u00e6 sunt filiis Caath inferioris gradus. "
+        },
+        {
+          "chapter": 21,
+          "verse": 27,
+          "name": "Iosue 21:27",
+          "text": "Filiis quoque Gerson Levitici generis dedit de dimidia tribu Manasse confugii civitates, Gaulon in Basan, et Bosram, cum suburbanis suis, civitates duas. "
+        },
+        {
+          "chapter": 21,
+          "verse": 28,
+          "name": "Iosue 21:28",
+          "text": "Porro de tribu Issachar, Cesion, et Dabereth, "
+        },
+        {
+          "chapter": 21,
+          "verse": 29,
+          "name": "Iosue 21:29",
+          "text": "et Jaramoth, et Engannim, cum suburbanis suis, civitates quatuor. "
+        },
+        {
+          "chapter": 21,
+          "verse": 30,
+          "name": "Iosue 21:30",
+          "text": "De tribu autem Aser, Masal et Abdon, "
+        },
+        {
+          "chapter": 21,
+          "verse": 31,
+          "name": "Iosue 21:31",
+          "text": "et Helcath, et Rohob, cum suburbanis suis, civitates quatuor. "
+        },
+        {
+          "chapter": 21,
+          "verse": 32,
+          "name": "Iosue 21:32",
+          "text": "De tribu quoque Nephthali civitates confugii, Cedes in Galil\u00e6a, et Hammoth Dor, et Carthan, cum suburbanis suis, civitates tres. "
+        },
+        {
+          "chapter": 21,
+          "verse": 33,
+          "name": "Iosue 21:33",
+          "text": "Omnes urbes familiarum Gerson, tredecim, cum suburbanis suis. "
+        },
+        {
+          "chapter": 21,
+          "verse": 34,
+          "name": "Iosue 21:34",
+          "text": "Filiis autem Merari Levitis inferioris gradus per familias suas data est de tribu Zabulon, Jecnam, et Cartha "
+        },
+        {
+          "chapter": 21,
+          "verse": 35,
+          "name": "Iosue 21:35",
+          "text": "et Damna et Naalol, civitates quatuor cum suburbanis suis. "
+        },
+        {
+          "chapter": 21,
+          "verse": 36,
+          "name": "Iosue 21:36",
+          "text": "De tribu Ruben ultra Jordanem contra Jericho civitates refugii, Bosor in solitudine, Misor et Jaser et Jethson et Mephaath, civitates quatuor cum suburbanis suis. "
+        },
+        {
+          "chapter": 21,
+          "verse": 37,
+          "name": "Iosue 21:37",
+          "text": "De tribu Gad civitates confugii, Ramoth in Galaad, et Manaim et Hesebon et Jazer, civitates quatuor cum suburbanis suis. "
+        },
+        {
+          "chapter": 21,
+          "verse": 38,
+          "name": "Iosue 21:38",
+          "text": "Omnes urbes filiorum Merari per familias et cognationes suas, duodecim. "
+        },
+        {
+          "chapter": 21,
+          "verse": 39,
+          "name": "Iosue 21:39",
+          "text": "Itaque civitates univers\u00e6 Levitarum in medio possessionis filiorum Isra\u00ebl fuerunt quadraginta octo "
+        },
+        {
+          "chapter": 21,
+          "verse": 40,
+          "name": "Iosue 21:40",
+          "text": "cum suburbanis suis, singul\u00e6 per familias distribut\u00e6.  "
+        },
+        {
+          "chapter": 21,
+          "verse": 41,
+          "name": "Iosue 21:41",
+          "text": " Deditque Dominus Deus Isra\u00ebli omnem terram, quam traditurum se patribus eorum juraverat : et possederunt illam, atque habitaverunt in ea. "
+        },
+        {
+          "chapter": 21,
+          "verse": 42,
+          "name": "Iosue 21:42",
+          "text": "Dataque est ab eo pax in omnes per circuitum nationes : nullusque eis hostium resistere ausus est, sed cuncti in eorum ditionem redacti sunt. "
+        },
+        {
+          "chapter": 21,
+          "verse": 43,
+          "name": "Iosue 21:43",
+          "text": "Ne unum quidem verbum, quod illis pr\u00e6stiturum se esse promiserat, irritum fuit, sed rebus expleta sunt omnia.   "
+        }
+      ]
+    },
+    {
+      "chapter": 22,
+      "name": "Iosue 22",
+      "verses": [
+        {
+          "chapter": 22,
+          "verse": 1,
+          "name": "Iosue 22:1",
+          "text": "Eodem tempore vocavit Josue Rubenitas, et Gaditas, et dimidiam tribum Manasse, "
+        },
+        {
+          "chapter": 22,
+          "verse": 2,
+          "name": "Iosue 22:2",
+          "text": "dixitque ad eos : Fecistis omnia qu\u00e6 pr\u00e6cepit vobis Moyses famulus Domini : mihi quoque in omnibus obedistis, "
+        },
+        {
+          "chapter": 22,
+          "verse": 3,
+          "name": "Iosue 22:3",
+          "text": "nec reliquistis fratres vestros longo tempore, usque in pr\u00e6sentem diem, custodientes imperium Domini Dei vestri. "
+        },
+        {
+          "chapter": 22,
+          "verse": 4,
+          "name": "Iosue 22:4",
+          "text": "Quia igitur dedit Dominus Deus vester fratribus vestris quietem et pacem, sicut pollicitus est : revertimini, et ite in tabernacula vestra, et in terram possessionis, quam tradidit vobis Moyses famulus Domini trans Jordanem : "
+        },
+        {
+          "chapter": 22,
+          "verse": 5,
+          "name": "Iosue 22:5",
+          "text": "ita dumtaxat ut custodiatis attente, et opere compleatis mandatum et legem quam pr\u00e6cepit vobis Moyses famulus Domini, ut diligatis Dominum Deum vestrum, et ambuletis in omnibus viis ejus, et observetis mandata illius, adh\u00e6reatisque ei, ac serviatis in omni corde, et in omni anima vestra. "
+        },
+        {
+          "chapter": 22,
+          "verse": 6,
+          "name": "Iosue 22:6",
+          "text": "Benedixitque eis Josue, et dimisit eos. Qui reversi sunt in tabernacula sua. "
+        },
+        {
+          "chapter": 22,
+          "verse": 7,
+          "name": "Iosue 22:7",
+          "text": "Dimidi\u00e6 autem tribui Manasse possessionem Moyses dederat in Basan : et idcirco medi\u00e6, qu\u00e6 superfuit, dedit Josue sortem inter ceteros fratres suos trans Jordanem ad occidentalem plagam. Cumque dimitteret eos in tabernacula sua, et benedixisset eis, "
+        },
+        {
+          "chapter": 22,
+          "verse": 8,
+          "name": "Iosue 22:8",
+          "text": "dixit ad eos : In multa substantia atque divitiis revertimini ad sedes vestras, cum argento et auro, \u00e6re ac ferro, et veste multiplici : dividite pr\u00e6dam hostium cum fratribus vestris.  "
+        },
+        {
+          "chapter": 22,
+          "verse": 9,
+          "name": "Iosue 22:9",
+          "text": " Reversique sunt, et abierunt filii Ruben, et filii Gad, et dimidia tribus Manasse, a filiis Isra\u00ebl de Silo, qu\u00e6 sita est in Chanaan, ut intrarent Galaad terram possessionis su\u00e6, quam obtinuerant juxta imperium Domini in manu Moysi. "
+        },
+        {
+          "chapter": 22,
+          "verse": 10,
+          "name": "Iosue 22:10",
+          "text": "Cumque venissent ad tumulos Jordanis in terram Chanaan, \u00e6dificaverunt juxta Jordanem altare infinit\u00e6 magnitudinis. "
+        },
+        {
+          "chapter": 22,
+          "verse": 11,
+          "name": "Iosue 22:11",
+          "text": "Quod cum audissent filii Isra\u00ebl, et ad eos certi nuntii detulissent, \u00e6dificasse filios Ruben, et Gad, et dimidi\u00e6 tribus Manasse, altare in terra Chanaan, super Jordanis tumulos, contra filios Isra\u00ebl : "
+        },
+        {
+          "chapter": 22,
+          "verse": 12,
+          "name": "Iosue 22:12",
+          "text": "convenerunt omnes in Silo, ut ascenderent, et dimicarent contra eos. "
+        },
+        {
+          "chapter": 22,
+          "verse": 13,
+          "name": "Iosue 22:13",
+          "text": "Et interim miserunt ad illos in terram Galaad Phinees filium Eleazari sacerdotis, "
+        },
+        {
+          "chapter": 22,
+          "verse": 14,
+          "name": "Iosue 22:14",
+          "text": "et decem principes cum eo, singulos de singulis tribubus. "
+        },
+        {
+          "chapter": 22,
+          "verse": 15,
+          "name": "Iosue 22:15",
+          "text": "Qui venerunt ad filios Ruben, et Gad, et dimidi\u00e6 tribus Manasse in terram Galaad, dixeruntque ad eos : "
+        },
+        {
+          "chapter": 22,
+          "verse": 16,
+          "name": "Iosue 22:16",
+          "text": "H\u00e6c mandat omnis populus Domini : Qu\u00e6 est ista transgressio ? cur reliquistis Dominum Deum Isra\u00ebl, \u00e6dificantes altare sacrilegum, et a cultu illius recedentes ? "
+        },
+        {
+          "chapter": 22,
+          "verse": 17,
+          "name": "Iosue 22:17",
+          "text": "an parum vobis est quod peccastis in Beelphegor, et usque in pr\u00e6sentem diem macula hujus sceleris in nobis permanet, multique de populo corruerunt ? "
+        },
+        {
+          "chapter": 22,
+          "verse": 18,
+          "name": "Iosue 22:18",
+          "text": "Et vos hodie reliquistis Dominum, et cras in universum Isra\u00ebl ira ejus des\u00e6viet. "
+        },
+        {
+          "chapter": 22,
+          "verse": 19,
+          "name": "Iosue 22:19",
+          "text": "Quod si putatis immundam esse terram possessionis vestr\u00e6, transite ad terram, in qua tabernaculum Domini est, et habitate inter nos : tantum ut a Domino et a nostro consortio non recedatis, \u00e6dificato altari pr\u00e6ter altare Domini Dei nostri. "
+        },
+        {
+          "chapter": 22,
+          "verse": 20,
+          "name": "Iosue 22:20",
+          "text": "Nonne Achan filius Zare pr\u00e6teriit mandatum Domini, et super omnem populum Isra\u00ebl ira ejus incubuit ? et ille erat unus homo, atque utinam solum periisset in scelere suo.  "
+        },
+        {
+          "chapter": 22,
+          "verse": 21,
+          "name": "Iosue 22:21",
+          "text": " Responderuntque filii Ruben et Gad, et dimidia tribus Manasse, principibus legationis Isra\u00ebl : "
+        },
+        {
+          "chapter": 22,
+          "verse": 22,
+          "name": "Iosue 22:22",
+          "text": "Fortissimus Deus Dominus, fortissimus Deus Dominus, ipse novit, et Isra\u00ebl simul intelliget : si pr\u00e6varicationis animo hoc altare construximus, non custodiat nos, sed puniat nos in pr\u00e6senti : "
+        },
+        {
+          "chapter": 22,
+          "verse": 23,
+          "name": "Iosue 22:23",
+          "text": "et si ea mente fecimus ut holocausta, et sacrificium, et pacificas victimas super eo imponeremus, ipse qu\u00e6rat et judicet : "
+        },
+        {
+          "chapter": 22,
+          "verse": 24,
+          "name": "Iosue 22:24",
+          "text": "et non ea magis cogitatione atque tractatu, ut diceremus : Cras dicent filii vestri filiis nostris : Quid vobis et Domino Deo Isra\u00ebl ? "
+        },
+        {
+          "chapter": 22,
+          "verse": 25,
+          "name": "Iosue 22:25",
+          "text": "terminum posuit Dominus inter nos et vos, o filii Ruben, et filii Gad, Jordanem fluvium, et idcirco partem non habetis in Domino : et per hanc occasionem avertent filii vestri filios nostros a timore Domini. Putavimus itaque melius, "
+        },
+        {
+          "chapter": 22,
+          "verse": 26,
+          "name": "Iosue 22:26",
+          "text": "et diximus : Exstruamus nobis altare, non in holocausta, neque ad victimas offerendas, "
+        },
+        {
+          "chapter": 22,
+          "verse": 27,
+          "name": "Iosue 22:27",
+          "text": "sed in testimonium inter nos et vos, et sobolem nostram vestramque progeniem, ut serviamus Domino, et juris nostri sit offerre et holocausta, et victimas, et pacificas hostias : et nequaquam dicant cras filii vestri filiis nostris : Non est vobis pars in Domino. "
+        },
+        {
+          "chapter": 22,
+          "verse": 28,
+          "name": "Iosue 22:28",
+          "text": "Quod si voluerint dicere, respondebunt eis : Ecce altare Domini, quod fecerunt patres nostri, non in holocausta, neque in sacrificium, sed in testimonium nostrum ac vestrum. "
+        },
+        {
+          "chapter": 22,
+          "verse": 29,
+          "name": "Iosue 22:29",
+          "text": "Absit a nobis hoc scelus, ut recedamus a Domino, et ejus vestigia relinquamus, exstructo altari ad holocausta, et sacrificia, et victimas offerendas, pr\u00e6ter altare Domini Dei nostri, quod exstructum est ante tabernaculum ejus.  "
+        },
+        {
+          "chapter": 22,
+          "verse": 30,
+          "name": "Iosue 22:30",
+          "text": " Quibus auditis, Phinees sacerdos, et principes legationis Isra\u00ebl, qui erant cum eo, placati sunt : et verba filiorum Ruben, et Gad, et dimidi\u00e6 tribus Manasse, libentissime susceperunt. "
+        },
+        {
+          "chapter": 22,
+          "verse": 31,
+          "name": "Iosue 22:31",
+          "text": "Dixitque Phinees filius Eleazari sacerdos ad eos : Nunc scimus quod nobiscum sit Dominus, quoniam alieni estis a pr\u00e6varicatione hac, et liberastis filios Isra\u00ebl de manu Domini. "
+        },
+        {
+          "chapter": 22,
+          "verse": 32,
+          "name": "Iosue 22:32",
+          "text": "Reversusque est cum principibus a filiis Ruben et Gad de terra Galaad, finium Chanaan, ad filios Isra\u00ebl, et retulit eis. "
+        },
+        {
+          "chapter": 22,
+          "verse": 33,
+          "name": "Iosue 22:33",
+          "text": "Placuitque sermo cunctis audientibus. Et laudaverunt Deum filii Isra\u00ebl, et nequaquam ultra dixerunt, ut ascenderent contra eos, atque pugnarent, et delerent terram possessionis eorum. "
+        },
+        {
+          "chapter": 22,
+          "verse": 34,
+          "name": "Iosue 22:34",
+          "text": "Vocaveruntque filii Ruben, et filii Gad, altare quod exstruxerant, Testimonium nostrum, quod Dominus ipse sit Deus.   "
+        }
+      ]
+    },
+    {
+      "chapter": 23,
+      "name": "Iosue 23",
+      "verses": [
+        {
+          "chapter": 23,
+          "verse": 1,
+          "name": "Iosue 23:1",
+          "text": "Evoluto autem multo tempore, postquam pacem dederat Dominus Isra\u00ebli, subjectis in gyro nationibus universis, et Josue jam long\u00e6vo, et persenilis \u00e6tatis, "
+        },
+        {
+          "chapter": 23,
+          "verse": 2,
+          "name": "Iosue 23:2",
+          "text": "vocavit Josue omnem Isra\u00eblem, majoresque natu, et principes ac duces, et magistros, dixitque ad eos : Ego senui, et progressioris \u00e6tatis sum : "
+        },
+        {
+          "chapter": 23,
+          "verse": 3,
+          "name": "Iosue 23:3",
+          "text": "vosque cernitis omnia, qu\u00e6 fecerit Dominus Deus vester cunctis per circuitum nationibus, quomodo pro vobis ipse pugnaverit : "
+        },
+        {
+          "chapter": 23,
+          "verse": 4,
+          "name": "Iosue 23:4",
+          "text": "et nunc quia vobis sorte divisit omnem terram, ab orientali parte Jordanis usque ad mare magnum, mult\u00e6que adhuc supersunt nationes : "
+        },
+        {
+          "chapter": 23,
+          "verse": 5,
+          "name": "Iosue 23:5",
+          "text": "Dominus Deus vester disperdet eas et auferet a facie vestra, et possidebitis terram, sicut vobis pollicitus est. "
+        },
+        {
+          "chapter": 23,
+          "verse": 6,
+          "name": "Iosue 23:6",
+          "text": "Tantum confortamini, et estote solliciti, ut custodiatis cuncta qu\u00e6 scripta sunt in volumine legis Moysi : et non declinetis ab eis neque ad dexteram neque ad sinistram : "
+        },
+        {
+          "chapter": 23,
+          "verse": 7,
+          "name": "Iosue 23:7",
+          "text": "ne postquam intraveritis ad gentes qu\u00e6 inter vos futur\u00e6 sunt, juretis in nomine deorum earum, et serviatis eis, et adoretis illos : "
+        },
+        {
+          "chapter": 23,
+          "verse": 8,
+          "name": "Iosue 23:8",
+          "text": "sed adh\u00e6reatis Domino Deo vestro : quod fecistis usque in diem hanc. "
+        },
+        {
+          "chapter": 23,
+          "verse": 9,
+          "name": "Iosue 23:9",
+          "text": "Et tunc auferet Dominus Deus in conspectu vestro gentes magnas et robustissimas, et nullus vobis resistere poterit. "
+        },
+        {
+          "chapter": 23,
+          "verse": 10,
+          "name": "Iosue 23:10",
+          "text": "Unus e vobis persequetur hostium mille viros : quia Dominus Deus vester pro vobis ipse pugnabit, sicut pollicitus est. "
+        },
+        {
+          "chapter": 23,
+          "verse": 11,
+          "name": "Iosue 23:11",
+          "text": "Hoc tantum diligentissime pr\u00e6cavete : ut diligatis Dominum Deum vestrum. "
+        },
+        {
+          "chapter": 23,
+          "verse": 12,
+          "name": "Iosue 23:12",
+          "text": "Quod si volueritis gentium harum, qu\u00e6 inter vos habitant, erroribus adh\u00e6rere, et cum eis miscere connubia, atque amicitias copulare : "
+        },
+        {
+          "chapter": 23,
+          "verse": 13,
+          "name": "Iosue 23:13",
+          "text": "jam nunc scitote quod Dominus Deus vester non eas deleat ante faciem vestram, sed sint vobis in foveam ac laqueum, et offendiculum ex latere vestro, et sudes in oculis vestris, donec vos auferat atque disperdat de terra hac optima, quam tradidit vobis. "
+        },
+        {
+          "chapter": 23,
+          "verse": 14,
+          "name": "Iosue 23:14",
+          "text": "En ego hodie ingredior viam univers\u00e6 terr\u00e6, et toto animo cognoscetis quod de omnibus verbis, qu\u00e6 se Dominus pr\u00e6stiturum vobis esse pollicitus est, unum non pr\u00e6terierit incassum. "
+        },
+        {
+          "chapter": 23,
+          "verse": 15,
+          "name": "Iosue 23:15",
+          "text": "Sicut ergo implevit opere quod promisit, et prospera cuncta venerunt : sic adducet super vos quidquid malorum comminatus est, donec vos auferat atque disperdat de terra hac optima, quam tradidit vobis, "
+        },
+        {
+          "chapter": 23,
+          "verse": 16,
+          "name": "Iosue 23:16",
+          "text": "eo quod pr\u00e6terieritis pactum Domini Dei vestri, quod pepigit vobiscum, et servieritis diis alienis, et adoraveritis eos : cito atque velociter consurget in vos furor Domini, et auferemini ab hac terra optima, quam tradidit vobis.   "
+        }
+      ]
+    },
+    {
+      "chapter": 24,
+      "name": "Iosue 24",
+      "verses": [
+        {
+          "chapter": 24,
+          "verse": 1,
+          "name": "Iosue 24:1",
+          "text": "Congregavitque Josue omnes tribus Isra\u00ebl in Sichem, et vocavit majores natu, ac principes, et judices, et magistros : steteruntque in conspectu Domini, "
+        },
+        {
+          "chapter": 24,
+          "verse": 2,
+          "name": "Iosue 24:2",
+          "text": "et ad populum sic locutus est : H\u00e6c dicit Dominus Deus Isra\u00ebl : Trans fluvium habitaverunt patres vestri ab initio, Thare pater Abraham et Nachor : servieruntque diis alienis. "
+        },
+        {
+          "chapter": 24,
+          "verse": 3,
+          "name": "Iosue 24:3",
+          "text": "Tuli ergo patrem vestrum Abraham de Mesopotami\u00e6 finibus, et adduxi eum in terram Chanaan, multiplicavique semen ejus, "
+        },
+        {
+          "chapter": 24,
+          "verse": 4,
+          "name": "Iosue 24:4",
+          "text": "et dedi ei Isaac : illique rursum dedi Jacob et Esau. E quibus, Esau dedi montem Seir ad possidendum : Jacob vero et filii ejus descenderunt in \u00c6gyptum. "
+        },
+        {
+          "chapter": 24,
+          "verse": 5,
+          "name": "Iosue 24:5",
+          "text": "Misique Moysen et Aaron, et percussi \u00c6gyptum multis signis atque portentis. "
+        },
+        {
+          "chapter": 24,
+          "verse": 6,
+          "name": "Iosue 24:6",
+          "text": "Eduxique vos et patres vestros de \u00c6gypto, et venistis ad mare : persecutique sunt \u00c6gyptii patres vestros cum curribus et equitatu, usque ad mare Rubrum. "
+        },
+        {
+          "chapter": 24,
+          "verse": 7,
+          "name": "Iosue 24:7",
+          "text": "Clamaverunt autem ad Dominum filii Isra\u00ebl : qui posuit tenebras inter vos et \u00c6gyptios, et adduxit super eos mare, et operuit eos. Viderunt oculi vestri cuncta qu\u00e6 in \u00c6gypto fecerim, et habitastis in solitudine multo tempore : "
+        },
+        {
+          "chapter": 24,
+          "verse": 8,
+          "name": "Iosue 24:8",
+          "text": "et introduxi vos in terram Amorrh\u00e6i, qui habitabat trans Jordanem. Cumque pugnarent contra vos, tradidi eos in manus vestras, et possedistis terram eorum, atque interfecistis eos. "
+        },
+        {
+          "chapter": 24,
+          "verse": 9,
+          "name": "Iosue 24:9",
+          "text": "Surrexit autem Balac filius Sephor rex Moab, et pugnavit contra Isra\u00eblem. Misitque et vocavit Balaam filium Beor, ut malediceret vobis : "
+        },
+        {
+          "chapter": 24,
+          "verse": 10,
+          "name": "Iosue 24:10",
+          "text": "et ego nolui audire eum, sed e contrario per illum benedixi vobis, et liberavi vos de manu ejus. "
+        },
+        {
+          "chapter": 24,
+          "verse": 11,
+          "name": "Iosue 24:11",
+          "text": "Transistisque Jordanem, et venistis ad Jericho. Pugnaveruntque contra vos viri civitatis ejus, Amorrh\u00e6us et Pherez\u00e6us, et Chanan\u00e6us, et Heth\u00e6us, et Gergez\u00e6us, et Hev\u00e6us, et Jebus\u00e6us : et tradidi illos in manus vestras. "
+        },
+        {
+          "chapter": 24,
+          "verse": 12,
+          "name": "Iosue 24:12",
+          "text": "Misique ante vos crabrones : et ejeci eos de locis suis, duos reges Amorrh\u00e6orum, non in gladio nec in arcu tuo. "
+        },
+        {
+          "chapter": 24,
+          "verse": 13,
+          "name": "Iosue 24:13",
+          "text": "Dedique vobis terram, in qua non laborastis, et urbes quas non \u00e6dificastis, ut habitaretis in eis : vineas, et oliveta, qu\u00e6 non plantastis. "
+        },
+        {
+          "chapter": 24,
+          "verse": 14,
+          "name": "Iosue 24:14",
+          "text": "Nunc ergo timete Dominum, et servite ei perfecto corde atque verissimo : et auferte deos quibus servierunt patres vestri in Mesopotamia et in \u00c6gypto, ac servite Domino. "
+        },
+        {
+          "chapter": 24,
+          "verse": 15,
+          "name": "Iosue 24:15",
+          "text": "Sin autem malum vobis videtur ut Domino serviatis, optio vobis datur : eligite hodie quod placet, cui servire potissimum debeatis : utrum diis, quibus servierunt patres vestri in Mesopotamia, an diis Amorrh\u00e6orum, in quorum terra habitatis : ego autem et domus mea serviemus Domino.  "
+        },
+        {
+          "chapter": 24,
+          "verse": 16,
+          "name": "Iosue 24:16",
+          "text": " Responditque populus, et ait : Absit a nobis ut relinquamus Dominum, et serviamus diis alienis. "
+        },
+        {
+          "chapter": 24,
+          "verse": 17,
+          "name": "Iosue 24:17",
+          "text": "Dominus Deus noster, ipse eduxit nos et patres nostros de terra \u00c6gypti, de domo servitutis : fecitque videntibus nobis signa ingentia, et custodivit nos in omni via per quam ambulavimus, et in cunctis populis per quos transivimus. "
+        },
+        {
+          "chapter": 24,
+          "verse": 18,
+          "name": "Iosue 24:18",
+          "text": "Et ejecit universas gentes, Amorrh\u00e6um habitatorem terr\u00e6 quam nos intravimus. Serviemus igitur Domino, quia ipse est Deus noster. "
+        },
+        {
+          "chapter": 24,
+          "verse": 19,
+          "name": "Iosue 24:19",
+          "text": "Dixitque Josue ad populum : Non poteritis servire Domino : Deus enim sanctus et fortis \u00e6mulator est, nec ignoscet sceleribus vestris atque peccatis. "
+        },
+        {
+          "chapter": 24,
+          "verse": 20,
+          "name": "Iosue 24:20",
+          "text": "Si dimiseritis Dominum, et servieritis diis alienis, convertet se, et affliget vos atque subvertet, postquam vobis pr\u00e6stiterit bona. "
+        },
+        {
+          "chapter": 24,
+          "verse": 21,
+          "name": "Iosue 24:21",
+          "text": "Dixitque populus ad Josue : Nequaquam ita ut loqueris erit, sed Domino serviemus. "
+        },
+        {
+          "chapter": 24,
+          "verse": 22,
+          "name": "Iosue 24:22",
+          "text": "Et Josue ad populum : Testes, inquit, vos estis, quia ipsi elegeritis vobis Dominum ut serviatis ei. Responderuntque : Testes. "
+        },
+        {
+          "chapter": 24,
+          "verse": 23,
+          "name": "Iosue 24:23",
+          "text": "Nunc ergo, ait, auferte deos alienos de medio vestri, et inclinate corda vestra ad Dominum Deum Isra\u00ebl. "
+        },
+        {
+          "chapter": 24,
+          "verse": 24,
+          "name": "Iosue 24:24",
+          "text": "Dixitque populus ad Josue : Domino Deo nostro serviemus, et obedientes erimus pr\u00e6ceptis ejus.  "
+        },
+        {
+          "chapter": 24,
+          "verse": 25,
+          "name": "Iosue 24:25",
+          "text": " Percussit ergo Josue in die illo f\u0153dus, et proposuit populo pr\u00e6cepta atque judicia in Sichem. "
+        },
+        {
+          "chapter": 24,
+          "verse": 26,
+          "name": "Iosue 24:26",
+          "text": "Scripsit quoque omnia verba h\u00e6c in volumine legis Domini : et tulit lapidem pergrandem, posuitque eum subter quercum, qu\u00e6 erat in sanctuario Domini : "
+        },
+        {
+          "chapter": 24,
+          "verse": 27,
+          "name": "Iosue 24:27",
+          "text": "et dixit ad omnem populum : En lapis iste erit vobis in testimonium, quod audierit omnia verba Domini, qu\u00e6 locutus est vobis : ne forte postea negare velitis, et mentiri Domino Deo vestro. "
+        },
+        {
+          "chapter": 24,
+          "verse": 28,
+          "name": "Iosue 24:28",
+          "text": "Dimisitque populum, singulos in possessionem suam.  "
+        },
+        {
+          "chapter": 24,
+          "verse": 29,
+          "name": "Iosue 24:29",
+          "text": " Et post h\u00e6c mortuus est Josue filius Nun servus Domini, centum et decem annorum : "
+        },
+        {
+          "chapter": 24,
+          "verse": 30,
+          "name": "Iosue 24:30",
+          "text": "sepelieruntque eum in finibus possessionis su\u00e6 in Thamnathsare, qu\u00e6 est sita in monte Ephraim, a septentrionali parte montis Gaas. "
+        },
+        {
+          "chapter": 24,
+          "verse": 31,
+          "name": "Iosue 24:31",
+          "text": "Servivitque Isra\u00ebl Domino cunctis diebus Josue et seniorum, qui longo vixerunt tempore post Josue, et qui noverunt omnia opera Domini qu\u00e6 fecerat in Isra\u00ebl.  "
+        },
+        {
+          "chapter": 24,
+          "verse": 32,
+          "name": "Iosue 24:32",
+          "text": " Ossa quoque Joseph, qu\u00e6 tulerant filii Isra\u00ebl de \u00c6gypto, sepelierunt in Sichem, in parte agri quem emerat Jacob a filiis Hemor patris Sichem, centum novellis ovibus, et fuit in possessionem filiorum Joseph. "
+        },
+        {
+          "chapter": 24,
+          "verse": 33,
+          "name": "Iosue 24:33",
+          "text": "Eleazar quoque filius Aaron mortuus est : et sepelierunt eum in Gabaath Phinees filii ejus, qu\u00e6 data est ei in monte Ephraim.    "
+        }
+      ]
+    }
+  ]
+}

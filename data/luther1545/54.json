@@ -1,0 +1,726 @@
+{
+  "translation": "Luther (1545)",
+  "abbreviation": "luther1545",
+  "lang": "de",
+  "language": "German",
+  "direction": "LTR",
+  "encoding": "UTF-8",
+  "nr": 54,
+  "name": "1. Timotheus",
+  "chapters": [
+    {
+      "chapter": 1,
+      "name": "1. Timotheus 1",
+      "verses": [
+        {
+          "chapter": 1,
+          "verse": 1,
+          "name": "1. Timotheus 1:1",
+          "text": "Paulus, ein Apostel JEsu Christi, nach dem Befehl GOttes, unsers Heilandes, und des HErrn JEsu Christi, der unsere Hoffnung ist: "
+        },
+        {
+          "chapter": 1,
+          "verse": 2,
+          "name": "1. Timotheus 1:2",
+          "text": "Timotheus, meinem rechtschaffenen Sohn im Glauben. Gnade, Barmherzigkeit, Friede von GOtt, unserm Vater, und unserm HErrn JEsu Christo. "
+        },
+        {
+          "chapter": 1,
+          "verse": 3,
+          "name": "1. Timotheus 1:3",
+          "text": "Wie ich dich ermahnet habe, da\u00df du zu Ephesus bliebest, da ich nach Mazedonien zog, und geb\u00f6test etlichen, da\u00df sie nicht anders lehreten, "
+        },
+        {
+          "chapter": 1,
+          "verse": 4,
+          "name": "1. Timotheus 1:4",
+          "text": "auch nicht achth\u00e4tten auf die Fabeln und der Geschlechtsregister, die kein Ende haben, und bringen Fragen auf, mehr denn Besserung zu GOtt im Glauben. "
+        },
+        {
+          "chapter": 1,
+          "verse": 5,
+          "name": "1. Timotheus 1:5",
+          "text": "Denn die Hauptsumme des Gebots ist Liebe von reinem Herzen und von gutem Gewissen und von ungef\u00e4rbtem Glauben, "
+        },
+        {
+          "chapter": 1,
+          "verse": 6,
+          "name": "1. Timotheus 1:6",
+          "text": "welcher haben etliche gefehlet und sind umgewandt zu unn\u00fctzem Geschw\u00e4tz, "
+        },
+        {
+          "chapter": 1,
+          "verse": 7,
+          "name": "1. Timotheus 1:7",
+          "text": "wollen der Schrift Meister sein und verstehen nicht, was sie sagen, oder was sie setzen. "
+        },
+        {
+          "chapter": 1,
+          "verse": 8,
+          "name": "1. Timotheus 1:8",
+          "text": "Wir wissen aber, da\u00df das Gesetz gut ist, so sein jemand recht brauchet, "
+        },
+        {
+          "chapter": 1,
+          "verse": 9,
+          "name": "1. Timotheus 1:9",
+          "text": "und wei\u00df solches, da\u00df dem Gerechten kein Gesetz gegeben ist, sondern den Ungerechten und Ungehorsamen, den Gottlosen und S\u00fcndern, den Unheiligen und Ungeistlichen, den Vaterm\u00f6rdern und Mutterm\u00f6rdern, den Totschl\u00e4gern, "
+        },
+        {
+          "chapter": 1,
+          "verse": 10,
+          "name": "1. Timotheus 1:10",
+          "text": "den Hurern, den Knabensch\u00e4ndern, den Menschendieben, den L\u00fcgnern, den Meineidigen, und so etwas mehr der heilsamen Lehre wider ist, "
+        },
+        {
+          "chapter": 1,
+          "verse": 11,
+          "name": "1. Timotheus 1:11",
+          "text": "nach dem herrlichen Evangelium des seligen GOttes, welches mir vertrauet ist. "
+        },
+        {
+          "chapter": 1,
+          "verse": 12,
+          "name": "1. Timotheus 1:12",
+          "text": "Und ich danke unserm HErrn Christo JEsu, der mich stark gemacht und treu geachtet hat und gesetzt in das Amt, "
+        },
+        {
+          "chapter": 1,
+          "verse": 13,
+          "name": "1. Timotheus 1:13",
+          "text": "der ich zuvor war ein L\u00e4sterer und ein Verfolger und ein Schm\u00e4her. Aber mir ist Barmherzigkeit widerfahren; denn ich hab's unwissend getan, im Unglauben. "
+        },
+        {
+          "chapter": 1,
+          "verse": 14,
+          "name": "1. Timotheus 1:14",
+          "text": "Es ist aber desto reicher gewesen die Gnade unsers HErrn samt dem Glauben und der Liebe, die in Christo JEsu ist. "
+        },
+        {
+          "chapter": 1,
+          "verse": 15,
+          "name": "1. Timotheus 1:15",
+          "text": "Denn das ist je gewi\u00dflich wahr und ein teuer wertes Wort, da\u00df Christus JEsus kommen ist in die Welt, die S\u00fcnder selig zu machen, unter welchen ich der vornehmste bin. "
+        },
+        {
+          "chapter": 1,
+          "verse": 16,
+          "name": "1. Timotheus 1:16",
+          "text": "Aber darum ist mir Barmherzigkeit widerfahren, auf da\u00df an mir vornehmlich JEsus Christus erzeigete alle Geduld zum Exempel denen, die an ihn glauben sollten zum ewigen Leben. "
+        },
+        {
+          "chapter": 1,
+          "verse": 17,
+          "name": "1. Timotheus 1:17",
+          "text": "Aber GOtt, dem ewigen K\u00f6nige, dem Unverg\u00e4nglichen und Unsichtbaren und allein Weisen, sei Ehre und Preis in Ewigkeit! Amen. "
+        },
+        {
+          "chapter": 1,
+          "verse": 18,
+          "name": "1. Timotheus 1:18",
+          "text": "Dies Gebot befehle ich dir, mein Sohn Timotheus, nach den vorigen Weissagungen \u00fcber dir, da\u00df du in denselbigen eine gute Ritterschaft \u00fcbest "
+        },
+        {
+          "chapter": 1,
+          "verse": 19,
+          "name": "1. Timotheus 1:19",
+          "text": "und habest den Glauben und gut Gewissen, welches etliche von sich gesto\u00dfen und am Glauben Schiffbruch erlitten haben; "
+        },
+        {
+          "chapter": 1,
+          "verse": 20,
+          "name": "1. Timotheus 1:20",
+          "text": "unter welchen ist Hymen\u00e4us und Alexander, welche ich habe dem Satan \u00fcbergeben, da\u00df sie gez\u00fcchtiget werden, nicht mehr zu l\u00e4stern.  "
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "name": "1. Timotheus 2",
+      "verses": [
+        {
+          "chapter": 2,
+          "verse": 1,
+          "name": "1. Timotheus 2:1",
+          "text": "So ermahne ich nun, da\u00df man vor allen Dingen zuerst tue Bitte, Gebet, F\u00fcrbitte und Danksagung f\u00fcr alle Menschen, "
+        },
+        {
+          "chapter": 2,
+          "verse": 2,
+          "name": "1. Timotheus 2:2",
+          "text": "f\u00fcr die K\u00f6nige und f\u00fcr alle Obrigkeit, auf da\u00df wir ein ruhig und stilles Leben f\u00fchren m\u00f6gen in aller Gottseligkeit und Ehrbarkeit. "
+        },
+        {
+          "chapter": 2,
+          "verse": 3,
+          "name": "1. Timotheus 2:3",
+          "text": "Denn solches ist gut, dazu auch angenehm vor GOtt, unserm Heilande, "
+        },
+        {
+          "chapter": 2,
+          "verse": 4,
+          "name": "1. Timotheus 2:4",
+          "text": "welcher will, da\u00df allen Menschen geholfen werde, und zur Erkenntnis der Wahrheit kommen. "
+        },
+        {
+          "chapter": 2,
+          "verse": 5,
+          "name": "1. Timotheus 2:5",
+          "text": "Denn es ist ein GOtt und ein Mittler zwischen GOtt und den Menschen, n\u00e4mlich der Mensch Christus JEsus, "
+        },
+        {
+          "chapter": 2,
+          "verse": 6,
+          "name": "1. Timotheus 2:6",
+          "text": "der sich selbst gegeben hat f\u00fcr alle zur Erl\u00f6sung, da\u00df solches zu seiner Zeit geprediget w\u00fcrde; "
+        },
+        {
+          "chapter": 2,
+          "verse": 7,
+          "name": "1. Timotheus 2:7",
+          "text": "dazu ich gesetzt bin ein Prediger und Apostel (ich sage die Wahrheit in Christo und l\u00fcge nicht), ein Lehrer der Heiden im Glauben und in der Wahrheit. "
+        },
+        {
+          "chapter": 2,
+          "verse": 8,
+          "name": "1. Timotheus 2:8",
+          "text": "So will ich nun, da\u00df die M\u00e4nner beten an allen Orten und aufheben heilige H\u00e4nde, ohne Zorn und Zweifel. "
+        },
+        {
+          "chapter": 2,
+          "verse": 9,
+          "name": "1. Timotheus 2:9",
+          "text": "Desselbigengleichen die Weiber, da\u00df sie in zierlichem Kleide mit Scham und Zucht sich schm\u00fccken, nicht mit Z\u00f6pfen oder Gold oder Perlen oder k\u00f6stlichem Gewand, "
+        },
+        {
+          "chapter": 2,
+          "verse": 10,
+          "name": "1. Timotheus 2:10",
+          "text": "sondern wie sich's ziemet den Weibern, die da Gottseligkeit beweisen durch gute Werke. "
+        },
+        {
+          "chapter": 2,
+          "verse": 11,
+          "name": "1. Timotheus 2:11",
+          "text": "Ein Weib lerne in der Stille mit aller Untert\u00e4nigkeit. "
+        },
+        {
+          "chapter": 2,
+          "verse": 12,
+          "name": "1. Timotheus 2:12",
+          "text": "Einem Weibe aber gestatte ich nicht, da\u00df sie lehre, auch nicht, da\u00df sie des Mannes Herr sei, sondern stille sei. "
+        },
+        {
+          "chapter": 2,
+          "verse": 13,
+          "name": "1. Timotheus 2:13",
+          "text": "Denn Adam ist am ersten gemacht, danach Eva. "
+        },
+        {
+          "chapter": 2,
+          "verse": 14,
+          "name": "1. Timotheus 2:14",
+          "text": "Und Adam ward nicht verf\u00fchret; das Weib aber ward verf\u00fchret und hat die \u00dcbertretung eingef\u00fchret. "
+        },
+        {
+          "chapter": 2,
+          "verse": 15,
+          "name": "1. Timotheus 2:15",
+          "text": "Sie wird aber selig werden durch Kinderzeugen, so sie bleiben im Glauben und in der Liebe und in der Heiligung samt der Zucht.  "
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "name": "1. Timotheus 3",
+      "verses": [
+        {
+          "chapter": 3,
+          "verse": 1,
+          "name": "1. Timotheus 3:1",
+          "text": "Das ist je gewi\u00dflich wahr, so jemand ein Bischofsamt begehret, der begehret ein k\u00f6stlich Werk. "
+        },
+        {
+          "chapter": 3,
+          "verse": 2,
+          "name": "1. Timotheus 3:2",
+          "text": "Es soll aber ein Bischof unstr\u00e4flich sein, eines Weibes Mann, n\u00fcchtern, m\u00e4\u00dfig, sittig, gastfrei, lehrhaftig, "
+        },
+        {
+          "chapter": 3,
+          "verse": 3,
+          "name": "1. Timotheus 3:3",
+          "text": "nicht ein Weins\u00e4ufer, nicht pochen, nicht unehrliche Hantierung treiben, sondern gelinde, nicht haderhaftig, nicht geizig, "
+        },
+        {
+          "chapter": 3,
+          "verse": 4,
+          "name": "1. Timotheus 3:4",
+          "text": "der seinem eigenen Hause wohl vorstehe, der gehorsame Kinder habe mit aller Ehrbarkeit "
+        },
+        {
+          "chapter": 3,
+          "verse": 5,
+          "name": "1. Timotheus 3:5",
+          "text": "(so aber jemand seinem eigenen Hause nicht wei\u00df vorzustehen, wie wird er die Gemeinde GOttes versorgen?), "
+        },
+        {
+          "chapter": 3,
+          "verse": 6,
+          "name": "1. Timotheus 3:6",
+          "text": "nicht ein Neuling, auf da\u00df er sich nicht aufblase und dem L\u00e4sterer ins Urteil falle. "
+        },
+        {
+          "chapter": 3,
+          "verse": 7,
+          "name": "1. Timotheus 3:7",
+          "text": "Er mu\u00df aber auch ein gut Zeugnis haben von denen, die drau\u00dfen sind, auf da\u00df er nicht falle dem L\u00e4sterer in die Schmach und Strick. "
+        },
+        {
+          "chapter": 3,
+          "verse": 8,
+          "name": "1. Timotheus 3:8",
+          "text": "Desselbigengleichen die Diener sollen ehrbar sein, nicht zweiz\u00fcngig, nicht Weins\u00e4ufer, nicht unehrliche Hantierung treiben "
+        },
+        {
+          "chapter": 3,
+          "verse": 9,
+          "name": "1. Timotheus 3:9",
+          "text": "die das Geheimnis des Glaubens in reinem Gewissen haben. "
+        },
+        {
+          "chapter": 3,
+          "verse": 10,
+          "name": "1. Timotheus 3:10",
+          "text": "Und dieselbigen lasse man zuvor versuchen; danach lasse man sie dienen, wenn sie unstr\u00e4flich sind. "
+        },
+        {
+          "chapter": 3,
+          "verse": 11,
+          "name": "1. Timotheus 3:11",
+          "text": "Desselbigengleichen ihre Weiber sollen ehrbar sein, nicht L\u00e4sterinnen, n\u00fcchtern, treu in allen Dingen. "
+        },
+        {
+          "chapter": 3,
+          "verse": 12,
+          "name": "1. Timotheus 3:12",
+          "text": "Die Diener la\u00df einen jeglichen sein eines Weibes Mann, die ihren Kindern wohl vorstehen und ihren eigenen H\u00e4usern. "
+        },
+        {
+          "chapter": 3,
+          "verse": 13,
+          "name": "1. Timotheus 3:13",
+          "text": "Welche aber wohl dienen, die erwerben sich selbst eine gute Stufe und eine gro\u00dfe Freudigkeit im Glauben in Christo JEsu. "
+        },
+        {
+          "chapter": 3,
+          "verse": 14,
+          "name": "1. Timotheus 3:14",
+          "text": "Solches schreibe ich dir und hoffe, aufs schierste zu dir zu kommen. "
+        },
+        {
+          "chapter": 3,
+          "verse": 15,
+          "name": "1. Timotheus 3:15",
+          "text": "So ich aber verz\u00f6ge, da\u00df du wissest, wie du wandeln sollst in dem Hause GOttes, welches ist die Gemeinde des lebendigen GOttes, ein Pfeiler und Grundfeste der Wahrheit. "
+        },
+        {
+          "chapter": 3,
+          "verse": 16,
+          "name": "1. Timotheus 3:16",
+          "text": "Und k\u00fcndlich gro\u00df ist das gottselige Geheimnis: GOtt ist offenbaret im Fleisch, gerechtfertiget im Geist, erschienen den Engeln, geprediget den Heiden, geglaubet von der Welt, aufgenommen in die Herrlichkeit.  "
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "name": "1. Timotheus 4",
+      "verses": [
+        {
+          "chapter": 4,
+          "verse": 1,
+          "name": "1. Timotheus 4:1",
+          "text": "Der Geist aber sagt deutlich, da\u00df in den letzten Zeiten werden etliche von dem Glauben abtreten und anhangen den verf\u00fchrerischen Geistern und Lehren der Teufel "
+        },
+        {
+          "chapter": 4,
+          "verse": 2,
+          "name": "1. Timotheus 4:2",
+          "text": "durch die, so in Gleisnerei L\u00fcgenredner sind und Brandmal in ihrem Gewissen haben "
+        },
+        {
+          "chapter": 4,
+          "verse": 3,
+          "name": "1. Timotheus 4:3",
+          "text": "und verbieten, ehelich zu werden und zu meiden die Speisen, die GOtt geschaffen hat, zu nehmen mit Danksagung, den Gl\u00e4ubigen und denen, die die Wahrheit erkennen. "
+        },
+        {
+          "chapter": 4,
+          "verse": 4,
+          "name": "1. Timotheus 4:4",
+          "text": "Denn alle Kreatur GOttes ist gut und nichts verwerflich, was mit Danksagung empfangen wird. "
+        },
+        {
+          "chapter": 4,
+          "verse": 5,
+          "name": "1. Timotheus 4:5",
+          "text": "Denn es wird geheiliget durch das Wort GOttes und Gebet. "
+        },
+        {
+          "chapter": 4,
+          "verse": 6,
+          "name": "1. Timotheus 4:6",
+          "text": "Wenn du den Br\u00fcdern solches vorh\u00e4ltst, so wirst du ein guter Diener JEsu Christi sein, auferzogen in den Worten des Glaubens und der guten Lehre, bei welcher du immerdar gewesen bist. "
+        },
+        {
+          "chapter": 4,
+          "verse": 7,
+          "name": "1. Timotheus 4:7",
+          "text": "Der ungeistlichen aber und altvettelischen Fabeln entschlage dich. \u00dcbe dich selbst aber an der Gottseligkeit. "
+        },
+        {
+          "chapter": 4,
+          "verse": 8,
+          "name": "1. Timotheus 4:8",
+          "text": "Denn die leibliche \u00dcbung ist wenig n\u00fctz; aber die Gottseligkeit ist zu allen Dingen n\u00fctz und hat die Verhei\u00dfung dieses und des zuk\u00fcnftigen Lebens. "
+        },
+        {
+          "chapter": 4,
+          "verse": 9,
+          "name": "1. Timotheus 4:9",
+          "text": "Das ist je gewi\u00dflich wahr und ein teuer wertes Wort. "
+        },
+        {
+          "chapter": 4,
+          "verse": 10,
+          "name": "1. Timotheus 4:10",
+          "text": "Denn dahin arbeiten wir auch und werden geschm\u00e4het, da\u00df wir auf den lebendigen GOtt gehoffet haben, welcher ist der Heiland aller Menschen, sonderlich aber der Gl\u00e4ubigen. "
+        },
+        {
+          "chapter": 4,
+          "verse": 11,
+          "name": "1. Timotheus 4:11",
+          "text": "Solches gebiete und lehre! "
+        },
+        {
+          "chapter": 4,
+          "verse": 12,
+          "name": "1. Timotheus 4:12",
+          "text": "Niemand verachte deine Jugend, sondern sei ein Vorbild den Gl\u00e4ubigen im Wort, im Wandel, in der Liebe, im Geist, im Glauben, in der Keuschheit. "
+        },
+        {
+          "chapter": 4,
+          "verse": 13,
+          "name": "1. Timotheus 4:13",
+          "text": "Halt an mit Lesen, mit Ermahnen, mit Lehren, bis ich komme! "
+        },
+        {
+          "chapter": 4,
+          "verse": 14,
+          "name": "1. Timotheus 4:14",
+          "text": "La\u00df nicht aus der Acht die Gabe, die dir gegeben ist durch die Weissagung mit Handauflegung der \u00c4ltesten. "
+        },
+        {
+          "chapter": 4,
+          "verse": 15,
+          "name": "1. Timotheus 4:15",
+          "text": "Solches warte, damit gehe um auf da\u00df dein Zunehmen in allen Dingen offenbar sei. "
+        },
+        {
+          "chapter": 4,
+          "verse": 16,
+          "name": "1. Timotheus 4:16",
+          "text": "Hab acht auf dich selbst und auf die Lehre; beharre in diesen St\u00fccken! Denn wo du solches tust, wirst du dich selbst selig machen, und die dich h\u00f6ren.  "
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "name": "1. Timotheus 5",
+      "verses": [
+        {
+          "chapter": 5,
+          "verse": 1,
+          "name": "1. Timotheus 5:1",
+          "text": "Einen Alten schilt nicht, sondern ermahne ihn als einen Vater, die Jungen als die Br\u00fcder, "
+        },
+        {
+          "chapter": 5,
+          "verse": 2,
+          "name": "1. Timotheus 5:2",
+          "text": "die alten Weiber als die M\u00fctter, die jungen als die Schwestern mit aller Keuschheit. "
+        },
+        {
+          "chapter": 5,
+          "verse": 3,
+          "name": "1. Timotheus 5:3",
+          "text": "Ehre die Witwen, welche rechte Witwen sind. "
+        },
+        {
+          "chapter": 5,
+          "verse": 4,
+          "name": "1. Timotheus 5:4",
+          "text": "So aber eine Witwe Kinder oder Neffen hat, solche la\u00df zuvor lernen ihre eigenen H\u00e4user g\u00f6ttlich regieren und den Eltern Gleiches vergelten; denn das ist wohl getan und angenehm vor GOtt. "
+        },
+        {
+          "chapter": 5,
+          "verse": 5,
+          "name": "1. Timotheus 5:5",
+          "text": "Das ist aber eine rechte Witwe, die einsam ist, die ihre Hoffnung auf GOtt stellet und bleibet am Gebet und Flehen Tag und Nacht. "
+        },
+        {
+          "chapter": 5,
+          "verse": 6,
+          "name": "1. Timotheus 5:6",
+          "text": "Welche aber in Woll\u00fcsten lebet, die ist lebendig tot. "
+        },
+        {
+          "chapter": 5,
+          "verse": 7,
+          "name": "1. Timotheus 5:7",
+          "text": "Solches gebiete, auf da\u00df sie untadelig seien. "
+        },
+        {
+          "chapter": 5,
+          "verse": 8,
+          "name": "1. Timotheus 5:8",
+          "text": "So aber jemand die Seinen, sonderlich seine Hausgenossen, nicht versorget, der hat den Glauben verleugnet und ist \u00e4rger denn ein Heide. "
+        },
+        {
+          "chapter": 5,
+          "verse": 9,
+          "name": "1. Timotheus 5:9",
+          "text": "La\u00df keine Witwe erw\u00e4hlet werden unter sechzig Jahren, und die da gewesen sei eines Mannes Weib, "
+        },
+        {
+          "chapter": 5,
+          "verse": 10,
+          "name": "1. Timotheus 5:10",
+          "text": "und die ein Zeugnis habe guter Werke, so sie Kinder aufgezogen hat, so sie gastfrei gewesen ist, so sie der Heiligen F\u00fc\u00dfe gewaschen hat, so sie den Tr\u00fcbseligen Handreichung getan hat, so sie allem guten Werk nachkommen ist. "
+        },
+        {
+          "chapter": 5,
+          "verse": 11,
+          "name": "1. Timotheus 5:11",
+          "text": "Der jungen Witwen aber entschlage dich; denn wenn sie geil worden sind wider Christum, so wollen sie freien "
+        },
+        {
+          "chapter": 5,
+          "verse": 12,
+          "name": "1. Timotheus 5:12",
+          "text": "und haben ihr Urteil, da\u00df sie den ersten Glauben gebrochen haben. "
+        },
+        {
+          "chapter": 5,
+          "verse": 13,
+          "name": "1. Timotheus 5:13",
+          "text": "Daneben sind sie faul und lernen umlaufen durch die H\u00e4user; nicht allein aber sind sie faul, sondern auch schw\u00e4tzig und vorwitzig und reden, was nicht sein soll. "
+        },
+        {
+          "chapter": 5,
+          "verse": 14,
+          "name": "1. Timotheus 5:14",
+          "text": "So will ich nun, da\u00df die jungen Witwen freien, Kinder zeugen, haushalten, dem Widersacher keine Ursache geben zu schelten. "
+        },
+        {
+          "chapter": 5,
+          "verse": 15,
+          "name": "1. Timotheus 5:15",
+          "text": "Denn es sind schon etliche umgewandt dem Satan nach. "
+        },
+        {
+          "chapter": 5,
+          "verse": 16,
+          "name": "1. Timotheus 5:16",
+          "text": "So aber ein Gl\u00e4ubiger oder Gl\u00e4ubigin Witwen hat, der versorge dieselbigen und lasse die Gemeinde nicht beschweret werden, auf da\u00df die, so rechte Witwen sind, m\u00f6gen genug haben. "
+        },
+        {
+          "chapter": 5,
+          "verse": 17,
+          "name": "1. Timotheus 5:17",
+          "text": "Die \u00c4ltesten, die wohl vorstehen, die halte man zwiefacher Ehre wert, sonderlich die da arbeiten im Wort und in der Lehre. "
+        },
+        {
+          "chapter": 5,
+          "verse": 18,
+          "name": "1. Timotheus 5:18",
+          "text": "Denn es spricht die Schrift: Du sollst nicht dem Ochsen das Maul verbinden, der da drischt, und: Ein Arbeiter ist seines Lohnes wert. "
+        },
+        {
+          "chapter": 5,
+          "verse": 19,
+          "name": "1. Timotheus 5:19",
+          "text": "Wider einen \u00c4ltesten nimm keine Klage auf au\u00dfer zweien oder dreien Zeugen. "
+        },
+        {
+          "chapter": 5,
+          "verse": 20,
+          "name": "1. Timotheus 5:20",
+          "text": "Die da s\u00fcndigen, die strafe vor allen, auf da\u00df sich auch die andern f\u00fcrchten. "
+        },
+        {
+          "chapter": 5,
+          "verse": 21,
+          "name": "1. Timotheus 5:21",
+          "text": "Ich bezeuge vor GOtt und dem HErrn JEsu Christo und den auserw\u00e4hlten Engeln, da\u00df du solches haltest ohne eigen Gutd\u00fcnken und nichts tuest nach Gunst. "
+        },
+        {
+          "chapter": 5,
+          "verse": 22,
+          "name": "1. Timotheus 5:22",
+          "text": "Die H\u00e4nde lege niemand bald auf; mache dich auch nicht teilhaftig fremder S\u00fcnden. Halte dich selber keusch! "
+        },
+        {
+          "chapter": 5,
+          "verse": 23,
+          "name": "1. Timotheus 5:23",
+          "text": "Trinke nicht mehr Wasser, sondern brauche ein wenig Wein um deines Magens willen, und da\u00df du oft krank bist. "
+        },
+        {
+          "chapter": 5,
+          "verse": 24,
+          "name": "1. Timotheus 5:24",
+          "text": "Etlicher Menschen S\u00fcnden sind offenbar, da\u00df man sie vorhin richten kann; etlicher aber werden hernach offenbar. "
+        },
+        {
+          "chapter": 5,
+          "verse": 25,
+          "name": "1. Timotheus 5:25",
+          "text": "Desselbigengleichen auch etlicher gute Werkes sind zuvor offenbar; und die andern bleiben auch nicht verborgen.  "
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "name": "1. Timotheus 6",
+      "verses": [
+        {
+          "chapter": 6,
+          "verse": 1,
+          "name": "1. Timotheus 6:1",
+          "text": "Die Knechte, so unter dem Joch sind, sollen ihre Herren aller Ehren wert halten, auf da\u00df nicht der Name GOttes und die Lehre verl\u00e4stert werde. "
+        },
+        {
+          "chapter": 6,
+          "verse": 2,
+          "name": "1. Timotheus 6:2",
+          "text": "Welche aber gl\u00e4ubige Herren haben, sollen dieselbigen nicht verachten (mit dem Schein), da\u00df sie Br\u00fcder sind, sondern sollen vielmehr dienstbar sein, dieweil sie gl\u00e4ubig und geliebt und der Wohltat teilhaftig sind. Solches lehre und ermahne! "
+        },
+        {
+          "chapter": 6,
+          "verse": 3,
+          "name": "1. Timotheus 6:3",
+          "text": "So jemand anders lehret und bleibet nicht bei den heilsamen Worten unsers HErrn JEsu Christi und bei der Lehre von der Gottseligkeit, "
+        },
+        {
+          "chapter": 6,
+          "verse": 4,
+          "name": "1. Timotheus 6:4",
+          "text": "der ist verd\u00fcstert und wei\u00df nichts, sondern ist seuchtig in Fragen und Wortkriegen, aus welchen entspringet Neid, Hader, L\u00e4sterung, b\u00f6ser Argwohn, "
+        },
+        {
+          "chapter": 6,
+          "verse": 5,
+          "name": "1. Timotheus 6:5",
+          "text": "Schulgez\u00e4nke solcher Menschen, die zerr\u00fcttete Sinne haben und der Wahrheit beraubt sind, die da meinen, Gottseligkeit sei ein Gewerbe. Tue dich von solchen! "
+        },
+        {
+          "chapter": 6,
+          "verse": 6,
+          "name": "1. Timotheus 6:6",
+          "text": "Es ist aber ein gro\u00dfer Gewinn, wer gottselig ist und l\u00e4sset sich gen\u00fcgen. "
+        },
+        {
+          "chapter": 6,
+          "verse": 7,
+          "name": "1. Timotheus 6:7",
+          "text": "Denn wir haben nichts in die Welt gebracht, darum offenbar ist, wir werden auch nichts hinausbringen. "
+        },
+        {
+          "chapter": 6,
+          "verse": 8,
+          "name": "1. Timotheus 6:8",
+          "text": "Wenn wir aber Nahrung und Kleider haben, so lasset uns begn\u00fcgen. "
+        },
+        {
+          "chapter": 6,
+          "verse": 9,
+          "name": "1. Timotheus 6:9",
+          "text": "Denn die da reich werden wollen, die fallen in Versuchung und Stricke und viel t\u00f6richter und sch\u00e4dlicher L\u00fcste, welche versenken die Menschen ins Verderben und Verdammnis. "
+        },
+        {
+          "chapter": 6,
+          "verse": 10,
+          "name": "1. Timotheus 6:10",
+          "text": "Denn Geiz ist eine Wurzel alles \u00dcbels, welches hat etliche gel\u00fcstet, und sind vom Glauben irregegangen und machen sich selbst viel Schmerzen, "
+        },
+        {
+          "chapter": 6,
+          "verse": 11,
+          "name": "1. Timotheus 6:11",
+          "text": "Aber du, Gottesmensch, flieh solches! Jage aber nach der Gerechtigkeit, der Gottseligkeit, dem Glauben, der Liebe, der Geduld, der Sanftmut. "
+        },
+        {
+          "chapter": 6,
+          "verse": 12,
+          "name": "1. Timotheus 6:12",
+          "text": "K\u00e4mpfe den guten Kampf des Glaubens; ergreife das ewige Leben, dazu du auch berufen bist und bekannt hast ein gut Bekenntnis vor vielen Zeugen. "
+        },
+        {
+          "chapter": 6,
+          "verse": 13,
+          "name": "1. Timotheus 6:13",
+          "text": "Ich gebiete dir vor GOtt, der alle Dinge lebendig macht, und vor Christo JEsu, der unter Pontius Pilatus bezeuget hat ein gut Bekenntnis, "
+        },
+        {
+          "chapter": 6,
+          "verse": 14,
+          "name": "1. Timotheus 6:14",
+          "text": "da\u00df du haltest das Gebot ohne Flecken, untadelig, bis auf die Erscheinung unsers HErrn JEsu Christi, "
+        },
+        {
+          "chapter": 6,
+          "verse": 15,
+          "name": "1. Timotheus 6:15",
+          "text": "welche wird zeigen zu seiner Zeit der Selige und allein Gewaltige, der K\u00f6nig aller K\u00f6nige, und HErr aller Herren, "
+        },
+        {
+          "chapter": 6,
+          "verse": 16,
+          "name": "1. Timotheus 6:16",
+          "text": "der allein Unsterblichkeit hat; der da wohnet in einem Licht, da niemand zukommen kann; welchen kein Mensch gesehen hat noch sehen kann: dem sei Ehre und ewiges Reich! Amen. "
+        },
+        {
+          "chapter": 6,
+          "verse": 17,
+          "name": "1. Timotheus 6:17",
+          "text": "Den Reichen von dieser Welt gebeut, da\u00df sie nicht stolz seien, auch nicht hoffen auf den ungewissen Reichtum, sondern auf den lebendigen GOtt, der uns dar gibt reichlich, allerlei zu genie\u00dfen, "
+        },
+        {
+          "chapter": 6,
+          "verse": 18,
+          "name": "1. Timotheus 6:18",
+          "text": "da\u00df sie Gutes tun, reich werden an guten Werken, gerne geben, behilflich seien, "
+        },
+        {
+          "chapter": 6,
+          "verse": 19,
+          "name": "1. Timotheus 6:19",
+          "text": "Sch\u00e4tze sammeln, sich selbst einen guten Grund aufs Zuk\u00fcnftige, da\u00df sie ergreifen das ewige Leben. "
+        },
+        {
+          "chapter": 6,
+          "verse": 20,
+          "name": "1. Timotheus 6:20",
+          "text": "O Timotheus, bewahre, was dir vertrauet ist, und meide die ungeistlichen losen Geschw\u00e4tze und das Gez\u00e4nke der falschber\u00fchmten Kunst, "
+        },
+        {
+          "chapter": 6,
+          "verse": 21,
+          "name": "1. Timotheus 6:21",
+          "text": "welche etliche vorgeben und fehlen des Glaubens. Die Gnade sei mir dir! Amen.  Geschrieben von Laodicea, die da ist eine Hauptstadt des Landes Phrygia Pacatina.  "
+        }
+      ]
+    }
+  ]
+}

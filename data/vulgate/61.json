@@ -1,0 +1,396 @@
+{
+  "translation": "Vulgata Clementina",
+  "abbreviation": "vulgate",
+  "lang": "la",
+  "language": "Latin",
+  "direction": "LTR",
+  "encoding": "UTF-8",
+  "nr": 61,
+  "name": "II Petri",
+  "chapters": [
+    {
+      "chapter": 1,
+      "name": "II Petri 1",
+      "verses": [
+        {
+          "chapter": 1,
+          "verse": 1,
+          "name": "II Petri 1:1",
+          "text": "Simon Petrus, servus et apostolus Jesu Christi, iis qui co\u00e6qualem nobiscum sortiti sunt fidem in justitia Dei nostri, et Salvatoris Jesu Christi. "
+        },
+        {
+          "chapter": 1,
+          "verse": 2,
+          "name": "II Petri 1:2",
+          "text": "Gratia vobis, et pax adimpleatur in cognitione Dei, et Christi Jesu Domini nostri : "
+        },
+        {
+          "chapter": 1,
+          "verse": 3,
+          "name": "II Petri 1:3",
+          "text": "Quomodo omnia nobis divin\u00e6 virtutis su\u00e6, qu\u00e6 ad vitam et pietatem donata sunt, per cognitionem ejus, qui vocavit nos propria gloria, et virtute, "
+        },
+        {
+          "chapter": 1,
+          "verse": 4,
+          "name": "II Petri 1:4",
+          "text": "per quem maxima, et pretiosa nobis promissa donavit : ut per h\u00e6c efficiamini divin\u00e6 consortes natur\u00e6 : fugientes ejus, qu\u00e6 in mundo est, concupiscenti\u00e6 corruptionem.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 5,
+          "name": "II Petri 1:5",
+          "text": " Vos autem curam omnem subinferentes, ministrate in fide vestra virtutem, in virtute autem scientiam, "
+        },
+        {
+          "chapter": 1,
+          "verse": 6,
+          "name": "II Petri 1:6",
+          "text": "in scientia autem abstinentiam, in abstinentia autem patientiam, in patientia autem pietatem, "
+        },
+        {
+          "chapter": 1,
+          "verse": 7,
+          "name": "II Petri 1:7",
+          "text": "in pietate autem amorem fraternitatis, in amore autem fraternitatis caritatem. "
+        },
+        {
+          "chapter": 1,
+          "verse": 8,
+          "name": "II Petri 1:8",
+          "text": "H\u00e6c enim si vobiscum adsint, et superent, non vacuos nec sine fructu vos constituent in Domini nostri Jesu Christi cognitione. "
+        },
+        {
+          "chapter": 1,
+          "verse": 9,
+          "name": "II Petri 1:9",
+          "text": "Cui enim non pr\u00e6sto sunt h\u00e6c, c\u00e6cus est, et manu tentans, oblivionem accipiens purgationis veterum suorum delictorum. "
+        },
+        {
+          "chapter": 1,
+          "verse": 10,
+          "name": "II Petri 1:10",
+          "text": "Quapropter fratres, magis satagite ut per bona opera certam vestram vocationem, et electionem faciatis : h\u00e6c enim facientes, non peccabitis aliquando. "
+        },
+        {
+          "chapter": 1,
+          "verse": 11,
+          "name": "II Petri 1:11",
+          "text": "Sic enim abundanter ministrabitur vobis introitus in \u00e6ternum regnum Domini nostri et Salvatoris Jesu Christi.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 12,
+          "name": "II Petri 1:12",
+          "text": " Propter quod incipiam vos semper commonere de his : et quidem scientes et confirmatos vos in pr\u00e6senti veritate. "
+        },
+        {
+          "chapter": 1,
+          "verse": 13,
+          "name": "II Petri 1:13",
+          "text": "Justum autem arbitror quamdiu sum in hoc tabernaculo, suscitare vos in commonitione : "
+        },
+        {
+          "chapter": 1,
+          "verse": 14,
+          "name": "II Petri 1:14",
+          "text": "certus quod velox est depositio tabernaculi mei secundum quod et Dominus noster Jesus Christus significavit mihi. "
+        },
+        {
+          "chapter": 1,
+          "verse": 15,
+          "name": "II Petri 1:15",
+          "text": "Dabo autem operam et frequenter habere vos post obitum meum, ut horum memoriam faciatis.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 16,
+          "name": "II Petri 1:16",
+          "text": " Non enim doctas fabulas secuti notam fecimus vobis Domini nostri Jesu Christi virtutem et pr\u00e6sentiam : sed speculatores facti illius magnitudinis. "
+        },
+        {
+          "chapter": 1,
+          "verse": 17,
+          "name": "II Petri 1:17",
+          "text": "Accipiens enim a Deo Patre honorem et gloriam, voce delapsa ad eum hujuscemodi a magnifica gloria : Hic est Filius meus dilectus, in quo mihi complacui, ipsum audite. "
+        },
+        {
+          "chapter": 1,
+          "verse": 18,
+          "name": "II Petri 1:18",
+          "text": "Et hanc vocem nos audivimus de c\u00e6lo allatam, cum essemus cum ipso in monte sancto. "
+        },
+        {
+          "chapter": 1,
+          "verse": 19,
+          "name": "II Petri 1:19",
+          "text": "Et habemus firmiorem propheticum sermonem : cui benefacitis attendentes quasi lucern\u00e6 lucenti in caliginoso loco donec dies elucescat, et lucifer oriatur in cordibus vestris : "
+        },
+        {
+          "chapter": 1,
+          "verse": 20,
+          "name": "II Petri 1:20",
+          "text": "hoc primum intelligentes quod omnis prophetia Scriptur\u00e6 propria interpretatione non fit. "
+        },
+        {
+          "chapter": 1,
+          "verse": 21,
+          "name": "II Petri 1:21",
+          "text": "Non enim voluntate humana allata est aliquando prophetia : sed Spiritu Sancto inspirati, locuti sunt sancti Dei homines.   "
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "name": "II Petri 2",
+      "verses": [
+        {
+          "chapter": 2,
+          "verse": 1,
+          "name": "II Petri 2:1",
+          "text": "Fuerunt vero et pseudoprophet\u00e6 in populo, sicut et in vobis erunt magistri mendaces, qui introducent sectas perditionis : et eum qui emit eos, Dominum negant, superducentes sibi celerem perditionem. "
+        },
+        {
+          "chapter": 2,
+          "verse": 2,
+          "name": "II Petri 2:2",
+          "text": "Et multi sequentur eorum luxurias, per quos via veritatis blasphemabitur : "
+        },
+        {
+          "chapter": 2,
+          "verse": 3,
+          "name": "II Petri 2:3",
+          "text": "et in avaritia fictis verbis de vobis negotiabuntur : quibus judicium jam olim non cessat : et perditio eorum non dormitat. "
+        },
+        {
+          "chapter": 2,
+          "verse": 4,
+          "name": "II Petri 2:4",
+          "text": "Si enim Deus angelis peccantibus non pepercit, sed rudentibus inferni detractos in tartarum tradidit cruciandos, in judicium reservari. "
+        },
+        {
+          "chapter": 2,
+          "verse": 5,
+          "name": "II Petri 2:5",
+          "text": "Et originali mundo non pepercit, sed octavum No\u00eb justiti\u00e6 pr\u00e6conem custodivit, diluvium mundo impiorum inducens. "
+        },
+        {
+          "chapter": 2,
+          "verse": 6,
+          "name": "II Petri 2:6",
+          "text": "Et civitates Sodomorum et Gomorrh\u00e6orum in cinerem redigens, eversione damnavit : exemplum eorum, qui impie acturi sunt, ponens : "
+        },
+        {
+          "chapter": 2,
+          "verse": 7,
+          "name": "II Petri 2:7",
+          "text": "et justum Lot oppressum a nefandorum injuria, ac luxuriosa conversatione eripuit : "
+        },
+        {
+          "chapter": 2,
+          "verse": 8,
+          "name": "II Petri 2:8",
+          "text": "aspectu enim, et auditu justus erat : habitans apud eos, qui de die in diem animam justam iniquis operibus cruciabant. "
+        },
+        {
+          "chapter": 2,
+          "verse": 9,
+          "name": "II Petri 2:9",
+          "text": "Novit Dominus pios de tentatione eripere : iniquos vero in diem judicii reservare cruciandos.  "
+        },
+        {
+          "chapter": 2,
+          "verse": 10,
+          "name": "II Petri 2:10",
+          "text": " Magis autem eos, qui post carnem in concupiscentia immunditi\u00e6 ambulant, dominationemque contemnunt, audaces, sibi placentes, sectas non metuunt introducere blasphemantes : "
+        },
+        {
+          "chapter": 2,
+          "verse": 11,
+          "name": "II Petri 2:11",
+          "text": "ubi angeli fortitudine, et virtute cum sint majores, non portant adversum se execrabile judicium. "
+        },
+        {
+          "chapter": 2,
+          "verse": 12,
+          "name": "II Petri 2:12",
+          "text": "Hi vero velut irrationabilia pecora, naturaliter in captionem, et in perniciem in his qu\u00e6 ignorant blasphemantes in corruptione sua peribunt, "
+        },
+        {
+          "chapter": 2,
+          "verse": 13,
+          "name": "II Petri 2:13",
+          "text": "percipientes mercedem injustiti\u00e6, voluptatem existimantes diei delicias : coinquinationes, et macul\u00e6 deliciis affluentes, in conviviis suis luxuriantes vobiscum, "
+        },
+        {
+          "chapter": 2,
+          "verse": 14,
+          "name": "II Petri 2:14",
+          "text": "oculos habentes plenos adulterii, et incessabilis delicti. Pellicientes animas instabiles, cor exercitatum avaritia habentes, maledictionis filii : "
+        },
+        {
+          "chapter": 2,
+          "verse": 15,
+          "name": "II Petri 2:15",
+          "text": "derelinquentes rectam viam erraverunt, secuti viam Balaam ex Bosor, qui mercedem iniquitatis amavit : "
+        },
+        {
+          "chapter": 2,
+          "verse": 16,
+          "name": "II Petri 2:16",
+          "text": "correptionem vero habuit su\u00e6 vesani\u00e6 : subjugale mutum animal, hominis voce loquens, prohibuit prophet\u00e6 insipientiam. "
+        },
+        {
+          "chapter": 2,
+          "verse": 17,
+          "name": "II Petri 2:17",
+          "text": "Hi sunt fontes sine aqua, et nebul\u00e6 turbinibus exagitat\u00e6, quibus caligo tenebrarum reservatur. "
+        },
+        {
+          "chapter": 2,
+          "verse": 18,
+          "name": "II Petri 2:18",
+          "text": "Superba enim vanitatis loquentes, pelliciunt in desideriis carnis luxuri\u00e6 eos, qui paululum effugiunt, qui in errore conversantur : "
+        },
+        {
+          "chapter": 2,
+          "verse": 19,
+          "name": "II Petri 2:19",
+          "text": "libertatem illis promittentes, cum ipsi servi sint corruptionem : a quo enim quis superatus est, hujus et servus est. "
+        },
+        {
+          "chapter": 2,
+          "verse": 20,
+          "name": "II Petri 2:20",
+          "text": "Si enim refugientes coinquinationes mundi in cognitione Domini nostri, et Salvatoris Jesu Christi, his rursus implicati superantur : facta sunt eis posteriora deteriora prioribus. "
+        },
+        {
+          "chapter": 2,
+          "verse": 21,
+          "name": "II Petri 2:21",
+          "text": "Melius enim erat illis non cognoscere viam justiti\u00e6, quam post agnitionem, retrorsum converti ab eo, quod illis traditum est, sancto mandato. "
+        },
+        {
+          "chapter": 2,
+          "verse": 22,
+          "name": "II Petri 2:22",
+          "text": "Contigit enim eis illud veri proverbii : Canis reversus ad suum vomitum : et, Sus lota in volutabro luti.   "
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "name": "II Petri 3",
+      "verses": [
+        {
+          "chapter": 3,
+          "verse": 1,
+          "name": "II Petri 3:1",
+          "text": "Hanc ecce vobis, carissimi, secundam scribo epistolam, in quibus vestram excito in commonitione sinceram mentem : "
+        },
+        {
+          "chapter": 3,
+          "verse": 2,
+          "name": "II Petri 3:2",
+          "text": "ut memores sitis eorum, qu\u00e6 pr\u00e6dixi, verborum, a sanctis prophetis et apostolorum vestrorum, pr\u00e6ceptorum Domini et Salvatoris. "
+        },
+        {
+          "chapter": 3,
+          "verse": 3,
+          "name": "II Petri 3:3",
+          "text": "Hoc primum scientes, quod venient in novissimis diebus in deceptione illusores, juxta proprias concupiscentias ambulantes, "
+        },
+        {
+          "chapter": 3,
+          "verse": 4,
+          "name": "II Petri 3:4",
+          "text": "dicentes : Ubi est promissio, aut adventus ejus ? ex quo enim patres dormierunt, omnia sic perseverant ab initio creatur\u00e6. "
+        },
+        {
+          "chapter": 3,
+          "verse": 5,
+          "name": "II Petri 3:5",
+          "text": "Latet enim eos hoc volentes, quod c\u00e6li erant prius, et terra de aqua, et per aquam consistens Dei verbo : "
+        },
+        {
+          "chapter": 3,
+          "verse": 6,
+          "name": "II Petri 3:6",
+          "text": "per qu\u00e6, ille tunc mundus aqua inundatus, periit. "
+        },
+        {
+          "chapter": 3,
+          "verse": 7,
+          "name": "II Petri 3:7",
+          "text": "C\u00e6li autem, qui nunc sunt, et terra eodem verbo repositi sunt, igni reservati in diem judicii, et perditionis impiorum hominum. "
+        },
+        {
+          "chapter": 3,
+          "verse": 8,
+          "name": "II Petri 3:8",
+          "text": "Unum vero hoc non lateat vos, carissimi, quia unus dies apud Dominum sicut mille anni, et mille anni sicut dies unus. "
+        },
+        {
+          "chapter": 3,
+          "verse": 9,
+          "name": "II Petri 3:9",
+          "text": "Non tardat Dominus promissionem suam, sicut quidam existimant : sed patienter agit propter vos, nolens aliquos perire, sed omnes ad p\u0153nitentiam reverti. "
+        },
+        {
+          "chapter": 3,
+          "verse": 10,
+          "name": "II Petri 3:10",
+          "text": "Adveniet autem dies Domini ut fur : in quo c\u00e6li magno impetu transient, elementa vero calore solventur, terra autem et qu\u00e6 in ipsa sunt opera, exurentur.  "
+        },
+        {
+          "chapter": 3,
+          "verse": 11,
+          "name": "II Petri 3:11",
+          "text": " Cum igitur h\u00e6c omnia dissolvenda sunt, quales oportet vos esse in sanctis conversationibus, et pietatibus, "
+        },
+        {
+          "chapter": 3,
+          "verse": 12,
+          "name": "II Petri 3:12",
+          "text": "exspectantes, et properantes in adventum diei Domini, per quem c\u00e6li ardentes solventur, et elementa ignis ardore tabescent ? "
+        },
+        {
+          "chapter": 3,
+          "verse": 13,
+          "name": "II Petri 3:13",
+          "text": "Novos vero c\u00e6los, et novam terram secundum promissa ipsius exspectamus, in quibus justitia habitat. "
+        },
+        {
+          "chapter": 3,
+          "verse": 14,
+          "name": "II Petri 3:14",
+          "text": "Propter quod, carissimi, h\u00e6c exspectantes, satagite immaculati, et inviolati ei inveniri in pace : "
+        },
+        {
+          "chapter": 3,
+          "verse": 15,
+          "name": "II Petri 3:15",
+          "text": "et Domini nostri longanimitatem, salutem arbitremini : sicut et carissimus frater noster Paulus secundum datam sibi sapientiam scripsit vobis, "
+        },
+        {
+          "chapter": 3,
+          "verse": 16,
+          "name": "II Petri 3:16",
+          "text": "sicut et omnibus epistolis, loquens in eis de his in quibus sunt qu\u00e6dam difficilia intellectu, qu\u00e6 indocti et instabiles depravant, sicut et ceteras Scripturas, ad suam ipsorum perditionem.  "
+        },
+        {
+          "chapter": 3,
+          "verse": 17,
+          "name": "II Petri 3:17",
+          "text": " Vos igitur fratres, pr\u00e6scientes custodite, ne insipientium errore traducti excidatis a propria firmitate : "
+        },
+        {
+          "chapter": 3,
+          "verse": 18,
+          "name": "II Petri 3:18",
+          "text": "crescite vero in gratia, et in cognitione Domini nostri, et Salvatoris Jesu Christi. Ipsi gloria et nunc, et in diem \u00e6ternitatis. Amen.    "
+        }
+      ]
+    }
+  ]
+}

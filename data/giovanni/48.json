@@ -1,0 +1,942 @@
+{
+  "translation": "Giovanni Diodati Bible (1649)",
+  "abbreviation": "giovanni",
+  "lang": "it",
+  "language": "Italian",
+  "direction": "LTR",
+  "encoding": "UTF-8",
+  "nr": 48,
+  "name": "Galati",
+  "chapters": [
+    {
+      "chapter": 1,
+      "name": "Galati 1",
+      "verses": [
+        {
+          "chapter": 1,
+          "verse": 1,
+          "name": "Galati 1:1",
+          "text": "PAOLO apostolo non dagli uomini, n\u00e8 per alcun uomo, ma per Ges\u00f9 Cristo, e Iddio Padre, che l\u2019ha suscitato da\u2019 morti, "
+        },
+        {
+          "chapter": 1,
+          "verse": 2,
+          "name": "Galati 1:2",
+          "text": "e tutti i fratelli, che sono meco, alle chiese della Galazia. "
+        },
+        {
+          "chapter": 1,
+          "verse": 3,
+          "name": "Galati 1:3",
+          "text": "Grazia a voi, e pace, da Dio Padre, e dal Signor nostro Ges\u00f9 Cristo. "
+        },
+        {
+          "chapter": 1,
+          "verse": 4,
+          "name": "Galati 1:4",
+          "text": "Il quale ha dato s\u00e8 stesso per i nostri peccati, per ritrarci dal presente malvagio secolo, secondo la volont\u00e0 di Dio, nostro Padre. "
+        },
+        {
+          "chapter": 1,
+          "verse": 5,
+          "name": "Galati 1:5",
+          "text": "Al quale sia la gloria ne\u2019 secoli de\u2019 secoli. Amen. "
+        },
+        {
+          "chapter": 1,
+          "verse": 6,
+          "name": "Galati 1:6",
+          "text": "IO mi maraviglio che, s\u00ec tosto, da Cristo che vi ha chiamati in grazia, voi siate trasportati ad un altro evangelo. "
+        },
+        {
+          "chapter": 1,
+          "verse": 7,
+          "name": "Galati 1:7",
+          "text": "Non che ce ne sia un altro; ma vi sono alcuni che vi turbano, e vogliono pervertir l\u2019evangelo di Cristo. "
+        },
+        {
+          "chapter": 1,
+          "verse": 8,
+          "name": "Galati 1:8",
+          "text": "Ma, quand\u2019anche noi, od un angelo del cielo, vi evangelizzassimo oltre a ci\u00f2 che vi abbiamo evangelizzato, sia anatema. "
+        },
+        {
+          "chapter": 1,
+          "verse": 9,
+          "name": "Galati 1:9",
+          "text": "Come gi\u00e0 abbiam detto, da capo ancora dico al presente: Se alcuno vi evangelizza oltre a ci\u00f2 che avete ricevuto, sia anatema. "
+        },
+        {
+          "chapter": 1,
+          "verse": 10,
+          "name": "Galati 1:10",
+          "text": "Perciocch\u00e8, induco io ora a credere agli uomini, ovvero a Dio? o cerco io di compiacere agli uomini? poich\u00e8, se compiacessi ancora agli uomini, io non sarei servitor di Cristo. "
+        },
+        {
+          "chapter": 1,
+          "verse": 11,
+          "name": "Galati 1:11",
+          "text": "Ora, fratelli, io vi fo assapere, che l\u2019evangelo, che \u00e8 stato da me evangelizzato, non \u00e8 secondo l\u2019uomo. "
+        },
+        {
+          "chapter": 1,
+          "verse": 12,
+          "name": "Galati 1:12",
+          "text": "Perciocch\u00e8 ancora io non l\u2019ho ricevuto, n\u00e8 imparato da alcun uomo; ma per la rivelazione di Ges\u00f9 Cristo. "
+        },
+        {
+          "chapter": 1,
+          "verse": 13,
+          "name": "Galati 1:13",
+          "text": "Imperocch\u00e8 voi avete udita qual fu gi\u00e0 la mia condotta nel Giudaesimo: come io perseguiva a tutto potere la chiesa di Dio, e la disertava. "
+        },
+        {
+          "chapter": 1,
+          "verse": 14,
+          "name": "Galati 1:14",
+          "text": "Ed avanzava nel Giudaesimo, sopra molti di pari et\u00e0 nella mia nazione, essendo stremamente zelante delle tradizioni dei miei padri. "
+        },
+        {
+          "chapter": 1,
+          "verse": 15,
+          "name": "Galati 1:15",
+          "text": "Ma, quando piacque a Dio il qual mi ha appartato fin dal seno di mia madre, e mi ha chiamato per la sua grazia, "
+        },
+        {
+          "chapter": 1,
+          "verse": 16,
+          "name": "Galati 1:16",
+          "text": "di rivelare in me il suo Figliuolo, acciocch\u00e8 io l\u2019evangelizzassi fra i Gentili; subito, senza conferir pi\u00f9 innanzi con carne, e sangue; "
+        },
+        {
+          "chapter": 1,
+          "verse": 17,
+          "name": "Galati 1:17",
+          "text": "anzi, senza salire in Gerusalemme a quelli ch\u2019erano stati apostoli davanti a me, me ne andai in Arabia, e di nuovo ritornai in Damasco. "
+        },
+        {
+          "chapter": 1,
+          "verse": 18,
+          "name": "Galati 1:18",
+          "text": "Poi, in capo a tre anni, salii in Gerusalemme, per visitar Pietro; e dimorai appresso di lui quindici giorni. "
+        },
+        {
+          "chapter": 1,
+          "verse": 19,
+          "name": "Galati 1:19",
+          "text": "E non vidi alcun altro degli apostoli, se non Giacomo, fratello del Signore. "
+        },
+        {
+          "chapter": 1,
+          "verse": 20,
+          "name": "Galati 1:20",
+          "text": "Ora, quant\u2019\u00e8 alle cose che io vi scrivo, ecco, nel cospetto di Dio, io non mento. "
+        },
+        {
+          "chapter": 1,
+          "verse": 21,
+          "name": "Galati 1:21",
+          "text": "Poi venni nelle contrade della Siria, e della Cilicia. "
+        },
+        {
+          "chapter": 1,
+          "verse": 22,
+          "name": "Galati 1:22",
+          "text": "Or io era sconosciuto di faccia alle chiese della Giudea, che sono in Cristo; "
+        },
+        {
+          "chapter": 1,
+          "verse": 23,
+          "name": "Galati 1:23",
+          "text": "ma solo aveano udito: Colui, che gi\u00e0 ci perseguiva, ora evangelizza la fede, la quale egli gi\u00e0 disertava. "
+        },
+        {
+          "chapter": 1,
+          "verse": 24,
+          "name": "Galati 1:24",
+          "text": "E glorificavano Iddio in me.  "
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "name": "Galati 2",
+      "verses": [
+        {
+          "chapter": 2,
+          "verse": 1,
+          "name": "Galati 2:1",
+          "text": "Poi, in capo a quattordici anni, io salii di nuovo in Gerusalemme, con Barnaba, avendo preso meco ancora Tito. "
+        },
+        {
+          "chapter": 2,
+          "verse": 2,
+          "name": "Galati 2:2",
+          "text": "Or vi salii per rivelazione; e narrai a que\u2019 di Gerusalemme l\u2019evangelo che io predico fra i Gentili; e in particolare, a coloro che sono in maggiore stima; acciocch\u00e8 in alcuna maniera io non corressi, o non fossi corso in vano. "
+        },
+        {
+          "chapter": 2,
+          "verse": 3,
+          "name": "Galati 2:3",
+          "text": "Ma, non pur Tito, ch\u2019era meco, essendo Greco, fu costretto d\u2019essere circonciso. "
+        },
+        {
+          "chapter": 2,
+          "verse": 4,
+          "name": "Galati 2:4",
+          "text": "E ci\u00f2, per i falsi fratelli, intromessi sotto mano, i quali erano sottentrati per ispiar la nostra libert\u00e0, che noi abbiamo in Cristo Ges\u00f9, affin di metterci in servit\u00f9. "
+        },
+        {
+          "chapter": 2,
+          "verse": 5,
+          "name": "Galati 2:5",
+          "text": "A\u2019 quali non cedemmo per soggezione pur un momento; acciocch\u00e8 la verit\u00e0 dell\u2019evangelo dimorasse ferma fra voi. "
+        },
+        {
+          "chapter": 2,
+          "verse": 6,
+          "name": "Galati 2:6",
+          "text": "Ma non ricevei nulla da coloro che son reputati essere qualche cosa; quali gi\u00e0 sieno stati niente m\u2019importa; Iddio non ha riguardo alla qualit\u00e0 d\u2019alcun uomo; perciocch\u00e8 quelli che sono in maggiore stima non mi sopraggiunsero nulla. "
+        },
+        {
+          "chapter": 2,
+          "verse": 7,
+          "name": "Galati 2:7",
+          "text": "Anzi, in contrario, avendo veduto che m\u2019era stato commesso l\u2019evangelo dell\u2019incirconcisione, come a Pietro quel della circoncisione "
+        },
+        {
+          "chapter": 2,
+          "verse": 8,
+          "name": "Galati 2:8",
+          "text": "perciocch\u00e8 colui che avea potentemente operato in Pietro per l\u2019apostolato della circoncisione, avea eziandio potentemente operato in me inverso i Gentili, "
+        },
+        {
+          "chapter": 2,
+          "verse": 9,
+          "name": "Galati 2:9",
+          "text": "e Giacomo, e Cefa, e Giovanni, che son reputati esser colonne, avendo conosciuta la grazia che m\u2019era stata data, diedero a me, ed a Barnaba, la mano di societ\u00e0; acciocch\u00e8 noi andassimo a\u2019 Gentili, ed essi alla circoncisione. "
+        },
+        {
+          "chapter": 2,
+          "verse": 10,
+          "name": "Galati 2:10",
+          "text": "Sol ci raccomandarono che ci ricordassimo de\u2019 poveri; e ci\u00f2 eziandio mi sono studiato di fare. "
+        },
+        {
+          "chapter": 2,
+          "verse": 11,
+          "name": "Galati 2:11",
+          "text": "Ora, quando Pietro fu venuto in Antiochia, io gli resistei in faccia; poich\u00e8 egli era da riprendere. "
+        },
+        {
+          "chapter": 2,
+          "verse": 12,
+          "name": "Galati 2:12",
+          "text": "Perciocch\u00e8, avanti che certi fosser venuti d\u2019appresso a Giacomo, egli mangiava co\u2019 Gentili; ma, quando coloro furon venuti, si sottrasse, e si separ\u00f2, temendo quei della circoncisione. "
+        },
+        {
+          "chapter": 2,
+          "verse": 13,
+          "name": "Galati 2:13",
+          "text": "E gli altri Giudei s\u2019infingevano anch\u2019essi con lui; talch\u00e8 eziandio Barnaba era insieme trasportato per la loro simulazione. "
+        },
+        {
+          "chapter": 2,
+          "verse": 14,
+          "name": "Galati 2:14",
+          "text": "Ma, quando io vidi che non camminavano di pi\u00e8 diritto, secondo la verit\u00e0 dell\u2019evangelo, io dissi a Pietro, in presenza di tutti: Se tu, essendo Giudeo, vivi alla gentile, e non alla giudaica, perch\u00e8 costringi i Gentili a giudaizzare? "
+        },
+        {
+          "chapter": 2,
+          "verse": 15,
+          "name": "Galati 2:15",
+          "text": "Noi, di nascita Giudei, e non peccatori d\u2019infra i Gentili, "
+        },
+        {
+          "chapter": 2,
+          "verse": 16,
+          "name": "Galati 2:16",
+          "text": "sapendo che l\u2019uomo non \u00e8 giustificato per le opere della legge, ma per la fede di Ges\u00f9 Cristo, abbiamo ancora noi creduto in Cristo Ges\u00f9, acciocch\u00e8 fossimo giustificati per la fede di Cristo, e non per le opere della legge; perciocch\u00e8 niuna carne sar\u00e0 giustificata per le opere della legge. "
+        },
+        {
+          "chapter": 2,
+          "verse": 17,
+          "name": "Galati 2:17",
+          "text": "Or se, cercando d\u2019esser giustificati in Cristo, siam trovati ancor noi peccatori, \u00e8 pur Cristo ministro del peccato? Cos\u00ec non sia. "
+        },
+        {
+          "chapter": 2,
+          "verse": 18,
+          "name": "Galati 2:18",
+          "text": "Perciocch\u00e8, se io edifico di nuovo le cose che ho distrutte, io costituisco me stesso trasgressore. "
+        },
+        {
+          "chapter": 2,
+          "verse": 19,
+          "name": "Galati 2:19",
+          "text": "Poich\u00e8 per una legge io son morto ad un\u2019altra legge, acciocch\u00e8 io viva a Dio. "
+        },
+        {
+          "chapter": 2,
+          "verse": 20,
+          "name": "Galati 2:20",
+          "text": "Io son crocifisso con Cristo; e vivo, non pi\u00f9 io, ma Cristo vive in me; e ci\u00f2 che ora vivo nella carne, vivo nella fede del Figliuol di Dio, che mi ha amato, e ha dato s\u00e8 stesso per me. "
+        },
+        {
+          "chapter": 2,
+          "verse": 21,
+          "name": "Galati 2:21",
+          "text": "Io non annullo la grazia di Dio; perciocch\u00e8, se la giustizia \u00e8 per la legge, Cristo dunque \u00e8 morto in vano.  "
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "name": "Galati 3",
+      "verses": [
+        {
+          "chapter": 3,
+          "verse": 1,
+          "name": "Galati 3:1",
+          "text": "O GALATI insensati! chi vi ha ammaliati per non ubbidire alla verit\u00e0, voi, a\u2019 quali Ges\u00f9 Cristo \u00e8 stato prima ritratto davanti agli occhi come se fosse stato crocifisso fra voi? "
+        },
+        {
+          "chapter": 3,
+          "verse": 2,
+          "name": "Galati 3:2",
+          "text": "Questo solo desidero saper da voi: avete voi ricevuto lo Spirito per le opere della legge, o per la predicazion della fede? "
+        },
+        {
+          "chapter": 3,
+          "verse": 3,
+          "name": "Galati 3:3",
+          "text": "Siete voi cos\u00ec insensati, che, avendo cominciato per lo Spirito, vogliate finire ora per la carne? "
+        },
+        {
+          "chapter": 3,
+          "verse": 4,
+          "name": "Galati 3:4",
+          "text": "Avete voi sofferte cotante cose in vano? se pure ancora in vano. "
+        },
+        {
+          "chapter": 3,
+          "verse": 5,
+          "name": "Galati 3:5",
+          "text": "Colui adunque che vi dispensa lo Spirito, ed opera fra voi potenti operazioni, lo fa egli per le opere della legge, o per la predicazion della fede? "
+        },
+        {
+          "chapter": 3,
+          "verse": 6,
+          "name": "Galati 3:6",
+          "text": "Siccome Abrahamo credette a Dio, e ci\u00f2 gli fu imputato a giustizia; "
+        },
+        {
+          "chapter": 3,
+          "verse": 7,
+          "name": "Galati 3:7",
+          "text": "voi sapete pure, che coloro che son della fede son figliuoli di Abrahamo. "
+        },
+        {
+          "chapter": 3,
+          "verse": 8,
+          "name": "Galati 3:8",
+          "text": "E la scrittura, antivedendo che Iddio giustifica le nazioni per la fede, evangelizz\u00f2 innanzi ad Abrahamo: Tutte le nazioni saranno benedette in te. "
+        },
+        {
+          "chapter": 3,
+          "verse": 9,
+          "name": "Galati 3:9",
+          "text": "Talch\u00e8 coloro che son della fede son benedetti col fedele Abrahamo. "
+        },
+        {
+          "chapter": 3,
+          "verse": 10,
+          "name": "Galati 3:10",
+          "text": "Poich\u00e8 tutti coloro che son delle opere della legge, sono sotto maledizione; perciocch\u00e8 egli \u00e8 scritto: Maledetto chiunque non persevera in tutte le cose scritte nel libro della legge, per farle. "
+        },
+        {
+          "chapter": 3,
+          "verse": 11,
+          "name": "Galati 3:11",
+          "text": "Ora, che per la legge niuno sia giustificato presso Iddio, \u00e8 manifesto, perciocch\u00e8: Il giusto viver\u00e0 di fede. "
+        },
+        {
+          "chapter": 3,
+          "verse": 12,
+          "name": "Galati 3:12",
+          "text": "Ma la legge non \u00e8 di fede; anzi: L\u2019uomo che avr\u00e0 fatte queste cose viver\u00e0 per esse. "
+        },
+        {
+          "chapter": 3,
+          "verse": 13,
+          "name": "Galati 3:13",
+          "text": "Cristo ci ha riscattati dalla maledizione della legge, essendo per noi fatto maledizione perciocch\u00e8 egli \u00e8 scritto: Maledetto \u00e8 chiunque \u00e8 appiccato al legno; "
+        },
+        {
+          "chapter": 3,
+          "verse": 14,
+          "name": "Galati 3:14",
+          "text": "acciocch\u00e8 la benedizione di Abrahamo avvenga alle nazioni in Cristo Ges\u00f9; affinch\u00e8 per la fede riceviamo la promessa dello Spirito. "
+        },
+        {
+          "chapter": 3,
+          "verse": 15,
+          "name": "Galati 3:15",
+          "text": "Fratelli, io parlo nella maniera degli nomini: se un patto \u00e8 fermato, bench\u00e8 sia un patto d\u2019uomo, niuno l\u2019annulla, o vi sopraggiunge cosa alcuna. "
+        },
+        {
+          "chapter": 3,
+          "verse": 16,
+          "name": "Galati 3:16",
+          "text": "Or le promesse furono fatte ad Abrahamo, ed alla sua progenie; non dice: Ed alle progenie, come parlando di molte; ma come d\u2019una: Ed alla tua progenie, che \u00e8 Cristo. "
+        },
+        {
+          "chapter": 3,
+          "verse": 17,
+          "name": "Galati 3:17",
+          "text": "Or questo dico io: La legge, venuta quattrocentrent\u2019anni appresso, non annulla il patto fermato prima da Dio in Cristo, per ridurre al niente la promessa. "
+        },
+        {
+          "chapter": 3,
+          "verse": 18,
+          "name": "Galati 3:18",
+          "text": "Perciocch\u00e8, se l\u2019eredit\u00e0 \u00e8 per la legge, non \u00e8 pi\u00f9 per la promessa. Or Iddio don\u00f2 quella ad Abrahamo per la promessa. "
+        },
+        {
+          "chapter": 3,
+          "verse": 19,
+          "name": "Galati 3:19",
+          "text": "Perch\u00e8 dunque fu data la legge? fu aggiunta per le trasgressioni, finch\u00e8 fosse venuta la progenie, alla quale era stata fatta la promessa; essendo pubblicata dagli angeli, per mano d\u2019un mediatore. "
+        },
+        {
+          "chapter": 3,
+          "verse": 20,
+          "name": "Galati 3:20",
+          "text": "Or il mediatore non \u00e8 d\u2019uno; ma Iddio \u00e8 uno. "
+        },
+        {
+          "chapter": 3,
+          "verse": 21,
+          "name": "Galati 3:21",
+          "text": "La legge \u00e8 ella dunque stata data contro alle promesse di Dio? Cos\u00ec non sia; perciocch\u00e8, se fosse stata data la legge, che potesse vivificare, veramente la giustizia sarebbe per la legge. "
+        },
+        {
+          "chapter": 3,
+          "verse": 22,
+          "name": "Galati 3:22",
+          "text": "Ma la scrittura ha rinchiuso ogni cosa sotto peccato, acciocch\u00e8 la promessa fosse data a\u2019 credenti per la fede di Ges\u00f9 Cristo. "
+        },
+        {
+          "chapter": 3,
+          "verse": 23,
+          "name": "Galati 3:23",
+          "text": "Ora, avanti che fosse venuta la fede, noi eravamo guardati sotto la legge, essendo rinchiusi, aspettando la fede che dovea essere rivelata. "
+        },
+        {
+          "chapter": 3,
+          "verse": 24,
+          "name": "Galati 3:24",
+          "text": "Talch\u00e8 la legge \u00e8 stata nostro pedagogo, aspettando Cristo, acciocch\u00e8 fossimo giustificati per fede. "
+        },
+        {
+          "chapter": 3,
+          "verse": 25,
+          "name": "Galati 3:25",
+          "text": "Ma, la fede essendo venuta, noi non siam pi\u00f9 sotto pedagogo. "
+        },
+        {
+          "chapter": 3,
+          "verse": 26,
+          "name": "Galati 3:26",
+          "text": "Perciocch\u00e8 tutti siete figliuoli di Dio per la fede in Cristo Ges\u00f9. "
+        },
+        {
+          "chapter": 3,
+          "verse": 27,
+          "name": "Galati 3:27",
+          "text": "Poich\u00e8 voi tutti, che siete stati battezzati in Cristo, avete vestito Cristo. "
+        },
+        {
+          "chapter": 3,
+          "verse": 28,
+          "name": "Galati 3:28",
+          "text": "Non vi \u00e8 n\u00e8 Giudeo, n\u00e8 Greco; non vi \u00e8 n\u00e8 servo, n\u00e8 libero; non vi \u00e8 n\u00e8 maschio, n\u00e8 femmina. "
+        },
+        {
+          "chapter": 3,
+          "verse": 29,
+          "name": "Galati 3:29",
+          "text": "Perciocch\u00e8 voi tutti siete uno in Cristo Ges\u00f9. (G3-30) Ora, se siete di Cristo, siete adunque progenie d\u2019Abrahamo, ed eredi secondo la promessa.  "
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "name": "Galati 4",
+      "verses": [
+        {
+          "chapter": 4,
+          "verse": 1,
+          "name": "Galati 4:1",
+          "text": "ORA, io dico che in tutto il tempo che l\u2019erede \u00e8 fanciullo, non \u00e8 punto differente dal servo, bench\u00e8 egli sia signore di tutto. "
+        },
+        {
+          "chapter": 4,
+          "verse": 2,
+          "name": "Galati 4:2",
+          "text": "Anzi egli \u00e8 sotto tutori e curatori, fino al tempo ordinato innanzi dal padre. "
+        },
+        {
+          "chapter": 4,
+          "verse": 3,
+          "name": "Galati 4:3",
+          "text": "Cos\u00ec ancora noi, mentre eravamo fanciulli, eravamo tenuti in servit\u00f9 sotto gli elementi del mondo. "
+        },
+        {
+          "chapter": 4,
+          "verse": 4,
+          "name": "Galati 4:4",
+          "text": "Ma, quando \u00e8 venuto il compimento del tempo, Iddio ha mandato il suo Figliuolo, fatto di donna, sottoposto alla legge; "
+        },
+        {
+          "chapter": 4,
+          "verse": 5,
+          "name": "Galati 4:5",
+          "text": "affinch\u00e8 riscattasse coloro ch\u2019eran sotto la legge, acciocch\u00e8 noi ricevessimo l\u2019adottazione. "
+        },
+        {
+          "chapter": 4,
+          "verse": 6,
+          "name": "Galati 4:6",
+          "text": "Ora, perciocch\u00e8 voi siete figliuoli, Iddio ha mandato lo Spirito del suo Figliuolo ne\u2019 cuori vostri, che grida: Abba, Padre. "
+        },
+        {
+          "chapter": 4,
+          "verse": 7,
+          "name": "Galati 4:7",
+          "text": "Talch\u00e8 tu non sei pi\u00f9 servo, ma figliuolo; e se tu sei figliuolo, sei ancora erede di Dio, per Cristo. "
+        },
+        {
+          "chapter": 4,
+          "verse": 8,
+          "name": "Galati 4:8",
+          "text": "Ma allora voi, non conoscendo Iddio, servivate a coloro che di natura non sono dii. "
+        },
+        {
+          "chapter": 4,
+          "verse": 9,
+          "name": "Galati 4:9",
+          "text": "Ed ora, avendo conosciuto Iddio; anzi pi\u00f9 tosto essendo stati conosciuti da Dio, come vi rivolgete di nuovo a\u2019 deboli e poveri elementi, a\u2019 quali, tornando addietro, volete di nuovo servire? "
+        },
+        {
+          "chapter": 4,
+          "verse": 10,
+          "name": "Galati 4:10",
+          "text": "Voi osservate giorni, e mesi, e stagioni, ed anni. "
+        },
+        {
+          "chapter": 4,
+          "verse": 11,
+          "name": "Galati 4:11",
+          "text": "Io temo di voi, ch\u2019io non abbia faticato invano inverso voi. "
+        },
+        {
+          "chapter": 4,
+          "verse": 12,
+          "name": "Galati 4:12",
+          "text": "Siate come sono io, perciocch\u00e8 io ancora son come voi; fratelli, io ve ne prego, voi non mi avete fatto alcun torto. "
+        },
+        {
+          "chapter": 4,
+          "verse": 13,
+          "name": "Galati 4:13",
+          "text": "Ora, voi sapete come per l\u2019addietro io vi evangelizzai con infermit\u00e0 della carne. "
+        },
+        {
+          "chapter": 4,
+          "verse": 14,
+          "name": "Galati 4:14",
+          "text": "E voi non isprezzaste, n\u00e8 schifaste la mia prova, che era nella mia carne; anzi mi accoglieste come un angelo di Dio, come Cristo Ges\u00f9 stesso. "
+        },
+        {
+          "chapter": 4,
+          "verse": 15,
+          "name": "Galati 4:15",
+          "text": "Che cosa adunque vi faceva cos\u00ec predicar beati? poich\u00e8 io vi rendo testimonianza che se fosse stato possibile, voi vi sareste cavati gli occhi, e me li avreste dati. "
+        },
+        {
+          "chapter": 4,
+          "verse": 16,
+          "name": "Galati 4:16",
+          "text": "Son io dunque divenuto vostro nemico, proponendovi la verit\u00e0? "
+        },
+        {
+          "chapter": 4,
+          "verse": 17,
+          "name": "Galati 4:17",
+          "text": "Coloro sono zelanti per voi, non onestamente; anzi vi vogliono distaccare da noi, acciocch\u00e8 siate zelanti per loro. "
+        },
+        {
+          "chapter": 4,
+          "verse": 18,
+          "name": "Galati 4:18",
+          "text": "Or egli \u00e8 bene d\u2019esser sempre zelanti in bene, e non solo quando io son presente fra voi. "
+        },
+        {
+          "chapter": 4,
+          "verse": 19,
+          "name": "Galati 4:19",
+          "text": "Deh! figlioletti miei, i quali io partorisco di nuovo, finch\u00e8 Cristo sia formato in voi! "
+        },
+        {
+          "chapter": 4,
+          "verse": 20,
+          "name": "Galati 4:20",
+          "text": "Or io desidererei ora esser presente fra voi, e mutar la mia voce, perciocch\u00e8 io son perplesso di voi. "
+        },
+        {
+          "chapter": 4,
+          "verse": 21,
+          "name": "Galati 4:21",
+          "text": "DITEMI, voi che volete essere sotto la legge, non udite voi la legge? "
+        },
+        {
+          "chapter": 4,
+          "verse": 22,
+          "name": "Galati 4:22",
+          "text": "Poich\u00e8 egli \u00e8 scritto, che Abrahamo ebbe due figliuoli: uno della serva, e uno della franca. "
+        },
+        {
+          "chapter": 4,
+          "verse": 23,
+          "name": "Galati 4:23",
+          "text": "Or quel che era della serva fu generato secondo la carne; ma quel che era della franca fu generato per la promessa. "
+        },
+        {
+          "chapter": 4,
+          "verse": 24,
+          "name": "Galati 4:24",
+          "text": "Le quali cose hanno un senso allegorico; poich\u00e8 quelle due donne sono i due patti: l\u2019uno dal monte Sina, che genera a servit\u00f9, il quale \u00e8 Agar. "
+        },
+        {
+          "chapter": 4,
+          "verse": 25,
+          "name": "Galati 4:25",
+          "text": "Perciocch\u00e8 Agar \u00e8 Sina, monte in Arabia; e corrisponde alla Gerusalemme del tempo presente; ed \u00e8 serva, co\u2019 suoi figliuoli. "
+        },
+        {
+          "chapter": 4,
+          "verse": 26,
+          "name": "Galati 4:26",
+          "text": "Ma la Gerusalemme di sopra \u00e8 franca; la quale \u00e8 madre di tutti noi. "
+        },
+        {
+          "chapter": 4,
+          "verse": 27,
+          "name": "Galati 4:27",
+          "text": "Poich\u00e8 egli \u00e8 scritto: Rallegrati, o sterile che non partorivi; prorompi, e grida, tu che non sentivi doglie di parto; perciocch\u00e8 pi\u00f9 saranno i figliuoli della lasciata, che di colei che avea il marito. "
+        },
+        {
+          "chapter": 4,
+          "verse": 28,
+          "name": "Galati 4:28",
+          "text": "Or noi, fratelli, nella maniera d\u2019Isacco, siamo figliuoli della promessa. "
+        },
+        {
+          "chapter": 4,
+          "verse": 29,
+          "name": "Galati 4:29",
+          "text": "Ma come allora quel che era generato secondo la carne, perseguiva quel che era generato secondo lo spirito, cos\u00ec ancora avviene al presente. "
+        },
+        {
+          "chapter": 4,
+          "verse": 30,
+          "name": "Galati 4:30",
+          "text": "Ma, che dice la scrittura? Caccia fuori la serva, e il suo figliuolo; perciocch\u00e8 il figliuol della serva non sar\u00e0 erede col figliuol della franca. "
+        },
+        {
+          "chapter": 4,
+          "verse": 31,
+          "name": "Galati 4:31",
+          "text": "Cos\u00ec adunque, fratelli, noi non siamo figliuoli della serva, ma della franca.  "
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "name": "Galati 5",
+      "verses": [
+        {
+          "chapter": 5,
+          "verse": 1,
+          "name": "Galati 5:1",
+          "text": "STATE adunque fermi nella libert\u00e0, della quale Cristo ci ha francati, e non siate di nuovo ristretti sotto il giogo della servit\u00f9. "
+        },
+        {
+          "chapter": 5,
+          "verse": 2,
+          "name": "Galati 5:2",
+          "text": "Ecco, io Paolo vi dico che se siete circoncisi, Cristo non vi giover\u00e0 nulla. "
+        },
+        {
+          "chapter": 5,
+          "verse": 3,
+          "name": "Galati 5:3",
+          "text": "E da capo testifico ad ogni uomo che si circoncide, ch\u2019egli \u00e8 obbligato ad osservar tutta la legge. "
+        },
+        {
+          "chapter": 5,
+          "verse": 4,
+          "name": "Galati 5:4",
+          "text": "O voi, che siete giustificati per la legge, Cristo non ha pi\u00f9 alcuna virt\u00f9 in voi; voi siete scaduti dalla grazia. "
+        },
+        {
+          "chapter": 5,
+          "verse": 5,
+          "name": "Galati 5:5",
+          "text": "Perciocch\u00e8 noi, in Ispirito, per fede, aspettiamo la speranza della giustizia. "
+        },
+        {
+          "chapter": 5,
+          "verse": 6,
+          "name": "Galati 5:6",
+          "text": "Poich\u00e8 in Cristo Ges\u00f9 n\u00e8 la circoncisione, n\u00e8 l\u2019incirconcisione non \u00e8 d\u2019alcun valore; ma la fede operante per carit\u00e0. "
+        },
+        {
+          "chapter": 5,
+          "verse": 7,
+          "name": "Galati 5:7",
+          "text": "Voi correvate bene; chi vi ha dato sturbo per non prestar fede alla verit\u00e0? "
+        },
+        {
+          "chapter": 5,
+          "verse": 8,
+          "name": "Galati 5:8",
+          "text": "Questa persuasione non \u00e8 da colui che vi chiama. "
+        },
+        {
+          "chapter": 5,
+          "verse": 9,
+          "name": "Galati 5:9",
+          "text": "Un poco di lievito lievita tutta la pasta. "
+        },
+        {
+          "chapter": 5,
+          "verse": 10,
+          "name": "Galati 5:10",
+          "text": "Io mi confido di voi nel Signore, che non avrete altro sentimento; ma colui che vi turba ne porter\u00e0 la pena, chiunque egli si sia. "
+        },
+        {
+          "chapter": 5,
+          "verse": 11,
+          "name": "Galati 5:11",
+          "text": "Ora, quant\u2019\u00e8 a me, fratelli, se io predico ancora la circoncisione, perch\u00e8 sono ancora perseguito? lo scandalo della croce \u00e8 pur tolto via. "
+        },
+        {
+          "chapter": 5,
+          "verse": 12,
+          "name": "Galati 5:12",
+          "text": "Oh! fosser pur eziandio ricisi coloro che vi turbano! "
+        },
+        {
+          "chapter": 5,
+          "verse": 13,
+          "name": "Galati 5:13",
+          "text": "Poich\u00e8 voi siete stati chiamati a libert\u00e0, fratelli; sol non prendete questa libert\u00e0 per un\u2019occasione alla carne; ma servite gli uni agli altri per la carit\u00e0. "
+        },
+        {
+          "chapter": 5,
+          "verse": 14,
+          "name": "Galati 5:14",
+          "text": "Perciocch\u00e8 tutta la legge si adempie in questa unica parola: Ama il tuo prossimo, come te stesso. "
+        },
+        {
+          "chapter": 5,
+          "verse": 15,
+          "name": "Galati 5:15",
+          "text": "Che se voi vi mordete, e divorate gli uni gli altri, guardate che non siate consumati gli uni dagli altri. "
+        },
+        {
+          "chapter": 5,
+          "verse": 16,
+          "name": "Galati 5:16",
+          "text": "OR io dico: Camminate secondo lo Spirito, e non adempiete la concupiscenza della carne. "
+        },
+        {
+          "chapter": 5,
+          "verse": 17,
+          "name": "Galati 5:17",
+          "text": "Poich\u00e8 la carne appetisce contro allo Spirito, e lo Spirito contro alla carne; e queste cose son ripugnanti l\u2019una all\u2019altra; acciocch\u00e8 non facciate qualunque cosa volete. "
+        },
+        {
+          "chapter": 5,
+          "verse": 18,
+          "name": "Galati 5:18",
+          "text": "Che se siete condotti per lo Spirito, voi non siete sotto la legge. "
+        },
+        {
+          "chapter": 5,
+          "verse": 19,
+          "name": "Galati 5:19",
+          "text": "Ora, manifeste son le opere della carne, che sono: adulterio, fornicazione, immondizia, dissoluzione, "
+        },
+        {
+          "chapter": 5,
+          "verse": 20,
+          "name": "Galati 5:20",
+          "text": "idolatria, avvelenamento, inimicizie, contese, gelosie, ire, risse, dissensioni, "
+        },
+        {
+          "chapter": 5,
+          "verse": 21,
+          "name": "Galati 5:21",
+          "text": "sette, invidie, omicidii, ebbrezze, ghiottonerie, e cose a queste simiglianti; delle quali cose vi predico, come ancora gi\u00e0 ho predetto, che coloro che fanno cotali cose non erederanno il regno di Dio. "
+        },
+        {
+          "chapter": 5,
+          "verse": 22,
+          "name": "Galati 5:22",
+          "text": "Ma il frutto dello Spirito \u00e8: carit\u00e0, allegrezza, pace, lentezza all\u2019ira, benignit\u00e0, bont\u00e0, fedelt\u00e0, mansuetudine, continenza. "
+        },
+        {
+          "chapter": 5,
+          "verse": 23,
+          "name": "Galati 5:23",
+          "text": "Contro a cotali cose non vi \u00e8 legge. "
+        },
+        {
+          "chapter": 5,
+          "verse": 24,
+          "name": "Galati 5:24",
+          "text": "Or coloro che son di Cristo hanno crocifissa la carne con gli affetti, e con le concupiscenze. "
+        },
+        {
+          "chapter": 5,
+          "verse": 25,
+          "name": "Galati 5:25",
+          "text": "Se noi viviamo per lo Spirito, camminiamo altres\u00ec per lo Spirito. "
+        },
+        {
+          "chapter": 5,
+          "verse": 26,
+          "name": "Galati 5:26",
+          "text": "Non siamo vanagloriosi, provocandoci gli uni gli altri, invidiandoci gli uni gli altri.  "
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "name": "Galati 6",
+      "verses": [
+        {
+          "chapter": 6,
+          "verse": 1,
+          "name": "Galati 6:1",
+          "text": "FRATELLI, bench\u00e8 alcuno sia soprappreso in alcun fallo, voi, gli spirituali, ristorate un tale con ispirito di mansuetudine; prendendo guardia a te stesso, che ancora tu non sii tentato. "
+        },
+        {
+          "chapter": 6,
+          "verse": 2,
+          "name": "Galati 6:2",
+          "text": "Portate i carichi gli uni degli altri, e cos\u00ec adempiete la legge di Cristo. "
+        },
+        {
+          "chapter": 6,
+          "verse": 3,
+          "name": "Galati 6:3",
+          "text": "Perciocch\u00e8, se alcuno si stima esser qualche cosa, non essendo nulla, inganna s\u00e8 stesso nell\u2019animo suo. "
+        },
+        {
+          "chapter": 6,
+          "verse": 4,
+          "name": "Galati 6:4",
+          "text": "Ora provi ciascuno l\u2019opera sua, ed allora avr\u00e0 il vanto per riguardo di s\u00e8 stesso solo, e non per riguardo d\u2019altri. "
+        },
+        {
+          "chapter": 6,
+          "verse": 5,
+          "name": "Galati 6:5",
+          "text": "Perciocch\u00e8 ciascuno porter\u00e0 il suo proprio peso. "
+        },
+        {
+          "chapter": 6,
+          "verse": 6,
+          "name": "Galati 6:6",
+          "text": "Or colui che \u00e8 ammaestrato nella parola, faccia parte d\u2019ogni suo bene a colui che lo ammaestra. "
+        },
+        {
+          "chapter": 6,
+          "verse": 7,
+          "name": "Galati 6:7",
+          "text": "Non v\u2019ingannate: Iddio non si pu\u00f2 beffare; perciocch\u00e8 ci\u00f2 che l\u2019uomo avr\u00e0 seminato, quello ancora mieter\u00e0. "
+        },
+        {
+          "chapter": 6,
+          "verse": 8,
+          "name": "Galati 6:8",
+          "text": "Imperocch\u00e8 colui che semina alla sua carne, mieter\u00e0 della carne corruzione; ma, chi semina allo Spirito, mieter\u00e0 dello Spirito vita eterna. "
+        },
+        {
+          "chapter": 6,
+          "verse": 9,
+          "name": "Galati 6:9",
+          "text": "Or non veniam meno dell\u2019animo facendo bene; perciocch\u00e8, se non ci stanchiamo, noi mieteremo nella sua propria stagione. "
+        },
+        {
+          "chapter": 6,
+          "verse": 10,
+          "name": "Galati 6:10",
+          "text": "Mentre adunque abbiam tempo, facciam bene a tutti; ma principalmente a\u2019 domestici della fede. "
+        },
+        {
+          "chapter": 6,
+          "verse": 11,
+          "name": "Galati 6:11",
+          "text": "Voi vedete quanto gran lettere vi ho scritte di mia propria mano. "
+        },
+        {
+          "chapter": 6,
+          "verse": 12,
+          "name": "Galati 6:12",
+          "text": "Tutti coloro che voglion piacere nella carne, per bel sembiante, vi costringono d\u2019essere circoncisi; solo acciocch\u00e8 non sieno perseguiti per la croce di Cristo. "
+        },
+        {
+          "chapter": 6,
+          "verse": 13,
+          "name": "Galati 6:13",
+          "text": "Poich\u00e8 eglino stessi, che son circoncisi, non osservano la legge; ma vogliono che siate circoncisi, acciocch\u00e8 si gloriino della vostra carne. "
+        },
+        {
+          "chapter": 6,
+          "verse": 14,
+          "name": "Galati 6:14",
+          "text": "Ma, quant\u2019\u00e8 a me, tolga Iddio ch\u2019io mi glorii in altro che nella croce del Signor nostro Ges\u00f9 Cristo, per la quale il mondo \u00e8 crocifisso a me, ed io al mondo. "
+        },
+        {
+          "chapter": 6,
+          "verse": 15,
+          "name": "Galati 6:15",
+          "text": "Perciocch\u00e8 in Cristo Ges\u00f9 n\u00e8 la circoncisione, n\u00e8 l\u2019incirconcisione non \u00e8 di alcun valore; ma la nuova creatura. "
+        },
+        {
+          "chapter": 6,
+          "verse": 16,
+          "name": "Galati 6:16",
+          "text": "E sopra tutti coloro che cammineranno secondo questa regola sia pace, e misericordia; e sopra l\u2019Israele di Dio. "
+        },
+        {
+          "chapter": 6,
+          "verse": 17,
+          "name": "Galati 6:17",
+          "text": "Nel rimanente, niuno mi dia molestia, perciocch\u00e8 io porto nel mio corpo le stimmate del Signor Ges\u00f9. "
+        },
+        {
+          "chapter": 6,
+          "verse": 18,
+          "name": "Galati 6:18",
+          "text": "Fratelli, sia la grazia del Signor nostro Ges\u00f9 Cristo con lo spirito vostro. Amen.   "
+        }
+      ]
+    }
+  ]
+}

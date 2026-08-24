@@ -1,0 +1,468 @@
+{
+  "translation": "Luther (1545)",
+  "abbreviation": "luther1545",
+  "lang": "de",
+  "language": "German",
+  "direction": "LTR",
+  "encoding": "UTF-8",
+  "nr": 29,
+  "name": "Joel",
+  "chapters": [
+    {
+      "chapter": 1,
+      "name": "Joel 1",
+      "verses": [
+        {
+          "chapter": 1,
+          "verse": 1,
+          "name": "Joel 1:1",
+          "text": "Dies ist das Wort des HErrn, das geschehen ist zu Joel, dem Sohn Pethuels: "
+        },
+        {
+          "chapter": 1,
+          "verse": 2,
+          "name": "Joel 1:2",
+          "text": "H\u00f6ret dies, ihr \u00c4ltesten, und merket auf, alle Einwohner im Lande, ob ein solches geschehen sei bei euren Zeiten oder bei eurer V\u00e4ter Zeiten! "
+        },
+        {
+          "chapter": 1,
+          "verse": 3,
+          "name": "Joel 1:3",
+          "text": "Saget euren Kindern davon und la\u00dft es eure Kinder ihren Kindern sagen und dieselbigen Kinder ihren andern Nachkommen, "
+        },
+        {
+          "chapter": 1,
+          "verse": 4,
+          "name": "Joel 1:4",
+          "text": "n\u00e4mlich: Was die Raupen lassen, das fressen die Heuschrecken; und was die Heuschrecken lassen, das fressen die K\u00e4fer; und was die K\u00e4fer lassen, das fri\u00dft das Geschmei\u00df. "
+        },
+        {
+          "chapter": 1,
+          "verse": 5,
+          "name": "Joel 1:5",
+          "text": "Wachet auf, ihr Trunkenen, und weinet und heulet, alle Weins\u00e4ufer, um den Most; denn er ist euch vor eurem Maul weggenommen. "
+        },
+        {
+          "chapter": 1,
+          "verse": 6,
+          "name": "Joel 1:6",
+          "text": "Denn es zeucht herauf in mein Land ein m\u00e4chtig Volk, und des ohne Zahl; das hat Z\u00e4hne wie L\u00f6wen und Backenz\u00e4hne wie L\u00f6winnen. "
+        },
+        {
+          "chapter": 1,
+          "verse": 7,
+          "name": "Joel 1:7",
+          "text": "Dasselbige verw\u00fcstet meinen Weinberg und streift meinen Feigenbaum, sch\u00e4let ihn und verwirft ihn, da\u00df seine Zweige wei\u00df dastehen. "
+        },
+        {
+          "chapter": 1,
+          "verse": 8,
+          "name": "Joel 1:8",
+          "text": "Heule wie eine Jungfrau, die einen Sack anlegt um ihren Br\u00e4utigam! "
+        },
+        {
+          "chapter": 1,
+          "verse": 9,
+          "name": "Joel 1:9",
+          "text": "Denn das Speisopfer und Trankopfer ist vom Hause des HErrn weg, und die Priester, des HErrn Diener, trauern. "
+        },
+        {
+          "chapter": 1,
+          "verse": 10,
+          "name": "Joel 1:10",
+          "text": "Das Feld ist verw\u00fcstet, und der Acker stehet j\u00e4mmerlich, das Getreide ist verdorben, der Wein stehet j\u00e4mmerlich und das \u00d6l kl\u00e4glich. "
+        },
+        {
+          "chapter": 1,
+          "verse": 11,
+          "name": "Joel 1:11",
+          "text": "Die Ackerleute sehen j\u00e4mmerlich, und die Weing\u00e4rtner heulen um den Weizen und um die Gerste, da\u00df aus der Ernte auf dem Felde nichts werden kann. "
+        },
+        {
+          "chapter": 1,
+          "verse": 12,
+          "name": "Joel 1:12",
+          "text": "So stehet der Weinstock auch j\u00e4mmerlich und der Feigenbaum kl\u00e4glich; dazu die Granatb\u00e4ume, Palmb\u00e4ume, Apfelb\u00e4ume und alle B\u00e4ume auf dem Felde sind verdorret; denn die Freude der Menschen ist zum Jammer worden. "
+        },
+        {
+          "chapter": 1,
+          "verse": 13,
+          "name": "Joel 1:13",
+          "text": "Beg\u00fcrtet euch und klaget, ihr Priester; heulet, ihr Diener des Altars; gehet hinein und lieget in S\u00e4cken, ihr Diener meines GOttes! Denn es ist beide, Speisopfer und Trankopfer, vom Hause eures GOttes weg. "
+        },
+        {
+          "chapter": 1,
+          "verse": 14,
+          "name": "Joel 1:14",
+          "text": "Heiliget ein Fasten; rufet die Gemeine zusammen; versammelt die \u00c4ltesten und alle Einwohner des Landes zum Hause des HErrn, eures GOttes, und schreiet zum HErrn! "
+        },
+        {
+          "chapter": 1,
+          "verse": 15,
+          "name": "Joel 1:15",
+          "text": "O wehe des Tages! Denn der Tag des HErrn ist nahe und kommt wie ein Verderben vom Allm\u00e4chtigen. "
+        },
+        {
+          "chapter": 1,
+          "verse": 16,
+          "name": "Joel 1:16",
+          "text": "Da wird die Speise vor unsern Augen weggenommen werden und vom Hause unsers GOttes Freude und Wonne. "
+        },
+        {
+          "chapter": 1,
+          "verse": 17,
+          "name": "Joel 1:17",
+          "text": "Der Same ist unter der Erde verfaulet, die Kornh\u00e4user stehen w\u00fcst, die Scheunen zerfallen; denn das Getreide ist verdorben. "
+        },
+        {
+          "chapter": 1,
+          "verse": 18,
+          "name": "Joel 1:18",
+          "text": "O wie seufzet das Vieh! Die Rinder sehen kl\u00e4glich, denn sie haben keine Weide, und die Schafe verschmachten. "
+        },
+        {
+          "chapter": 1,
+          "verse": 19,
+          "name": "Joel 1:19",
+          "text": "HErr, dich rufe ich an; denn das Feuer hat die Auen in der W\u00fcste verbrannt, und die Flamme hat alle B\u00e4ume auf dem Acker angez\u00fcndet. "
+        },
+        {
+          "chapter": 1,
+          "verse": 20,
+          "name": "Joel 1:20",
+          "text": "Es schreien auch die wilden Tiere zu dir; denn die Wasserb\u00e4che sind ausgetrocknet, und das Feuer hat die Auen in der W\u00fcste verbrannt.  "
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "name": "Joel 2",
+      "verses": [
+        {
+          "chapter": 2,
+          "verse": 1,
+          "name": "Joel 2:1",
+          "text": "Blaset mit der Posaune zu Zion, rufet auf meinem heiligen Berge; erzittert, alle Einwohner im Lande! Denn der Tag des HErrn kommt und ist nahe. "
+        },
+        {
+          "chapter": 2,
+          "verse": 2,
+          "name": "Joel 2:2",
+          "text": "Ein finstrer Tag, ein dunkler Tag, ein wolkiger Tag, ein nebliger Tag, gleichwie sich die Morgenr\u00f6te ausbreitet \u00fcber die Berge, n\u00e4mlich ein gro\u00df und m\u00e4chtig Volk desgleichen vorhin nicht gewesen ist und hinfort nicht sein wird zu ewigen Zeiten f\u00fcr und f\u00fcr. "
+        },
+        {
+          "chapter": 2,
+          "verse": 3,
+          "name": "Joel 2:3",
+          "text": "Vor ihm her gehet ein verzehrend Feuer und nach ihm eine brennende Flamme. Das Land ist vor ihm wie ein Lustgarten, aber nach ihm wie eine w\u00fcste Ein\u00f6de; und niemand wird ihm entgehen. "
+        },
+        {
+          "chapter": 2,
+          "verse": 4,
+          "name": "Joel 2:4",
+          "text": "Sie sind gestaltet wie Rosse und rennen wie die Reiter. "
+        },
+        {
+          "chapter": 2,
+          "verse": 5,
+          "name": "Joel 2:5",
+          "text": "Sie sprengen daher oben auf den Bergen, wie die Wagen rasseln, und wie eine Flamme lodert im Stroh, wie ein m\u00e4chtig Volk, das zum Streit ger\u00fcstet ist. "
+        },
+        {
+          "chapter": 2,
+          "verse": 6,
+          "name": "Joel 2:6",
+          "text": "Die V\u00f6lker werden sich vor ihm entsetzen; aller Angesichte sind so bleich wie die T\u00f6pfe. "
+        },
+        {
+          "chapter": 2,
+          "verse": 7,
+          "name": "Joel 2:7",
+          "text": "Sie werden laufen wie die Riesen und die Mauern ersteigen wie die Krieger; ein jeglicher wird stracks vor sich daherziehen und sich nicht s\u00e4umen. "
+        },
+        {
+          "chapter": 2,
+          "verse": 8,
+          "name": "Joel 2:8",
+          "text": "Keiner wird den andern irren, sondern ein jeglicher wird in seiner Ordnung daherfahren; und werden durch die Waffen brechen und nicht verwundet werden. "
+        },
+        {
+          "chapter": 2,
+          "verse": 9,
+          "name": "Joel 2:9",
+          "text": "Sie werden in der Stadt umherreiten, auf der Mauer laufen und in die H\u00e4user steigen und wie ein Dieb durch die Fenster hineinkommen. "
+        },
+        {
+          "chapter": 2,
+          "verse": 10,
+          "name": "Joel 2:10",
+          "text": "Vor ihm erzittert das Land und bebet der Himmel; Sonne und Mond werden finster, und die Sterne verhalten ihren Schein. "
+        },
+        {
+          "chapter": 2,
+          "verse": 11,
+          "name": "Joel 2:11",
+          "text": "Denn der HErr wird seinen Donner vor seinem Heer lassen hergeben; denn sein Heer ist sehr gro\u00df und m\u00e4chtig, welches seinen Befehl wird ausrichten; denn der Tag des HErrn ist gro\u00df und sehr erschrecklich; wer kann ihn leiden? "
+        },
+        {
+          "chapter": 2,
+          "verse": 12,
+          "name": "Joel 2:12",
+          "text": "So spricht nun der HErr: Bekehret euch zu mir von ganzem Herzen mit Fasten, mit Weinen, mit Klagen! "
+        },
+        {
+          "chapter": 2,
+          "verse": 13,
+          "name": "Joel 2:13",
+          "text": "Zerrei\u00dfet eure Herzen und nicht eure Kleider und bekehret euch zu dem HErrn, eurem GOtt! Denn er ist gn\u00e4dig, barmherzig, geduldig und von gro\u00dfer G\u00fcte und reuet ihn bald der Strafe. "
+        },
+        {
+          "chapter": 2,
+          "verse": 14,
+          "name": "Joel 2:14",
+          "text": "Wer wei\u00df, es mag ihn wiederum gereuen und einen Segen hinter sich lassen, zu opfern Speisopfer und Trankopfer dem HErrn, eurem GOtt. "
+        },
+        {
+          "chapter": 2,
+          "verse": 15,
+          "name": "Joel 2:15",
+          "text": "Blaset mit Posaunen zu Zion, heiliget ein Fasten, rufet die Gemeine zusammen! "
+        },
+        {
+          "chapter": 2,
+          "verse": 16,
+          "name": "Joel 2:16",
+          "text": "Versammelt das Volk, heiliget die Gemeine, sammelt die \u00c4ltesten, bringet zuhauf die jungen Kinder und die S\u00e4uglinge! Der Br\u00e4utigam gehe aus seiner Kammer und die Braut aus ihrem Gemach! "
+        },
+        {
+          "chapter": 2,
+          "verse": 17,
+          "name": "Joel 2:17",
+          "text": "La\u00df die Priester, des HErrn Diener, weinen zwischen der Halle und Altar und sagen: HErr, schone deines Volks und la\u00df dein Erbteil nicht zuschanden werden, da\u00df Heiden \u00fcber sie herrschen! Warum willst du lassen unter den V\u00f6lkern sagen: Wo ist nun ihr GOtt? "
+        },
+        {
+          "chapter": 2,
+          "verse": 18,
+          "name": "Joel 2:18",
+          "text": "So wird denn der HErr um sein Land eifern und seines Volks verschonen. "
+        },
+        {
+          "chapter": 2,
+          "verse": 19,
+          "name": "Joel 2:19",
+          "text": "Und der HErr wird antworten und sagen zu seinem Volk: Siehe, ich will euch Getreide, Most und \u00d6l die F\u00fclle schicken, da\u00df ihr genug daran haben sollt, und will euch nicht mehr lassen unter den Heiden zuschanden werden. "
+        },
+        {
+          "chapter": 2,
+          "verse": 20,
+          "name": "Joel 2:20",
+          "text": "Und will den von Mitternacht ferne von euch treiben und ihn in ein d\u00fcrr und w\u00fcst Land versto\u00dfen, n\u00e4mlich sein Angesicht hin zum Meer gegen Morgen und sein Ende hin zum \u00e4u\u00dfersten Meer. Er soll verfaulen und stinken; denn er hat gro\u00dfe Dinge getan. "
+        },
+        {
+          "chapter": 2,
+          "verse": 21,
+          "name": "Joel 2:21",
+          "text": "F\u00fcrchte dich nicht, liebes Land, sondern sei fr\u00f6hlich und getrost; denn der HErr kann auch gro\u00dfe Dinge tun. "
+        },
+        {
+          "chapter": 2,
+          "verse": 22,
+          "name": "Joel 2:22",
+          "text": "F\u00fcrchtet euch nicht, ihr Tiere auf dem Felde; denn die Wohnungen in der W\u00fcste sollen gr\u00fcnen und die B\u00e4ume ihre Fr\u00fcchte bringen, und die Feigenb\u00e4ume und Weinst\u00f6cke sollen wohl tragen. "
+        },
+        {
+          "chapter": 2,
+          "verse": 23,
+          "name": "Joel 2:23",
+          "text": "Und ihr, Kinder Zions, freuet euch und seid fr\u00f6hlich im HErrn, eurem GOtt, der euch Lehrer zur Gerechtigkeit gibt und euch herabsendet Fr\u00fchregen und Sp\u00e4tregen, wie vorhin, "
+        },
+        {
+          "chapter": 2,
+          "verse": 24,
+          "name": "Joel 2:24",
+          "text": "da\u00df die Tennen voll Korns und die Keltern \u00dcberflu\u00df von Most und \u00d6l haben sollen. "
+        },
+        {
+          "chapter": 2,
+          "verse": 25,
+          "name": "Joel 2:25",
+          "text": "Und ich will euch die Jahre erstatten, welche die Heuschrecken, K\u00e4fer, Geschmei\u00df und Raupen, die mein gro\u00dfes Heer waren, so ich unter euch schickte, gefressen haben, "
+        },
+        {
+          "chapter": 2,
+          "verse": 26,
+          "name": "Joel 2:26",
+          "text": "da\u00df ihr zu essen genug haben sollet und den Namen des HErrn, eures GOttes, preisen, der Wunder unter euch getan hat; und mein Volk soll nicht mehr zuschanden werden. "
+        },
+        {
+          "chapter": 2,
+          "verse": 27,
+          "name": "Joel 2:27",
+          "text": "Und ihr sollt es erfahren, da\u00df ich mitten unter Israel sei und da\u00df ich, der HErr, euer GOtt sei, und keiner mehr; und mein Volk soll nicht mehr zuschanden werden. "
+        },
+        {
+          "chapter": 2,
+          "verse": 28,
+          "name": "Joel 2:28",
+          "text": "Und nach diesem will ich meinen Geist ausgie\u00dfen \u00fcber alles Fleisch, und eure S\u00f6hne und T\u00f6chter sollen weissagen, eure \u00c4ltesten sollen Tr\u00e4ume haben, und eure J\u00fcnglinge sollen Gesichte sehen. "
+        },
+        {
+          "chapter": 2,
+          "verse": 29,
+          "name": "Joel 2:29",
+          "text": "Auch will ich zur selbigen Zeit beide, \u00fcber Knechte und M\u00e4gde, meinen Geist ausgie\u00dfen "
+        },
+        {
+          "chapter": 2,
+          "verse": 30,
+          "name": "Joel 2:30",
+          "text": "und will Wunderzeichen geben im Himmel und auf Erden, n\u00e4mlich Blut, Feuer und Rauchdampf. "
+        },
+        {
+          "chapter": 2,
+          "verse": 31,
+          "name": "Joel 2:31",
+          "text": "Die Sonne soll in Finsternis und der Mond in Blut verwandelt werden, ehe denn der gro\u00dfe und schreckliche Tag des HErrn kommt. "
+        },
+        {
+          "chapter": 2,
+          "verse": 32,
+          "name": "Joel 2:32",
+          "text": "Und soll geschehen, wer den Namen des HErrn anrufen wird, der soll errettet werden. Denn auf dem Berge Zion und zu Jerusalem wird eine Errettung sein, wie der HErr verhei\u00dfen hat, auch bei den andern \u00fcbrigen, die der HErr berufen wird.  "
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "name": "Joel 3",
+      "verses": [
+        {
+          "chapter": 3,
+          "verse": 1,
+          "name": "Joel 3:1",
+          "text": "Denn siehe, in den Tagen und zur selbigen Zeit, wenn ich das Gef\u00e4ngnis Judas und Jerusalems wenden werde, "
+        },
+        {
+          "chapter": 3,
+          "verse": 2,
+          "name": "Joel 3:2",
+          "text": "will ich alle Heiden zusammenbringen und will sie ins Tal Josaphat hinabf\u00fchren und will mit ihnen daselbst rechten von wegen meines Volks und meines Erbteils Israel, das sie unter die Heiden zerstreuet und sich in mein Land geteilet "
+        },
+        {
+          "chapter": 3,
+          "verse": 3,
+          "name": "Joel 3:3",
+          "text": "und das Los um mein Volk geworfen haben und haben die Knaben um Speise gegeben und die M\u00e4gdlein um Wein verkauft und vertrunken. "
+        },
+        {
+          "chapter": 3,
+          "verse": 4,
+          "name": "Joel 3:4",
+          "text": "Und ihr von Zor und Zidon und alle Grenze der Philister, was habt ihr mit mir zu tun? Wollt ihr mir trotzen? Wohlan, trotzet ihr mir, so will ich's euch eilend und bald wieder vergelten auf euren Kopf, "
+        },
+        {
+          "chapter": 3,
+          "verse": 5,
+          "name": "Joel 3:5",
+          "text": "die ihr mein Silber und Gold und meine sch\u00f6nen Kleinode genommen und in eure Kirchen gebracht habt, "
+        },
+        {
+          "chapter": 3,
+          "verse": 6,
+          "name": "Joel 3:6",
+          "text": "dazu auch die Kinder Judas und die Kinder Jerusalems verkauft habt den Griechen, auf da\u00df ihr sie gar ferne von ihren Grenzen br\u00e4chtet. "
+        },
+        {
+          "chapter": 3,
+          "verse": 7,
+          "name": "Joel 3:7",
+          "text": "Siehe, ich will sie erwecken aus dem Ort, dahin ihr sie verkauft habt, und will's euch vergelten auf euren Kopf. "
+        },
+        {
+          "chapter": 3,
+          "verse": 8,
+          "name": "Joel 3:8",
+          "text": "Und will eure S\u00f6hne und eure T\u00f6chter wiederum verkaufen, durch die Kinder Judas; die sollen sie denen in Reicharabien, einem Volk in fernen Landen, verkaufen; denn der HErr hat es geredet. "
+        },
+        {
+          "chapter": 3,
+          "verse": 9,
+          "name": "Joel 3:9",
+          "text": "Rufet dies aus unter den Heiden; heiliget einen Streit, erwecket die Starken, la\u00dft herzukommen und hinaufziehen alle Kriegsleute! "
+        },
+        {
+          "chapter": 3,
+          "verse": 10,
+          "name": "Joel 3:10",
+          "text": "Machet aus euren Pflugscharen Schwerter und aus euren Sicheln Spie\u00dfe! Der Schwache spreche: Ich bin stark. "
+        },
+        {
+          "chapter": 3,
+          "verse": 11,
+          "name": "Joel 3:11",
+          "text": "Rottet euch und kommt her, alle Heiden um und um, und versammelt euch! Daselbst wird der HErr deine Starken daniederlegen. "
+        },
+        {
+          "chapter": 3,
+          "verse": 12,
+          "name": "Joel 3:12",
+          "text": "Die Heiden werden sich aufmachen und heraufkommen zum Tal Josaphat; denn daselbst will ich sitzen, zu richten alle Heiden um und um. "
+        },
+        {
+          "chapter": 3,
+          "verse": 13,
+          "name": "Joel 3:13",
+          "text": "Schlaget die Sichel an, denn die Ernte ist reif; kommt herab, denn die Kelter ist voll und die Kelter l\u00e4uft \u00fcber; denn ihre Bosheit ist gro\u00df. "
+        },
+        {
+          "chapter": 3,
+          "verse": 14,
+          "name": "Joel 3:14",
+          "text": "Es werden hie und da Haufen Volks sein im Tal des Urteils; denn des HErrn Tag ist nahe im Tal des Urteils. "
+        },
+        {
+          "chapter": 3,
+          "verse": 15,
+          "name": "Joel 3:15",
+          "text": "Sonne und Mond werden verfinstert und die Sterne werden ihren Schein verhalten. "
+        },
+        {
+          "chapter": 3,
+          "verse": 16,
+          "name": "Joel 3:16",
+          "text": "Und der HErr wird aus Zion br\u00fcllen und aus Jerusalem seine Stimme lassen h\u00f6ren, da\u00df Himmel und Erde beben wird. Aber der HErr wird seinem Volk eine Zuflucht sein und eine Feste den Kindern Israel. "
+        },
+        {
+          "chapter": 3,
+          "verse": 17,
+          "name": "Joel 3:17",
+          "text": "Und ihr sollt es erfahren, da\u00df ich, der HErr, euer GOtt, zu Zion auf meinem heiligen Berge wohne. Alsdann wird Jerusalem heilig sein und kein Fremder mehr durch sie wandeln. "
+        },
+        {
+          "chapter": 3,
+          "verse": 18,
+          "name": "Joel 3:18",
+          "text": "Zur selbigen Zeit werden die Berge mit s\u00fc\u00dfem Wein triefen und die H\u00fcgel mit Milch flie\u00dfen, und alle B\u00e4che in Juda werden voll Wassers gehen; und wird eine Quelle vom Hause des HErrn herausgehen, die wird den Strom Sittim w\u00e4ssern. "
+        },
+        {
+          "chapter": 3,
+          "verse": 19,
+          "name": "Joel 3:19",
+          "text": "Aber \u00c4gypten soll w\u00fcst werden und Edom eine w\u00fcste Ein\u00f6de um den Frevel, an den Kindern Judas begangen, da\u00df sie unschuldig Blut in ihrem Lande vergossen haben. "
+        },
+        {
+          "chapter": 3,
+          "verse": 20,
+          "name": "Joel 3:20",
+          "text": "Aber Juda soll ewiglich bewohnet werden und Jerusalem f\u00fcr und f\u00fcr. "
+        },
+        {
+          "chapter": 3,
+          "verse": 21,
+          "name": "Joel 3:21",
+          "text": "Und ich will ihr Blut nicht unger\u00e4cht lassen. Und der HErr wird wohnen zu Zion.   "
+        }
+      ]
+    }
+  ]
+}

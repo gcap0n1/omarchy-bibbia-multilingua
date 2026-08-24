@@ -1,0 +1,978 @@
+{
+  "translation": "Almeida Atualizada",
+  "abbreviation": "almeida",
+  "lang": "pt",
+  "language": "Portuguese",
+  "direction": "LTR",
+  "encoding": "UTF-8",
+  "nr": 49,
+  "name": "Ef\u00e9sios",
+  "chapters": [
+    {
+      "chapter": 1,
+      "name": "Ef\u00e9sios 1",
+      "verses": [
+        {
+          "chapter": 1,
+          "verse": 1,
+          "name": "Ef\u00e9sios 1:1",
+          "text": "Paulo, apostolo de Jesus Christo, pela vontade de Deus, aos sanctos que est\u00e3o em Epheso, e fieis em Christo Jesus."
+        },
+        {
+          "chapter": 1,
+          "verse": 2,
+          "name": "Ef\u00e9sios 1:2",
+          "text": "A v\u00f3s gra\u00e7a, e paz da parte de Deus nosso Pae e do Senhor Jesus Christo."
+        },
+        {
+          "chapter": 1,
+          "verse": 3,
+          "name": "Ef\u00e9sios 1:3",
+          "text": "Bemdito o Deus e Pae de nosso Senhor Jesus Christo, o qual nos aben\u00e7oou com todas as ben\u00e7\u00e3os espirituaes nos logares celestiaes em Christo."
+        },
+        {
+          "chapter": 1,
+          "verse": 4,
+          "name": "Ef\u00e9sios 1:4",
+          "text": "Como nos elegeu n'elle antes da funda\u00e7\u00e3o do mundo, para que fossemos sanctos e irreprehensiveis diante d'elle em caridade;"
+        },
+        {
+          "chapter": 1,
+          "verse": 5,
+          "name": "Ef\u00e9sios 1:5",
+          "text": "E nos predestinou para filhos de adop\u00e7\u00e3o por Jesus Christo para si mesmo, segundo o beneplacito de sua vontade,"
+        },
+        {
+          "chapter": 1,
+          "verse": 6,
+          "name": "Ef\u00e9sios 1:6",
+          "text": "Para louvor da gloria da sua gra\u00e7a, pela qual nos fez agradaveis a si no Amado."
+        },
+        {
+          "chapter": 1,
+          "verse": 7,
+          "name": "Ef\u00e9sios 1:7",
+          "text": "Em quem temos a redemp\u00e7\u00e3o pelo seu sangue, a saber, a remiss\u00e3o das offensas, segundo as riquezas da sua gra\u00e7a."
+        },
+        {
+          "chapter": 1,
+          "verse": 8,
+          "name": "Ef\u00e9sios 1:8",
+          "text": "Que elle fez abundar para comnosco em toda a sabedoria e prudencia;"
+        },
+        {
+          "chapter": 1,
+          "verse": 9,
+          "name": "Ef\u00e9sios 1:9",
+          "text": "Descobrindo-nos o mysterio da sua vontade, segundo o seu beneplacito, que propozera em si mesmo,"
+        },
+        {
+          "chapter": 1,
+          "verse": 10,
+          "name": "Ef\u00e9sios 1:10",
+          "text": "Para tornar a congregar em Christo todas as coisas, na dispensa\u00e7\u00e3o da plenitude dos tempos, tanto as que est\u00e3o nos c\u00e9us como as que est\u00e3o na terra,"
+        },
+        {
+          "chapter": 1,
+          "verse": 11,
+          "name": "Ef\u00e9sios 1:11",
+          "text": "N'elle, digo, em quem tambem fomos feitos heran\u00e7a, havendo sido predestinados, conforme o proposito d'aquelle que faz todas as coisas, segundo o conselho da sua vontade;"
+        },
+        {
+          "chapter": 1,
+          "verse": 12,
+          "name": "Ef\u00e9sios 1:12",
+          "text": "Para que fossemos para louvor da sua gloria, n\u00f3s, os que primeiro esper\u00e1mos em Christo,"
+        },
+        {
+          "chapter": 1,
+          "verse": 13,
+          "name": "Ef\u00e9sios 1:13",
+          "text": "Em quem tambem v\u00f3s estaes, depois que ouvistes a palavra da verdade, a saber, o evangelho da vossa salva\u00e7\u00e3o, no qual tambem, havendo crido, fostes sellados com o Espirito Sancto da promessa."
+        },
+        {
+          "chapter": 1,
+          "verse": 14,
+          "name": "Ef\u00e9sios 1:14",
+          "text": "O qual \u00e9 o penhor da nossa heran\u00e7a, para redemp\u00e7\u00e3o da possess\u00e3o de Deus, para louvor da sua gloria."
+        },
+        {
+          "chapter": 1,
+          "verse": 15,
+          "name": "Ef\u00e9sios 1:15",
+          "text": "Pelo que, ouvindo eu tambem a f\u00e9 que entre v\u00f3s ha no Senhor Jesus, e a caridade para com todos os sanctos,"
+        },
+        {
+          "chapter": 1,
+          "verse": 16,
+          "name": "Ef\u00e9sios 1:16",
+          "text": "N\u00e3o cesso de dar gra\u00e7as a Deus por v\u00f3s, lembrando-me de v\u00f3s nas minhas ora\u00e7\u00f5es;"
+        },
+        {
+          "chapter": 1,
+          "verse": 17,
+          "name": "Ef\u00e9sios 1:17",
+          "text": "Para que o Deus de nosso Senhor Jesus Christo, o Pae da gloria, vos d\u00ea em seu conhecimento o espirito de sabedoria e de revela\u00e7\u00e3o;"
+        },
+        {
+          "chapter": 1,
+          "verse": 18,
+          "name": "Ef\u00e9sios 1:18",
+          "text": "Illuminados os olhos de vosso entendimento, para que saibaes qual seja a esperan\u00e7a da sua voca\u00e7\u00e3o, e quaes as riquezas da gloria da sua heran\u00e7a nos sanctos;"
+        },
+        {
+          "chapter": 1,
+          "verse": 19,
+          "name": "Ef\u00e9sios 1:19",
+          "text": "E qual seja a sobre-excellente grandeza do seu poder em n\u00f3s, os que cr\u00eamos, segundo a opera\u00e7\u00e3o da for\u00e7a do seu poder,"
+        },
+        {
+          "chapter": 1,
+          "verse": 20,
+          "name": "Ef\u00e9sios 1:20",
+          "text": "A qual operou em Christo, resuscitando-o dos mortos, e o collocou \u00e1 sua direita nos c\u00e9us,"
+        },
+        {
+          "chapter": 1,
+          "verse": 21,
+          "name": "Ef\u00e9sios 1:21",
+          "text": "Sobre todo o principado, e poder, e potestade, e dominio e todo o nome que se nomeia, n\u00e3o s\u00f3 n'este seculo, mas tambem no vindouro;"
+        },
+        {
+          "chapter": 1,
+          "verse": 22,
+          "name": "Ef\u00e9sios 1:22",
+          "text": "E sujeitou todas as coisas a seus p\u00e9s, e sobre todas as coisas o constituiu por cabe\u00e7a da egreja,"
+        },
+        {
+          "chapter": 1,
+          "verse": 23,
+          "name": "Ef\u00e9sios 1:23",
+          "text": "A qual \u00e9 o seu corpo, a plenitude d'aquelle que cumpre tudo em todos. "
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "name": "Ef\u00e9sios 2",
+      "verses": [
+        {
+          "chapter": 2,
+          "verse": 1,
+          "name": "Ef\u00e9sios 2:1",
+          "text": "E vos vivificou, estando v\u00f3s mortos pelas offensas e peccados,"
+        },
+        {
+          "chapter": 2,
+          "verse": 2,
+          "name": "Ef\u00e9sios 2:2",
+          "text": "Em que d'antes andastes segundo o curso d'este mundo, segundo o principe da potestade do ar, do espirito que agora opera nos filhos da desobediencia."
+        },
+        {
+          "chapter": 2,
+          "verse": 3,
+          "name": "Ef\u00e9sios 2:3",
+          "text": "Entre os quaes todos n\u00f3s tambem d'antes andavamos nos desejos da nossa carne, fazendo a vontade da carne e dos pensamentos; e eramos por natureza filhos da ira, como os outros tambem."
+        },
+        {
+          "chapter": 2,
+          "verse": 4,
+          "name": "Ef\u00e9sios 2:4",
+          "text": "Porque Deus, que \u00e9 riquissimo em misericordia, pelo seu muito amor com que nos amou,"
+        },
+        {
+          "chapter": 2,
+          "verse": 5,
+          "name": "Ef\u00e9sios 2:5",
+          "text": "Estando n\u00f3s ainda mortos em nossas offensas, nos vivificou juntamente com Christo (pela gra\u00e7a sois salvos),"
+        },
+        {
+          "chapter": 2,
+          "verse": 6,
+          "name": "Ef\u00e9sios 2:6",
+          "text": "E nos resuscitou juntamente, e nos fez assentar juntamente nos c\u00e9us, em Christo Jesus;"
+        },
+        {
+          "chapter": 2,
+          "verse": 7,
+          "name": "Ef\u00e9sios 2:7",
+          "text": "Para mostrar nos seculos vindouros as abundantes riquezas da sua gra\u00e7a, pela sua benignidade para comnosco em Christo Jesus."
+        },
+        {
+          "chapter": 2,
+          "verse": 8,
+          "name": "Ef\u00e9sios 2:8",
+          "text": "Porque pela gra\u00e7a sois salvos, por meio da f\u00e9; e isto n\u00e3o vem de v\u00f3s; \u00e9 dom de Deus"
+        },
+        {
+          "chapter": 2,
+          "verse": 9,
+          "name": "Ef\u00e9sios 2:9",
+          "text": "N\u00e3o vem das obras, para que ninguem se glorie."
+        },
+        {
+          "chapter": 2,
+          "verse": 10,
+          "name": "Ef\u00e9sios 2:10",
+          "text": "Porque somos feitura sua, creados em Christo Jesus para as boas obras, as quaes Deus preparou para que andassemos n'ellas."
+        },
+        {
+          "chapter": 2,
+          "verse": 11,
+          "name": "Ef\u00e9sios 2:11",
+          "text": "Portanto, lembrae-vos de que v\u00f3s d'antes ereis gentios na carne, e chamados incircumcis\u00e3o pelos que na carne se chamam circumcis\u00e3o feita pela m\u00e3o dos homens;"
+        },
+        {
+          "chapter": 2,
+          "verse": 12,
+          "name": "Ef\u00e9sios 2:12",
+          "text": "Que n'aquelle tempo estaveis sem Christo, separados da communidade d'Israel, e estranhos aos concertos da promessa, n\u00e3o tendo esperan\u00e7a, e sem Deus no mundo."
+        },
+        {
+          "chapter": 2,
+          "verse": 13,
+          "name": "Ef\u00e9sios 2:13",
+          "text": "Mas agora em Christo Jesus, v\u00f3s, que d'antes estaveis longe, j\u00e1 pelo sangue de Christo chegastes perto."
+        },
+        {
+          "chapter": 2,
+          "verse": 14,
+          "name": "Ef\u00e9sios 2:14",
+          "text": "Porque elle \u00e9 a nossa paz, o qual de ambos os povos fez um; e, derribando a parede de separa\u00e7\u00e3o que estava no meio,"
+        },
+        {
+          "chapter": 2,
+          "verse": 15,
+          "name": "Ef\u00e9sios 2:15",
+          "text": "Na sua carne desfez a inimizade, a saber, a lei dos mandamentos, que consistia em tradi\u00e7\u00f5es, para crear em si mesmo os dois em um novo homem, fazendo a paz,"
+        },
+        {
+          "chapter": 2,
+          "verse": 16,
+          "name": "Ef\u00e9sios 2:16",
+          "text": "E pela cruz reconciliar com Deus a ambos em um corpo, matando n'ella as inimizades."
+        },
+        {
+          "chapter": 2,
+          "verse": 17,
+          "name": "Ef\u00e9sios 2:17",
+          "text": "E, vindo, elle evangelizou a paz, a v\u00f3s que estaveis longe, e aos que estavam perto;"
+        },
+        {
+          "chapter": 2,
+          "verse": 18,
+          "name": "Ef\u00e9sios 2:18",
+          "text": "Porque por elle ambos temos accesso em um mesmo Espirito ao Pae."
+        },
+        {
+          "chapter": 2,
+          "verse": 19,
+          "name": "Ef\u00e9sios 2:19",
+          "text": "Assim que j\u00e1 n\u00e3o sois estrangeiros, nem forasteiros, mas concidad\u00e3os dos sanctos e domesticos de Deus;"
+        },
+        {
+          "chapter": 2,
+          "verse": 20,
+          "name": "Ef\u00e9sios 2:20",
+          "text": "Edificados sobre o fundamento dos apostolos e dos prophetas, de que Jesus Christo \u00e9 a principal pedra da esquina;"
+        },
+        {
+          "chapter": 2,
+          "verse": 21,
+          "name": "Ef\u00e9sios 2:21",
+          "text": "No qual todo o edificio, bem ajustado, cresce para templo sancto no Senhor."
+        },
+        {
+          "chapter": 2,
+          "verse": 22,
+          "name": "Ef\u00e9sios 2:22",
+          "text": "No qual tambem v\u00f3s juntamente sois edificados para morada de Deus em Espirito. "
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "name": "Ef\u00e9sios 3",
+      "verses": [
+        {
+          "chapter": 3,
+          "verse": 1,
+          "name": "Ef\u00e9sios 3:1",
+          "text": "Por esta causa eu, Paulo, sou o prisioneiro de Jesus Christo por v\u00f3s, os gentios;"
+        },
+        {
+          "chapter": 3,
+          "verse": 2,
+          "name": "Ef\u00e9sios 3:2",
+          "text": "Se \u00e9 que tendes ouvido a dispensa\u00e7\u00e3o da gra\u00e7a de Deus, que para comvosco me foi dada;"
+        },
+        {
+          "chapter": 3,
+          "verse": 3,
+          "name": "Ef\u00e9sios 3:3",
+          "text": "Como me foi este mysterio manifestado pela revela\u00e7\u00e3o (como acima em poucas palavras vos escrevi;"
+        },
+        {
+          "chapter": 3,
+          "verse": 4,
+          "name": "Ef\u00e9sios 3:4",
+          "text": "Pelo que, lendo, podeis entender a minha sciencia n'este mysterio de Christo),"
+        },
+        {
+          "chapter": 3,
+          "verse": 5,
+          "name": "Ef\u00e9sios 3:5",
+          "text": "O qual n'outros seculos n\u00e3o foi manifestado aos filhos dos homens, como agora \u00e9 revelado pelo Espirito aos seus sanctos apostolos e prophetas;"
+        },
+        {
+          "chapter": 3,
+          "verse": 6,
+          "name": "Ef\u00e9sios 3:6",
+          "text": "A saber, que os gentios s\u00e3o coherdeiros, e de um mesmo corpo, e participantes da sua promessa em Christo pelo evangelho;"
+        },
+        {
+          "chapter": 3,
+          "verse": 7,
+          "name": "Ef\u00e9sios 3:7",
+          "text": "Do qual sou feito ministro, pelo dom da gra\u00e7a de Deus, que me foi dado segundo a opera\u00e7\u00e3o do seu poder."
+        },
+        {
+          "chapter": 3,
+          "verse": 8,
+          "name": "Ef\u00e9sios 3:8",
+          "text": "A mim, o minimo de todos os sanctos, me foi dada esta gra\u00e7a de annunciar entre os gentios, por meio do evangelho, as riquezas incomprehensiveis de Christo,"
+        },
+        {
+          "chapter": 3,
+          "verse": 9,
+          "name": "Ef\u00e9sios 3:9",
+          "text": "E mostrar a todos qual seja a communh\u00e3o do mysterio, que desde todos os seculos esteve occulto em Deus, que por Christo Jesus creou todas as coisas;"
+        },
+        {
+          "chapter": 3,
+          "verse": 10,
+          "name": "Ef\u00e9sios 3:10",
+          "text": "Para que agora pela egreja a multiforme sabedoria de Deus seja manifestada aos principados e potestades nos c\u00e9us,"
+        },
+        {
+          "chapter": 3,
+          "verse": 11,
+          "name": "Ef\u00e9sios 3:11",
+          "text": "Segundo o eterno proposito que fez em Christo Jesus nosso Senhor:"
+        },
+        {
+          "chapter": 3,
+          "verse": 12,
+          "name": "Ef\u00e9sios 3:12",
+          "text": "No qual temos ousadia e accesso com confian\u00e7a, pela f\u00e9 n'elle."
+        },
+        {
+          "chapter": 3,
+          "verse": 13,
+          "name": "Ef\u00e9sios 3:13",
+          "text": "Portanto vos pe\u00e7o que n\u00e3o desfalle\u00e7aes nas minhas tribula\u00e7\u00f5es por v\u00f3s, que s\u00e3o a vossa gloria"
+        },
+        {
+          "chapter": 3,
+          "verse": 14,
+          "name": "Ef\u00e9sios 3:14",
+          "text": "Por causa d'isto me ponho de joelhos perante o Pae de nosso Senhor Jesus Christo,"
+        },
+        {
+          "chapter": 3,
+          "verse": 15,
+          "name": "Ef\u00e9sios 3:15",
+          "text": "Do qual toda a familia nos c\u00e9us e na terra toma o nome."
+        },
+        {
+          "chapter": 3,
+          "verse": 16,
+          "name": "Ef\u00e9sios 3:16",
+          "text": "Para que, segundo as riquezas da sua gloria, vos conceda que sejaes corroborados com poder pelo seu Espirito no homem interior;"
+        },
+        {
+          "chapter": 3,
+          "verse": 17,
+          "name": "Ef\u00e9sios 3:17",
+          "text": "Para que Christo habite pela f\u00e9 nos vossos cora\u00e7\u00f5es; para que, estando arraigados e fundados em amor,"
+        },
+        {
+          "chapter": 3,
+          "verse": 18,
+          "name": "Ef\u00e9sios 3:18",
+          "text": "Possaes perfeitamente comprehender, com todos os sanctos, qual seja a largura, e o comprimento, e a altura, e a profundidade,"
+        },
+        {
+          "chapter": 3,
+          "verse": 19,
+          "name": "Ef\u00e9sios 3:19",
+          "text": "E conhecer o amor de Christo, que excede todo o entendimento, para que sejaes cheios de toda a plenitude de Deus."
+        },
+        {
+          "chapter": 3,
+          "verse": 20,
+          "name": "Ef\u00e9sios 3:20",
+          "text": "Ora, \u00e1quelle que \u00e9 poderoso para fazer tudo muito mais abundantemente do que pedimos ou pensamos, segundo o poder que em n\u00f3s op\u00e9ra,"
+        },
+        {
+          "chapter": 3,
+          "verse": 21,
+          "name": "Ef\u00e9sios 3:21",
+          "text": "A esse gloria na egreja, por Jesus Christo, em todas as gerac\u00f5es, para todo o sempre. Amen. "
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "name": "Ef\u00e9sios 4",
+      "verses": [
+        {
+          "chapter": 4,
+          "verse": 1,
+          "name": "Ef\u00e9sios 4:1",
+          "text": "Rogo-vos, pois, eu, o preso do Senhor, que andeis como \u00e9 digno da voca\u00e7\u00e3o com que sois chamados,"
+        },
+        {
+          "chapter": 4,
+          "verse": 2,
+          "name": "Ef\u00e9sios 4:2",
+          "text": "Com toda a humildade e mansid\u00e3o, com longanimidade, supportando-vos uns aos outros em amor,"
+        },
+        {
+          "chapter": 4,
+          "verse": 3,
+          "name": "Ef\u00e9sios 4:3",
+          "text": "Procurando guardar a unidade de Espirito pelo vinculo da paz."
+        },
+        {
+          "chapter": 4,
+          "verse": 4,
+          "name": "Ef\u00e9sios 4:4",
+          "text": "Ha um s\u00f3 corpo e um s\u00f3 Espirito, como tambem fostes chamados em uma s\u00f3 esperan\u00e7a da vossa voca\u00e7\u00e3o;"
+        },
+        {
+          "chapter": 4,
+          "verse": 5,
+          "name": "Ef\u00e9sios 4:5",
+          "text": "Um s\u00f3 Senhor, uma s\u00f3 f\u00e9, um s\u00f3 baptismo;"
+        },
+        {
+          "chapter": 4,
+          "verse": 6,
+          "name": "Ef\u00e9sios 4:6",
+          "text": "Um s\u00f3 Deus e Pae de todos, o qual \u00e9 sobre todos, e por todos e em todos."
+        },
+        {
+          "chapter": 4,
+          "verse": 7,
+          "name": "Ef\u00e9sios 4:7",
+          "text": "Por\u00e9m a gra\u00e7a \u00e9 dada a cada um de n\u00f3s segundo a medida do dom de Christo."
+        },
+        {
+          "chapter": 4,
+          "verse": 8,
+          "name": "Ef\u00e9sios 4:8",
+          "text": "Pelo que diz: Subindo ao alto, levou captivo o captiveiro, e deu dons aos homem."
+        },
+        {
+          "chapter": 4,
+          "verse": 9,
+          "name": "Ef\u00e9sios 4:9",
+          "text": "Ora, isto, que subiu, que \u00e9, sen\u00e3o que tambem antes tinha descido \u00e1s partes mais baixas da terra?"
+        },
+        {
+          "chapter": 4,
+          "verse": 10,
+          "name": "Ef\u00e9sios 4:10",
+          "text": "Aquelle que desceu \u00e9 tambem o mesmo que subiu acima de todos os c\u00e9us, para cumprir todas as coisas."
+        },
+        {
+          "chapter": 4,
+          "verse": 11,
+          "name": "Ef\u00e9sios 4:11",
+          "text": "E elle mesmo deu uns para apostolos, e outros para prophetas, e outros para evangelistas, e outros para pastores e doutores,"
+        },
+        {
+          "chapter": 4,
+          "verse": 12,
+          "name": "Ef\u00e9sios 4:12",
+          "text": "Para aperfei\u00e7oamento dos sanctos, para obra do ministerio, para edifica\u00e7\u00e3o do corpo de Christo;"
+        },
+        {
+          "chapter": 4,
+          "verse": 13,
+          "name": "Ef\u00e9sios 4:13",
+          "text": "At\u00e9 que todos cheguemos \u00e1 unidade da f\u00e9, e ao conhecimento do Filho de Deus, a var\u00e3o perfeito, \u00e1 medida da estatura completa de Christo."
+        },
+        {
+          "chapter": 4,
+          "verse": 14,
+          "name": "Ef\u00e9sios 4:14",
+          "text": "Para que n\u00e3o sejamos mais meninos, inconstantes, levados em roda de todo o vento de doutrina, pelo engano dos homens que com astucia enganam fraudulosamente."
+        },
+        {
+          "chapter": 4,
+          "verse": 15,
+          "name": "Ef\u00e9sios 4:15",
+          "text": "Antes, seguindo a verdade em caridade, cres\u00e7amos em tudo n'aquelle que \u00e9 a cabe\u00e7a, Christo."
+        },
+        {
+          "chapter": 4,
+          "verse": 16,
+          "name": "Ef\u00e9sios 4:16",
+          "text": "Do qual todo o corpo, bem ajustado, e ligado pelo que todas as juntas lhe subministram, segundo a opera\u00e7\u00e3o de cada parte na sua medida, toma augmento do corpo, para sua edifica\u00e7\u00e3o em amor."
+        },
+        {
+          "chapter": 4,
+          "verse": 17,
+          "name": "Ef\u00e9sios 4:17",
+          "text": "De sorte que digo isto, e testifico no Senhor, para que n\u00e3o andeis mais como andam tambem os outros gentios, na vaidade do seu sentido,"
+        },
+        {
+          "chapter": 4,
+          "verse": 18,
+          "name": "Ef\u00e9sios 4:18",
+          "text": "Entenebrecidos no entendimento, separados da vida de Deus pela ignorancia que ha n'elles, pela dureza do seu cora\u00e7\u00e3o:"
+        },
+        {
+          "chapter": 4,
+          "verse": 19,
+          "name": "Ef\u00e9sios 4:19",
+          "text": "Os quaes, havendo perdido todo o sentimento, se entregaram \u00e1 dissolu\u00e7\u00e3o, para com avidez commetterem toda a impureza."
+        },
+        {
+          "chapter": 4,
+          "verse": 20,
+          "name": "Ef\u00e9sios 4:20",
+          "text": "Mas v\u00f3s n\u00e3o aprendestes assim a Christo,"
+        },
+        {
+          "chapter": 4,
+          "verse": 21,
+          "name": "Ef\u00e9sios 4:21",
+          "text": "Se \u00e9 que o tendes ouvido, e n'elle fostes ensinados, como a verdade est\u00e1, em Jesus;"
+        },
+        {
+          "chapter": 4,
+          "verse": 22,
+          "name": "Ef\u00e9sios 4:22",
+          "text": "Que, quanto ao trato passado vos despojeis do velho homem, que se corrompe pelas concupiscencias do engano;"
+        },
+        {
+          "chapter": 4,
+          "verse": 23,
+          "name": "Ef\u00e9sios 4:23",
+          "text": "E vos renoveis no espirito do vosso sentido;"
+        },
+        {
+          "chapter": 4,
+          "verse": 24,
+          "name": "Ef\u00e9sios 4:24",
+          "text": "E vos vistaes do novo homem, que segundo Deus \u00e9 creado em verdadeira justi\u00e7a e sanctidade."
+        },
+        {
+          "chapter": 4,
+          "verse": 25,
+          "name": "Ef\u00e9sios 4:25",
+          "text": "Pelo que deixae a mentira, e fallae a verdade cada um com o seu proximo; porque somos membros uns dos outros."
+        },
+        {
+          "chapter": 4,
+          "verse": 26,
+          "name": "Ef\u00e9sios 4:26",
+          "text": "Irae-vos, e n\u00e3o pequeis; n\u00e3o se ponha o sol sobre a vossa ira."
+        },
+        {
+          "chapter": 4,
+          "verse": 27,
+          "name": "Ef\u00e9sios 4:27",
+          "text": "N\u00e3o deis logar ao diabo."
+        },
+        {
+          "chapter": 4,
+          "verse": 28,
+          "name": "Ef\u00e9sios 4:28",
+          "text": "Aquelle que furtava, n\u00e3o furte mais; antes trabalhe, obrando com suas m\u00e3os o que \u00e9 bom, para que tenha que repartir com o que tiver necessidade."
+        },
+        {
+          "chapter": 4,
+          "verse": 29,
+          "name": "Ef\u00e9sios 4:29",
+          "text": "N\u00e3o saia da vossa bocca nenhuma palavra torpe, mas s\u00f3 a que f\u00f4r boa para utilidade da edifica\u00e7\u00e3o, para que d\u00ea gra\u00e7a aos que a ouvem."
+        },
+        {
+          "chapter": 4,
+          "verse": 30,
+          "name": "Ef\u00e9sios 4:30",
+          "text": "E n\u00e3o entriste\u00e7aes o Espirito Sancto de Deus, no qual estaes sellados para o dia da redemp\u00e7\u00e3o."
+        },
+        {
+          "chapter": 4,
+          "verse": 31,
+          "name": "Ef\u00e9sios 4:31",
+          "text": "Toda a amargura, e ira, e colera, e gritaria, e blasphemias e toda a malicia seja tirada de entre v\u00f3s."
+        },
+        {
+          "chapter": 4,
+          "verse": 32,
+          "name": "Ef\u00e9sios 4:32",
+          "text": "Antes s\u00eade uns para com os outros benignos, misericordiosos, perdoando-*vos uns aos outros, como tambem Deus vos perdoou em Christo. "
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "name": "Ef\u00e9sios 5",
+      "verses": [
+        {
+          "chapter": 5,
+          "verse": 1,
+          "name": "Ef\u00e9sios 5:1",
+          "text": "S\u00eade pois imitadores de Deus, como filhos amados;"
+        },
+        {
+          "chapter": 5,
+          "verse": 2,
+          "name": "Ef\u00e9sios 5:2",
+          "text": "E andae em amor, como tambem Christo nos amou, e se entregou a si mesmo por n\u00f3s, em offerta e sacrificio a Deus, em cheiro suave."
+        },
+        {
+          "chapter": 5,
+          "verse": 3,
+          "name": "Ef\u00e9sios 5:3",
+          "text": "Mas a fornica\u00e7\u00e3o, e toda a immundicia ou avareza, nem ainda se nomeie entre v\u00f3s, como conv\u00e9m a sanctos;"
+        },
+        {
+          "chapter": 5,
+          "verse": 4,
+          "name": "Ef\u00e9sios 5:4",
+          "text": "Nem torpezas, nem parvoices, nem chocarrices, que n\u00e3o conveem; mas antes ac\u00e7\u00f5es de gra\u00e7as."
+        },
+        {
+          "chapter": 5,
+          "verse": 5,
+          "name": "Ef\u00e9sios 5:5",
+          "text": "Porque bem sabeis isto: que nenhum fornicario, ou immundo, ou avarento, que \u00e9 idolatra, tem heran\u00e7a no reino de Christo e de Deus."
+        },
+        {
+          "chapter": 5,
+          "verse": 6,
+          "name": "Ef\u00e9sios 5:6",
+          "text": "Ninguem vos engane com palavras v\u00e3s; porque por estas coisas vem a ira de Deus sobre os filhos da desobediencia."
+        },
+        {
+          "chapter": 5,
+          "verse": 7,
+          "name": "Ef\u00e9sios 5:7",
+          "text": "Portanto n\u00e3o sejaes seus companheiros."
+        },
+        {
+          "chapter": 5,
+          "verse": 8,
+          "name": "Ef\u00e9sios 5:8",
+          "text": "Porque d'antes ereis trevas, mas agora sois luz no Senhor: andae como filhos da luz"
+        },
+        {
+          "chapter": 5,
+          "verse": 9,
+          "name": "Ef\u00e9sios 5:9",
+          "text": "(Porque o fructo do Espirito consiste em toda a bondade, e justi\u00e7a e verdade);"
+        },
+        {
+          "chapter": 5,
+          "verse": 10,
+          "name": "Ef\u00e9sios 5:10",
+          "text": "Approvando o que \u00e9 agradavel ao Senhor."
+        },
+        {
+          "chapter": 5,
+          "verse": 11,
+          "name": "Ef\u00e9sios 5:11",
+          "text": "E n\u00e3o communiqueis com as obras infructuosas das trevas, mas antes condemnae-as."
+        },
+        {
+          "chapter": 5,
+          "verse": 12,
+          "name": "Ef\u00e9sios 5:12",
+          "text": "Porque o que elles fazem em occulto at\u00e9 dizel-o \u00e9 coisa torpe."
+        },
+        {
+          "chapter": 5,
+          "verse": 13,
+          "name": "Ef\u00e9sios 5:13",
+          "text": "Mas todas estas coisas se manifestam sendo condemnadas pela luz, porque tudo o que se manifesta \u00e9 luz."
+        },
+        {
+          "chapter": 5,
+          "verse": 14,
+          "name": "Ef\u00e9sios 5:14",
+          "text": "Pelo que diz: Desperta, tu que dormes, e levanta-te d'entre os mortos, e Christo te esclarecer\u00e1."
+        },
+        {
+          "chapter": 5,
+          "verse": 15,
+          "name": "Ef\u00e9sios 5:15",
+          "text": "Portanto, v\u00eade como andaes prudentemente, n\u00e3o como nescios, mas como sabios,"
+        },
+        {
+          "chapter": 5,
+          "verse": 16,
+          "name": "Ef\u00e9sios 5:16",
+          "text": "Remindo o tempo; porquanto os dias s\u00e3o maus."
+        },
+        {
+          "chapter": 5,
+          "verse": 17,
+          "name": "Ef\u00e9sios 5:17",
+          "text": "Pelo que n\u00e3o sejaes insensatos, mas entendei qual seja a vontade do Senhor."
+        },
+        {
+          "chapter": 5,
+          "verse": 18,
+          "name": "Ef\u00e9sios 5:18",
+          "text": "E n\u00e3o vos embriagueis com vinho, em que ha dissolu\u00e7\u00e3o, mas enchei-*vos do Espirito;"
+        },
+        {
+          "chapter": 5,
+          "verse": 19,
+          "name": "Ef\u00e9sios 5:19",
+          "text": "Fallando entre v\u00f3s em psalmos, e hymnos, e canticos espirituaes: cantando e psalmodiando ao Senhor no vosso cora\u00e7\u00e3o:"
+        },
+        {
+          "chapter": 5,
+          "verse": 20,
+          "name": "Ef\u00e9sios 5:20",
+          "text": "Dando sempre gra\u00e7as por todas as coisas a nosso Deus e Pae, em nome de nosso Senhor Jesus Christo:"
+        },
+        {
+          "chapter": 5,
+          "verse": 21,
+          "name": "Ef\u00e9sios 5:21",
+          "text": "Sujeitando-vos uns aos outros no temor de Deus."
+        },
+        {
+          "chapter": 5,
+          "verse": 22,
+          "name": "Ef\u00e9sios 5:22",
+          "text": "V\u00f3s, mulheres, sujeitae-vos a vossos proprios maridos, como ao Senhor;"
+        },
+        {
+          "chapter": 5,
+          "verse": 23,
+          "name": "Ef\u00e9sios 5:23",
+          "text": "Porque o marido \u00e9 a cabe\u00e7a da mulher, como tambem Christo a cabe\u00e7a da egreja: e elle \u00e9 o salvador do corpo."
+        },
+        {
+          "chapter": 5,
+          "verse": 24,
+          "name": "Ef\u00e9sios 5:24",
+          "text": "De sorte que, assim como a egreja est\u00e1 sujeita a Christo, assim tambem as mulheres estejam em tudo sujeitas a seus proprios maridos."
+        },
+        {
+          "chapter": 5,
+          "verse": 25,
+          "name": "Ef\u00e9sios 5:25",
+          "text": "V\u00f3s, maridos, amae as vossas proprias mulheres, como tambem Christo amou a egreja, e a si mesmo se entregou por ella,"
+        },
+        {
+          "chapter": 5,
+          "verse": 26,
+          "name": "Ef\u00e9sios 5:26",
+          "text": "Para a sanctificar, purificando-a com a lavagem da agua, pela palavra,"
+        },
+        {
+          "chapter": 5,
+          "verse": 27,
+          "name": "Ef\u00e9sios 5:27",
+          "text": "Para a apresentar a si mesmo egreja gloriosa, que n\u00e3o tivesse macula, nem ruga, nem coisa similhante, mas que fosse sancta e irreprehensivel."
+        },
+        {
+          "chapter": 5,
+          "verse": 28,
+          "name": "Ef\u00e9sios 5:28",
+          "text": "Assim devem os maridos amar a suas proprias mulheres, como a seus proprios corpos. Quem ama a sua propria mulher, ama-se a si mesmo."
+        },
+        {
+          "chapter": 5,
+          "verse": 29,
+          "name": "Ef\u00e9sios 5:29",
+          "text": "Porque nunca ninguem aborreceu a sua propria carne; antes a alimenta e sustenta, como tambem o Senhor \u00e1 egreja;"
+        },
+        {
+          "chapter": 5,
+          "verse": 30,
+          "name": "Ef\u00e9sios 5:30",
+          "text": "Porque somos membros do seu corpo, da sua carne, e dos seus ossos."
+        },
+        {
+          "chapter": 5,
+          "verse": 31,
+          "name": "Ef\u00e9sios 5:31",
+          "text": "Por isso deixar\u00e1 o homem seu pae e sua m\u00e3e, e se ajuntar\u00e1 com sua mulher; e ser\u00e3o dois n'uma carne."
+        },
+        {
+          "chapter": 5,
+          "verse": 32,
+          "name": "Ef\u00e9sios 5:32",
+          "text": "Grande \u00e9 este mysterio: digo, por\u00e9m, isto de Christo e da egreja."
+        },
+        {
+          "chapter": 5,
+          "verse": 33,
+          "name": "Ef\u00e9sios 5:33",
+          "text": "Assim tambem v\u00f3s cada um em particular ame a sua propria mulher como a si mesmo, e a mulher reverenceie o marido. "
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "name": "Ef\u00e9sios 6",
+      "verses": [
+        {
+          "chapter": 6,
+          "verse": 1,
+          "name": "Ef\u00e9sios 6:1",
+          "text": "V\u00f3s, filhos, s\u00eade obedientes a vossos paes no Senhor, porque isto \u00e9 justo."
+        },
+        {
+          "chapter": 6,
+          "verse": 2,
+          "name": "Ef\u00e9sios 6:2",
+          "text": "Honra a teu pae e a tua m\u00e3e, que \u00e9 o primeiro mandamento com promessa,"
+        },
+        {
+          "chapter": 6,
+          "verse": 3,
+          "name": "Ef\u00e9sios 6:3",
+          "text": "Para que te v\u00e1 bem, e vivas muito tempo sobre a terra."
+        },
+        {
+          "chapter": 6,
+          "verse": 4,
+          "name": "Ef\u00e9sios 6:4",
+          "text": "E v\u00f3s, paes, n\u00e3o provoqueis a ira a vossos filhos, mas creae-os na doutrina e admoesta\u00e7\u00e3o do Senhor."
+        },
+        {
+          "chapter": 6,
+          "verse": 5,
+          "name": "Ef\u00e9sios 6:5",
+          "text": "V\u00f3s, servos, obedecei a vossos senhores segundo a carne, com temor e tremor, na sinceridade de vosso cora\u00e7\u00e3o, como a Christo;"
+        },
+        {
+          "chapter": 6,
+          "verse": 6,
+          "name": "Ef\u00e9sios 6:6",
+          "text": "N\u00e3o servindo \u00e1 vista, como agradando a homens, mas como servos de Christo, fazendo de cora\u00e7\u00e3o a vontade de Deus,"
+        },
+        {
+          "chapter": 6,
+          "verse": 7,
+          "name": "Ef\u00e9sios 6:7",
+          "text": "Servindo de boa vontade ao Senhor, e n\u00e3o aos homens."
+        },
+        {
+          "chapter": 6,
+          "verse": 8,
+          "name": "Ef\u00e9sios 6:8",
+          "text": "Sabendo que cada um receber\u00e1 do Senhor todo o bem que fizer, seja servo, seja livre."
+        },
+        {
+          "chapter": 6,
+          "verse": 9,
+          "name": "Ef\u00e9sios 6:9",
+          "text": "E v\u00f3s senhores, fazei o mesmo para com elles, deixando as amea\u00e7as, sabendo tambem que o Senhor d'elles e vosso est\u00e1 no c\u00e9u, e que para com elle n\u00e3o ha accep\u00e7\u00e3o de pessoas."
+        },
+        {
+          "chapter": 6,
+          "verse": 10,
+          "name": "Ef\u00e9sios 6:10",
+          "text": "No demais, irm\u00e3os meus, fortalecei-*vos no Senhor e na for\u00e7a do seu poder."
+        },
+        {
+          "chapter": 6,
+          "verse": 11,
+          "name": "Ef\u00e9sios 6:11",
+          "text": "Revesti-vos de toda a armadura de Deus, para que possaes estar firmes contra as astutas ciladas do diabo."
+        },
+        {
+          "chapter": 6,
+          "verse": 12,
+          "name": "Ef\u00e9sios 6:12",
+          "text": "Porque n\u00e3o temos que luctar contra a carne e o sangue, mas sim contra os principados, contra as potestades, contra os principes das trevas d'este seculo, contra as malicias espirituaes em os ares."
+        },
+        {
+          "chapter": 6,
+          "verse": 13,
+          "name": "Ef\u00e9sios 6:13",
+          "text": "Portanto tomae toda a armadura de Deus, para que possaes resistir no dia mau, e, havendo feito tudo, ficar firmes."
+        },
+        {
+          "chapter": 6,
+          "verse": 14,
+          "name": "Ef\u00e9sios 6:14",
+          "text": "Estae pois firmes, tendo cingidos os vossos lombos com a verdade, e vestidos com a coura\u00e7a da justi\u00e7a;"
+        },
+        {
+          "chapter": 6,
+          "verse": 15,
+          "name": "Ef\u00e9sios 6:15",
+          "text": "E cal\u00e7ados os p\u00e9s com a prepara\u00e7\u00e3o do evangelho da paz"
+        },
+        {
+          "chapter": 6,
+          "verse": 16,
+          "name": "Ef\u00e9sios 6:16",
+          "text": "Tomando sobretudo o escudo da f\u00e9, com o qual possaes apagar todos os dardos inflammados do maligno."
+        },
+        {
+          "chapter": 6,
+          "verse": 17,
+          "name": "Ef\u00e9sios 6:17",
+          "text": "Tomae tambem o capacete da salva\u00e7\u00e3o, e a espada do Espirito, que \u00e9 a palavra de Deus:"
+        },
+        {
+          "chapter": 6,
+          "verse": 18,
+          "name": "Ef\u00e9sios 6:18",
+          "text": "Orando em todo o tempo com toda a ora\u00e7\u00e3o e supplica em espirito, e vigiando n'isto com toda a perseveran\u00e7a e supplica por todos os sanctos,"
+        },
+        {
+          "chapter": 6,
+          "verse": 19,
+          "name": "Ef\u00e9sios 6:19",
+          "text": "E por mim; para que me seja dada, no abrir da minha bocca, a palavra com confian\u00e7a, para fazer notorio o mysterio do evangelho."
+        },
+        {
+          "chapter": 6,
+          "verse": 20,
+          "name": "Ef\u00e9sios 6:20",
+          "text": "Pelo qual sou embaixador em cadeias; para que possa fallar d'elle livremente, como me conv\u00e9m fallar."
+        },
+        {
+          "chapter": 6,
+          "verse": 21,
+          "name": "Ef\u00e9sios 6:21",
+          "text": "Ora, para que v\u00f3s tambem possaes saber os meus negocios, e o que eu fa\u00e7o, Tychico, irm\u00e3o amado, e fiel ministro do Senhor, vos informar\u00e1 de tudo."
+        },
+        {
+          "chapter": 6,
+          "verse": 22,
+          "name": "Ef\u00e9sios 6:22",
+          "text": "O qual vos enviei para o mesmo fim, para que saibaes os nossos negocios, e elle console os vossos cora\u00e7\u00f5es."
+        },
+        {
+          "chapter": 6,
+          "verse": 23,
+          "name": "Ef\u00e9sios 6:23",
+          "text": "Paz seja com os irm\u00e3os, e caridade com f\u00e9 da parte de Deus Pae e da do Senhor Jesus Christo."
+        },
+        {
+          "chapter": 6,
+          "verse": 24,
+          "name": "Ef\u00e9sios 6:24",
+          "text": "A gra\u00e7a seja com todos os que amam a nosso Senhor Jesus Christo em sinceridade. Amen.  "
+        }
+      ]
+    }
+  ]
+}

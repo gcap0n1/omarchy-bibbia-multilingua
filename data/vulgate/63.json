@@ -1,0 +1,96 @@
+{
+  "translation": "Vulgata Clementina",
+  "abbreviation": "vulgate",
+  "lang": "la",
+  "language": "Latin",
+  "direction": "LTR",
+  "encoding": "UTF-8",
+  "nr": 63,
+  "name": "II Ioannes",
+  "chapters": [
+    {
+      "chapter": 1,
+      "name": "II Ioannes 1",
+      "verses": [
+        {
+          "chapter": 1,
+          "verse": 1,
+          "name": "II Ioannes 1:1",
+          "text": "Senior Elect\u00e6 domin\u00e6, et natis ejus, quos ego diligo in veritate, et non ego solus, sed et omnes qui cognoverunt veritatem, "
+        },
+        {
+          "chapter": 1,
+          "verse": 2,
+          "name": "II Ioannes 1:2",
+          "text": "propter veritatem, qu\u00e6 permanet in nobis, et nobiscum erit in \u00e6ternum. "
+        },
+        {
+          "chapter": 1,
+          "verse": 3,
+          "name": "II Ioannes 1:3",
+          "text": "Sit vobiscum gratia, misericordia, pax a Deo Patre, et a Christo Jesu Filio Patris in veritate, et caritate.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 4,
+          "name": "II Ioannes 1:4",
+          "text": " Gavisus sum valde, quoniam inveni de filiis tuis ambulantes in veritate, sicut mandatum accepimus a Patre. "
+        },
+        {
+          "chapter": 1,
+          "verse": 5,
+          "name": "II Ioannes 1:5",
+          "text": "Et nunc rogo te domina, non tamquam mandatum novum scribens tibi, sed quod habuimus ab initio, ut diligamus alterutrum. "
+        },
+        {
+          "chapter": 1,
+          "verse": 6,
+          "name": "II Ioannes 1:6",
+          "text": "Et h\u00e6c est caritas, ut ambulemus secundum mandata ejus. Hoc est enim mandatum, ut quemadmodum audistis ab initio, in eo ambuletis.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 7,
+          "name": "II Ioannes 1:7",
+          "text": " Quoniam multi seductores exierunt in mundum, qui non confitentur Jesum Christum venisse in carnem : hic est seductor, et antichristus. "
+        },
+        {
+          "chapter": 1,
+          "verse": 8,
+          "name": "II Ioannes 1:8",
+          "text": "Videte vosmetipsos, ne perdatis qu\u00e6 operati estis : sed ut mercedem plenam accipiatis. "
+        },
+        {
+          "chapter": 1,
+          "verse": 9,
+          "name": "II Ioannes 1:9",
+          "text": "Omnis qui recedit, et non permanet in doctrina Christi, Deum non habet : qui permanet in doctrina, hic et Patrem et Filium habet. "
+        },
+        {
+          "chapter": 1,
+          "verse": 10,
+          "name": "II Ioannes 1:10",
+          "text": "Si quis venit ad vos, et hanc doctrinam non affert, nolite recipere eum in domum, nec Ave ei dixeritis. "
+        },
+        {
+          "chapter": 1,
+          "verse": 11,
+          "name": "II Ioannes 1:11",
+          "text": "Qui enim dicit illi Ave, communicat operibus ejus malignis.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 12,
+          "name": "II Ioannes 1:12",
+          "text": " Plura habens vobis scribere, nolui per cartam et atramentum : spero enim me futurum apud vos, et os ad os loqui : ut gaudium vestrum plenum sit. "
+        },
+        {
+          "chapter": 1,
+          "verse": 13,
+          "name": "II Ioannes 1:13",
+          "text": "Salutant te filii sororis tu\u00e6 Elect\u00e6.    "
+        }
+      ]
+    }
+  ]
+}

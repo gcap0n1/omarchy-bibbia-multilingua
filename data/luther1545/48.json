@@ -1,0 +1,942 @@
+{
+  "translation": "Luther (1545)",
+  "abbreviation": "luther1545",
+  "lang": "de",
+  "language": "German",
+  "direction": "LTR",
+  "encoding": "UTF-8",
+  "nr": 48,
+  "name": "Galater",
+  "chapters": [
+    {
+      "chapter": 1,
+      "name": "Galater 1",
+      "verses": [
+        {
+          "chapter": 1,
+          "verse": 1,
+          "name": "Galater 1:1",
+          "text": "Paulus, ein Apostel (nicht von Menschen, auch nicht durch Menschen, sondern durch JEsum Christum und GOtt den Vater, der ihn auferwecket hat von den Toten), "
+        },
+        {
+          "chapter": 1,
+          "verse": 2,
+          "name": "Galater 1:2",
+          "text": "und alle Br\u00fcder, die bei mir sind: Den Gemeinden in Galatien. "
+        },
+        {
+          "chapter": 1,
+          "verse": 3,
+          "name": "Galater 1:3",
+          "text": "Gnade sei mit euch und Friede von GOtt dem Vater und unserm HErrn JEsu Christo, "
+        },
+        {
+          "chapter": 1,
+          "verse": 4,
+          "name": "Galater 1:4",
+          "text": "der sich selbst f\u00fcr unsere S\u00fcnden gegeben hat, da\u00df er uns errettete von dieser gegenw\u00e4rtigen argen Welt nach dem Willen GOttes und unsers Vaters, "
+        },
+        {
+          "chapter": 1,
+          "verse": 5,
+          "name": "Galater 1:5",
+          "text": "welchem sei Ehre von Ewigkeit zu Ewigkeit! Amen. "
+        },
+        {
+          "chapter": 1,
+          "verse": 6,
+          "name": "Galater 1:6",
+          "text": "Mich wundert, da\u00df ihr euch so bald abwenden lasset von dem, der euch berufen hat in die Gnade Christi, auf ein ander Evangelium, "
+        },
+        {
+          "chapter": 1,
+          "verse": 7,
+          "name": "Galater 1:7",
+          "text": "so doch kein anderes ist; ohne da\u00df etliche sind, die euch verwirren und wollen das Evangelium Christi verkehren. "
+        },
+        {
+          "chapter": 1,
+          "verse": 8,
+          "name": "Galater 1:8",
+          "text": "Aber so auch wir oder ein Engel vom Himmel euch w\u00fcrde Evangelium predigen anders, denn das wir euch geprediget haben, der sei verflucht! "
+        },
+        {
+          "chapter": 1,
+          "verse": 9,
+          "name": "Galater 1:9",
+          "text": "Wie wir jetzt gesagt haben, so sagen wir auch abermal: So jemand euch Evangelium prediget anders, denn das ihr empfangen habt, der sei verflucht! "
+        },
+        {
+          "chapter": 1,
+          "verse": 10,
+          "name": "Galater 1:10",
+          "text": "Predige ich denn jetzt Menschen oder GOtt zu Dienst? Oder gedenke ich, Menschen gef\u00e4llig zu sein? Wenn ich den Menschen noch gef\u00e4llig w\u00e4re, so w\u00e4re ich Christi Knecht nicht. "
+        },
+        {
+          "chapter": 1,
+          "verse": 11,
+          "name": "Galater 1:11",
+          "text": "Ich tue euch aber kund, liebe Br\u00fcder, da\u00df das Evangelium, das von mir geprediget ist, nicht menschlich ist. "
+        },
+        {
+          "chapter": 1,
+          "verse": 12,
+          "name": "Galater 1:12",
+          "text": "Denn ich hab' es von keinem Menschen empfangen noch gelernet, sondern durch die Offenbarung JEsu Christi. "
+        },
+        {
+          "chapter": 1,
+          "verse": 13,
+          "name": "Galater 1:13",
+          "text": "Denn ihr habt je wohl geh\u00f6ret meinen Wandel weiland im Judentum, wie ich \u00fcber die Ma\u00dfen die Gemeinde GOttes verfolgte und verst\u00f6rete sie "
+        },
+        {
+          "chapter": 1,
+          "verse": 14,
+          "name": "Galater 1:14",
+          "text": "und nahm zu im Judentum \u00fcber viele meinesgleichen in meinem Geschlecht und eiferte \u00fcber die Ma\u00dfen um das v\u00e4terliche Gesetz. "
+        },
+        {
+          "chapter": 1,
+          "verse": 15,
+          "name": "Galater 1:15",
+          "text": "Da es aber GOtt wohlgefiel, der mich von meiner Mutter Leibe hat ausgesondert und berufen durch seine Gnade, "
+        },
+        {
+          "chapter": 1,
+          "verse": 16,
+          "name": "Galater 1:16",
+          "text": "da\u00df er seinen Sohn offenbarete in mir, da\u00df ich ihn durchs Evangelium verk\u00fcndigen sollte unter den Heiden, alsobald fuhr ich zu und besprach mich nicht dar\u00fcber mit Fleisch und Blut, "
+        },
+        {
+          "chapter": 1,
+          "verse": 17,
+          "name": "Galater 1:17",
+          "text": "kam auch nicht gen Jerusalem zu denen, die vor mir Apostel waren, sondern zog hin nach Arabien und kam wiederum gen Damaskus. "
+        },
+        {
+          "chapter": 1,
+          "verse": 18,
+          "name": "Galater 1:18",
+          "text": "Danach \u00fcber drei Jahre kam ich gen Jerusalem, Petrus zu schauen, und blieb f\u00fcnfzehn Tage bei ihm. "
+        },
+        {
+          "chapter": 1,
+          "verse": 19,
+          "name": "Galater 1:19",
+          "text": "Der andern Apostel aber sah ich keinen ohne Jakobus, des HErrn Bruder. "
+        },
+        {
+          "chapter": 1,
+          "verse": 20,
+          "name": "Galater 1:20",
+          "text": "Was ich euch aber schreibe, siehe, GOtt wei\u00df, ich l\u00fcge nicht. "
+        },
+        {
+          "chapter": 1,
+          "verse": 21,
+          "name": "Galater 1:21",
+          "text": "Danach kam ich in die L\u00e4nder Syrien und Zilizien. "
+        },
+        {
+          "chapter": 1,
+          "verse": 22,
+          "name": "Galater 1:22",
+          "text": "Ich war aber unbekannt von Angesicht den christlichen Gemeinden in Jud\u00e4a. "
+        },
+        {
+          "chapter": 1,
+          "verse": 23,
+          "name": "Galater 1:23",
+          "text": "Sie hatten aber allein geh\u00f6ret, da\u00df, der uns weiland verfolgte, der prediget jetzt den Glauben, welchen er weiland verst\u00f6rete; "
+        },
+        {
+          "chapter": 1,
+          "verse": 24,
+          "name": "Galater 1:24",
+          "text": "und preiseten GOtt \u00fcber mir.  "
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "name": "Galater 2",
+      "verses": [
+        {
+          "chapter": 2,
+          "verse": 1,
+          "name": "Galater 2:1",
+          "text": "Danach \u00fcber vierzehn Jahre zog ich abermal hinauf gen Jerusalem mit Barnabas und nahm Titus auch mit mir. "
+        },
+        {
+          "chapter": 2,
+          "verse": 2,
+          "name": "Galater 2:2",
+          "text": "Ich zog aber hinauf aus einer Offenbarung und besprach mich mit ihnen \u00fcber dem Evangelium, das ich predige unter den Heiden, besonders aber mit denen, die das Ansehen hatten, auf da\u00df ich nicht vergeblich liefe oder gelaufen h\u00e4tte. "
+        },
+        {
+          "chapter": 2,
+          "verse": 3,
+          "name": "Galater 2:3",
+          "text": "Aber es ward auch Titus nicht gezwungen, sich zu beschneiden, der mit mir war, ob er wohl ein Grieche war. "
+        },
+        {
+          "chapter": 2,
+          "verse": 4,
+          "name": "Galater 2:4",
+          "text": "Denn da etliche falsche Br\u00fcder sich mit eingedrungen und neben eingeschlichen waren, zu verkundschaften unsere Freiheit, die wir haben in Christo JEsu, da\u00df sie uns gefangenn\u00e4hmen, "
+        },
+        {
+          "chapter": 2,
+          "verse": 5,
+          "name": "Galater 2:5",
+          "text": "wichen wir denselbigen nicht eine Stunde, untertan zu sein, auf da\u00df die Wahrheit des Evangeliums bei euch best\u00fcnde. "
+        },
+        {
+          "chapter": 2,
+          "verse": 6,
+          "name": "Galater 2:6",
+          "text": "Von denen aber, die das Ansehen hatten, welcherlei sie weiland gewesen sind, da liegt mir nichts an; denn GOtt achtet das Ansehen der Menschen nicht. Mich aber haben die, so das Ansehen hatten, nichts anderes gelehret, "
+        },
+        {
+          "chapter": 2,
+          "verse": 7,
+          "name": "Galater 2:7",
+          "text": "sondern wiederum, da sie sahen, da\u00df mir vertrauet war das Evangelium an die Vorhaut, gleichwie Petrus das Evangelium an die Beschneidung "
+        },
+        {
+          "chapter": 2,
+          "verse": 8,
+          "name": "Galater 2:8",
+          "text": "(denn der mit Petrus kr\u00e4ftig ist gewesen zum Apostelamt unter die Beschneidung, der ist mit mir auch kr\u00e4ftig gewesen unter die Heiden), "
+        },
+        {
+          "chapter": 2,
+          "verse": 9,
+          "name": "Galater 2:9",
+          "text": "und erkannten die Gnade, die mir gegeben war, Jakobus und Kephas und Johannes, die f\u00fcr S\u00e4ulen angesehen waren, gaben sie mir und Barnabas die rechte Hand und wurden mit uns eins, da\u00df wir unter die Heiden, sie aber unter der Beschneidung predigten; "
+        },
+        {
+          "chapter": 2,
+          "verse": 10,
+          "name": "Galater 2:10",
+          "text": "allein da\u00df wir der Armen ged\u00e4chten, welches ich auch flei\u00dfig bin gewesen zu tun. "
+        },
+        {
+          "chapter": 2,
+          "verse": 11,
+          "name": "Galater 2:11",
+          "text": "Da aber Petrus gen Antiochien kam, widerstund ich ihm unter Augen; denn es war Klage \u00fcber ihn kommen. "
+        },
+        {
+          "chapter": 2,
+          "verse": 12,
+          "name": "Galater 2:12",
+          "text": "Denn zuvor, ehe etliche von Jakobus kamen, a\u00df er mit den Heiden; da sie aber kamen, entzog er sich und sonderte sich, darum da\u00df er die von der Beschneidung f\u00fcrchtete. "
+        },
+        {
+          "chapter": 2,
+          "verse": 13,
+          "name": "Galater 2:13",
+          "text": "Und heuchelten mit ihm die andern Juden, also da\u00df auch Barnabas verf\u00fchret ward, mit ihnen zu heucheln. "
+        },
+        {
+          "chapter": 2,
+          "verse": 14,
+          "name": "Galater 2:14",
+          "text": "Aber da ich sah, da\u00df sie nicht richtig wandelten nach der Wahrheit des Evangeliums, sprach ich zu Petrus vor allen \u00f6ffentlich: So du, der du ein Jude bist, heidnisch lebest und nicht j\u00fcdisch, warum zwingest du denn die Heiden, j\u00fcdisch zu leben? "
+        },
+        {
+          "chapter": 2,
+          "verse": 15,
+          "name": "Galater 2:15",
+          "text": "Wiewohl wir von Natur Juden und nicht S\u00fcnder aus den Heiden sind, "
+        },
+        {
+          "chapter": 2,
+          "verse": 16,
+          "name": "Galater 2:16",
+          "text": "doch, weil wir wissen, da\u00df der Mensch durch des Gesetzes Werke nicht gerecht wird, sondern durch den Glauben an JEsum Christum, so glauben wir auch an Christum JEsum, auf da\u00df wir gerecht werden durch den Glauben an Christum und nicht durch des Gesetzes Werke; denn durch des Gesetzes Werke wird kein Fleisch gerecht. "
+        },
+        {
+          "chapter": 2,
+          "verse": 17,
+          "name": "Galater 2:17",
+          "text": "Sollten wir aber, die da suchen durch Christum gerecht zu werden, auch noch selbst als S\u00fcnder erfunden werden, so w\u00e4re Christus ein S\u00fcndendiener. Das sei ferne! "
+        },
+        {
+          "chapter": 2,
+          "verse": 18,
+          "name": "Galater 2:18",
+          "text": "Wenn ich aber das, so ich zerbrochen habe, wiederum baue, so mache ich mich selbst zu einem \u00dcbertreter. "
+        },
+        {
+          "chapter": 2,
+          "verse": 19,
+          "name": "Galater 2:19",
+          "text": "Ich bin aber durchs Gesetz dem Gesetz gestorben auf da\u00df ich GOtt lebe; ich bin mit Christo gekreuziget. "
+        },
+        {
+          "chapter": 2,
+          "verse": 20,
+          "name": "Galater 2:20",
+          "text": "Ich lebe aber, doch nun nicht ich, sondern Christus lebet in mir. Denn was ich jetzt lebe im Fleisch, das lebe ich in dem Glauben des Sohnes GOttes, der mich geliebet hat und sich selbst f\u00fcr mich dargegeben. "
+        },
+        {
+          "chapter": 2,
+          "verse": 21,
+          "name": "Galater 2:21",
+          "text": "Ich werfe nicht weg die Gnade GOttes; denn so durch das Gesetz die Gerechtigkeit kommt, so ist Christus vergeblich gestorben.  "
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "name": "Galater 3",
+      "verses": [
+        {
+          "chapter": 3,
+          "verse": 1,
+          "name": "Galater 3:1",
+          "text": "O ihr unverst\u00e4ndigen Galater, wer hat euch bezaubert, da\u00df ihr der Wahrheit nicht gehorchet? welchen Christus JEsus vor die Augen gemalet war, und jetzt unter euch gekreuziget ist! "
+        },
+        {
+          "chapter": 3,
+          "verse": 2,
+          "name": "Galater 3:2",
+          "text": "Das will ich allein von euch lernen: Habt ihr den Geist empfangen durch des Gesetzes Werke oder durch die Predigt vom Glauben? "
+        },
+        {
+          "chapter": 3,
+          "verse": 3,
+          "name": "Galater 3:3",
+          "text": "Seid ihr so unverst\u00e4ndig? Im Geist habt ihr angefangen, wollt ihr's denn nun im Fleisch vollenden? "
+        },
+        {
+          "chapter": 3,
+          "verse": 4,
+          "name": "Galater 3:4",
+          "text": "Habt ihr denn so viel umsonst erlitten? Ist's anders umsonst. "
+        },
+        {
+          "chapter": 3,
+          "verse": 5,
+          "name": "Galater 3:5",
+          "text": "Der euch nun den Geist reichet und tut solche Taten unter euch, tut er's durch des Gesetzes Werke oder durch die Predigt vom Glauben? "
+        },
+        {
+          "chapter": 3,
+          "verse": 6,
+          "name": "Galater 3:6",
+          "text": "Gleichwie Abraham hat GOtt geglaubet, und ist ihm gerechnet zur Gerechtigkeit. "
+        },
+        {
+          "chapter": 3,
+          "verse": 7,
+          "name": "Galater 3:7",
+          "text": "So erkennet ihr ja nun, da\u00df, die des Glaubens sind, das sind Abrahams Kinder. "
+        },
+        {
+          "chapter": 3,
+          "verse": 8,
+          "name": "Galater 3:8",
+          "text": "Die Schrift aber hat es zuvor ersehen, da\u00df GOtt die Heiden durch den Glauben gerecht macht. Darum verk\u00fcndigte sie dem Abraham: In dir sollen alle Heiden gesegnet werden. "
+        },
+        {
+          "chapter": 3,
+          "verse": 9,
+          "name": "Galater 3:9",
+          "text": "Also werden nun, die des Glaubens sind, gesegnet mit dem gl\u00e4ubigen Abraham. "
+        },
+        {
+          "chapter": 3,
+          "verse": 10,
+          "name": "Galater 3:10",
+          "text": "Denn die mit des Gesetzes Werken umgehen, die sind unter dem Fluch; denn es stehet geschrieben: Verflucht sei jedermann, der nicht bleibet in alledem, das geschrieben stehet in dem Buch des Gesetzes, da\u00df er's tue! "
+        },
+        {
+          "chapter": 3,
+          "verse": 11,
+          "name": "Galater 3:11",
+          "text": "Da\u00df aber durchs Gesetz niemand gerecht wird vor GOtt, ist offenbar; denn der Gerechte wird seines Glaubens leben. "
+        },
+        {
+          "chapter": 3,
+          "verse": 12,
+          "name": "Galater 3:12",
+          "text": "Das Gesetz aber ist nicht des Glaubens, sondern der Mensch, der es tut, wird dadurch leben. "
+        },
+        {
+          "chapter": 3,
+          "verse": 13,
+          "name": "Galater 3:13",
+          "text": "Christus aber hat uns erl\u00f6set von dem Fluch des Gesetzes, da er ward ein Fluch f\u00fcr uns (denn es stehet geschrieben: Verflucht sei jedermann, der am Holz h\u00e4nget!), "
+        },
+        {
+          "chapter": 3,
+          "verse": 14,
+          "name": "Galater 3:14",
+          "text": "auf da\u00df der Segen Abrahams unter die Heiden k\u00e4me in Christo JEsu, und wir also den verhei\u00dfenen Geist empfingen durch den Glauben. "
+        },
+        {
+          "chapter": 3,
+          "verse": 15,
+          "name": "Galater 3:15",
+          "text": "Liebe Br\u00fcder, ich will nach menschlicher Weise reden: Verachtet man doch eines Menschen Testament nicht, wenn es best\u00e4tiget ist, und tut auch nichts dazu. "
+        },
+        {
+          "chapter": 3,
+          "verse": 16,
+          "name": "Galater 3:16",
+          "text": "Nun ist je die Verhei\u00dfung Abraham und seinem Samen zugesagt. Er spricht nicht: durch die Samen, als durch viele, sondern als durch einen, durch deinen Samen, welcher ist Christus. "
+        },
+        {
+          "chapter": 3,
+          "verse": 17,
+          "name": "Galater 3:17",
+          "text": "Ich sage aber davon: Das Testament, das von GOtt zuvor best\u00e4tiget ist auf Christum, wird nicht aufgehoben, da\u00df die Verhei\u00dfung sollte durchs Gesetz aufh\u00f6ren, welches gegeben ist \u00fcber vierhundertunddrei\u00dfig Jahre hernach. "
+        },
+        {
+          "chapter": 3,
+          "verse": 18,
+          "name": "Galater 3:18",
+          "text": "Denn so das Erbe durch das Gesetz erworben w\u00fcrde, so w\u00fcrde es nicht durch Verhei\u00dfung gegeben. GOtt aber hat es Abraham durch Verhei\u00dfung frei geschenkt. "
+        },
+        {
+          "chapter": 3,
+          "verse": 19,
+          "name": "Galater 3:19",
+          "text": "Was soll denn das Gesetz? Es ist dazukommen um der S\u00fcnde willen, bis der Same k\u00e4me, dem die Verhei\u00dfung geschehen ist, und ist gestellet von den Engeln durch die Hand des Mittlers. "
+        },
+        {
+          "chapter": 3,
+          "verse": 20,
+          "name": "Galater 3:20",
+          "text": "Ein Mittler aber ist nicht eines einigen Mittler; GOtt aber ist einig. "
+        },
+        {
+          "chapter": 3,
+          "verse": 21,
+          "name": "Galater 3:21",
+          "text": "Wie? Ist denn das Gesetz wider GOttes Verhei\u00dfungen? Das sei ferne! Wenn aber ein Gesetz gegeben w\u00e4re, das da k\u00f6nnte lebendig machen, so k\u00e4me die Gerechtigkeit wahrhaftig aus dem Gesetze. "
+        },
+        {
+          "chapter": 3,
+          "verse": 22,
+          "name": "Galater 3:22",
+          "text": "Aber die Schrift hat es alles beschlossen unter die S\u00fcnde, auf da\u00df die Verhei\u00dfung k\u00e4me durch den Glauben an JEsum Christum, gegeben denen, die da glauben. "
+        },
+        {
+          "chapter": 3,
+          "verse": 23,
+          "name": "Galater 3:23",
+          "text": "Ehe denn aber der Glaube kam, wurden wir unter dem Gesetz verwahret und verschlossen auf den Glauben, der da sollte offenbart werden. "
+        },
+        {
+          "chapter": 3,
+          "verse": 24,
+          "name": "Galater 3:24",
+          "text": "Also ist das Gesetz unser Zuchtmeister gewesen auf Christum, da\u00df wir durch den Glauben gerecht w\u00fcrden. "
+        },
+        {
+          "chapter": 3,
+          "verse": 25,
+          "name": "Galater 3:25",
+          "text": "Nun aber der Glaube kommen ist, sind wir nicht mehr unter dem Zuchtmeister. "
+        },
+        {
+          "chapter": 3,
+          "verse": 26,
+          "name": "Galater 3:26",
+          "text": "Denn ihr seid alle GOttes Kinder durch den Glauben an Christum JEsum. "
+        },
+        {
+          "chapter": 3,
+          "verse": 27,
+          "name": "Galater 3:27",
+          "text": "Denn wieviel euer getauft sind, die haben Christum angezogen. "
+        },
+        {
+          "chapter": 3,
+          "verse": 28,
+          "name": "Galater 3:28",
+          "text": "Hier ist kein Jude noch Grieche, hier ist kein Knecht noch Freier, hier ist kein Mann noch Weib; denn ihr seid allzumal einer in Christo JEsu. "
+        },
+        {
+          "chapter": 3,
+          "verse": 29,
+          "name": "Galater 3:29",
+          "text": "Seid ihr aber Christi, so seid ihr ja Abrahams Samen und nach der Verhei\u00dfung Erben.  "
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "name": "Galater 4",
+      "verses": [
+        {
+          "chapter": 4,
+          "verse": 1,
+          "name": "Galater 4:1",
+          "text": "Ich sage aber, solange der Erbe ein Kind ist, so ist unter ihm und einem Knechte kein Unterschied, ob er wohl ein Herr ist aller G\u00fcter, "
+        },
+        {
+          "chapter": 4,
+          "verse": 2,
+          "name": "Galater 4:2",
+          "text": "sondern er ist unter den Vorm\u00fcndern und Pflegern bis auf die bestimmte Zeit vom Vater. "
+        },
+        {
+          "chapter": 4,
+          "verse": 3,
+          "name": "Galater 4:3",
+          "text": "Also auch wir, da wir Kinder waren, waren wir gefangen unter den \u00e4u\u00dferlichen Satzungen. "
+        },
+        {
+          "chapter": 4,
+          "verse": 4,
+          "name": "Galater 4:4",
+          "text": "Da aber die Zeit erf\u00fcllet ward, sandte GOtt seinen Sohn, geboren von einem Weibe und unter das Gesetz getan, "
+        },
+        {
+          "chapter": 4,
+          "verse": 5,
+          "name": "Galater 4:5",
+          "text": "auf da\u00df er die, so unter dem Gesetz waren, erl\u00f6sete, da\u00df wir die Kindschaft empfingen. "
+        },
+        {
+          "chapter": 4,
+          "verse": 6,
+          "name": "Galater 4:6",
+          "text": "Weil ihr denn Kinder seid, hat GOtt gesandt den Geist seines Sohnes in eure Herzen, der schreiet: Abba, lieber Vater! "
+        },
+        {
+          "chapter": 4,
+          "verse": 7,
+          "name": "Galater 4:7",
+          "text": "Also ist nun hier kein Knecht mehr, sondern eitel Kinder. Sind's aber Kinder, so sind's auch Erben GOttes durch Christum. "
+        },
+        {
+          "chapter": 4,
+          "verse": 8,
+          "name": "Galater 4:8",
+          "text": "Aber zu der Zeit, da ihr GOtt nicht erkanntet, dientet ihr denen, die von Natur nicht G\u00f6tter sind. "
+        },
+        {
+          "chapter": 4,
+          "verse": 9,
+          "name": "Galater 4:9",
+          "text": "Nun ihr aber GOtt erkannt habt, ja vielmehr von GOtt erkannt seid, wie wendet ihr euch denn um wieder zu den schwachen und d\u00fcrftigen Satzungen, welchen ihr von neuem an dienen wollt? "
+        },
+        {
+          "chapter": 4,
+          "verse": 10,
+          "name": "Galater 4:10",
+          "text": "Ihr haltet Tage und Monden und Feste und Jahrzeiten. "
+        },
+        {
+          "chapter": 4,
+          "verse": 11,
+          "name": "Galater 4:11",
+          "text": "Ich f\u00fcrchte f\u00fcr euch, da\u00df ich nicht vielleicht umsonst habe an euch gearbeitet. "
+        },
+        {
+          "chapter": 4,
+          "verse": 12,
+          "name": "Galater 4:12",
+          "text": "Seid doch wie ich, denn ich bin wie ihr. Liebe Br\u00fcder, ich bitte euch, ihr habt mir kein Leid getan. "
+        },
+        {
+          "chapter": 4,
+          "verse": 13,
+          "name": "Galater 4:13",
+          "text": "Denn ihr wisset, da\u00df ich euch in Schwachheit nach dem Fleisch das Evangelium geprediget habe zum erstenmal. "
+        },
+        {
+          "chapter": 4,
+          "verse": 14,
+          "name": "Galater 4:14",
+          "text": "Und meine Anfechtungen, die ich leide nach dem Fleisch, habt ihr nicht verachtet noch verschm\u00e4het, sondern als einen Engel GOttes nahmet ihr mich auf, ja als Christum JEsum. "
+        },
+        {
+          "chapter": 4,
+          "verse": 15,
+          "name": "Galater 4:15",
+          "text": "Wie waret ihr dazumal so selig! Ich bin euer Zeuge, da\u00df, wenn es m\u00f6glich gewesen w\u00e4re, ihr h\u00e4ttet eure Augen ausgerissen und mir gegeben. "
+        },
+        {
+          "chapter": 4,
+          "verse": 16,
+          "name": "Galater 4:16",
+          "text": "Bin ich denn also euer Feind worden, da\u00df ich euch die Wahrheit vorhalte? "
+        },
+        {
+          "chapter": 4,
+          "verse": 17,
+          "name": "Galater 4:17",
+          "text": "Sie eifern um euch nicht fein, sondern sie wollen euch von mir abf\u00e4llig machen, da\u00df ihr um sie sollt eifern. "
+        },
+        {
+          "chapter": 4,
+          "verse": 18,
+          "name": "Galater 4:18",
+          "text": "Eifern ist gut, wenn's immerdar geschiehet um das Gute und nicht allein, wenn ich gegenw\u00e4rtig bei euch bin. "
+        },
+        {
+          "chapter": 4,
+          "verse": 19,
+          "name": "Galater 4:19",
+          "text": "Meine lieben Kinder, welche ich abermal mit \u00c4ngsten geb\u00e4re, bis da\u00df Christus in euch eine Gestalt gewinne. "
+        },
+        {
+          "chapter": 4,
+          "verse": 20,
+          "name": "Galater 4:20",
+          "text": "Ich wollte aber, da\u00df ich jetzt bei euch w\u00e4re, und meine Stimme wandeln k\u00f6nnte, denn ich bin irre an euch. "
+        },
+        {
+          "chapter": 4,
+          "verse": 21,
+          "name": "Galater 4:21",
+          "text": "Saget mir, die ihr unter dem Gesetz sein wollt: Habt ihr das Gesetz nicht geh\u00f6ret? "
+        },
+        {
+          "chapter": 4,
+          "verse": 22,
+          "name": "Galater 4:22",
+          "text": "Denn es stehet geschrieben, da\u00df Abraham zween S\u00f6hne hatte, einen von der Magd, den andern von der Freien. "
+        },
+        {
+          "chapter": 4,
+          "verse": 23,
+          "name": "Galater 4:23",
+          "text": "Aber der von der Magd war, ist nach dem Fleisch geboren; der aber von der Freien, ist durch die Verhei\u00dfung geboren. "
+        },
+        {
+          "chapter": 4,
+          "verse": 24,
+          "name": "Galater 4:24",
+          "text": "Die Worte bedeuten etwas. Denn das sind die zwei Testamente, eines von dem Berge Sinai, das zur Knechtschaft gebieret, welches ist die Hagar. "
+        },
+        {
+          "chapter": 4,
+          "verse": 25,
+          "name": "Galater 4:25",
+          "text": "Denn Hagar hei\u00dfet in Arabien der Berg Sinai und langet bis gen Jerusalem, das zu dieser Zeit ist, und ist dienstbar mit seinen Kindern. "
+        },
+        {
+          "chapter": 4,
+          "verse": 26,
+          "name": "Galater 4:26",
+          "text": "Aber das Jerusalem, das droben ist, das ist die Freie, die ist unser aller Mutter. "
+        },
+        {
+          "chapter": 4,
+          "verse": 27,
+          "name": "Galater 4:27",
+          "text": "Denn es stehet geschrieben: Sei fr\u00f6hlich, du Unfruchtbare, die du nicht gebierest, und brich hervor und rufe, die du nicht schwanger bist! Denn die Einsame hat viel mehr Kinder, denn die den Mann hat. "
+        },
+        {
+          "chapter": 4,
+          "verse": 28,
+          "name": "Galater 4:28",
+          "text": "Wir aber, liebe Br\u00fcder, sind Isaak nach der Verhei\u00dfung Kinder. "
+        },
+        {
+          "chapter": 4,
+          "verse": 29,
+          "name": "Galater 4:29",
+          "text": "Aber gleichwie zu der Zeit, der nach dem Fleisch geboren war, verfolgete den, der nach dem Geist geboren war, also gehet es jetzt auch. "
+        },
+        {
+          "chapter": 4,
+          "verse": 30,
+          "name": "Galater 4:30",
+          "text": "Aber was spricht die Schrift? Sto\u00df die Magd hinaus mit ihrem Sohn! Denn der Magd Sohn soll nicht erben mit dem Sohn der Freien. "
+        },
+        {
+          "chapter": 4,
+          "verse": 31,
+          "name": "Galater 4:31",
+          "text": "So sind wir nun, liebe Br\u00fcder, nicht der Magd Kinder, sondern der Freien.  "
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "name": "Galater 5",
+      "verses": [
+        {
+          "chapter": 5,
+          "verse": 1,
+          "name": "Galater 5:1",
+          "text": "So bestehet nun in der Freiheit, damit uns Christus befreiet hat, und lasset euch nicht wiederum in das knechtische Joch fangen! "
+        },
+        {
+          "chapter": 5,
+          "verse": 2,
+          "name": "Galater 5:2",
+          "text": "Siehe, ich, Paulus, sage euch: Wo ihr euch beschneiden lasset, so ist euch Christus kein n\u00fctze. "
+        },
+        {
+          "chapter": 5,
+          "verse": 3,
+          "name": "Galater 5:3",
+          "text": "Ich zeuge abermal einem jeden, der sich beschneiden l\u00e4\u00dft, da\u00df er noch das ganze Gesetz schuldig ist zu tun. "
+        },
+        {
+          "chapter": 5,
+          "verse": 4,
+          "name": "Galater 5:4",
+          "text": "Ihr habt Christum verloren, die ihr durch das Gesetz gerecht werden wollt, und seid von der Gnade gefallen. "
+        },
+        {
+          "chapter": 5,
+          "verse": 5,
+          "name": "Galater 5:5",
+          "text": "Wir aber warten im Geist durch den Glauben der Gerechtigkeit, der man hoffen mu\u00df. "
+        },
+        {
+          "chapter": 5,
+          "verse": 6,
+          "name": "Galater 5:6",
+          "text": "Denn in Christo JEsu gilt weder Beschneidung noch Vorhaut etwas, sondern der Glaube, der durch die Liebe t\u00e4tig ist. "
+        },
+        {
+          "chapter": 5,
+          "verse": 7,
+          "name": "Galater 5:7",
+          "text": "Ihr liefet fein. Wer hat euch aufgehalten, der Wahrheit nicht zu gehorchen? "
+        },
+        {
+          "chapter": 5,
+          "verse": 8,
+          "name": "Galater 5:8",
+          "text": "Solch \u00dcberreden ist nicht von dem, der euch berufen hat. "
+        },
+        {
+          "chapter": 5,
+          "verse": 9,
+          "name": "Galater 5:9",
+          "text": "Ein wenig Sauerteig vers\u00e4uert den ganzen Teig. "
+        },
+        {
+          "chapter": 5,
+          "verse": 10,
+          "name": "Galater 5:10",
+          "text": "Ich versehe mich zu euch in dem HErrn, ihr werdet nicht anders gesinnet sein. Wer euch aber irremacht, der wird sein Urteil tragen, er sei, wer er wolle. "
+        },
+        {
+          "chapter": 5,
+          "verse": 11,
+          "name": "Galater 5:11",
+          "text": "Ich aber, liebe Br\u00fcder, so ich die Beschneidung noch predige, warum leide ich denn Verfolgung? So h\u00e4tte das \u00c4rgernis des Kreuzes aufgeh\u00f6ret. "
+        },
+        {
+          "chapter": 5,
+          "verse": 12,
+          "name": "Galater 5:12",
+          "text": "Wollte GOtt, da\u00df sie auch ausgerottet w\u00fcrden, die euch verst\u00f6ren! "
+        },
+        {
+          "chapter": 5,
+          "verse": 13,
+          "name": "Galater 5:13",
+          "text": "Ihr aber, liebe Br\u00fcder, seid zur Freiheit berufen Allein sehet zu, da\u00df ihr durch die Freiheit dem Fleisch nicht Raum gebet, sondern durch die Liebe diene einer dem andern. "
+        },
+        {
+          "chapter": 5,
+          "verse": 14,
+          "name": "Galater 5:14",
+          "text": "Denn alle Gesetze werden in einem Wort erf\u00fcllet, in dem: Liebe deinen N\u00e4chsten wie dich selbst. "
+        },
+        {
+          "chapter": 5,
+          "verse": 15,
+          "name": "Galater 5:15",
+          "text": "So ihr euch aber untereinander bei\u00dfet und fresset, so sehet zu, da\u00df ihr nicht untereinander verzehret werdet. "
+        },
+        {
+          "chapter": 5,
+          "verse": 16,
+          "name": "Galater 5:16",
+          "text": "Ich sage aber: Wandelt im Geist, so werdet ihr die L\u00fcste des Fleisches nicht vollbringen. "
+        },
+        {
+          "chapter": 5,
+          "verse": 17,
+          "name": "Galater 5:17",
+          "text": "Denn das Fleisch gel\u00fcstet wider den Geist und den Geist wider das Fleisch. Dieselbigen sind wider einander, da\u00df ihr nicht tut, was ihr wollt. "
+        },
+        {
+          "chapter": 5,
+          "verse": 18,
+          "name": "Galater 5:18",
+          "text": "Regieret euch aber der Geist, so seid ihr nicht unter dem Gesetze. "
+        },
+        {
+          "chapter": 5,
+          "verse": 19,
+          "name": "Galater 5:19",
+          "text": "Offenbar sind aber die Werke des Fleisches, als da sind: Ehebruch, Hurerei, Unreinigkeit, Unzucht, "
+        },
+        {
+          "chapter": 5,
+          "verse": 20,
+          "name": "Galater 5:20",
+          "text": "Abg\u00f6tterei, Zauberei, Feindschaft, Hader, Neid, Zorn, Zank, Zwietracht, Rotten, Ha\u00df, Mord, "
+        },
+        {
+          "chapter": 5,
+          "verse": 21,
+          "name": "Galater 5:21",
+          "text": "Saufen, Fressen und dergleichen; von welchen ich euch habe zuvor gesagt und sage noch zuvor, da\u00df, die solches tun, werden das Reich GOttes nicht erben. "
+        },
+        {
+          "chapter": 5,
+          "verse": 22,
+          "name": "Galater 5:22",
+          "text": "Die Frucht aber des Geistes ist: Liebe, Freude, Friede, Geduld, Freundlichkeit, G\u00fctigkeit, Glaube, Sanftmut, Keuschheit. "
+        },
+        {
+          "chapter": 5,
+          "verse": 23,
+          "name": "Galater 5:23",
+          "text": "Wider solche ist das Gesetz nicht. "
+        },
+        {
+          "chapter": 5,
+          "verse": 24,
+          "name": "Galater 5:24",
+          "text": "Welche aber Christo angeh\u00f6ren, die kreuzigen ihr Fleisch samt den L\u00fcsten und Begierden. "
+        },
+        {
+          "chapter": 5,
+          "verse": 25,
+          "name": "Galater 5:25",
+          "text": "So wir im Geist leben, so lasset uns auch im Geist wandeln. "
+        },
+        {
+          "chapter": 5,
+          "verse": 26,
+          "name": "Galater 5:26",
+          "text": "Lasset uns nicht eitler Ehre geizig sein, untereinander zu entr\u00fcsten und zu hassen!  "
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "name": "Galater 6",
+      "verses": [
+        {
+          "chapter": 6,
+          "verse": 1,
+          "name": "Galater 6:1",
+          "text": "Liebe Br\u00fcder, so ein Mensch etwa von einem Fehl \u00fcbereilet w\u00fcrde, so helfet ihm wieder zurecht mit sanftm\u00fctigem Geist, die ihr geistlich seid. Und siehe auf dich selbst, da\u00df du nicht auch versucht werdest! "
+        },
+        {
+          "chapter": 6,
+          "verse": 2,
+          "name": "Galater 6:2",
+          "text": "Einer trage des andern Last, so werdet ihr das Gesetz Christi erf\u00fcllen. "
+        },
+        {
+          "chapter": 6,
+          "verse": 3,
+          "name": "Galater 6:3",
+          "text": "So aber sich jemand l\u00e4sset d\u00fcnken, er sei etwas, so er doch nichts ist, der betr\u00fcget sich selbst. "
+        },
+        {
+          "chapter": 6,
+          "verse": 4,
+          "name": "Galater 6:4",
+          "text": "Ein jeglicher aber pr\u00fcfe sein selbst Werk, und alsdann wird er an sich selber Ruhm haben und nicht an einem andern. "
+        },
+        {
+          "chapter": 6,
+          "verse": 5,
+          "name": "Galater 6:5",
+          "text": "Denn ein jeglicher wird seine Last tragen. "
+        },
+        {
+          "chapter": 6,
+          "verse": 6,
+          "name": "Galater 6:6",
+          "text": "Der aber unterrichtet wird mit dem Wort, der teile mit allerlei Gutes dem, der ihn unterrichtet. "
+        },
+        {
+          "chapter": 6,
+          "verse": 7,
+          "name": "Galater 6:7",
+          "text": "Irret euch nicht; GOtt l\u00e4\u00dft sich nicht spotten! Denn was der Mensch s\u00e4et, das wird er ernten. "
+        },
+        {
+          "chapter": 6,
+          "verse": 8,
+          "name": "Galater 6:8",
+          "text": "Wer auf sein Fleisch s\u00e4et, der wird von dem Fleisch das Verderben ernten; wer aber auf den Geist s\u00e4et, der wird von dem Geist das ewige Leben ernten. "
+        },
+        {
+          "chapter": 6,
+          "verse": 9,
+          "name": "Galater 6:9",
+          "text": "Lasset uns aber Gutes tun und nicht m\u00fcde werden; denn zu seiner Zeit werden wir auch ernten ohne Aufh\u00f6ren. "
+        },
+        {
+          "chapter": 6,
+          "verse": 10,
+          "name": "Galater 6:10",
+          "text": "Als wir denn nun Zeit haben, so lasset uns Gutes tun an jedermann, allermeist aber an des Glaubens Genossen. "
+        },
+        {
+          "chapter": 6,
+          "verse": 11,
+          "name": "Galater 6:11",
+          "text": "Sehet, mit wie vielen Worten hab' ich euch geschrieben mit eigener Hand! "
+        },
+        {
+          "chapter": 6,
+          "verse": 12,
+          "name": "Galater 6:12",
+          "text": "Die sich wollen angenehm machen nach dem Fleisch, die zwingen euch zu beschneiden, allein da\u00df sie nicht mit dem Kreuz Christi verfolget werden. "
+        },
+        {
+          "chapter": 6,
+          "verse": 13,
+          "name": "Galater 6:13",
+          "text": "Denn auch sie selbst, die sich beschneiden lassen, halten das Gesetz nicht, sondern sie wollen, da\u00df ihr euch beschneiden lasset, auf da\u00df sie sich von eurem Fleisch r\u00fchmen m\u00f6gen. "
+        },
+        {
+          "chapter": 6,
+          "verse": 14,
+          "name": "Galater 6:14",
+          "text": "Es sei aber ferne von mir r\u00fchmen denn allein von dem Kreuz unsers HErrn JEsu Christi, durch welchen mir die Welt gekreuziget ist und ich der Welt. "
+        },
+        {
+          "chapter": 6,
+          "verse": 15,
+          "name": "Galater 6:15",
+          "text": "Denn in Christo JEsu gilt weder Beschneidung noch Vorhaut etwas, sondern eine neue Kreatur. "
+        },
+        {
+          "chapter": 6,
+          "verse": 16,
+          "name": "Galater 6:16",
+          "text": "Und wieviel nach dieser Regel einhergehen, \u00fcber die sei Friede und Barmherzigkeit und \u00fcber den Israel GOttes! "
+        },
+        {
+          "chapter": 6,
+          "verse": 17,
+          "name": "Galater 6:17",
+          "text": "Hinfort mache mir niemand weiter M\u00fche; denn ich trage die Malzeichen des HErrn JEsu an meinem Leibe. "
+        },
+        {
+          "chapter": 6,
+          "verse": 18,
+          "name": "Galater 6:18",
+          "text": "Die Gnade unsers HErrn JEsu Christi sei mit eurem Geist, liebe Br\u00fcder! Amen.  An die Galater gesandt von Rom  "
+        }
+      ]
+    }
+  ]
+}

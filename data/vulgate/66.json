@@ -1,0 +1,2574 @@
+{
+  "translation": "Vulgata Clementina",
+  "abbreviation": "vulgate",
+  "lang": "la",
+  "language": "Latin",
+  "direction": "LTR",
+  "encoding": "UTF-8",
+  "nr": 66,
+  "name": "Apocalypsis",
+  "chapters": [
+    {
+      "chapter": 1,
+      "name": "Apocalypsis 1",
+      "verses": [
+        {
+          "chapter": 1,
+          "verse": 1,
+          "name": "Apocalypsis 1:1",
+          "text": "Apocalypsis Jesu Christi, quam dedit illi Deus palam facere servis suis, qu\u00e6 oportet fieri cito : et significavit, mittens per angelum suum servo suo Joanni, "
+        },
+        {
+          "chapter": 1,
+          "verse": 2,
+          "name": "Apocalypsis 1:2",
+          "text": "qui testimonium perhibuit verbo Dei, et testimonium Jesu Christi, qu\u00e6cumque vidit. "
+        },
+        {
+          "chapter": 1,
+          "verse": 3,
+          "name": "Apocalypsis 1:3",
+          "text": "Beatus qui legit, et audit verba propheti\u00e6 hujus, et servat ea, qu\u00e6 in ea scripta sunt : tempus enim prope est.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 4,
+          "name": "Apocalypsis 1:4",
+          "text": " Joannes septem ecclesiis, qu\u00e6 sunt in Asia. Gratia vobis, et pax ab eo, qui est, et qui erat, et qui venturus est : et a septem spiritibus qui in conspectu throni ejus sunt : "
+        },
+        {
+          "chapter": 1,
+          "verse": 5,
+          "name": "Apocalypsis 1:5",
+          "text": "et a Jesu Christo, qui est testis fidelis, primogenitus mortuorum, et princeps regum terr\u00e6, qui dilexit nos, et lavit nos a peccatis nostris in sanguine suo, "
+        },
+        {
+          "chapter": 1,
+          "verse": 6,
+          "name": "Apocalypsis 1:6",
+          "text": "et fecit nos regnum, et sacerdotes Deo et Patri suo : ipsi gloria et imperium in s\u00e6cula s\u00e6culorum. Amen. "
+        },
+        {
+          "chapter": 1,
+          "verse": 7,
+          "name": "Apocalypsis 1:7",
+          "text": "Ecce venit cum nubibus, et videbit eum omnis oculus, et qui eum pupugerunt. Et plangent se super eum omnes tribus terr\u00e6. Etiam : amen. "
+        },
+        {
+          "chapter": 1,
+          "verse": 8,
+          "name": "Apocalypsis 1:8",
+          "text": "Ego sum alpha et omega, principium et finis, dicit Dominus Deus : qui est, et qui erat, et qui venturus est, omnipotens.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 9,
+          "name": "Apocalypsis 1:9",
+          "text": " Ego Joannes frater vester, et particeps in tribulatione, et regno, et patientia in Christo Jesu : fui in insula, qu\u00e6 appellatur Patmos, propter verbum Dei, et testimonium Jesu : "
+        },
+        {
+          "chapter": 1,
+          "verse": 10,
+          "name": "Apocalypsis 1:10",
+          "text": "fui in spiritu in Dominica die, et audivi post me vocem magnam tamquam tub\u00e6, "
+        },
+        {
+          "chapter": 1,
+          "verse": 11,
+          "name": "Apocalypsis 1:11",
+          "text": "dicentis : Quod vides, scribe in libro : et mitte septem ecclesiis, qu\u00e6 sunt in Asia, Epheso, et Smyrn\u00e6, et Pergamo, et Thyatir\u00e6, et Sardis, et Philadelphi\u00e6, et Laodici\u00e6. "
+        },
+        {
+          "chapter": 1,
+          "verse": 12,
+          "name": "Apocalypsis 1:12",
+          "text": "Et conversus sum ut viderem vocem, qu\u00e6 loquebatur mecum : et conversus vidi septem candelabra aurea : "
+        },
+        {
+          "chapter": 1,
+          "verse": 13,
+          "name": "Apocalypsis 1:13",
+          "text": "et in medio septem candelabrorum aureorum, similem Filio hominis vestitum podere, et pr\u00e6cinctum ad mamillas zona aurea : "
+        },
+        {
+          "chapter": 1,
+          "verse": 14,
+          "name": "Apocalypsis 1:14",
+          "text": "caput autem ejus, et capilli erant candidi tamquam lana alba, et tamquam nix, et oculi ejus tamquam flamma ignis : "
+        },
+        {
+          "chapter": 1,
+          "verse": 15,
+          "name": "Apocalypsis 1:15",
+          "text": "et pedes ejus similes auricalco, sicut in camino ardenti, et vox illius tamquam vox aquarum multarum : "
+        },
+        {
+          "chapter": 1,
+          "verse": 16,
+          "name": "Apocalypsis 1:16",
+          "text": "et habebat in dextera sua stellas septem : et de ore ejus gladius utraque parte acutus exibat : et facies ejus sicut sol lucet in virtute sua. "
+        },
+        {
+          "chapter": 1,
+          "verse": 17,
+          "name": "Apocalypsis 1:17",
+          "text": "Et cum vidissem eum, cecidi ad pedes ejus tamquam mortuus. Et posuit dexteram suam super me, dicens : Noli timere : ego sum primus, et novissimus, "
+        },
+        {
+          "chapter": 1,
+          "verse": 18,
+          "name": "Apocalypsis 1:18",
+          "text": "et vivus, et fui mortuus, et ecce sum vivens in s\u00e6cula s\u00e6culorum : et habeo claves mortis, et inferni. "
+        },
+        {
+          "chapter": 1,
+          "verse": 19,
+          "name": "Apocalypsis 1:19",
+          "text": "Scribe ergo qu\u00e6 vidisti, et qu\u00e6 sunt, et qu\u00e6 oportet fieri post h\u00e6c. "
+        },
+        {
+          "chapter": 1,
+          "verse": 20,
+          "name": "Apocalypsis 1:20",
+          "text": "Sacramentum septem stellarum, quas vidisti in dextera mea, et septem candelabra aurea : septem stell\u00e6, angeli sunt septem ecclesiarum : et candelabra septem, septem ecclesi\u00e6 sunt.   "
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "name": "Apocalypsis 2",
+      "verses": [
+        {
+          "chapter": 2,
+          "verse": 1,
+          "name": "Apocalypsis 2:1",
+          "text": "Angelo Ephesi ecclesi\u00e6 scribe : H\u00e6c dicit, qui tenet septem stellas in dextera sua, qui ambulat in medio septem candelabrorum aureorum : "
+        },
+        {
+          "chapter": 2,
+          "verse": 2,
+          "name": "Apocalypsis 2:2",
+          "text": "Scio opera tua, et laborem, et patientiam tuam, et quia non potes sustinere malos : et tentasti eos, qui se dicunt apostolos esse, et non sunt : et invenisti eos mendaces : "
+        },
+        {
+          "chapter": 2,
+          "verse": 3,
+          "name": "Apocalypsis 2:3",
+          "text": "et patientiam habes, et sustinuisti propter nomen meum, et non defecisti. "
+        },
+        {
+          "chapter": 2,
+          "verse": 4,
+          "name": "Apocalypsis 2:4",
+          "text": "Sed habeo adversum te, quod caritatem tuam primam reliquisti. "
+        },
+        {
+          "chapter": 2,
+          "verse": 5,
+          "name": "Apocalypsis 2:5",
+          "text": "Memor esto itaque unde excideris : et age p\u0153nitentiam, et prima opera fac : sin autem, venio tibi, et movebo candelabrum tuum de loco suo, nisi p\u0153nitentiam egeris. "
+        },
+        {
+          "chapter": 2,
+          "verse": 6,
+          "name": "Apocalypsis 2:6",
+          "text": "Sed hoc habes, quia odisti facta Nicolaitarum, qu\u00e6 et ego odi. "
+        },
+        {
+          "chapter": 2,
+          "verse": 7,
+          "name": "Apocalypsis 2:7",
+          "text": "Qui habet aurem, audiat quid Spiritus dicat ecclesiis : Vincenti dabo edere de ligno vit\u00e6, quod est in paradiso Dei mei.  "
+        },
+        {
+          "chapter": 2,
+          "verse": 8,
+          "name": "Apocalypsis 2:8",
+          "text": " Et angelo Smyrn\u00e6 ecclesi\u00e6 scribe : H\u00e6c dicit primus, et novissimus, qui fuit mortuus, et vivit : "
+        },
+        {
+          "chapter": 2,
+          "verse": 9,
+          "name": "Apocalypsis 2:9",
+          "text": "Scio tribulationem tuam, et paupertatem tuam, sed dives es : et blasphemaris ab his, qui se dicunt Jud\u00e6os esse, et non sunt, sed sunt synagoga Satan\u00e6. "
+        },
+        {
+          "chapter": 2,
+          "verse": 10,
+          "name": "Apocalypsis 2:10",
+          "text": "Nihil horum timeas qu\u00e6 passurus es. Ecce missurus est diabolus aliquos ex vobis in carcerem ut tentemini : et habebitis tribulationem diebus decem. Esto fidelis usque ad mortem, et dabo tibi coronam vit\u00e6. "
+        },
+        {
+          "chapter": 2,
+          "verse": 11,
+          "name": "Apocalypsis 2:11",
+          "text": "Qui habet aurem, audiat quid Spiritus dicat ecclesiis : Qui vicerit, non l\u00e6detur a morte secunda.  "
+        },
+        {
+          "chapter": 2,
+          "verse": 12,
+          "name": "Apocalypsis 2:12",
+          "text": " Et angelo Pergami ecclesi\u00e6 scribe : H\u00e6c dicit qui habet rhomph\u00e6am utraque parte acutam : "
+        },
+        {
+          "chapter": 2,
+          "verse": 13,
+          "name": "Apocalypsis 2:13",
+          "text": "Scio ubi habitas, ubi sedes est Satan\u00e6 : et tenes nomen meum, et non negasti fidem meam. Et in diebus illis Antipas testis meus fidelis, qui occisus est apud vos ubi Satanas habitat. "
+        },
+        {
+          "chapter": 2,
+          "verse": 14,
+          "name": "Apocalypsis 2:14",
+          "text": "Sed habeo adversus te pauca : quia habes illic tenentes doctrinam Balaam, qui docebat Balac mittere scandalum coram filiis Isra\u00ebl, edere, et fornicari : "
+        },
+        {
+          "chapter": 2,
+          "verse": 15,
+          "name": "Apocalypsis 2:15",
+          "text": "ita habes et tu tenentes doctrinam Nicolaitarum. "
+        },
+        {
+          "chapter": 2,
+          "verse": 16,
+          "name": "Apocalypsis 2:16",
+          "text": "Similiter p\u0153nitentiam age : si quominus veniam tibi cito, et pugnabo cum illis in gladio oris mei. "
+        },
+        {
+          "chapter": 2,
+          "verse": 17,
+          "name": "Apocalypsis 2:17",
+          "text": "Qui habet aurem, audiat quid Spiritus dicat ecclesiis : Vincenti dabo manna absconditum, et dabo illi calculum candidum : et in calculo nomen novum scriptum, quod nemo scit, nisi qui accipit.  "
+        },
+        {
+          "chapter": 2,
+          "verse": 18,
+          "name": "Apocalypsis 2:18",
+          "text": " Et angelo Thyatir\u00e6 ecclesi\u00e6 scribe : H\u00e6c dicit Filius Dei, qui habet oculos tamquam flammam ignis, et pedes ejus similes auricalco : "
+        },
+        {
+          "chapter": 2,
+          "verse": 19,
+          "name": "Apocalypsis 2:19",
+          "text": "Novi opera tua, et fidem, et caritatem tuam, et ministerium, et patientiam tuam, et opera tua novissima plura prioribus. "
+        },
+        {
+          "chapter": 2,
+          "verse": 20,
+          "name": "Apocalypsis 2:20",
+          "text": "Sed habeo adversus te pauca : quia permittis mulierem Jezabel, qu\u00e6 se dicit propheten, docere, et seducere servos meos, fornicari, et manducare de idolothytis. "
+        },
+        {
+          "chapter": 2,
+          "verse": 21,
+          "name": "Apocalypsis 2:21",
+          "text": "Et dedi illi tempus ut p\u0153nitentiam ageret : et non vult p\u0153nitere a fornicatione sua. "
+        },
+        {
+          "chapter": 2,
+          "verse": 22,
+          "name": "Apocalypsis 2:22",
+          "text": "Ecce mittam eam in lectum : et qui m\u0153chantur cum ea, in tribulatione maxima erunt, nisi p\u0153nitentiam ab operibus suis egerint. "
+        },
+        {
+          "chapter": 2,
+          "verse": 23,
+          "name": "Apocalypsis 2:23",
+          "text": "Et filios ejus interficiam in morte, et scient omnes ecclesi\u00e6, quia ego sum scrutans renes, et corda : et dabo unicuique vestrum secundum opera sua. Vobis autem dico, "
+        },
+        {
+          "chapter": 2,
+          "verse": 24,
+          "name": "Apocalypsis 2:24",
+          "text": "et ceteris qui Thyatir\u00e6 estis : quicumque non habent doctrinam hanc, et qui non cognoverunt altitudines Satan\u00e6, quemadmodum dicunt, non mittam super vos aliud pondus : "
+        },
+        {
+          "chapter": 2,
+          "verse": 25,
+          "name": "Apocalypsis 2:25",
+          "text": "tamen id quod habetis, tenete donec veniam. "
+        },
+        {
+          "chapter": 2,
+          "verse": 26,
+          "name": "Apocalypsis 2:26",
+          "text": "Et qui vicerit, et custodierit usque in finem opera mea, dabo illi potestatem super gentes, "
+        },
+        {
+          "chapter": 2,
+          "verse": 27,
+          "name": "Apocalypsis 2:27",
+          "text": "et reget eas in virga ferrea, et tamquam vas figuli confringentur, "
+        },
+        {
+          "chapter": 2,
+          "verse": 28,
+          "name": "Apocalypsis 2:28",
+          "text": "sicut et ego accepi a Patre meo : et dabo illi stellam matutinam. "
+        },
+        {
+          "chapter": 2,
+          "verse": 29,
+          "name": "Apocalypsis 2:29",
+          "text": "Qui habet aurem, audiat quid Spiritus dicat ecclesiis.   "
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "name": "Apocalypsis 3",
+      "verses": [
+        {
+          "chapter": 3,
+          "verse": 1,
+          "name": "Apocalypsis 3:1",
+          "text": "Et angelo ecclesi\u00e6 Sardis scribe : H\u00e6c dicit qui habet septem spiritus Dei, et septem stellas : Scio opera tua, quia nomen habes quod vivas, et mortuus es. "
+        },
+        {
+          "chapter": 3,
+          "verse": 2,
+          "name": "Apocalypsis 3:2",
+          "text": "Esto vigilans, et confirma cetera, qu\u00e6 moritura erant. Non enim invenio opera tua plena coram Deo meo. "
+        },
+        {
+          "chapter": 3,
+          "verse": 3,
+          "name": "Apocalypsis 3:3",
+          "text": "In mente ergo habe qualiter acceperis, et audieris, et serva, et p\u0153nitentiam age. Si ergo non vigilaveris, veniam ad te tamquam fur et nescies qua hora veniam ad te. "
+        },
+        {
+          "chapter": 3,
+          "verse": 4,
+          "name": "Apocalypsis 3:4",
+          "text": "Sed habes pauca nomina in Sardis qui non inquinaverunt vestimenta sua : et ambulabunt mecum in albis, quia digni sunt. "
+        },
+        {
+          "chapter": 3,
+          "verse": 5,
+          "name": "Apocalypsis 3:5",
+          "text": "Qui vicerit, sic vestietur vestimentis albis, et non delebo nomen ejus de libro vit\u00e6, et confitebor nomen ejus coram Patre meo, et coram angelis ejus. "
+        },
+        {
+          "chapter": 3,
+          "verse": 6,
+          "name": "Apocalypsis 3:6",
+          "text": "Qui habet aurem, audiat quid Spiritus dicat ecclesiis.  "
+        },
+        {
+          "chapter": 3,
+          "verse": 7,
+          "name": "Apocalypsis 3:7",
+          "text": " Et angelo Philadelphi\u00e6 ecclesi\u00e6 scribe : H\u00e6c dicit Sanctus et Verus, qui habet clavem David : qui aperit, et nemo claudit : claudit, et nemo aperit : "
+        },
+        {
+          "chapter": 3,
+          "verse": 8,
+          "name": "Apocalypsis 3:8",
+          "text": "Scio opera tua. Ecce dedi coram te ostium apertum, quod nemo potest claudere : quia modicam habes virtutem, et servasti verbum meum, et non negasti nomen meum. "
+        },
+        {
+          "chapter": 3,
+          "verse": 9,
+          "name": "Apocalypsis 3:9",
+          "text": "Ecce dabo de synagoga Satan\u00e6, qui dicunt se Jud\u00e6os esse, et non sunt, sed mentiuntur : ecce faciam illos ut veniant, et adorent ante pedes tuos : et scient quia ego dilexi te, "
+        },
+        {
+          "chapter": 3,
+          "verse": 10,
+          "name": "Apocalypsis 3:10",
+          "text": "quoniam servasti verbum patienti\u00e6 me\u00e6, et ego servabo te ab hora tentationis, qu\u00e6 ventura est in orbem universum tentare habitantes in terra. "
+        },
+        {
+          "chapter": 3,
+          "verse": 11,
+          "name": "Apocalypsis 3:11",
+          "text": "Ecce venio cito : tene quod habes, ut nemo accipiat coronam tuam. "
+        },
+        {
+          "chapter": 3,
+          "verse": 12,
+          "name": "Apocalypsis 3:12",
+          "text": "Qui vicerit, faciam illum columnam in templo Dei mei, et foras non egredietur amplius : et scribam super eum nomen Dei mei, et nomen civitatis Dei mei nov\u00e6 Jerusalem, qu\u00e6 descendit de c\u00e6lo a Deo meo, et nomen meum novum. "
+        },
+        {
+          "chapter": 3,
+          "verse": 13,
+          "name": "Apocalypsis 3:13",
+          "text": "Qui habet aurem, audiat quid Spiritus dicat ecclesiis.  "
+        },
+        {
+          "chapter": 3,
+          "verse": 14,
+          "name": "Apocalypsis 3:14",
+          "text": " Et angelo Laodici\u00e6 ecclesi\u00e6 scribe : H\u00e6c dicit : Amen, testis fidelis et verus, qui est principium creatur\u00e6 Dei. "
+        },
+        {
+          "chapter": 3,
+          "verse": 15,
+          "name": "Apocalypsis 3:15",
+          "text": "Scio opera tua : quia neque frigidus es, neque calidus : utinam frigidus esses, aut calidus : "
+        },
+        {
+          "chapter": 3,
+          "verse": 16,
+          "name": "Apocalypsis 3:16",
+          "text": "sed quia tepidus es, et nec frigidus, nec calidus, incipiam te evomere ex ore meo : "
+        },
+        {
+          "chapter": 3,
+          "verse": 17,
+          "name": "Apocalypsis 3:17",
+          "text": "quia dicis : Quod dives sum, et locupletatus, et nullius egeo : et nescis quia tu es miser, et miserabilis, et pauper, et c\u00e6cus, et nudus. "
+        },
+        {
+          "chapter": 3,
+          "verse": 18,
+          "name": "Apocalypsis 3:18",
+          "text": "Suadeo tibi emere a me aurum ignitum probatum, ut locuples fias, et vestimentis albis induaris, et non appareat confusio nuditatis tu\u00e6, et collyrio inunge oculos tuos ut videas. "
+        },
+        {
+          "chapter": 3,
+          "verse": 19,
+          "name": "Apocalypsis 3:19",
+          "text": "Ego quos amo, arguo, et castigo. \u00c6mulare ergo, et p\u0153nitentiam age. "
+        },
+        {
+          "chapter": 3,
+          "verse": 20,
+          "name": "Apocalypsis 3:20",
+          "text": "Ecce sto ad ostium, et pulso : si quis audierit vocem meam, et aperuerit mihi januam, intrabo ad illum, et c\u0153nabo cum illo, et ipse mecum. "
+        },
+        {
+          "chapter": 3,
+          "verse": 21,
+          "name": "Apocalypsis 3:21",
+          "text": "Qui vicerit, dabo ei sedere mecum in throno meo : sicut et ego vici, et sedi cum Patre meo in throno ejus. "
+        },
+        {
+          "chapter": 3,
+          "verse": 22,
+          "name": "Apocalypsis 3:22",
+          "text": "Qui habet aurem, audiat quid Spiritus dicat ecclesiis.   "
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "name": "Apocalypsis 4",
+      "verses": [
+        {
+          "chapter": 4,
+          "verse": 1,
+          "name": "Apocalypsis 4:1",
+          "text": "Post h\u00e6c vidi : et ecce ostium apertum in c\u00e6lo, et vox prima, quam audivi tamquam tub\u00e6 loquentis mecum, dicens : Ascende huc, et ostendam tibi qu\u00e6 oportet fieri post h\u00e6c. "
+        },
+        {
+          "chapter": 4,
+          "verse": 2,
+          "name": "Apocalypsis 4:2",
+          "text": "Et statim fui in spiritu : et ecce sedes posita erat in c\u00e6lo, et supra sedem sedens. "
+        },
+        {
+          "chapter": 4,
+          "verse": 3,
+          "name": "Apocalypsis 4:3",
+          "text": "Et qui sedebat similis erat aspectui lapidis jaspidis, et sardinis : et iris erat in circuitu sedis similis visioni smaragdin\u00e6. "
+        },
+        {
+          "chapter": 4,
+          "verse": 4,
+          "name": "Apocalypsis 4:4",
+          "text": "Et in circuitu sedis sedilia viginti quatuor : et super thronos viginti quatuor seniores sedentes, circumamicti vestimentis albis, et in capitibus eorum coron\u00e6 aure\u00e6. "
+        },
+        {
+          "chapter": 4,
+          "verse": 5,
+          "name": "Apocalypsis 4:5",
+          "text": "Et de throno procedebant fulgura, et voces, et tonitrua : et septem lampades ardentes ante thronum, qui sunt septem spiritus Dei. "
+        },
+        {
+          "chapter": 4,
+          "verse": 6,
+          "name": "Apocalypsis 4:6",
+          "text": "Et in conspectu sedis tamquam mare vitreum simile crystallo : et in medio sedis, et in circuitu sedis quatuor animalia plena oculis ante et retro. "
+        },
+        {
+          "chapter": 4,
+          "verse": 7,
+          "name": "Apocalypsis 4:7",
+          "text": "Et animal primum simile leoni, et secundum animal simile vitulo, et tertium animal habens faciem quasi hominis, et quartum animal simile aquil\u00e6 volanti. "
+        },
+        {
+          "chapter": 4,
+          "verse": 8,
+          "name": "Apocalypsis 4:8",
+          "text": "Et quatuor animalia, singula eorum habebant alas senas : et in circuitu, et intus plena sunt oculis : et requiem non habebant die ac nocte, dicentia : Sanctus, Sanctus, Sanctus Dominus Deus omnipotens, qui erat, et qui est, et qui venturus est. "
+        },
+        {
+          "chapter": 4,
+          "verse": 9,
+          "name": "Apocalypsis 4:9",
+          "text": "Et cum darent illa animalia gloriam, et honorem, et benedictionem sedenti super thronum, viventi in s\u00e6cula s\u00e6culorum, "
+        },
+        {
+          "chapter": 4,
+          "verse": 10,
+          "name": "Apocalypsis 4:10",
+          "text": "procidebant viginti quatuor seniores ante sedentem in throno, et adorabant viventem in s\u00e6cula s\u00e6culorum, et mittebant coronas suas ante thronum, dicentes : "
+        },
+        {
+          "chapter": 4,
+          "verse": 11,
+          "name": "Apocalypsis 4:11",
+          "text": "Dignus es Domine Deus noster accipere gloriam, et honorem, et virtutem : quia tu creasti omnia, et propter voluntatem tuam erant, et creata sunt.   "
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "name": "Apocalypsis 5",
+      "verses": [
+        {
+          "chapter": 5,
+          "verse": 1,
+          "name": "Apocalypsis 5:1",
+          "text": "Et vidi in dextera sedentis supra thronum, librum scriptum intus et foris, signatum sigillis septem. "
+        },
+        {
+          "chapter": 5,
+          "verse": 2,
+          "name": "Apocalypsis 5:2",
+          "text": "Et vidi angelum fortem, pr\u00e6dicantem voce magna : Quis est dignus aperire librum, et solvere signacula ejus ? "
+        },
+        {
+          "chapter": 5,
+          "verse": 3,
+          "name": "Apocalypsis 5:3",
+          "text": "Et nemo poterat neque in c\u00e6lo, neque in terra, neque subtus terram aperire librum, neque respicere illum. "
+        },
+        {
+          "chapter": 5,
+          "verse": 4,
+          "name": "Apocalypsis 5:4",
+          "text": "Et ego flebam multum, quoniam nemo dignus inventus est aperire librum, nec videre eum. "
+        },
+        {
+          "chapter": 5,
+          "verse": 5,
+          "name": "Apocalypsis 5:5",
+          "text": "Et unus de senioribus dixit mihi : Ne fleveris : ecce vicit leo de tribu Juda, radix David, aperire librum, et solvere septem signacula ejus. "
+        },
+        {
+          "chapter": 5,
+          "verse": 6,
+          "name": "Apocalypsis 5:6",
+          "text": "Et vidi : et ecce in medio throni et quatuor animalium, et in medio seniorum, Agnum stantem tamquam occisum, habentem cornua septem, et oculos septem : qui sunt septem spiritus Dei, missi in omnem terram. "
+        },
+        {
+          "chapter": 5,
+          "verse": 7,
+          "name": "Apocalypsis 5:7",
+          "text": "Et venit : et accepit de dextera sedentis in throno librum. "
+        },
+        {
+          "chapter": 5,
+          "verse": 8,
+          "name": "Apocalypsis 5:8",
+          "text": "Et cum aperuisset librum, quatuor animalia, et viginti quatuor seniores ceciderunt coram Agno, habentes singuli citharas, et phialas aureas plenas odoramentorum, qu\u00e6 sunt orationes sanctorum : "
+        },
+        {
+          "chapter": 5,
+          "verse": 9,
+          "name": "Apocalypsis 5:9",
+          "text": "et cantabant canticum novum, dicentes : Dignus es, Domine, accipere librum, et aperire signacula ejus : quoniam occisus es, et redemisti nos Deo in sanguine tuo ex omni tribu, et lingua, et populo, et natione : "
+        },
+        {
+          "chapter": 5,
+          "verse": 10,
+          "name": "Apocalypsis 5:10",
+          "text": "et fecisti nos Deo nostro regnum, et sacerdotes : et regnabimus super terram. "
+        },
+        {
+          "chapter": 5,
+          "verse": 11,
+          "name": "Apocalypsis 5:11",
+          "text": "Et vidi, et audivi vocem angelorum multorum in circuitu throni, et animalium, et seniorum : et erat numerus eorum millia millium, "
+        },
+        {
+          "chapter": 5,
+          "verse": 12,
+          "name": "Apocalypsis 5:12",
+          "text": "dicentium voce magna : Dignus est Agnus, qui occisus est, accipere virtutem, et divinitatem, et sapientiam, et fortitudinem, et honorem, et gloriam, et benedictionem. "
+        },
+        {
+          "chapter": 5,
+          "verse": 13,
+          "name": "Apocalypsis 5:13",
+          "text": "Et omnem creaturam, qu\u00e6 in c\u00e6lo est, et super terram, et sub terra, et qu\u00e6 sunt in mari, et qu\u00e6 in eo : omnes audivi dicentes : Sedenti in throno, et Agno, benedictio et honor, et gloria, et potestas in s\u00e6cula s\u00e6culorum. "
+        },
+        {
+          "chapter": 5,
+          "verse": 14,
+          "name": "Apocalypsis 5:14",
+          "text": "Et quatuor animalia dicebant : Amen. Et viginti quatuor seniores ceciderunt in facies suas : et adoraverunt viventem in s\u00e6cula s\u00e6culorum.   "
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "name": "Apocalypsis 6",
+      "verses": [
+        {
+          "chapter": 6,
+          "verse": 1,
+          "name": "Apocalypsis 6:1",
+          "text": "Et vidi quod aperuisset Agnus unum de septem sigillis, et audivi unum de quatuor animalibus, dicens tamquam vocem tonitrui : Veni, et vide. "
+        },
+        {
+          "chapter": 6,
+          "verse": 2,
+          "name": "Apocalypsis 6:2",
+          "text": "Et vidi : et ecce equus albus, et qui sedebat super illum, habebat arcum, et data est ei corona, et exivit vincens ut vinceret. "
+        },
+        {
+          "chapter": 6,
+          "verse": 3,
+          "name": "Apocalypsis 6:3",
+          "text": "Et cum aperuisset sigillum secundum, audivi secundum animal, dicens : Veni, et vide. "
+        },
+        {
+          "chapter": 6,
+          "verse": 4,
+          "name": "Apocalypsis 6:4",
+          "text": "Et exivit alius equus rufus : et qui sedebat super illum, datum est ei ut sumeret pacem de terra, et ut invicem se interficiant, et datus est ei gladius magnus. "
+        },
+        {
+          "chapter": 6,
+          "verse": 5,
+          "name": "Apocalypsis 6:5",
+          "text": "Et cum aperuisset sigillum tertium, audivi tertium animal, dicens : Veni, et vide. Et ecce equus niger : et qui sedebat super illum, habebat stateram in manu sua. "
+        },
+        {
+          "chapter": 6,
+          "verse": 6,
+          "name": "Apocalypsis 6:6",
+          "text": "Et audivi tamquam vocem in medio quatuor animalium dicentium : Bilibris tritici denario et tres bilibres hordei denario, et vinum, et oleum ne l\u00e6seris. "
+        },
+        {
+          "chapter": 6,
+          "verse": 7,
+          "name": "Apocalypsis 6:7",
+          "text": "Et cum aperuisset sigillum quartum, audivi vocem quarti animalis dicentis : Veni, et vide. "
+        },
+        {
+          "chapter": 6,
+          "verse": 8,
+          "name": "Apocalypsis 6:8",
+          "text": "Et ecce equus pallidus : et qui sedebat super eum, nomen illi Mors, et infernus sequebatur eum, et data est illi potestas super quatuor partes terr\u00e6, interficere gladio, fame, et morte, et bestiis terr\u00e6. "
+        },
+        {
+          "chapter": 6,
+          "verse": 9,
+          "name": "Apocalypsis 6:9",
+          "text": "Et cum aperuisset sigillum quintum, vidi subtus altare animas interfectorum propter verbum Dei, et propter testimonium, quod habebant : "
+        },
+        {
+          "chapter": 6,
+          "verse": 10,
+          "name": "Apocalypsis 6:10",
+          "text": "et clamabant voce magna, dicentes : Usquequo Domine (sanctus et verus), non judicas, et non vindicas sanguinem nostrum de iis qui habitant in terra ? "
+        },
+        {
+          "chapter": 6,
+          "verse": 11,
+          "name": "Apocalypsis 6:11",
+          "text": "Et dat\u00e6 sunt illis singul\u00e6 stol\u00e6 alb\u00e6 : et dictum est illis ut requiescerent adhuc tempus modicum donec compleantur conservi eorum, et fratres eorum, qui interficiendi sunt sicut et illi. "
+        },
+        {
+          "chapter": 6,
+          "verse": 12,
+          "name": "Apocalypsis 6:12",
+          "text": "Et vidi cum aperuisset sigillum sextum : et ecce terr\u00e6motus magnus factus est, et sol factus est niger tamquam saccus cilicinus : et luna tota facta est sicut sanguis : "
+        },
+        {
+          "chapter": 6,
+          "verse": 13,
+          "name": "Apocalypsis 6:13",
+          "text": "et stell\u00e6 de c\u00e6lo ceciderunt super terram, sicut ficus emittit grossos suos cum a vento magno movetur : "
+        },
+        {
+          "chapter": 6,
+          "verse": 14,
+          "name": "Apocalypsis 6:14",
+          "text": "et c\u00e6lum recessit sicut liber involutus : et omnis mons, et insul\u00e6 de locis suis mot\u00e6 sunt : "
+        },
+        {
+          "chapter": 6,
+          "verse": 15,
+          "name": "Apocalypsis 6:15",
+          "text": "et reges terr\u00e6, et principes, et tribuni, et divites, et fortes, et omnis servus, et liber absconderunt se in speluncis, et in petris montium : "
+        },
+        {
+          "chapter": 6,
+          "verse": 16,
+          "name": "Apocalypsis 6:16",
+          "text": "et dicunt montibus, et petris : Cadite super nos, et abscondite nos a facie sedentis super thronum, et ab ira Agni : "
+        },
+        {
+          "chapter": 6,
+          "verse": 17,
+          "name": "Apocalypsis 6:17",
+          "text": "quoniam venit dies magnus ir\u00e6 ipsorum : et quis poterit stare ?   "
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "name": "Apocalypsis 7",
+      "verses": [
+        {
+          "chapter": 7,
+          "verse": 1,
+          "name": "Apocalypsis 7:1",
+          "text": "Post h\u00e6c vidi quatuor angelos stantes super quatuor angulos terr\u00e6, tenentes quatuor ventos terr\u00e6, ne flarent super terram, neque super mare, neque in ullam arborem. "
+        },
+        {
+          "chapter": 7,
+          "verse": 2,
+          "name": "Apocalypsis 7:2",
+          "text": "Et vidi alterum angelum ascendentem ab ortu solis, habentem signum Dei vivi : et clamavit voce magna quatuor angelis, quibus datum est nocere terr\u00e6 et mari, "
+        },
+        {
+          "chapter": 7,
+          "verse": 3,
+          "name": "Apocalypsis 7:3",
+          "text": "dicens : Nolite nocere terr\u00e6, et mari, neque arboribus, quoadusque signemus servos Dei nostri in frontibus eorum.  "
+        },
+        {
+          "chapter": 7,
+          "verse": 4,
+          "name": "Apocalypsis 7:4",
+          "text": " Et audivi numerum signatorum, centum quadraginta quatuor millia signati, ex omni tribu filiorum Isra\u00ebl. "
+        },
+        {
+          "chapter": 7,
+          "verse": 5,
+          "name": "Apocalypsis 7:5",
+          "text": "Ex tribu Juda duodecim millia signati : ex tribu Ruben duodecim millia signati : ex tribu Gad duodecim millia signati : "
+        },
+        {
+          "chapter": 7,
+          "verse": 6,
+          "name": "Apocalypsis 7:6",
+          "text": "ex tribu Aser duodecim millia signati : ex tribu Nephthali duodecim millia signati : ex tribu Manasse duodecim millia signati : "
+        },
+        {
+          "chapter": 7,
+          "verse": 7,
+          "name": "Apocalypsis 7:7",
+          "text": "ex tribu Simeon duodecim millia signati : ex tribu Levi duodecim millia signati : ex tribu Issachar duodecim millia signati : "
+        },
+        {
+          "chapter": 7,
+          "verse": 8,
+          "name": "Apocalypsis 7:8",
+          "text": "ex tribu Zabulon duodecim millia signati : ex tribu Joseph duodecim millia signati : ex tribu Benjamin duodecim millia signati.  "
+        },
+        {
+          "chapter": 7,
+          "verse": 9,
+          "name": "Apocalypsis 7:9",
+          "text": " Post h\u00e6c vidi turbam magnam, quam dinumerare nemo poterat, ex omnibus gentibus, et tribubus, et populis, et linguis : stantes ante thronum, et in conspectu Agni, amicti stolis albis, et palm\u00e6 in manibus eorum : "
+        },
+        {
+          "chapter": 7,
+          "verse": 10,
+          "name": "Apocalypsis 7:10",
+          "text": "et clamabant voce magna, dicentes : Salus Deo nostro, qui sedet super thronum, et Agno. "
+        },
+        {
+          "chapter": 7,
+          "verse": 11,
+          "name": "Apocalypsis 7:11",
+          "text": "Et omnes angeli stabant in circuitu throni, et seniorum, et quatuor animalium : et ceciderunt in conspectu throni in facies suas, et adoraverunt Deum, "
+        },
+        {
+          "chapter": 7,
+          "verse": 12,
+          "name": "Apocalypsis 7:12",
+          "text": "dicentes : Amen. Benedictio, et claritas, et sapientia, et gratiarum actio, honor, et virtus, et fortitudo Deo nostro in s\u00e6cula s\u00e6culorum. Amen. "
+        },
+        {
+          "chapter": 7,
+          "verse": 13,
+          "name": "Apocalypsis 7:13",
+          "text": "Et respondit unus de senioribus et dixit mihi : Hi, qui amicti sunt stolis albis, qui sunt ? et unde venerunt ? "
+        },
+        {
+          "chapter": 7,
+          "verse": 14,
+          "name": "Apocalypsis 7:14",
+          "text": "Et dixi illi : Domine mi, tu scis. Et dixit mihi : Hi sunt, qui venerunt de tribulatione magna, et laverunt stolas suas, et dealbaverunt eas in sanguine Agni. "
+        },
+        {
+          "chapter": 7,
+          "verse": 15,
+          "name": "Apocalypsis 7:15",
+          "text": "Ideo sunt ante thronum Dei, et serviunt ei die ac nocte in templo ejus : et qui sedet in throno, habitabit super illos : "
+        },
+        {
+          "chapter": 7,
+          "verse": 16,
+          "name": "Apocalypsis 7:16",
+          "text": "non esurient, neque sitient amplius, nec cadet super illos sol, neque ullus \u00e6stus : "
+        },
+        {
+          "chapter": 7,
+          "verse": 17,
+          "name": "Apocalypsis 7:17",
+          "text": "quoniam Agnus, qui in medio throni est, reget illos et deducet eos ad vit\u00e6 fontes aquarum, et absterget Deus omnem lacrimam ab oculis eorum.   "
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "name": "Apocalypsis 8",
+      "verses": [
+        {
+          "chapter": 8,
+          "verse": 1,
+          "name": "Apocalypsis 8:1",
+          "text": "Et cum aperuisset sigillum septimum, factum est silentium in c\u00e6lo, quasi media hora. "
+        },
+        {
+          "chapter": 8,
+          "verse": 2,
+          "name": "Apocalypsis 8:2",
+          "text": "Et vidi septem angelos stantes in conspectu Dei : et dat\u00e6 sunt illis septem tub\u00e6. "
+        },
+        {
+          "chapter": 8,
+          "verse": 3,
+          "name": "Apocalypsis 8:3",
+          "text": "Et alius angelus venit, et stetit ante altare habens thuribulum aureum : et data sunt illi incensa multa, ut daret de orationibus sanctorum omnium super altare aureum, quod est ante thronum Dei. "
+        },
+        {
+          "chapter": 8,
+          "verse": 4,
+          "name": "Apocalypsis 8:4",
+          "text": "Et ascendit fumus incensorum de orationibus sanctorum de manu angeli coram Deo. "
+        },
+        {
+          "chapter": 8,
+          "verse": 5,
+          "name": "Apocalypsis 8:5",
+          "text": "Et accepit angelus thuribulum, et implevit illud de igne altaris, et misit in terram : et facta sunt tonitrua, et voces, et fulgura, et terr\u00e6motus magnus. "
+        },
+        {
+          "chapter": 8,
+          "verse": 6,
+          "name": "Apocalypsis 8:6",
+          "text": "Et septem angeli, qui habebant septem tubas, pr\u00e6paraverunt se ut tuba canerent. "
+        },
+        {
+          "chapter": 8,
+          "verse": 7,
+          "name": "Apocalypsis 8:7",
+          "text": "Et primus angelus tuba cecinit, et facta est grando, et ignis, mista in sanguine, et missum est in terram, et tertia pars terr\u00e6 combusta est, et tertia pars arborum concremata est, et omne f\u0153num viride combustum est. "
+        },
+        {
+          "chapter": 8,
+          "verse": 8,
+          "name": "Apocalypsis 8:8",
+          "text": "Et secundus angelus tuba cecinit : et tamquam mons magnus igne ardens missus est in mare, et facta est tertia pars maris sanguis, "
+        },
+        {
+          "chapter": 8,
+          "verse": 9,
+          "name": "Apocalypsis 8:9",
+          "text": "et mortua est tertia pars creatur\u00e6 eorum, qu\u00e6 habebant animas in mari, et tertia pars navium interiit. "
+        },
+        {
+          "chapter": 8,
+          "verse": 10,
+          "name": "Apocalypsis 8:10",
+          "text": "Et tertius angelus tuba cecinit : et cecidit de c\u00e6lo stella magna, ardens tamquam facula, et cecidit in tertiam partem fluminum, et in fontes aquarum : "
+        },
+        {
+          "chapter": 8,
+          "verse": 11,
+          "name": "Apocalypsis 8:11",
+          "text": "et nomen stell\u00e6 dicitur Absinthium, et facta est tertia pars aquarum in absinthium ; et multi hominum mortui sunt de aquis, quia amar\u00e6 fact\u00e6 sunt. "
+        },
+        {
+          "chapter": 8,
+          "verse": 12,
+          "name": "Apocalypsis 8:12",
+          "text": "Et quartus angelus tuba cecinit : et percussa est tertia pars solis, et tertia pars lun\u00e6, et tertia pars stellarum, ita ut obscuraretur tertia pars eorum, et diei non luceret pars tertia, et noctis similiter. "
+        },
+        {
+          "chapter": 8,
+          "verse": 13,
+          "name": "Apocalypsis 8:13",
+          "text": "Et vidi, et audivi vocem unius aquil\u00e6 volantis per medium c\u00e6li dicentis voce magna : V\u00e6, v\u00e6, v\u00e6 habitantibus in terra de ceteris vocibus trium angelorum, qui erant tuba canituri.   "
+        }
+      ]
+    },
+    {
+      "chapter": 9,
+      "name": "Apocalypsis 9",
+      "verses": [
+        {
+          "chapter": 9,
+          "verse": 1,
+          "name": "Apocalypsis 9:1",
+          "text": "Et quintus angelus tuba cecinit : et vidi stellam de c\u00e6lo cecidisse in terram, et data est ei clavis putei abyssi. "
+        },
+        {
+          "chapter": 9,
+          "verse": 2,
+          "name": "Apocalypsis 9:2",
+          "text": "Et aperuit puteum abyssi : et ascendit fumus putei, sicut fumus fornacis magn\u00e6 : et obscuratus est sol, et a\u00ebr de fumo putei : "
+        },
+        {
+          "chapter": 9,
+          "verse": 3,
+          "name": "Apocalypsis 9:3",
+          "text": "et de fumo putei exierunt locust\u00e6 in terram, et data est illis potestas, sicut habent potestatem scorpiones terr\u00e6 : "
+        },
+        {
+          "chapter": 9,
+          "verse": 4,
+          "name": "Apocalypsis 9:4",
+          "text": "et pr\u00e6ceptum est illis ne l\u00e6derent f\u0153num terr\u00e6, neque omne viride, neque omnem arborem : nisi tantum homines, qui non habent signum Dei in frontibus suis : "
+        },
+        {
+          "chapter": 9,
+          "verse": 5,
+          "name": "Apocalypsis 9:5",
+          "text": "et datum est illis ne occiderent eos : sed ut cruciarent mensibus quinque : et cruciatus eorum, ut cruciatus scorpii cum percutit hominem. "
+        },
+        {
+          "chapter": 9,
+          "verse": 6,
+          "name": "Apocalypsis 9:6",
+          "text": "Et in diebus illis qu\u00e6rent homines mortem, et non invenient eam : et desiderabunt mori, et fugiet mors ab eis. "
+        },
+        {
+          "chapter": 9,
+          "verse": 7,
+          "name": "Apocalypsis 9:7",
+          "text": "Et similitudines locustarum, similes equis paratis in pr\u00e6lium : et super capita earum tamquam coron\u00e6 similes auro : et facies earum tamquam facies hominum. "
+        },
+        {
+          "chapter": 9,
+          "verse": 8,
+          "name": "Apocalypsis 9:8",
+          "text": "Et habebant capillos sicut capillos mulierum. Et dentes earum, sicut dentes leonum erant : "
+        },
+        {
+          "chapter": 9,
+          "verse": 9,
+          "name": "Apocalypsis 9:9",
+          "text": "et habebant loricas sicut loricas ferreas, et vox alarum earum sicut vox curruum equorum multorum currentium in bellum : "
+        },
+        {
+          "chapter": 9,
+          "verse": 10,
+          "name": "Apocalypsis 9:10",
+          "text": "et habebant caudas similes scorpionum, et aculei erant in caudis earum : et potestas earum nocere hominibus mensibus quinque : "
+        },
+        {
+          "chapter": 9,
+          "verse": 11,
+          "name": "Apocalypsis 9:11",
+          "text": "et habebant super se regem angelum abyssi cui nomen hebraice Abaddon, gr\u00e6ce autem Apollyon, latine habens nomen Exterminans. "
+        },
+        {
+          "chapter": 9,
+          "verse": 12,
+          "name": "Apocalypsis 9:12",
+          "text": "V\u00e6 unum abiit, et ecce veniunt adhuc duo v\u00e6 post h\u00e6c.  "
+        },
+        {
+          "chapter": 9,
+          "verse": 13,
+          "name": "Apocalypsis 9:13",
+          "text": " Et sextus angelus tuba cecinit : et audivi vocem unam ex quatuor cornibus altaris aurei, quod est ante oculos Dei, "
+        },
+        {
+          "chapter": 9,
+          "verse": 14,
+          "name": "Apocalypsis 9:14",
+          "text": "dicentem sexto angelo, qui habebat tubam : Solve quatuor angelos, qui alligati sunt in flumine magno Euphrate. "
+        },
+        {
+          "chapter": 9,
+          "verse": 15,
+          "name": "Apocalypsis 9:15",
+          "text": "Et soluti sunt quatuor angeli, qui parati erant in horam, et diem, et mensem, et annum, ut occiderent tertiam partem hominum. "
+        },
+        {
+          "chapter": 9,
+          "verse": 16,
+          "name": "Apocalypsis 9:16",
+          "text": "Et numerus equestris exercitus vicies millies dena millia. Et audivi numerum eorum. "
+        },
+        {
+          "chapter": 9,
+          "verse": 17,
+          "name": "Apocalypsis 9:17",
+          "text": "Et ita vidi equos in visione : et qui sedebant super eos, habebant loricas igneas, et hyacinthinas, et sulphureas, et capita equorum erant tamquam capita leonum : et de ore eorum procedit ignis, et fumus, et sulphur. "
+        },
+        {
+          "chapter": 9,
+          "verse": 18,
+          "name": "Apocalypsis 9:18",
+          "text": "Et ab his tribus plagis occisa est tertia pars hominum de igne, et de fumo, et sulphure, qu\u00e6 procedebant de ore ipsorum. "
+        },
+        {
+          "chapter": 9,
+          "verse": 19,
+          "name": "Apocalypsis 9:19",
+          "text": "Potestas enim equorum in ore eorum est, et in caudis eorum, nam caud\u00e6 eorum similes serpentibus, habentes capita : et in his nocent. "
+        },
+        {
+          "chapter": 9,
+          "verse": 20,
+          "name": "Apocalypsis 9:20",
+          "text": "Et ceteri homines, qui non sunt occisi in his plagis, neque p\u0153nitentiam egerunt de operibus manuum suarum, ut non adorarent d\u00e6monia, et simulacra aurea, et argentea, et \u00e6rea, et lapidea, et lignea, qu\u00e6 neque videre possunt, neque audire, neque ambulare, "
+        },
+        {
+          "chapter": 9,
+          "verse": 21,
+          "name": "Apocalypsis 9:21",
+          "text": "et non egerunt p\u0153nitentiam ab homicidiis suis, neque a veneficiis suis, neque a fornicatione sua, neque a furtis suis.   "
+        }
+      ]
+    },
+    {
+      "chapter": 10,
+      "name": "Apocalypsis 10",
+      "verses": [
+        {
+          "chapter": 10,
+          "verse": 1,
+          "name": "Apocalypsis 10:1",
+          "text": "Et vidi alium angelum fortem descendentem de c\u00e6lo amictum nube, et iris in capite ejus, et facies ejus erat ut sol, et pedes ejus tamquam column\u00e6 ignis : "
+        },
+        {
+          "chapter": 10,
+          "verse": 2,
+          "name": "Apocalypsis 10:2",
+          "text": "et habebat in manu sua libellum apertum : et posuit pedem suum dextrum super mare, sinistrum autem super terram : "
+        },
+        {
+          "chapter": 10,
+          "verse": 3,
+          "name": "Apocalypsis 10:3",
+          "text": "et clamavit voce magna, quemadmodum cum leo rugit. Et cum clamasset, locuta sunt septem tonitrua voces suas. "
+        },
+        {
+          "chapter": 10,
+          "verse": 4,
+          "name": "Apocalypsis 10:4",
+          "text": "Et cum locuta fuissent septem tonitrua voces suas, ego scripturus eram : et audivi vocem de c\u00e6lo dicentem mihi : Signa qu\u00e6 locuta sunt septem tonitrua : et noli ea scribere. "
+        },
+        {
+          "chapter": 10,
+          "verse": 5,
+          "name": "Apocalypsis 10:5",
+          "text": "Et angelus, quem vidi stantem super mare et super terram, levavit manum suam ad c\u00e6lum : "
+        },
+        {
+          "chapter": 10,
+          "verse": 6,
+          "name": "Apocalypsis 10:6",
+          "text": "et juravit per viventem in s\u00e6cula s\u00e6culorum, qui creavit c\u00e6lum, et ea qu\u00e6 in eo sunt : et terram, et ea qu\u00e6 in ea sunt : et mare, et ea qu\u00e6 in eo sunt : Quia tempus non erit amplius : "
+        },
+        {
+          "chapter": 10,
+          "verse": 7,
+          "name": "Apocalypsis 10:7",
+          "text": "sed in diebus vocis septimi angeli, cum c\u0153perit tuba canere, consummabitur mysterium Dei sicut evangelizavit per servos suos prophetas. "
+        },
+        {
+          "chapter": 10,
+          "verse": 8,
+          "name": "Apocalypsis 10:8",
+          "text": "Et audivi vocem de c\u00e6lo iterum loquentem mecum, et dicentem : Vade, et accipe librum apertum de manu angeli stantis super mare, et super terram. "
+        },
+        {
+          "chapter": 10,
+          "verse": 9,
+          "name": "Apocalypsis 10:9",
+          "text": "Et abii ad angelum, dicens ei, ut daret mihi librum. Et dixit mihi : Accipe librum, et devora illum : et faciet amaricari ventrem tuum, sed in ore tuo erit dulce tamquam mel. "
+        },
+        {
+          "chapter": 10,
+          "verse": 10,
+          "name": "Apocalypsis 10:10",
+          "text": "Et accepi librum de manu angeli, et devoravi illum : et erat in ore meo tamquam mel dulce, et cum devorassem eum, amaricatus est venter meus : "
+        },
+        {
+          "chapter": 10,
+          "verse": 11,
+          "name": "Apocalypsis 10:11",
+          "text": "et dixit mihi : Oportet te iterum prophetare gentibus, et populis, et linguis, et regibus multis.   "
+        }
+      ]
+    },
+    {
+      "chapter": 11,
+      "name": "Apocalypsis 11",
+      "verses": [
+        {
+          "chapter": 11,
+          "verse": 1,
+          "name": "Apocalypsis 11:1",
+          "text": "Et datus est mihi calamus similis virg\u00e6, et dictum est mihi : Surge, et metire templum Dei, et altare, et adorantes in eo : "
+        },
+        {
+          "chapter": 11,
+          "verse": 2,
+          "name": "Apocalypsis 11:2",
+          "text": "atrium autem, quod est foris templum, ejice foras, et ne metiaris illud : quoniam datum est gentibus, et civitatem sanctam calcabunt mensibus quadraginta duobus : "
+        },
+        {
+          "chapter": 11,
+          "verse": 3,
+          "name": "Apocalypsis 11:3",
+          "text": "et dabo duobus testibus meis, et prophetabunt diebus mille ducentis sexaginta, amicti saccis. "
+        },
+        {
+          "chapter": 11,
+          "verse": 4,
+          "name": "Apocalypsis 11:4",
+          "text": "Hi sunt du\u00e6 oliv\u00e6 et duo candelabra in conspectu Domini terr\u00e6 stantes. "
+        },
+        {
+          "chapter": 11,
+          "verse": 5,
+          "name": "Apocalypsis 11:5",
+          "text": "Et si quis voluerit eos nocere, ignis exiet de ore eorum, et devorabit inimicos eorum : et si quis voluerit eos l\u00e6dere, sic oportet eum occidi. "
+        },
+        {
+          "chapter": 11,
+          "verse": 6,
+          "name": "Apocalypsis 11:6",
+          "text": "Hi habent potestatem claudendi c\u00e6lum, ne pluat diebus propheti\u00e6 ipsorum : et potestatem habent super aquas convertendi eas in sanguinem, et percutere terram omni plaga quotiescumque voluerint. "
+        },
+        {
+          "chapter": 11,
+          "verse": 7,
+          "name": "Apocalypsis 11:7",
+          "text": "Et cum finierint testimonium suum, bestia, qu\u00e6 ascendit de abysso, faciet adversum eos bellum, et vincet illos, et occidet eos. "
+        },
+        {
+          "chapter": 11,
+          "verse": 8,
+          "name": "Apocalypsis 11:8",
+          "text": "Et corpora eorum jacebunt in plateis civitatis magn\u00e6, qu\u00e6 vocatur spiritualiter Sodoma, et \u00c6gyptus, ubi et Dominus eorum crucifixus est. "
+        },
+        {
+          "chapter": 11,
+          "verse": 9,
+          "name": "Apocalypsis 11:9",
+          "text": "Et videbunt de tribubus, et populis, et linguis, et gentibus corpora eorum per tres dies et dimidium : et corpora eorum non sinent poni in monumentis : "
+        },
+        {
+          "chapter": 11,
+          "verse": 10,
+          "name": "Apocalypsis 11:10",
+          "text": "et inhabitantes terram gaudebunt super illos, et jucundabuntur : et munera mittent invicem, quoniam hi duo prophet\u00e6 cruciaverunt eos, qui habitabant super terram. "
+        },
+        {
+          "chapter": 11,
+          "verse": 11,
+          "name": "Apocalypsis 11:11",
+          "text": "Et post dies tres et dimidium, spiritus vit\u00e6 a Deo intravit in eos. Et steterunt super pedes suos, et timor magnus cecidit super eos qui viderunt eos. "
+        },
+        {
+          "chapter": 11,
+          "verse": 12,
+          "name": "Apocalypsis 11:12",
+          "text": "Et audierunt vocem magnam de c\u00e6lo, dicentem eis : Ascendite huc. Et ascenderunt in c\u00e6lum in nube : et viderunt illos inimici eorum. "
+        },
+        {
+          "chapter": 11,
+          "verse": 13,
+          "name": "Apocalypsis 11:13",
+          "text": "Et in illa hora factus est terr\u00e6motus magnus, et decima pars civitatis cecidit : et occisa sunt in terr\u00e6motu nomina hominum septem millia : et reliqui in timorem sunt missi, et dederunt gloriam Deo c\u00e6li. "
+        },
+        {
+          "chapter": 11,
+          "verse": 14,
+          "name": "Apocalypsis 11:14",
+          "text": "V\u00e6 secundum abiit : et ecce v\u00e6 tertium veniet cito.  "
+        },
+        {
+          "chapter": 11,
+          "verse": 15,
+          "name": "Apocalypsis 11:15",
+          "text": " Et septimus angelus tuba cecinit : et fact\u00e6 sunt voces magn\u00e6 in c\u00e6lo dicentes : Factum est regnum hujus mundi, Domini nostri et Christi ejus, et regnabit in s\u00e6cula s\u00e6culorum. Amen. "
+        },
+        {
+          "chapter": 11,
+          "verse": 16,
+          "name": "Apocalypsis 11:16",
+          "text": "Et viginti quatuor seniores, qui in conspectu Dei sedent in sedibus suis, ceciderunt in facies suas, et adoraverunt Deum, dicentes : "
+        },
+        {
+          "chapter": 11,
+          "verse": 17,
+          "name": "Apocalypsis 11:17",
+          "text": "Gratias agimus tibi, Domine Deus omnipotens, qui es, et qui eras, et qui venturus es : quia accepisti virtutem tuam magnam, et regnasti. "
+        },
+        {
+          "chapter": 11,
+          "verse": 18,
+          "name": "Apocalypsis 11:18",
+          "text": "Et irat\u00e6 sunt gentes, et advenit ira tua et tempus mortuorum judicari, et reddere mercedem servis tuis prophetis, et sanctis, et timentibus nomen tuum pusillis et magnis, et exterminandi eos qui corruperunt terram. "
+        },
+        {
+          "chapter": 11,
+          "verse": 19,
+          "name": "Apocalypsis 11:19",
+          "text": "Et apertum est templum Dei in c\u00e6lo : et visa est arca testamenti ejus in templo ejus, et facta sunt fulgura, et voces, et terr\u00e6motus, et grando magna.   "
+        }
+      ]
+    },
+    {
+      "chapter": 12,
+      "name": "Apocalypsis 12",
+      "verses": [
+        {
+          "chapter": 12,
+          "verse": 1,
+          "name": "Apocalypsis 12:1",
+          "text": "Et signum magnum apparuit in c\u00e6lo : mulier amicta sole, et luna sub pedibus ejus, et in capite ejus corona stellarum duodecim : "
+        },
+        {
+          "chapter": 12,
+          "verse": 2,
+          "name": "Apocalypsis 12:2",
+          "text": "et in utero habens, clamabat parturiens, et cruciabatur ut pariat. "
+        },
+        {
+          "chapter": 12,
+          "verse": 3,
+          "name": "Apocalypsis 12:3",
+          "text": "Et visum est aliud signum in c\u00e6lo : et ecce draco magnus rufus habens capita septem, et cornua decem : et in capitibus ejus diademata septem, "
+        },
+        {
+          "chapter": 12,
+          "verse": 4,
+          "name": "Apocalypsis 12:4",
+          "text": "et cauda ejus trahebat tertiam partem stellarum c\u00e6li, et misit eas in terram : et draco stetit ante mulierem, qu\u00e6 erat paritura, ut cum peperisset, filium ejus devoraret. "
+        },
+        {
+          "chapter": 12,
+          "verse": 5,
+          "name": "Apocalypsis 12:5",
+          "text": "Et peperit filium masculum, qui recturus erat omnes gentes in virga ferrea : et raptus est filius ejus ad Deum, et ad thronum ejus, "
+        },
+        {
+          "chapter": 12,
+          "verse": 6,
+          "name": "Apocalypsis 12:6",
+          "text": "et mulier fugit in solitudinem ubi habebat locum paratum a Deo, ut ibi pascant eam diebus mille ducentis sexaginta.  "
+        },
+        {
+          "chapter": 12,
+          "verse": 7,
+          "name": "Apocalypsis 12:7",
+          "text": " Et factum est pr\u00e6lium magnum in c\u00e6lo : Micha\u00ebl et angeli ejus pr\u00e6liabantur cum dracone, et draco pugnabat, et angeli ejus : "
+        },
+        {
+          "chapter": 12,
+          "verse": 8,
+          "name": "Apocalypsis 12:8",
+          "text": "et non valuerunt, neque locus inventus est eorum amplius in c\u00e6lo. "
+        },
+        {
+          "chapter": 12,
+          "verse": 9,
+          "name": "Apocalypsis 12:9",
+          "text": "Et projectus est draco ille magnus, serpens antiquus, qui vocatur diabolus, et Satanas, qui seducit universum orbem : et projectus est in terram, et angeli ejus cum illo missi sunt. "
+        },
+        {
+          "chapter": 12,
+          "verse": 10,
+          "name": "Apocalypsis 12:10",
+          "text": "Et audivi vocem magnam in c\u00e6lo dicentem : Nunc facta est salus, et virtus, et regnum Dei nostri, et potestas Christi ejus : quia projectus est accusator fratrum nostrorum, qui accusabat illos ante conspectum Dei nostri die ac nocte. "
+        },
+        {
+          "chapter": 12,
+          "verse": 11,
+          "name": "Apocalypsis 12:11",
+          "text": "Et ipsi vicerunt eum propter sanguinem Agni, et propter verbum testimonii sui, et non dilexerunt animas suas usque ad mortem. "
+        },
+        {
+          "chapter": 12,
+          "verse": 12,
+          "name": "Apocalypsis 12:12",
+          "text": "Propterea l\u00e6tamini c\u00e6li, et qui habitatis in eis. V\u00e6 terr\u00e6, et mari, quia descendit diabolus ad vos habens iram magnam, sciens quod modicum tempus habet.  "
+        },
+        {
+          "chapter": 12,
+          "verse": 13,
+          "name": "Apocalypsis 12:13",
+          "text": " Et postquam vidit draco quod projectus esset in terram, persecutus est mulierem, qu\u00e6 peperit masculum : "
+        },
+        {
+          "chapter": 12,
+          "verse": 14,
+          "name": "Apocalypsis 12:14",
+          "text": "et dat\u00e6 sunt mulieri al\u00e6 du\u00e6 aquil\u00e6 magn\u00e6 ut volaret in desertum in locum suum, ubi alitur per tempus et tempora, et dimidium temporis a facie serpentis. "
+        },
+        {
+          "chapter": 12,
+          "verse": 15,
+          "name": "Apocalypsis 12:15",
+          "text": "Et misit serpens ex ore suo post mulierem, aquam tamquam flumen, ut eam faceret trahi a flumine. "
+        },
+        {
+          "chapter": 12,
+          "verse": 16,
+          "name": "Apocalypsis 12:16",
+          "text": "Et adjuvit terra mulierem, et aperuit terra os suum, et absorbuit flumen, quod misit draco de ore suo. "
+        },
+        {
+          "chapter": 12,
+          "verse": 17,
+          "name": "Apocalypsis 12:17",
+          "text": "Et iratus est draco in mulierem : et abiit facere pr\u00e6lium cum reliquis de semine ejus, qui custodiunt mandata Dei, et habent testimonium Jesu Christi. "
+        },
+        {
+          "chapter": 12,
+          "verse": 18,
+          "name": "Apocalypsis 12:18",
+          "text": "Et stetit supra arenam maris.   "
+        }
+      ]
+    },
+    {
+      "chapter": 13,
+      "name": "Apocalypsis 13",
+      "verses": [
+        {
+          "chapter": 13,
+          "verse": 1,
+          "name": "Apocalypsis 13:1",
+          "text": "Et vidi de mari bestiam ascendentem habentem capita septem, et cornua decem, et super cornua ejus decem diademata, et super capita ejus nomina blasphemi\u00e6. "
+        },
+        {
+          "chapter": 13,
+          "verse": 2,
+          "name": "Apocalypsis 13:2",
+          "text": "Et bestia, quam vidi, similis erat pardo, et pedes ejus sicut pedes ursi, et os ejus sicut os leonis. Et dedit illi draco virtutem suam, et potestatem magnam. "
+        },
+        {
+          "chapter": 13,
+          "verse": 3,
+          "name": "Apocalypsis 13:3",
+          "text": "Et vidi unum de capitibus suis quasi occisum in mortem : et plaga mortis ejus curata est. Et admirata est universa terra post bestiam. "
+        },
+        {
+          "chapter": 13,
+          "verse": 4,
+          "name": "Apocalypsis 13:4",
+          "text": "Et adoraverunt draconem, qui dedit potestatem besti\u00e6 : et adoraverunt bestiam, dicentes : Quis similis besti\u00e6 ? et quis poterit pugnare cum ea ? "
+        },
+        {
+          "chapter": 13,
+          "verse": 5,
+          "name": "Apocalypsis 13:5",
+          "text": "Et datum est ei os loquens magna et blasphemias : et data est ei potestas facere menses quadraginta duos. "
+        },
+        {
+          "chapter": 13,
+          "verse": 6,
+          "name": "Apocalypsis 13:6",
+          "text": "Et aperuit os suum in blasphemias ad Deum, blasphemare nomen ejus, et tabernaculum ejus, et eos qui in c\u00e6lo habitant. "
+        },
+        {
+          "chapter": 13,
+          "verse": 7,
+          "name": "Apocalypsis 13:7",
+          "text": "Et est datum illi bellum facere cum sanctis, et vincere eos. Et data est illi potestas in omnem tribum, et populum, et linguam, et gentem, "
+        },
+        {
+          "chapter": 13,
+          "verse": 8,
+          "name": "Apocalypsis 13:8",
+          "text": "et adoraverunt eam omnes, qui inhabitant terram : quorum non sunt scripta nomina in libro vit\u00e6 Agni, qui occisus est ab origine mundi. "
+        },
+        {
+          "chapter": 13,
+          "verse": 9,
+          "name": "Apocalypsis 13:9",
+          "text": "Si quis habet aurem, audiat. "
+        },
+        {
+          "chapter": 13,
+          "verse": 10,
+          "name": "Apocalypsis 13:10",
+          "text": "Qui in captivitatem duxerit, in captivitatem vadet : qui in gladio occiderit, oportet eum gladio occidi. Hic est patientia, et fides sanctorum.  "
+        },
+        {
+          "chapter": 13,
+          "verse": 11,
+          "name": "Apocalypsis 13:11",
+          "text": " Et vidi aliam bestiam ascendentem de terra, et habebat cornua duo similia Agni, et loquebatur sicut draco. "
+        },
+        {
+          "chapter": 13,
+          "verse": 12,
+          "name": "Apocalypsis 13:12",
+          "text": "Et potestatem prioris besti\u00e6 omnem faciebat in conspectu ejus : et fecit terram, et habitantes in ea, adorare bestiam primam, cujus curata est plaga mortis. "
+        },
+        {
+          "chapter": 13,
+          "verse": 13,
+          "name": "Apocalypsis 13:13",
+          "text": "Et fecit signa magna, ut etiam ignem faceret de c\u00e6lo descendere in terram in conspectu hominum. "
+        },
+        {
+          "chapter": 13,
+          "verse": 14,
+          "name": "Apocalypsis 13:14",
+          "text": "Et seduxit habitantes in terra propter signa, qu\u00e6 data sunt illi facere in conspectu besti\u00e6, dicens habitantibus in terra, ut faciant imaginem besti\u00e6, qu\u00e6 habet plagam gladii, et vixit. "
+        },
+        {
+          "chapter": 13,
+          "verse": 15,
+          "name": "Apocalypsis 13:15",
+          "text": "Et datum est illi ut daret spiritum imagini besti\u00e6, et ut loquatur imago besti\u00e6 : et faciat ut quicumque non adoraverint imaginem besti\u00e6, occidantur. "
+        },
+        {
+          "chapter": 13,
+          "verse": 16,
+          "name": "Apocalypsis 13:16",
+          "text": "Et faciet omnes pusillos, et magnos, et divites, et pauperes, et liberos, et servos habere caracterem in dextera manu sua, aut in frontibus suis : "
+        },
+        {
+          "chapter": 13,
+          "verse": 17,
+          "name": "Apocalypsis 13:17",
+          "text": "et nequis possit emere, aut vendere, nisi qui habet caracterem, aut nomen besti\u00e6, aut numerum nominis ejus. "
+        },
+        {
+          "chapter": 13,
+          "verse": 18,
+          "name": "Apocalypsis 13:18",
+          "text": "Hic sapientia est. Qui habet intellectum, computet numerum besti\u00e6. Numerus enim hominis est : et numerus ejus sexcenti sexaginta sex.   "
+        }
+      ]
+    },
+    {
+      "chapter": 14,
+      "name": "Apocalypsis 14",
+      "verses": [
+        {
+          "chapter": 14,
+          "verse": 1,
+          "name": "Apocalypsis 14:1",
+          "text": "Et vidi : et ecce Agnus stabat supra montem Sion, et cum eo centum quadraginta quatuor millia, habentes nomen ejus, et nomen Patris ejus scriptum in frontibus suis. "
+        },
+        {
+          "chapter": 14,
+          "verse": 2,
+          "name": "Apocalypsis 14:2",
+          "text": "Et audivi vocem de c\u00e6lo, tamquam vocem aquarum multarum, et tamquam vocem tonitrui magni : et vocem, quam audivi, sicut cithar\u0153dorum citharizantium in citharis suis. "
+        },
+        {
+          "chapter": 14,
+          "verse": 3,
+          "name": "Apocalypsis 14:3",
+          "text": "Et cantabant quasi canticum novum ante sedem, et ante quatuor animalia, et seniores : et nemo poterat dicere canticum, nisi illa centum quadraginta quatuor millia, qui empti sunt de terra. "
+        },
+        {
+          "chapter": 14,
+          "verse": 4,
+          "name": "Apocalypsis 14:4",
+          "text": "Hi sunt, qui cum mulieribus non sunt coinquinati : virgines enim sunt. Hi sequuntur Agnum quocumque ierit. Hi empti sunt ex hominibus primiti\u00e6 Deo, et Agno : "
+        },
+        {
+          "chapter": 14,
+          "verse": 5,
+          "name": "Apocalypsis 14:5",
+          "text": "et in ore eorum non est inventum mendacium : sine macula enim sunt ante thronum Dei.  "
+        },
+        {
+          "chapter": 14,
+          "verse": 6,
+          "name": "Apocalypsis 14:6",
+          "text": " Et vidi alterum angelum volantem per medium c\u00e6li, habentem Evangelium \u00e6ternum, ut evangelizaret sedentibus super terram, et super omnem gentem, et tribum, et linguam, et populum : "
+        },
+        {
+          "chapter": 14,
+          "verse": 7,
+          "name": "Apocalypsis 14:7",
+          "text": "dicens magna voce : Timete Dominum, et date illi honorem, quia venit hora judicii ejus : et adorate eum, qui fecit c\u00e6lum, et terram, mare, et fontes aquarum. "
+        },
+        {
+          "chapter": 14,
+          "verse": 8,
+          "name": "Apocalypsis 14:8",
+          "text": "Et alius angelus secutus est dicens : Cecidit, cecidit Babylon illa magna : qu\u00e6 a vino ir\u00e6 fornicationis su\u00e6 potavit omnes gentes. "
+        },
+        {
+          "chapter": 14,
+          "verse": 9,
+          "name": "Apocalypsis 14:9",
+          "text": "Et tertius angelus secutus est illos, dicens voce magna : Si quis adoraverit bestiam, et imaginem ejus, et acceperit caracterem in fronte sua, aut in manu sua : "
+        },
+        {
+          "chapter": 14,
+          "verse": 10,
+          "name": "Apocalypsis 14:10",
+          "text": "et hic bibet de vino ir\u00e6 Dei, quod mistum est mero in calice ir\u00e6 ipsius, et cruciabitur igne, et sulphure in conspectu angelorum sanctorum, et ante conspectum Agni : "
+        },
+        {
+          "chapter": 14,
+          "verse": 11,
+          "name": "Apocalypsis 14:11",
+          "text": "et fumus tormentorum eorum ascendet in s\u00e6cula s\u00e6culorum : nec habent requiem die ac nocte, qui adoraverunt bestiam, et imaginem ejus, et si quis acceperit caracterem nominis ejus. "
+        },
+        {
+          "chapter": 14,
+          "verse": 12,
+          "name": "Apocalypsis 14:12",
+          "text": "Hic patientia sanctorum est, qui custodiunt mandata Dei, et fidem Jesu. "
+        },
+        {
+          "chapter": 14,
+          "verse": 13,
+          "name": "Apocalypsis 14:13",
+          "text": "Et audivi vocem de c\u00e6lo, dicentem mihi : Scribe : Beati mortui qui in Domino moriuntur. Amodo jam dicit Spiritus, ut requiescant a laboribus suis : opera enim illorum sequuntur illos.  "
+        },
+        {
+          "chapter": 14,
+          "verse": 14,
+          "name": "Apocalypsis 14:14",
+          "text": " Et vidi : et ecce nubem candidam, et super nubem sedentem similem Filio hominis, habentem in capite suo coronam auream, et in manu sua falcem acutam. "
+        },
+        {
+          "chapter": 14,
+          "verse": 15,
+          "name": "Apocalypsis 14:15",
+          "text": "Et alius angelus exivit de templo, clamans voce magna ad sedentem super nubem : Mitte falcem tuam, et mete, quia venit hora ut metatur, quoniam aruit messis terr\u00e6. "
+        },
+        {
+          "chapter": 14,
+          "verse": 16,
+          "name": "Apocalypsis 14:16",
+          "text": "Et misit qui sedebat super nubem, falcem suam in terram, et demessa est terra. "
+        },
+        {
+          "chapter": 14,
+          "verse": 17,
+          "name": "Apocalypsis 14:17",
+          "text": "Et alius angelus exivit de templo, quod est in c\u00e6lo, habens et ipse falcem acutam. "
+        },
+        {
+          "chapter": 14,
+          "verse": 18,
+          "name": "Apocalypsis 14:18",
+          "text": "Et alius angelus exivit de altari, qui habebat potestatem supra ignem : et clamavit voce magna ad eum qui habebat falcem acutam, dicens : Mitte falcem tuam acutam, et vindemia botros vine\u00e6 terr\u00e6 : quoniam matur\u00e6 sunt uv\u00e6 ejus. "
+        },
+        {
+          "chapter": 14,
+          "verse": 19,
+          "name": "Apocalypsis 14:19",
+          "text": "Et misit angelus falcem suam acutam in terram, et vindemiavit vineam terr\u00e6, et misit in lacum ir\u00e6 Dei magnum : "
+        },
+        {
+          "chapter": 14,
+          "verse": 20,
+          "name": "Apocalypsis 14:20",
+          "text": "et calcatus est lacus extra civitatem, et exivit sanguis de lacu usque ad frenos equorum per stadia mille sexcenta.   "
+        }
+      ]
+    },
+    {
+      "chapter": 15,
+      "name": "Apocalypsis 15",
+      "verses": [
+        {
+          "chapter": 15,
+          "verse": 1,
+          "name": "Apocalypsis 15:1",
+          "text": "Et vidi aliud signum in c\u00e6lo magnum et mirabile, angelos septem, habentes plagas septem novissimas : quoniam in illis consummata est ira Dei. "
+        },
+        {
+          "chapter": 15,
+          "verse": 2,
+          "name": "Apocalypsis 15:2",
+          "text": "Et vidi tamquam mare vitreum mistum igne, et eos, qui vicerunt bestiam, et imaginem ejus, et numerum nominis ejus, stantes super mare vitreum, habentes citharas Dei : "
+        },
+        {
+          "chapter": 15,
+          "verse": 3,
+          "name": "Apocalypsis 15:3",
+          "text": "et cantantes canticum Moysi servi Dei, et canticum Agni, dicentes : Magna et mirabilia sunt opera tua, Domine Deus omnipotens : just\u00e6 et ver\u00e6 sunt vi\u00e6 tu\u00e6, Rex s\u00e6culorum. "
+        },
+        {
+          "chapter": 15,
+          "verse": 4,
+          "name": "Apocalypsis 15:4",
+          "text": "Quis non timebit te, Domine, et magnificabit nomen tuum ? quia solus pius es : quoniam omnes gentes venient, et adorabunt in conspectu tuo, quoniam judicia tua manifesta sunt.  "
+        },
+        {
+          "chapter": 15,
+          "verse": 5,
+          "name": "Apocalypsis 15:5",
+          "text": " Et post h\u00e6c vidi : et ecce apertum est templum tabernaculi testimonii in c\u00e6lo, "
+        },
+        {
+          "chapter": 15,
+          "verse": 6,
+          "name": "Apocalypsis 15:6",
+          "text": "et exierunt septem angeli habentes septem plagas de templo, vestiti lino mundo et candido, et pr\u00e6cincti circa pectora zonis aureis. "
+        },
+        {
+          "chapter": 15,
+          "verse": 7,
+          "name": "Apocalypsis 15:7",
+          "text": "Et unum de quatuor animalibus dedit septem angelis septem phialas aureas, plenas iracundi\u00e6 Dei viventis in s\u00e6cula s\u00e6culorum. "
+        },
+        {
+          "chapter": 15,
+          "verse": 8,
+          "name": "Apocalypsis 15:8",
+          "text": "Et impletum est templum fumo a majestate Dei, et de virtute ejus : et nemo poterat introire in templum, donec consummarentur septem plag\u00e6 septem angelorum.   "
+        }
+      ]
+    },
+    {
+      "chapter": 16,
+      "name": "Apocalypsis 16",
+      "verses": [
+        {
+          "chapter": 16,
+          "verse": 1,
+          "name": "Apocalypsis 16:1",
+          "text": "Et audivi vocem magnam de templo, dicentem septem angelis : Ite, et effundite septem phialas ir\u00e6 Dei in terram. "
+        },
+        {
+          "chapter": 16,
+          "verse": 2,
+          "name": "Apocalypsis 16:2",
+          "text": "Et abiit primus, et effudit phialam suam in terram, et factum est vulnus s\u00e6vum et pessimum in homines, qui habebant caracterem besti\u00e6, et in eos qui adoraverunt imaginem ejus. "
+        },
+        {
+          "chapter": 16,
+          "verse": 3,
+          "name": "Apocalypsis 16:3",
+          "text": "Et secundus angelus effudit phialam suam in mare, et factus est sanguis tamquam mortui : et omnis anima vivens mortua est in mari. "
+        },
+        {
+          "chapter": 16,
+          "verse": 4,
+          "name": "Apocalypsis 16:4",
+          "text": "Et tertius effudit phialam suam super flumina, et super fontes aquarum, et factus est sanguis. "
+        },
+        {
+          "chapter": 16,
+          "verse": 5,
+          "name": "Apocalypsis 16:5",
+          "text": "Et audivi angelum aquarum dicentem : Justus es, Domine, qui es, et qui eras sanctus, qui h\u00e6c judicasti : "
+        },
+        {
+          "chapter": 16,
+          "verse": 6,
+          "name": "Apocalypsis 16:6",
+          "text": "quia sanguinem sanctorum et prophetarum effuderunt, et sanguinem eis dedisti bibere : digni enim sunt. "
+        },
+        {
+          "chapter": 16,
+          "verse": 7,
+          "name": "Apocalypsis 16:7",
+          "text": "Et audivi alterum ab altari dicentem : Etiam Domine Deus omnipotens, vera et justa judicia tua. "
+        },
+        {
+          "chapter": 16,
+          "verse": 8,
+          "name": "Apocalypsis 16:8",
+          "text": "Et quartus angelus effudit phialam suam in solem, et datum est illi \u00e6stu affligere homines, et igni : "
+        },
+        {
+          "chapter": 16,
+          "verse": 9,
+          "name": "Apocalypsis 16:9",
+          "text": "et \u00e6stuaverunt homines \u00e6stu magno, et blasphemaverunt nomen Dei habentis potestatem super has plagas, neque egerunt p\u0153nitentiam ut darent illi gloriam. "
+        },
+        {
+          "chapter": 16,
+          "verse": 10,
+          "name": "Apocalypsis 16:10",
+          "text": "Et quintus angelus effudit phialam suam super sedem besti\u00e6 : et factum est regnum ejus tenebrosum, et commanducaverunt linguas suas pr\u00e6 dolore : "
+        },
+        {
+          "chapter": 16,
+          "verse": 11,
+          "name": "Apocalypsis 16:11",
+          "text": "et blasphemaverunt Deum c\u00e6li pr\u00e6 doloribus, et vulneribus suis, et non egerunt p\u0153nitentiam ex operibus suis. "
+        },
+        {
+          "chapter": 16,
+          "verse": 12,
+          "name": "Apocalypsis 16:12",
+          "text": "Et sextus angelus effudit phialam suam in flumen illud magnum Euphraten : et siccavit aquam ejus, ut pr\u00e6pararetur via regibus ab ortu solis. "
+        },
+        {
+          "chapter": 16,
+          "verse": 13,
+          "name": "Apocalypsis 16:13",
+          "text": "Et vidi de ore draconis, et de ore besti\u00e6, et de ore pseudoprophet\u00e6 spiritus tres immundos in modum ranarum. "
+        },
+        {
+          "chapter": 16,
+          "verse": 14,
+          "name": "Apocalypsis 16:14",
+          "text": "Sunt enim spiritus d\u00e6moniorum facientes signa, et procedunt ad reges totius terr\u00e6 congregare illos in pr\u00e6lium ad diem magnum omnipotentis Dei. "
+        },
+        {
+          "chapter": 16,
+          "verse": 15,
+          "name": "Apocalypsis 16:15",
+          "text": "Ecce venio sicut fur. Beatus qui vigilat, et custodit vestimenta sua, ne nudus ambulet, et videant turpitudinem ejus. "
+        },
+        {
+          "chapter": 16,
+          "verse": 16,
+          "name": "Apocalypsis 16:16",
+          "text": "Et congregabit illos in locum qui vocatur hebraice Armagedon. "
+        },
+        {
+          "chapter": 16,
+          "verse": 17,
+          "name": "Apocalypsis 16:17",
+          "text": "Et septimus angelus effudit phialam suam in a\u00ebrem, et exivit vox magna de templo a throno, dicens : Factum est. "
+        },
+        {
+          "chapter": 16,
+          "verse": 18,
+          "name": "Apocalypsis 16:18",
+          "text": "Et facta sunt fulgura, et voces, et tonitrua, et terr\u00e6motus factus est magnus, qualis numquam fuit ex quo homines fuerunt super terram : talis terr\u00e6motus, sic magnus. "
+        },
+        {
+          "chapter": 16,
+          "verse": 19,
+          "name": "Apocalypsis 16:19",
+          "text": "Et facta est civitas magna in tres partes : et civitates gentium ceciderunt. Et Babylon magna venit in memoriam ante Deum, dare illi calicem vini indignationis ir\u00e6 ejus. "
+        },
+        {
+          "chapter": 16,
+          "verse": 20,
+          "name": "Apocalypsis 16:20",
+          "text": "Et omnis insula fugit, et montes non sunt inventi. "
+        },
+        {
+          "chapter": 16,
+          "verse": 21,
+          "name": "Apocalypsis 16:21",
+          "text": "Et grando magna sicut talentum descendit de c\u00e6lo in homines : et blasphemaverunt Deum homines propter plagam grandinis : quoniam magna facta est vehementer.   "
+        }
+      ]
+    },
+    {
+      "chapter": 17,
+      "name": "Apocalypsis 17",
+      "verses": [
+        {
+          "chapter": 17,
+          "verse": 1,
+          "name": "Apocalypsis 17:1",
+          "text": "Et venit unus de septem angelis, qui habebant septem phialas, et locutus est mecum, dicens : Veni, ostendam tibi damnationem meretricis magn\u00e6, qu\u00e6 sedet super aquas multas, "
+        },
+        {
+          "chapter": 17,
+          "verse": 2,
+          "name": "Apocalypsis 17:2",
+          "text": "cum qua fornicati sunt reges terr\u00e6, et inebriati sunt qui inhabitant terram de vino prostitutionis ejus. "
+        },
+        {
+          "chapter": 17,
+          "verse": 3,
+          "name": "Apocalypsis 17:3",
+          "text": "Et abstulit me in spiritu in desertum. Et vidi mulierem sedentem super bestiam coccineam, plenam nominibus blasphemi\u00e6, habentem capita septem, et cornua decem. "
+        },
+        {
+          "chapter": 17,
+          "verse": 4,
+          "name": "Apocalypsis 17:4",
+          "text": "Et mulier erat circumdata purpura, et coccino, et inaurata auro, et lapide pretioso, et margaritis, habens poculum aureum in manu sua, plenum abominatione, et immunditia fornicationis ejus. "
+        },
+        {
+          "chapter": 17,
+          "verse": 5,
+          "name": "Apocalypsis 17:5",
+          "text": "Et in fronte ejus nomen scriptum : Mysterium : Babylon magna, mater fornicationum, et abominationum terr\u00e6. "
+        },
+        {
+          "chapter": 17,
+          "verse": 6,
+          "name": "Apocalypsis 17:6",
+          "text": "Et vidi mulierem ebriam de sanguine sanctorum, et de sanguine martyrum Jesu. Et miratus sum cum vidissem illam admiratione magna. "
+        },
+        {
+          "chapter": 17,
+          "verse": 7,
+          "name": "Apocalypsis 17:7",
+          "text": "Et dixit mihi angelus : Quare miraris ? ego dicam tibi sacramentum mulieris, et besti\u00e6, qu\u00e6 portat eam, qu\u00e6 habet capita septem, et cornua decem. "
+        },
+        {
+          "chapter": 17,
+          "verse": 8,
+          "name": "Apocalypsis 17:8",
+          "text": "Bestia, quam vidisti, fuit, et non est, et ascensura est de abysso, et in interitum ibit : et mirabuntur inhabitantes terram (quorum non sunt scripta nomina in libro vit\u00e6 a constitutione mundi) videntes bestiam, qu\u00e6 erat, et non est. "
+        },
+        {
+          "chapter": 17,
+          "verse": 9,
+          "name": "Apocalypsis 17:9",
+          "text": "Et hic est sensus, qui habet sapientiam. Septem capita, septem montes sunt, super quos mulier sedet, et reges septem sunt. "
+        },
+        {
+          "chapter": 17,
+          "verse": 10,
+          "name": "Apocalypsis 17:10",
+          "text": "Quinque ceciderunt, unus est, et alius nondum venit : et cum venerit, oportet illum breve tempus manere. "
+        },
+        {
+          "chapter": 17,
+          "verse": 11,
+          "name": "Apocalypsis 17:11",
+          "text": "Et bestia, qu\u00e6 erat, et non est : et ipsa octava est : et de septem est, et in interitum vadit. "
+        },
+        {
+          "chapter": 17,
+          "verse": 12,
+          "name": "Apocalypsis 17:12",
+          "text": "Et decem cornua, qu\u00e6 vidisti, decem reges sunt : qui regnum nondum acceperunt, sed potestatem tamquam reges una hora accipient post bestiam. "
+        },
+        {
+          "chapter": 17,
+          "verse": 13,
+          "name": "Apocalypsis 17:13",
+          "text": "Hi unum consilium habent, et virtutem, et potestatem suam besti\u00e6 tradent. "
+        },
+        {
+          "chapter": 17,
+          "verse": 14,
+          "name": "Apocalypsis 17:14",
+          "text": "Hi cum Agno pugnabunt, et Agnus vincet illos : quoniam Dominus dominorum est, et Rex regum, et qui cum illo sunt, vocati, electi, et fideles. "
+        },
+        {
+          "chapter": 17,
+          "verse": 15,
+          "name": "Apocalypsis 17:15",
+          "text": "Et dixit mihi : Aqu\u00e6, quas vidisti ubi meretrix sedet, populi sunt, et gentes, et lingu\u00e6. "
+        },
+        {
+          "chapter": 17,
+          "verse": 16,
+          "name": "Apocalypsis 17:16",
+          "text": "Et decem cornua, qu\u00e6 vidisti in bestia : hi odient fornicariam, et desolatam facient illam, et nudam, et carnes ejus manducabunt, et ipsam igni concremabunt. "
+        },
+        {
+          "chapter": 17,
+          "verse": 17,
+          "name": "Apocalypsis 17:17",
+          "text": "Deus enim dedit in corda eorum ut faciant quod placitum est illi : ut dent regnum suum besti\u00e6 donec consummentur verba Dei. "
+        },
+        {
+          "chapter": 17,
+          "verse": 18,
+          "name": "Apocalypsis 17:18",
+          "text": "Et mulier, quam vidisti, est civitas magna, qu\u00e6 habet regnum super reges terr\u00e6.   "
+        }
+      ]
+    },
+    {
+      "chapter": 18,
+      "name": "Apocalypsis 18",
+      "verses": [
+        {
+          "chapter": 18,
+          "verse": 1,
+          "name": "Apocalypsis 18:1",
+          "text": "Et post h\u00e6c vidi alium angelum descendentem de c\u00e6lo, habentem potestatem magnam : et terra illuminata est a gloria ejus. "
+        },
+        {
+          "chapter": 18,
+          "verse": 2,
+          "name": "Apocalypsis 18:2",
+          "text": "Et exclamavit in fortitudine, dicens : Cecidit, cecidit Babylon magna : et facta est habitatio d\u00e6moniorum, et custodia omnis spiritus immundi, et custodia omnis volucris immund\u00e6, et odibilis : "
+        },
+        {
+          "chapter": 18,
+          "verse": 3,
+          "name": "Apocalypsis 18:3",
+          "text": "quia de vino ir\u00e6 fornicationis ejus biberunt omnes gentes : et reges terr\u00e6 cum illa fornicati sunt : et mercatores terr\u00e6 de virtute deliciarum ejus divites facti sunt. "
+        },
+        {
+          "chapter": 18,
+          "verse": 4,
+          "name": "Apocalypsis 18:4",
+          "text": "Et audivi aliam vocem de c\u00e6lo, dicentem : Exite de illa populus meus : ut ne participes sitis delictorum ejus, et de plagis ejus non accipiatis. "
+        },
+        {
+          "chapter": 18,
+          "verse": 5,
+          "name": "Apocalypsis 18:5",
+          "text": "Quoniam pervenerunt peccata ejus usque ad c\u00e6lum, et recordatus est Dominus iniquitatum ejus. "
+        },
+        {
+          "chapter": 18,
+          "verse": 6,
+          "name": "Apocalypsis 18:6",
+          "text": "Reddite illi sicut et ipsa reddidit vobis : et duplicate duplicia secundum opera ejus : in poculo, quo miscuit, miscete illi duplum. "
+        },
+        {
+          "chapter": 18,
+          "verse": 7,
+          "name": "Apocalypsis 18:7",
+          "text": "Quantum glorificavit se, et in deliciis fuit, tantum date illi tormentum et luctum : quia in corde suo dicit : Sedeo regina : et vidua non sum, et luctum non videbo. "
+        },
+        {
+          "chapter": 18,
+          "verse": 8,
+          "name": "Apocalypsis 18:8",
+          "text": "Ideo in una die venient plag\u00e6 ejus, mors, et luctus, et fames, et igne comburetur : quia fortis est Deus, qui judicabit illam. "
+        },
+        {
+          "chapter": 18,
+          "verse": 9,
+          "name": "Apocalypsis 18:9",
+          "text": "Et flebunt, et plangent se super illam reges terr\u00e6, qui cum illa fornicati sunt, et in deliciis vixerunt, cum viderint fumum incendii ejus : "
+        },
+        {
+          "chapter": 18,
+          "verse": 10,
+          "name": "Apocalypsis 18:10",
+          "text": "longe stantes propter timorem tormentorum ejus, dicentes : V\u00e6, v\u00e6 civitas illa magna Babylon, civitas illa fortis : quoniam una hora venit judicium tuum. "
+        },
+        {
+          "chapter": 18,
+          "verse": 11,
+          "name": "Apocalypsis 18:11",
+          "text": "Et negotiatores terr\u00e6 flebunt, et lugebunt super illam : quoniam merces eorum nemo emet amplius : "
+        },
+        {
+          "chapter": 18,
+          "verse": 12,
+          "name": "Apocalypsis 18:12",
+          "text": "merces auri, et argenti, et lapidis pretiosi, et margarit\u00e6, et byssi, et purpur\u00e6, et serici, et cocci (et omne lignum thyinum, et omnia vasa eboris, et omnia vasa de lapide pretioso, et \u00e6ramento, et ferro, et marmore, "
+        },
+        {
+          "chapter": 18,
+          "verse": 13,
+          "name": "Apocalypsis 18:13",
+          "text": "et cinnamomum) et odoramentorum, et unguenti, et thuris, et vini, et olei, et simil\u00e6, et tritici, et jumentorum, et ovium, et equorum, et rhedarum, et mancipiorum, et animarum hominum. "
+        },
+        {
+          "chapter": 18,
+          "verse": 14,
+          "name": "Apocalypsis 18:14",
+          "text": "Et poma desiderii anim\u00e6 tu\u00e6 discesserunt a te, et omnia pinguia et pr\u00e6clara perierunt a te, et amplius illa jam non invenient. "
+        },
+        {
+          "chapter": 18,
+          "verse": 15,
+          "name": "Apocalypsis 18:15",
+          "text": "Mercatores horum, qui divites facti sunt, ab ea longe stabunt propter timorem tormentorum ejus, flentes, ac lugentes, "
+        },
+        {
+          "chapter": 18,
+          "verse": 16,
+          "name": "Apocalypsis 18:16",
+          "text": "et dicentes : V\u00e6, v\u00e6 civitas illa magna, qu\u00e6 amicta erat bysso, et purpura, et cocco, et deaurata erat auro, et lapide pretioso, et margaritis : "
+        },
+        {
+          "chapter": 18,
+          "verse": 17,
+          "name": "Apocalypsis 18:17",
+          "text": "quoniam una hora destitut\u00e6 sunt tant\u00e6 diviti\u00e6, et omnis gubernator, et omnis qui in lacum navigat, et naut\u00e6, et qui in mari operantur, longe steterunt, "
+        },
+        {
+          "chapter": 18,
+          "verse": 18,
+          "name": "Apocalypsis 18:18",
+          "text": "et clamaverunt videntes locum incendii ejus, dicentes : Qu\u00e6 similis civitati huic magn\u00e6 ? "
+        },
+        {
+          "chapter": 18,
+          "verse": 19,
+          "name": "Apocalypsis 18:19",
+          "text": "et miserunt pulverem super capita sua, et clamaverunt flentes, et lugentes, dicentes : V\u00e6, v\u00e6 civitas illa magna, in qua divites facti sunt omnes, qui habebant naves in mari de pretiis ejus : quoniam una hora desolata est. "
+        },
+        {
+          "chapter": 18,
+          "verse": 20,
+          "name": "Apocalypsis 18:20",
+          "text": "Exsulta super eam c\u00e6lum, et sancti apostoli, et prophet\u00e6 : quoniam judicavit Deus judicium vestrum de illa. "
+        },
+        {
+          "chapter": 18,
+          "verse": 21,
+          "name": "Apocalypsis 18:21",
+          "text": "Et sustulit unus angelus fortis lapidem quasi molarem magnum, et misit in mare, dicens : Hoc impetu mittetur Babylon civitas illa magna, et ultra jam non invenietur. "
+        },
+        {
+          "chapter": 18,
+          "verse": 22,
+          "name": "Apocalypsis 18:22",
+          "text": "Et vox cithar\u0153dorum, et musicorum, et tibia canentium, et tuba non audietur in te amplius : et omnis artifex omnis artis non invenietur in te amplius : et vox mol\u00e6 non audietur in te amplius : "
+        },
+        {
+          "chapter": 18,
+          "verse": 23,
+          "name": "Apocalypsis 18:23",
+          "text": "et lux lucern\u00e6 non lucebit in te amplius : et vox sponsi et spons\u00e6 non audietur adhuc in te : quia mercatores tui erant principes terr\u00e6, quia in veneficiis tuis erraverunt omnes gentes. "
+        },
+        {
+          "chapter": 18,
+          "verse": 24,
+          "name": "Apocalypsis 18:24",
+          "text": "Et in ea sanguis prophetarum et sanctorum inventus est : et omnium qui interfecti sunt in terra.   "
+        }
+      ]
+    },
+    {
+      "chapter": 19,
+      "name": "Apocalypsis 19",
+      "verses": [
+        {
+          "chapter": 19,
+          "verse": 1,
+          "name": "Apocalypsis 19:1",
+          "text": "Post h\u00e6c audivi quasi vocem turbarum multarum in c\u00e6lo dicentium : Alleluja : salus, et gloria, et virtus Deo nostro est : "
+        },
+        {
+          "chapter": 19,
+          "verse": 2,
+          "name": "Apocalypsis 19:2",
+          "text": "quia vera et justa judicia sunt ejus, qui judicavit de meretrice magna, qu\u00e6 corrupit terram in prostitutione sua, et vindicavit sanguinem servorum suorum de manibus ejus. "
+        },
+        {
+          "chapter": 19,
+          "verse": 3,
+          "name": "Apocalypsis 19:3",
+          "text": "Et iterum dixerunt : Alleluja. Et fumus ejus ascendit in s\u00e6cula s\u00e6culorum. "
+        },
+        {
+          "chapter": 19,
+          "verse": 4,
+          "name": "Apocalypsis 19:4",
+          "text": "Et ceciderunt seniores viginti quatuor, et quatuor animalia, et adoraverunt Deum sedentem super thronum, dicentes : Amen : alleluja. "
+        },
+        {
+          "chapter": 19,
+          "verse": 5,
+          "name": "Apocalypsis 19:5",
+          "text": "Et vox de throno exivit, dicens : Laudem dicite Deo nostro omnes servi ejus : et qui timetis eum pusilli et magni. "
+        },
+        {
+          "chapter": 19,
+          "verse": 6,
+          "name": "Apocalypsis 19:6",
+          "text": "Et audivi quasi vocem turb\u00e6 magn\u00e6, et sicut vocem aquarum multarum, et sicut vocem tonitruorum magnorum, dicentium : Alleluja : quoniam regnavit Dominus Deus noster omnipotens. "
+        },
+        {
+          "chapter": 19,
+          "verse": 7,
+          "name": "Apocalypsis 19:7",
+          "text": "Gaudeamus, et exsultemus : et demus gloriam ei : quia venerunt nupti\u00e6 Agni, et uxor ejus pr\u00e6paravit se. "
+        },
+        {
+          "chapter": 19,
+          "verse": 8,
+          "name": "Apocalypsis 19:8",
+          "text": "Et datum est illi ut cooperiat se byssino splendenti et candido. Byssinum enim justificationes sunt sanctorum. "
+        },
+        {
+          "chapter": 19,
+          "verse": 9,
+          "name": "Apocalypsis 19:9",
+          "text": "Et dixit mihi : Scribe : Beati qui ad c\u0153nam nuptiarum Agni vocati sunt ; et dixit mihi : H\u00e6c verba Dei vera sunt. "
+        },
+        {
+          "chapter": 19,
+          "verse": 10,
+          "name": "Apocalypsis 19:10",
+          "text": "Et cecidi ante pedes ejus, ut adorarem eum. Et dicit mihi : Vide ne feceris : conservus tuus sum, et fratrum tuorum habentium testimonium Jesu. Deum adora. Testimonium enim Jesu est spiritus propheti\u00e6.  "
+        },
+        {
+          "chapter": 19,
+          "verse": 11,
+          "name": "Apocalypsis 19:11",
+          "text": " Et vidi c\u00e6lum apertum, et ecce equus albus, et qui sedebat super eum, vocabatur Fidelis, et Verax, et cum justitia judicat et pugnat. "
+        },
+        {
+          "chapter": 19,
+          "verse": 12,
+          "name": "Apocalypsis 19:12",
+          "text": "Oculi autem ejus sicut flamma ignis, et in capite ejus diademata multa, habens nomen scriptum, quod nemo novit nisi ipse. "
+        },
+        {
+          "chapter": 19,
+          "verse": 13,
+          "name": "Apocalypsis 19:13",
+          "text": "Et vestitus erat veste aspersa sanguine : et vocatur nomen ejus : Verbum Dei. "
+        },
+        {
+          "chapter": 19,
+          "verse": 14,
+          "name": "Apocalypsis 19:14",
+          "text": "Et exercitus qui sunt in c\u00e6lo, sequebantur eum in equis albis, vestiti byssino albo et mundo. "
+        },
+        {
+          "chapter": 19,
+          "verse": 15,
+          "name": "Apocalypsis 19:15",
+          "text": "Et de ore ejus procedit gladius ex utraque parte acutus, ut in ipso percutiat gentes. Et ipse reget eas in virga ferrea : et ipse calcat torcular vini furoris ir\u00e6 Dei omnipotentis. "
+        },
+        {
+          "chapter": 19,
+          "verse": 16,
+          "name": "Apocalypsis 19:16",
+          "text": "Et habet in vestimento et in femore suo scriptum : Rex regum et Dominus dominantium.  "
+        },
+        {
+          "chapter": 19,
+          "verse": 17,
+          "name": "Apocalypsis 19:17",
+          "text": " Et vidi unum angelum stantem in sole, et clamavit voce magna, dicens omnibus avibus, qu\u00e6 volabant per medium c\u00e6li : Venite, et congregamini ad c\u0153nam magnam Dei : "
+        },
+        {
+          "chapter": 19,
+          "verse": 18,
+          "name": "Apocalypsis 19:18",
+          "text": "ut manducetis carnes regum, et carnes tribunorum, et carnes fortium, et carnes equorum, et sedentium in ipsis, et carnes omnium liberorum, et servorum, et pusillorum et magnorum. "
+        },
+        {
+          "chapter": 19,
+          "verse": 19,
+          "name": "Apocalypsis 19:19",
+          "text": "Et vidi bestiam, et reges terr\u00e6, et exercitus eorum congregatos ad faciendum pr\u00e6lium cum illo, qui sedebat in equo, et cum exercitu ejus. "
+        },
+        {
+          "chapter": 19,
+          "verse": 20,
+          "name": "Apocalypsis 19:20",
+          "text": "Et apprehensa est bestia, et cum ea pseudopropheta : qui fecit signa coram ipso, quibus seduxit eos, qui acceperunt caracterem besti\u00e6, et qui adoraverunt imaginem ejus. Vivi missi sunt hi duo in stagnum ignis ardentis sulphure : "
+        },
+        {
+          "chapter": 19,
+          "verse": 21,
+          "name": "Apocalypsis 19:21",
+          "text": "et ceteri occisi sunt in gladio sedentis super equum, qui procedit de ore ipsius : et omnes aves saturat\u00e6 sunt carnibus eorum.   "
+        }
+      ]
+    },
+    {
+      "chapter": 20,
+      "name": "Apocalypsis 20",
+      "verses": [
+        {
+          "chapter": 20,
+          "verse": 1,
+          "name": "Apocalypsis 20:1",
+          "text": "Et vidi angelum descendentem de c\u00e6lo, habentem clavem abyssi, et catenam magnam in manu sua. "
+        },
+        {
+          "chapter": 20,
+          "verse": 2,
+          "name": "Apocalypsis 20:2",
+          "text": "Et apprehendit draconem, serpentem antiquum, qui est diabolus, et Satanas, et ligavit eum per annos mille : "
+        },
+        {
+          "chapter": 20,
+          "verse": 3,
+          "name": "Apocalypsis 20:3",
+          "text": "et misit eum in abyssum, et clausit, et signavit super illum ut non seducat amplius gentes, donec consummentur mille anni : et post h\u00e6c oportet illum solvi modico tempore.  "
+        },
+        {
+          "chapter": 20,
+          "verse": 4,
+          "name": "Apocalypsis 20:4",
+          "text": " Et vidi sedes, et sederunt super eas, et judicium datum est illis : et animas decollatorum propter testimonium Jesu, et propter verbum Dei, et qui non adoraverunt bestiam, neque imaginem ejus, nec acceperunt caracterem ejus in frontibus, aut in manibus suis, et vixerunt, et regnaverunt cum Christo mille annis. "
+        },
+        {
+          "chapter": 20,
+          "verse": 5,
+          "name": "Apocalypsis 20:5",
+          "text": "Ceteri mortuorum non vixerunt, donec consummentur mille anni. H\u00e6c est resurrectio prima. "
+        },
+        {
+          "chapter": 20,
+          "verse": 6,
+          "name": "Apocalypsis 20:6",
+          "text": "Beatus, et sanctus, qui habet partem in resurrectione prima : in his secunda mors non habet potestatem : sed erunt sacerdotes Dei et Christi, et regnabunt cum illo mille annis.  "
+        },
+        {
+          "chapter": 20,
+          "verse": 7,
+          "name": "Apocalypsis 20:7",
+          "text": " Et cum consummati fuerint mille anni, solvetur Satanas de carcere suo, et exibit, et seducet gentes, qu\u00e6 sunt super quatuor angulos terr\u00e6, Gog, et Magog, et congregabit eos in pr\u00e6lium, quorum numerus est sicut arena maris. "
+        },
+        {
+          "chapter": 20,
+          "verse": 8,
+          "name": "Apocalypsis 20:8",
+          "text": "Et ascenderunt super latitudinem terr\u00e6, et circuierunt castra sanctorum, et civitatem dilectam. "
+        },
+        {
+          "chapter": 20,
+          "verse": 9,
+          "name": "Apocalypsis 20:9",
+          "text": "Et descendit ignis a Deo de c\u00e6lo, et devoravit eos : et diabolus, qui seducebat eos, missus est in stagnum ignis, et sulphuris, ubi et bestia "
+        },
+        {
+          "chapter": 20,
+          "verse": 10,
+          "name": "Apocalypsis 20:10",
+          "text": "et pseudopropheta cruciabuntur die ac nocte in s\u00e6cula s\u00e6culorum. "
+        },
+        {
+          "chapter": 20,
+          "verse": 11,
+          "name": "Apocalypsis 20:11",
+          "text": "Et vidi thronum magnum candidum, et sedentem super eum, a cujus conspectu fugit terra, et c\u00e6lum, et locus non est inventus eis. "
+        },
+        {
+          "chapter": 20,
+          "verse": 12,
+          "name": "Apocalypsis 20:12",
+          "text": "Et vidi mortuos, magnos et pusillos, stantes in conspectu throni, et libri aperti sunt : et alius liber apertus est, qui est vit\u00e6 : et judicati sunt mortui ex his, qu\u00e6 scripta erant in libris, secundum opera ipsorum : "
+        },
+        {
+          "chapter": 20,
+          "verse": 13,
+          "name": "Apocalypsis 20:13",
+          "text": "et dedit mare mortuos, qui in eo erant : et mors et infernus dederunt mortuos suos, qui in ipsis erant : et judicatum est de singulis secundum opera ipsorum. "
+        },
+        {
+          "chapter": 20,
+          "verse": 14,
+          "name": "Apocalypsis 20:14",
+          "text": "Et infernus et mors missi sunt in stagnum ignis. H\u00e6c est mors secunda. "
+        },
+        {
+          "chapter": 20,
+          "verse": 15,
+          "name": "Apocalypsis 20:15",
+          "text": "Et qui non inventus est in libro vit\u00e6 scriptus, missus est in stagnum ignis.   "
+        }
+      ]
+    },
+    {
+      "chapter": 21,
+      "name": "Apocalypsis 21",
+      "verses": [
+        {
+          "chapter": 21,
+          "verse": 1,
+          "name": "Apocalypsis 21:1",
+          "text": "Et vidi c\u00e6lum novum et terram novam. Primum enim c\u00e6lum, et prima terra abiit, et mare jam non est. "
+        },
+        {
+          "chapter": 21,
+          "verse": 2,
+          "name": "Apocalypsis 21:2",
+          "text": "Et ego Joannes vidi sanctam civitatem Jerusalem novam descendentem de c\u00e6lo a Deo, paratam sicut sponsam ornatam viro suo. "
+        },
+        {
+          "chapter": 21,
+          "verse": 3,
+          "name": "Apocalypsis 21:3",
+          "text": "Et audivi vocem magnam de throno dicentem : Ecce tabernaculum Dei cum hominibus, et habitabit cum eis. Et ipsi populus ejus erunt, et ipse Deus cum eis erit eorum Deus : "
+        },
+        {
+          "chapter": 21,
+          "verse": 4,
+          "name": "Apocalypsis 21:4",
+          "text": "et absterget Deus omnem lacrimam ab oculis eorum : et mors ultra non erit, neque luctus, neque clamor, neque dolor erit ultra, quia prima abierunt. "
+        },
+        {
+          "chapter": 21,
+          "verse": 5,
+          "name": "Apocalypsis 21:5",
+          "text": "Et dixit qui sedebat in throno : Ecce nova facio omnia. Et dixit mihi : Scribe, quia h\u00e6c verba fidelissima sunt, et vera. "
+        },
+        {
+          "chapter": 21,
+          "verse": 6,
+          "name": "Apocalypsis 21:6",
+          "text": "Et dixit mihi : Factum est : ego sum alpha et omega, initium et finis. Ego sitienti dabo de fonte aqu\u00e6 vit\u00e6, gratis. "
+        },
+        {
+          "chapter": 21,
+          "verse": 7,
+          "name": "Apocalypsis 21:7",
+          "text": "Qui vicerit, possidebit h\u00e6c : et ero illi Deus, et ille erit mihi filius. "
+        },
+        {
+          "chapter": 21,
+          "verse": 8,
+          "name": "Apocalypsis 21:8",
+          "text": "Timidis autem, et incredulis, et execratis, et homicidis, et fornicatoribus, et veneficis, et idolatris, et omnibus mendacibus, pars illorum erit in stagno ardenti igne et sulphure : quod est mors secunda. "
+        },
+        {
+          "chapter": 21,
+          "verse": 9,
+          "name": "Apocalypsis 21:9",
+          "text": "Et venit unus de septem angelis habentibus phialas plenas septem plagis novissimis, et locutus est mecum, dicens : Veni, et ostendam tibi sponsam, uxorem Agni. "
+        },
+        {
+          "chapter": 21,
+          "verse": 10,
+          "name": "Apocalypsis 21:10",
+          "text": "Et sustulit me in spiritu in montem magnum et altum, et ostendit mihi civitatem sanctam Jerusalem descendentem de c\u00e6lo a Deo, "
+        },
+        {
+          "chapter": 21,
+          "verse": 11,
+          "name": "Apocalypsis 21:11",
+          "text": "habentem claritatem Dei : et lumen ejus simile lapidi pretioso tamquam lapidi jaspidis, sicut crystallum. "
+        },
+        {
+          "chapter": 21,
+          "verse": 12,
+          "name": "Apocalypsis 21:12",
+          "text": "Et habebat murum magnum, et altum, habentem portas duodecim : et in portis angelos duodecim, et nomina inscripta, qu\u00e6 sunt nomina duodecim tribuum filiorum Isra\u00ebl : "
+        },
+        {
+          "chapter": 21,
+          "verse": 13,
+          "name": "Apocalypsis 21:13",
+          "text": "ab oriente port\u00e6 tres, et ab aquilone port\u00e6 tres, et ab austro port\u00e6 tres, et ab occasu port\u00e6 tres. "
+        },
+        {
+          "chapter": 21,
+          "verse": 14,
+          "name": "Apocalypsis 21:14",
+          "text": "Et murus civitatis habens fundamenta duodecim, et in ipsis duodecim nomina duodecim apostolorum Agni. "
+        },
+        {
+          "chapter": 21,
+          "verse": 15,
+          "name": "Apocalypsis 21:15",
+          "text": "Et qui loquebatur mecum, habebat mensuram arundineam auream, ut metiretur civitatem, et portas ejus, et murum. "
+        },
+        {
+          "chapter": 21,
+          "verse": 16,
+          "name": "Apocalypsis 21:16",
+          "text": "Et civitas in quadro posita est, et longitudo ejus tanta est quanta et latitudo : et mensus est civitatem de arundine aurea per stadia duodecim millia : et longitudo, et altitudo, et latitudo ejus \u00e6qualia sunt. "
+        },
+        {
+          "chapter": 21,
+          "verse": 17,
+          "name": "Apocalypsis 21:17",
+          "text": "Et mensus est murum ejus centum quadraginta quatuor cubitorum, mensura hominis, qu\u00e6 est angeli. "
+        },
+        {
+          "chapter": 21,
+          "verse": 18,
+          "name": "Apocalypsis 21:18",
+          "text": "Et erat structura muri ejus ex lapide jaspide : ipsa vero civitas aurum mundum simile vitro mundo. "
+        },
+        {
+          "chapter": 21,
+          "verse": 19,
+          "name": "Apocalypsis 21:19",
+          "text": "Et fundamenta muri civitatis omni lapide pretioso ornata. Fundamentum primum, jaspis : secundum, sapphirus : tertium, calcedonius : quartum, smaragdus : "
+        },
+        {
+          "chapter": 21,
+          "verse": 20,
+          "name": "Apocalypsis 21:20",
+          "text": "quintum, sardonyx : sextum, sardius : septimum, chrysolithus : octavum, beryllus : nonum, topazius : decimum, chrysoprasus : undecimum, hyacinthus : duodecimum, amethystus. "
+        },
+        {
+          "chapter": 21,
+          "verse": 21,
+          "name": "Apocalypsis 21:21",
+          "text": "Et duodecim port\u00e6, duodecim margarit\u00e6 sunt, per singulas : et singul\u00e6 port\u00e6 erant ex singulis margaritis : et platea civitatis aurum mundum, tamquam vitrum perlucidum. "
+        },
+        {
+          "chapter": 21,
+          "verse": 22,
+          "name": "Apocalypsis 21:22",
+          "text": "Et templum non vidi in ea : Dominus enim Deus omnipotens templum illius est, et Agnus. "
+        },
+        {
+          "chapter": 21,
+          "verse": 23,
+          "name": "Apocalypsis 21:23",
+          "text": "Et civitas non eget sole neque luna ut luceant in ea, nam claritas Dei illuminavit eam, et lucerna ejus est Agnus. "
+        },
+        {
+          "chapter": 21,
+          "verse": 24,
+          "name": "Apocalypsis 21:24",
+          "text": "Et ambulabunt gentes in lumine ejus : et reges terr\u00e6 afferent gloriam suam et honorem in illam. "
+        },
+        {
+          "chapter": 21,
+          "verse": 25,
+          "name": "Apocalypsis 21:25",
+          "text": "Et port\u00e6 ejus non claudentur per diem : nox enim non erit illic. "
+        },
+        {
+          "chapter": 21,
+          "verse": 26,
+          "name": "Apocalypsis 21:26",
+          "text": "Et afferent gloriam et honorem gentium in illam. "
+        },
+        {
+          "chapter": 21,
+          "verse": 27,
+          "name": "Apocalypsis 21:27",
+          "text": "Non intrabit in eam aliquod coinquinatum, aut abominationem faciens et mendacium, nisi qui scripti sunt in libro vit\u00e6 Agni.   "
+        }
+      ]
+    },
+    {
+      "chapter": 22,
+      "name": "Apocalypsis 22",
+      "verses": [
+        {
+          "chapter": 22,
+          "verse": 1,
+          "name": "Apocalypsis 22:1",
+          "text": "Et ostendit mihi fluvium aqu\u00e6 vit\u00e6, splendidum tamquam crystallum, procedentem de sede Dei et Agni. "
+        },
+        {
+          "chapter": 22,
+          "verse": 2,
+          "name": "Apocalypsis 22:2",
+          "text": "In medio plate\u00e6 ejus, et ex utraque parte fluminis, lignum vit\u00e6, afferens fructus duodecim per menses singulos, reddens fructum suum et folia ligni ad sanitatem gentium. "
+        },
+        {
+          "chapter": 22,
+          "verse": 3,
+          "name": "Apocalypsis 22:3",
+          "text": "Et omne maledictum non erit amplius : sed sedes Dei et Agni in illa erunt, et servi ejus servient illi. "
+        },
+        {
+          "chapter": 22,
+          "verse": 4,
+          "name": "Apocalypsis 22:4",
+          "text": "Et videbunt faciem ejus : et nomen ejus in frontibus eorum. "
+        },
+        {
+          "chapter": 22,
+          "verse": 5,
+          "name": "Apocalypsis 22:5",
+          "text": "Et nox ultra non erit : et non egebunt lumine lucern\u00e6, neque lumine solis, quoniam Dominus Deus illuminabit illos, et regnabunt in s\u00e6cula s\u00e6culorum.  "
+        },
+        {
+          "chapter": 22,
+          "verse": 6,
+          "name": "Apocalypsis 22:6",
+          "text": " Et dixit mihi : H\u00e6c verba fidelissima sunt, et vera. Et Dominus Deus spirituum prophetarum misit angelum suum ostendere servis suis qu\u00e6 oportet fieri cito. "
+        },
+        {
+          "chapter": 22,
+          "verse": 7,
+          "name": "Apocalypsis 22:7",
+          "text": "Et ecce venio velociter. Beatus, qui custodit verba propheti\u00e6 libri hujus. "
+        },
+        {
+          "chapter": 22,
+          "verse": 8,
+          "name": "Apocalypsis 22:8",
+          "text": "Et ego Joannes, qui audivi, et vidi h\u00e6c. Et postquam audissem, et vidissem, cecidi ut adorarem ante pedes angeli, qui mihi h\u00e6c ostendebat : "
+        },
+        {
+          "chapter": 22,
+          "verse": 9,
+          "name": "Apocalypsis 22:9",
+          "text": "et dixit mihi : Vide ne feceris : conservus enim tuus sum, et fratrum tuorum prophetarum, et eorum qui servant verba propheti\u00e6 libri hujus : Deum adora. "
+        },
+        {
+          "chapter": 22,
+          "verse": 10,
+          "name": "Apocalypsis 22:10",
+          "text": "Et dicit mihi : Ne signaveris verba propheti\u00e6 libri hujus : tempus enim prope est. "
+        },
+        {
+          "chapter": 22,
+          "verse": 11,
+          "name": "Apocalypsis 22:11",
+          "text": "Qui nocet, noceat adhuc : et qui in sordibus est, sordescat adhuc : et qui justus est, justificetur adhuc : et sanctus, sanctificetur adhuc. "
+        },
+        {
+          "chapter": 22,
+          "verse": 12,
+          "name": "Apocalypsis 22:12",
+          "text": "Ecce venio cito, et merces mea mecum est, reddere unicuique secundum opera sua. "
+        },
+        {
+          "chapter": 22,
+          "verse": 13,
+          "name": "Apocalypsis 22:13",
+          "text": "Ego sum alpha et omega, primus et novissimus, principium et finis. "
+        },
+        {
+          "chapter": 22,
+          "verse": 14,
+          "name": "Apocalypsis 22:14",
+          "text": "Beati, qui lavant stolas suas in sanguine Agni : ut sit potestas eorum in ligno vit\u00e6, et per portas intrent in civitatem. "
+        },
+        {
+          "chapter": 22,
+          "verse": 15,
+          "name": "Apocalypsis 22:15",
+          "text": "Foris canes, et venefici, et impudici, et homicid\u00e6, et idolis servientes, et omnis qui amat et facit mendacium. "
+        },
+        {
+          "chapter": 22,
+          "verse": 16,
+          "name": "Apocalypsis 22:16",
+          "text": "Ego Jesus misi angelum meum testificari vobis h\u00e6c in ecclesiis. Ego sum radix, et genus David, stella splendida et matutina. "
+        },
+        {
+          "chapter": 22,
+          "verse": 17,
+          "name": "Apocalypsis 22:17",
+          "text": "Et spiritus, et sponsa dicunt : Veni. Et qui audit, dicat : Veni. Et qui sitit, veniat : et qui vult, accipiat aquam vit\u00e6, gratis. "
+        },
+        {
+          "chapter": 22,
+          "verse": 18,
+          "name": "Apocalypsis 22:18",
+          "text": "Contestor enim omni audienti verba propheti\u00e6 libri hujus : si quis apposuerit ad h\u00e6c, apponet Deus super illum plagas scriptas in libro isto. "
+        },
+        {
+          "chapter": 22,
+          "verse": 19,
+          "name": "Apocalypsis 22:19",
+          "text": "Et si quis diminuerit de verbis libri propheti\u00e6 hujus, auferet Deus partem ejus de libro vit\u00e6, et de civitate sancta, et de his qu\u00e6 scripta sunt in libro isto : "
+        },
+        {
+          "chapter": 22,
+          "verse": 20,
+          "name": "Apocalypsis 22:20",
+          "text": "dicit qui testimonium perhibet istorum. Etiam venio cito : amen. Veni, Domine Jesu. "
+        },
+        {
+          "chapter": 22,
+          "verse": 21,
+          "name": "Apocalypsis 22:21",
+          "text": "Gratia Domini nostri Jesu Christi cum omnibus vobis. Amen.    "
+        }
+      ]
+    }
+  ]
+}

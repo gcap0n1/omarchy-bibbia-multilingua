@@ -1,0 +1,942 @@
+{
+  "translation": "Darby",
+  "abbreviation": "darby",
+  "lang": "fr",
+  "language": "French",
+  "direction": "LTR",
+  "encoding": "UTF-8",
+  "nr": 30,
+  "name": "Amos",
+  "chapters": [
+    {
+      "chapter": 1,
+      "name": "Amos 1",
+      "verses": [
+        {
+          "chapter": 1,
+          "verse": 1,
+          "name": "Amos 1:1",
+          "text": "Les paroles d\u2019Amos, qui \u00e9tait d\u2019entre les bergers de Thekoa, qu\u2019il a vues touchant Isra\u00ebl, aux jours d\u2019Ozias, roi de Juda, et aux jours de J\u00e9roboam, fils de Joas, roi d\u2019Isra\u00ebl, deux ans avant le tremblement de terre. "
+        },
+        {
+          "chapter": 1,
+          "verse": 2,
+          "name": "Amos 1:2",
+          "text": "Et il dit\u00a0: L\u2019\u00c9ternel rugit de Sion, et de J\u00e9rusalem il fait entendre sa voix\u202f; et les p\u00e2turages des bergers m\u00e8nent deuil, et le sommet du Carmel est s\u00e9ch\u00e9.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 3,
+          "name": "Amos 1:3",
+          "text": "  Ainsi dit l\u2019\u00c9ternel\u00a0: \u00c0 cause de trois transgressions de Damas, et \u00e0 cause de quatre, je ne r\u00e9voquerai pas [mon arr\u00eat]\u202f; parce qu\u2019ils ont foul\u00e9 Galaad avec des tra\u00eeneaux de fer. "
+        },
+        {
+          "chapter": 1,
+          "verse": 4,
+          "name": "Amos 1:4",
+          "text": "Et j\u2019enverrai un feu dans la maison de Haza\u00ebl, et il d\u00e9vorera les palais de Ben-Hadad\u202f; "
+        },
+        {
+          "chapter": 1,
+          "verse": 5,
+          "name": "Amos 1:5",
+          "text": "et je briserai la barre de Damas, et, de la vall\u00e9e d\u2019Aven je retrancherai l\u2019habitant, et de Beth-\u00c9den, celui qui tient le sceptre\u202f; et le peuple de la Syrie ira en captivit\u00e9 \u00e0 Kir, dit l\u2019\u00c9ternel.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 6,
+          "name": "Amos 1:6",
+          "text": "  Ainsi dit l\u2019\u00c9ternel\u00a0: \u00c0 cause de trois transgressions de Gaza, et \u00e0 cause de quatre, je ne le r\u00e9voquerai point, parce qu\u2019ils ont emmen\u00e9 captive la captivit\u00e9 tout enti\u00e8re, pour la livrer \u00e0 \u00c9dom\u202f; "
+        },
+        {
+          "chapter": 1,
+          "verse": 7,
+          "name": "Amos 1:7",
+          "text": "mais j\u2019enverrai un feu dans les murs de Gaza, et il d\u00e9vorera ses palais\u202f; "
+        },
+        {
+          "chapter": 1,
+          "verse": 8,
+          "name": "Amos 1:8",
+          "text": "et je retrancherai d\u2019Asdod l\u2019habitant, et d\u2019Askalon celui qui tient le sceptre\u202f; et je tournerai ma main contre \u00c9kron, et le reste des Philistins p\u00e9rira, dit le Seigneur, l\u2019\u00c9ternel.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 9,
+          "name": "Amos 1:9",
+          "text": "  Ainsi dit l\u2019\u00c9ternel\u00a0: \u00c0 cause de trois transgressions de Tyr, et \u00e0 cause de quatre, je ne le r\u00e9voquerai point, parce qu\u2019ils ont livr\u00e9 la captivit\u00e9 tout enti\u00e8re \u00e0 \u00c9dom, et ne se sont pas souvenus de l\u2019alliance fraternelle\u202f; "
+        },
+        {
+          "chapter": 1,
+          "verse": 10,
+          "name": "Amos 1:10",
+          "text": "mais j\u2019enverrai un feu dans les murs de Tyr, et il d\u00e9vorera ses palais.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 11,
+          "name": "Amos 1:11",
+          "text": "  Ainsi dit l\u2019\u00c9ternel\u00a0: \u00c0 cause de trois transgressions d\u2019\u00c9dom, et \u00e0 cause de quatre, je ne le r\u00e9voquerai point, parce qu\u2019il a poursuivi son fr\u00e8re avec l\u2019\u00e9p\u00e9e, et a \u00e9touff\u00e9 la mis\u00e9ricorde, et que sa col\u00e8re d\u00e9chira sans fin, et qu\u2019il garda sa fureur \u00e0 toujours. "
+        },
+        {
+          "chapter": 1,
+          "verse": 12,
+          "name": "Amos 1:12",
+          "text": "Et j\u2019enverrai un feu sur Th\u00e9man, et il d\u00e9vorera les palais de Botsra.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 13,
+          "name": "Amos 1:13",
+          "text": "  Ainsi dit l\u2019\u00c9ternel\u00a0: \u00c0 cause de trois transgressions des fils d\u2019Ammon, et \u00e0 cause de quatre, je ne le r\u00e9voquerai point, parce qu\u2019ils ont fendu le ventre aux femmes enceintes de Galaad, afin d\u2019\u00e9largir leurs fronti\u00e8res\u202f; "
+        },
+        {
+          "chapter": 1,
+          "verse": 14,
+          "name": "Amos 1:14",
+          "text": "et j\u2019allumerai un feu dans les murs de Rabba, et il d\u00e9vorera ses palais, au milieu des cris au jour de la bataille, au milieu de la temp\u00eate au jour du tourbillon\u202f; "
+        },
+        {
+          "chapter": 1,
+          "verse": 15,
+          "name": "Amos 1:15",
+          "text": "et leur roi ira en captivit\u00e9, lui et ses princes ensemble, dit l\u2019\u00c9ternel.   "
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "name": "Amos 2",
+      "verses": [
+        {
+          "chapter": 2,
+          "verse": 1,
+          "name": "Amos 2:1",
+          "text": "Ainsi dit l\u2019\u00c9ternel\u00a0: \u00c0 cause de trois transgressions de Moab, et \u00e0 cause de quatre, je ne le r\u00e9voquerai point, parce qu\u2019il a br\u00fbl\u00e9, [r\u00e9duit] en chaux les os du roi d\u2019\u00c9dom\u202f; "
+        },
+        {
+          "chapter": 2,
+          "verse": 2,
+          "name": "Amos 2:2",
+          "text": "et j\u2019enverrai un feu sur Moab, et il d\u00e9vorera les palais de Kerijoth, et Moab mourra au milieu du tumulte, au milieu des cris, au son de la trompette, "
+        },
+        {
+          "chapter": 2,
+          "verse": 3,
+          "name": "Amos 2:3",
+          "text": "et je retrancherai le juge du milieu de lui, et je tuerai tous ses princes avec lui, dit l\u2019\u00c9ternel.  "
+        },
+        {
+          "chapter": 2,
+          "verse": 4,
+          "name": "Amos 2:4",
+          "text": "  Ainsi dit l\u2019\u00c9ternel\u00a0: \u00c0 cause de trois transgressions de Juda, et \u00e0 cause de quatre, je ne le r\u00e9voquerai point, parce qu\u2019ils ont m\u00e9pris\u00e9 la loi de l\u2019\u00c9ternel et n\u2019ont pas gard\u00e9 ses statuts, et que leurs mensonges, apr\u00e8s lesquels leurs p\u00e8res ont march\u00e9, les ont fait errer\u202f; "
+        },
+        {
+          "chapter": 2,
+          "verse": 5,
+          "name": "Amos 2:5",
+          "text": "et j\u2019enverrai un feu dans Juda, et il d\u00e9vorera les palais de J\u00e9rusalem.  "
+        },
+        {
+          "chapter": 2,
+          "verse": 6,
+          "name": "Amos 2:6",
+          "text": "  Ainsi dit l\u2019\u00c9ternel\u00a0: \u00c0 cause de trois transgressions d\u2019Isra\u00ebl, et \u00e0 cause de quatre, je ne le r\u00e9voquerai point, parce qu\u2019ils ont vendu le juste pour de l\u2019argent, et le pauvre pour une paire de sandales, "
+        },
+        {
+          "chapter": 2,
+          "verse": 7,
+          "name": "Amos 2:7",
+          "text": "eux qui d\u00e9sirent ardemment [de voir] la poussi\u00e8re de la terre sur la t\u00eate des ch\u00e9tifs, et qui pervertissent le chemin des d\u00e9bonnaires\u202f; et un homme et son p\u00e8re vont vers la [m\u00eame] fille, pour profaner mon saint nom\u202f; "
+        },
+        {
+          "chapter": 2,
+          "verse": 8,
+          "name": "Amos 2:8",
+          "text": "et ils s\u2019\u00e9tendent \u00e0 c\u00f4t\u00e9 de chaque autel, sur des v\u00eatements pris en gage, et boivent dans la maison de leur dieu le vin de ceux qui ont \u00e9t\u00e9 mis \u00e0 l\u2019amende. "
+        },
+        {
+          "chapter": 2,
+          "verse": 9,
+          "name": "Amos 2:9",
+          "text": "Mais moi, j\u2019ai d\u00e9truit devant eux l\u2019Amor\u00e9en, dont la taille \u00e9tait comme la hauteur des c\u00e8dres, et qui \u00e9tait fort comme les ch\u00eanes\u202f; et j\u2019ai d\u00e9truit son fruit en haut et ses racines en bas. "
+        },
+        {
+          "chapter": 2,
+          "verse": 10,
+          "name": "Amos 2:10",
+          "text": "Et moi, je vous ai fait monter du pays d\u2019\u00c9gypte, et je vous ai fait marcher dans le d\u00e9sert 40 ans, pour poss\u00e9der le pays de l\u2019Amor\u00e9en. "
+        },
+        {
+          "chapter": 2,
+          "verse": 11,
+          "name": "Amos 2:11",
+          "text": "Et j\u2019ai suscit\u00e9 des proph\u00e8tes d\u2019entre vos fils, et d\u2019entre vos jeunes gens, des nazar\u00e9ens. N\u2019en est-il pas ainsi, fils d\u2019Isra\u00ebl\u202f? dit l\u2019\u00c9ternel. "
+        },
+        {
+          "chapter": 2,
+          "verse": 12,
+          "name": "Amos 2:12",
+          "text": "Et vous avez fait boire du vin aux nazar\u00e9ens, et vous avez command\u00e9 aux proph\u00e8tes, disant\u00a0: Ne proph\u00e9tisez pas. "
+        },
+        {
+          "chapter": 2,
+          "verse": 13,
+          "name": "Amos 2:13",
+          "text": "Voici, je p\u00e8serai sur vous comme p\u00e8se le char plein de gerbes. "
+        },
+        {
+          "chapter": 2,
+          "verse": 14,
+          "name": "Amos 2:14",
+          "text": "Et la fuite manquera \u00e0 celui qui est agile\u202f; et le fort n\u2019affermira pas sa force\u202f; et l\u2019homme vaillant ne sauvera pas sa vie\u202f; "
+        },
+        {
+          "chapter": 2,
+          "verse": 15,
+          "name": "Amos 2:15",
+          "text": "et celui qui manie l\u2019arc ne tiendra pas ferme\u202f; et celui qui a les pieds agiles n\u2019\u00e9chappera pas\u202f; et celui qui monte le cheval ne sauvera pas sa vie\u202f; "
+        },
+        {
+          "chapter": 2,
+          "verse": 16,
+          "name": "Amos 2:16",
+          "text": "et celui qui a le c\u0153ur plein de courage parmi les hommes vaillants s\u2019enfuira nu en ce jour-l\u00e0, dit l\u2019\u00c9ternel.   "
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "name": "Amos 3",
+      "verses": [
+        {
+          "chapter": 3,
+          "verse": 1,
+          "name": "Amos 3:1",
+          "text": "*\u00c9coutez cette parole que l\u2019\u00c9ternel prononce sur vous, fils d\u2019Isra\u00ebl, sur la famille enti\u00e8re que j\u2019ai fait monter du pays d\u2019\u00c9gypte, disant\u00a0: "
+        },
+        {
+          "chapter": 3,
+          "verse": 2,
+          "name": "Amos 3:2",
+          "text": "Je vous ai connus, vous seuls, de toutes les familles de la terre\u202f; c\u2019est pourquoi je visiterai sur vous toutes vos iniquit\u00e9s. "
+        },
+        {
+          "chapter": 3,
+          "verse": 3,
+          "name": "Amos 3:3",
+          "text": "Deux [hommes] peuvent-ils marcher ensemble s\u2019ils ne sont pas d\u2019accord\u202f? "
+        },
+        {
+          "chapter": 3,
+          "verse": 4,
+          "name": "Amos 3:4",
+          "text": "Le lion rugira-t-il dans la for\u00eat s\u2019il n\u2019a pas de proie\u202f? Le lionceau fera-t-il entendre sa voix de son repaire, s\u2019il n\u2019a pris quelque chose\u202f? "
+        },
+        {
+          "chapter": 3,
+          "verse": 5,
+          "name": "Amos 3:5",
+          "text": "L\u2019oiseau tombera-t-il dans le pi\u00e8ge sur la terre, quand il n\u2019y a pas de filet [tendu] pour lui\u202f? Le pi\u00e8ge se l\u00e8vera-t-il du sol, s\u2019il n\u2019a rien pris\u2009 du tout\u202f? "
+        },
+        {
+          "chapter": 3,
+          "verse": 6,
+          "name": "Amos 3:6",
+          "text": "Sonnera-t-on de la trompette dans une ville, et le peuple ne tremblera pas\u202f? Y aura-t-il du mal dans une ville, et l\u2019\u00c9ternel ne l\u2019aura pas fait\u202f? "
+        },
+        {
+          "chapter": 3,
+          "verse": 7,
+          "name": "Amos 3:7",
+          "text": "Or le Seigneur, l\u2019\u00c9ternel, ne fera rien, qu\u2019\u2009il ne r\u00e9v\u00e8le son secret \u00e0 ses serviteurs les proph\u00e8tes.  "
+        },
+        {
+          "chapter": 3,
+          "verse": 8,
+          "name": "Amos 3:8",
+          "text": "  Le lion a rugi\u00a0: qui n\u2019aura peur\u202f? Le Seigneur, l\u2019\u00c9ternel, a parl\u00e9\u00a0: qui ne proph\u00e9tisera\u202f?  "
+        },
+        {
+          "chapter": 3,
+          "verse": 9,
+          "name": "Amos 3:9",
+          "text": "  Faites-le entendre dans les palais dans Asdod, et dans les palais dans le pays d\u2019\u00c9gypte, et dites\u00a0: Assemblez-vous sur les montagnes de Samarie, et voyez la grande confusion qui est au milieu d\u2019elle, et les oppressions [qui ont lieu] dans son sein\u00a0: "
+        },
+        {
+          "chapter": 3,
+          "verse": 10,
+          "name": "Amos 3:10",
+          "text": "et ils ne savent pas faire ce qui est droit, dit l\u2019\u00c9ternel, eux qui amassent la violence et la rapine dans leurs palais. "
+        },
+        {
+          "chapter": 3,
+          "verse": 11,
+          "name": "Amos 3:11",
+          "text": "C\u2019est pourquoi, ainsi dit le Seigneur, l\u2019\u00c9ternel\u00a0: L\u2019ennemi\u202f! \u2013 et tout autour du pays\u202f! Et il abattra ta force, et tes palais seront pill\u00e9s. "
+        },
+        {
+          "chapter": 3,
+          "verse": 12,
+          "name": "Amos 3:12",
+          "text": "Ainsi dit l\u2019\u00c9ternel\u00a0: Comme le berger sauve de la gueule du lion deux jambes ou un bout d\u2019oreille, ainsi seront sauv\u00e9s les fils d\u2019Isra\u00ebl qui sont assis \u00e0 Samarie sur le coin d\u2019un lit, et sur le damas d\u2019un divan.  "
+        },
+        {
+          "chapter": 3,
+          "verse": 13,
+          "name": "Amos 3:13",
+          "text": "  \u00c9coutez, et rendez t\u00e9moignage dans la maison de Jacob, dit le Seigneur, l\u2019\u00c9ternel, le Dieu des arm\u00e9es, "
+        },
+        {
+          "chapter": 3,
+          "verse": 14,
+          "name": "Amos 3:14",
+          "text": "qu\u2019au jour o\u00f9 je visiterai les transgressions d\u2019Isra\u00ebl sur lui, je punirai les autels de B\u00e9thel, et les cornes de l\u2019autel seront coup\u00e9es et tomberont \u00e0 terre. "
+        },
+        {
+          "chapter": 3,
+          "verse": 15,
+          "name": "Amos 3:15",
+          "text": "Et je frapperai la maison d\u2019hiver avec la maison d\u2019\u00e9t\u00e9, et les maisons d\u2019ivoire p\u00e9riront, et beaucoup de maisons cesseront d\u2019exister, dit l\u2019\u00c9ternel.   "
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "name": "Amos 4",
+      "verses": [
+        {
+          "chapter": 4,
+          "verse": 1,
+          "name": "Amos 4:1",
+          "text": "\u00c9coutez cette parole, vaches de Basan, qui \u00eates sur la montagne de Samarie, qui opprimez les ch\u00e9tifs, qui \u00e9crasez les pauvres, qui dites \u00e0 vos ma\u00eetres\u00a0: Apporte, afin que nous buvions\u202f! "
+        },
+        {
+          "chapter": 4,
+          "verse": 2,
+          "name": "Amos 4:2",
+          "text": "Le Seigneur, l\u2019\u00c9ternel, a jur\u00e9 par sa saintet\u00e9, que, voici, des jours viennent sur vous, o\u00f9 il vous enl\u00e8vera avec des hame\u00e7ons, et votre post\u00e9rit\u00e9 avec des haims de p\u00eache. "
+        },
+        {
+          "chapter": 4,
+          "verse": 3,
+          "name": "Amos 4:3",
+          "text": "Et vous sortirez par les br\u00e8ches, chacune droit devant elle, et vous serez lanc\u00e9es vers Harmon, dit l\u2019\u00c9ternel.  "
+        },
+        {
+          "chapter": 4,
+          "verse": 4,
+          "name": "Amos 4:4",
+          "text": "  Venez \u00e0 B\u00e9thel, et p\u00e9chez\u202f! \u00c0 Guilgal, multipliez la transgression\u202f! Apportez le matin vos sacrifices, tous les trois jours vos d\u00eemes\u202f; "
+        },
+        {
+          "chapter": 4,
+          "verse": 5,
+          "name": "Amos 4:5",
+          "text": "et faites fumer du pain lev\u00e9 [en sacrifice] d\u2019actions de gr\u00e2ces\u202f; et publiez des offrandes volontaires, annoncez-[les]\u202f! Car c\u2019est ainsi que vous aimez [\u00e0 faire], fils d\u2019Isra\u00ebl, dit le Seigneur, l\u2019\u00c9ternel. "
+        },
+        {
+          "chapter": 4,
+          "verse": 6,
+          "name": "Amos 4:6",
+          "text": "Et moi aussi, je vous ai donn\u00e9 les dents nettes dans toutes vos villes, et le manque de pain dans toutes vos demeures\u202f; et vous n\u2019\u00eates pas revenus \u00e0 moi, dit l\u2019\u00c9ternel. "
+        },
+        {
+          "chapter": 4,
+          "verse": 7,
+          "name": "Amos 4:7",
+          "text": "Et je vous ai aussi retenu la pluie quand il n\u2019y avait que trois mois jusqu\u2019\u00e0 la moisson\u202f; et j\u2019ai fait pleuvoir sur une ville, et je n\u2019ai pas fait pleuvoir sur une [autre] ville\u202f; il y avait de la pluie sur un champ, et le champ sur lequel il n\u2019y avait pas de pluie s\u00e9chait\u202f; "
+        },
+        {
+          "chapter": 4,
+          "verse": 8,
+          "name": "Amos 4:8",
+          "text": "et deux [et] trois villes se rendaient dans une [autre] ville pour boire de l\u2019eau, et ils n\u2019ont pas \u00e9t\u00e9 rassasi\u00e9s\u202f; et vous n\u2019\u00eates pas revenus \u00e0 moi, dit l\u2019\u00c9ternel. "
+        },
+        {
+          "chapter": 4,
+          "verse": 9,
+          "name": "Amos 4:9",
+          "text": "Je vous ai frapp\u00e9s par la br\u00fblure et la rouille [des bl\u00e9s]\u202f; la chenille a d\u00e9vor\u00e9 la multitude de vos jardins, et de vos vignes, et de vos figuiers et de vos oliviers\u202f; mais vous n\u2019\u00eates pas revenus \u00e0 moi, dit l\u2019\u00c9ternel. "
+        },
+        {
+          "chapter": 4,
+          "verse": 10,
+          "name": "Amos 4:10",
+          "text": "J\u2019ai envoy\u00e9 parmi vous une peste \u00e0 la fa\u00e7on de l\u2019\u00c9gypte\u202f; j\u2019ai tu\u00e9 vos jeunes gens par l\u2019\u00e9p\u00e9e, emmenant aussi vos chevaux\u202f; et j\u2019ai fait monter la puanteur de vos camps, et [cela] dans vos narines\u202f; et vous n\u2019\u00eates pas revenus \u00e0 moi, dit l\u2019\u00c9ternel. "
+        },
+        {
+          "chapter": 4,
+          "verse": 11,
+          "name": "Amos 4:11",
+          "text": "J\u2019ai fait des renversements parmi vous, comme la subversion que Dieu a faite de Sodome et de Gomorrhe, et vous avez \u00e9t\u00e9 comme un tison sauv\u00e9 d\u2019un incendie\u202f; et vous n\u2019\u00eates pas revenus \u00e0 moi, dit l\u2019\u00c9ternel. "
+        },
+        {
+          "chapter": 4,
+          "verse": 12,
+          "name": "Amos 4:12",
+          "text": "C\u2019est pourquoi, je te ferai ainsi, Isra\u00ebl. Puisque\u2009 je te ferai ceci, pr\u00e9pare-toi, Isra\u00ebl, \u00e0 rencontrer ton Dieu. "
+        },
+        {
+          "chapter": 4,
+          "verse": 13,
+          "name": "Amos 4:13",
+          "text": "Car voici, celui qui forme les montagnes, et qui cr\u00e9e le vent, et qui d\u00e9clare \u00e0 l\u2019homme quelle est sa pens\u00e9e, qui de l\u2019aube fait des t\u00e9n\u00e8bres, et qui marche sur les lieux hauts de la terre, \u2013 l\u2019\u00c9ternel, le Dieu des arm\u00e9es, est son nom\u202f!   "
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "name": "Amos 5",
+      "verses": [
+        {
+          "chapter": 5,
+          "verse": 1,
+          "name": "Amos 5:1",
+          "text": "*\u00c9coutez cette parole, une complainte que j\u2019\u00e9l\u00e8ve sur vous, maison d\u2019Isra\u00ebl\u202f! "
+        },
+        {
+          "chapter": 5,
+          "verse": 2,
+          "name": "Amos 5:2",
+          "text": "Elle est tomb\u00e9e, elle ne se rel\u00e8vera\u2009 pas, la vierge d\u2019Isra\u00ebl\u202f; elle est \u00e9tendue sur sa terre, il n\u2019y a personne qui la rel\u00e8ve. "
+        },
+        {
+          "chapter": 5,
+          "verse": 3,
+          "name": "Amos 5:3",
+          "text": "Car ainsi dit le Seigneur, l\u2019\u00c9ternel\u00a0: La ville qui allait en campagne avec 1\u202f000, en aura 100 de reste\u202f; et celle qui allait en campagne avec 100, en aura dix de reste, pour la maison d\u2019Isra\u00ebl.  "
+        },
+        {
+          "chapter": 5,
+          "verse": 4,
+          "name": "Amos 5:4",
+          "text": "  Car ainsi dit l\u2019\u00c9ternel \u00e0 la maison d\u2019Isra\u00ebl\u00a0: Cherchez-moi, et vous vivrez\u202f; "
+        },
+        {
+          "chapter": 5,
+          "verse": 5,
+          "name": "Amos 5:5",
+          "text": "et ne cherchez pas B\u00e9thel, et n\u2019allez pas \u00e0 Guilgal, et ne passez pas \u00e0 Be\u00ebr-Sh\u00e9ba\u202f; car Guilgal ira certainement en captivit\u00e9\u2009, et B\u00e9thel sera r\u00e9duite \u00e0 rien. "
+        },
+        {
+          "chapter": 5,
+          "verse": 6,
+          "name": "Amos 5:6",
+          "text": "Cherchez l\u2019\u00c9ternel, et vous vivrez, de peur qu\u2019il n\u2019envahisse comme le feu la maison de Joseph, et ne la d\u00e9vore, et qu\u2019il n\u2019y ait personne \u00e0 B\u00e9thel qui \u00e9teigne. "
+        },
+        {
+          "chapter": 5,
+          "verse": 7,
+          "name": "Amos 5:7",
+          "text": "Vous qui changez en absinthe le droit, et qui couchez par terre la justice, "
+        },
+        {
+          "chapter": 5,
+          "verse": 8,
+          "name": "Amos 5:8",
+          "text": "[cherchez-le], lui qui a fait les Pl\u00e9iades et Orion\u202f; qui change en matin l\u2019ombre de la mort, et transforme le jour en t\u00e9n\u00e8bres de la nuit\u202f; qui appelle les eaux de la mer, et les verse sur la face de la terre\u00a0: l\u2019\u00c9ternel est son nom. "
+        },
+        {
+          "chapter": 5,
+          "verse": 9,
+          "name": "Amos 5:9",
+          "text": "Il fait lever subitement la destruction sur le fort, et la destruction vient sur la forteresse.  "
+        },
+        {
+          "chapter": 5,
+          "verse": 10,
+          "name": "Amos 5:10",
+          "text": "  Ils ha\u00efssent celui qui reprend \u00e0 la porte, et ont en abomination celui qui parle avec int\u00e9grit\u00e9. "
+        },
+        {
+          "chapter": 5,
+          "verse": 11,
+          "name": "Amos 5:11",
+          "text": "C\u2019est pourquoi, parce que vous foulez aux pieds le pauvre, et que vous prenez de lui des charges de bl\u00e9\u00a0: vous avez b\u00e2ti des maisons de pierres de taille, mais vous n\u2019y habiterez pas\u202f; vous avez plant\u00e9 des vignes excellentes, et vous n\u2019en boirez pas le vin\u202f; "
+        },
+        {
+          "chapter": 5,
+          "verse": 12,
+          "name": "Amos 5:12",
+          "text": "car je connais vos nombreuses transgressions et vos grands p\u00e9ch\u00e9s\u00a0: ils oppriment le juste, prennent des pr\u00e9sents, et font fl\u00e9chir \u00e0 la porte le droit des pauvres. "
+        },
+        {
+          "chapter": 5,
+          "verse": 13,
+          "name": "Amos 5:13",
+          "text": "C\u2019est pourquoi, en ce temps-ci, le sage gardera le silence, car c\u2019est un temps mauvais.  "
+        },
+        {
+          "chapter": 5,
+          "verse": 14,
+          "name": "Amos 5:14",
+          "text": "  Recherchez le bien, et non le mal, afin que vous viviez\u202f; et ainsi l\u2019\u00c9ternel, le Dieu des arm\u00e9es, sera avec vous, comme vous le dites. "
+        },
+        {
+          "chapter": 5,
+          "verse": 15,
+          "name": "Amos 5:15",
+          "text": "Ha\u00efssez le mal, et aimez le bien, et \u00e9tablissez dans la porte le juste jugement\u202f; peut-\u00eatre l\u2019\u00c9ternel, le Dieu des arm\u00e9es, usera-t-il de gr\u00e2ce envers le reste de Joseph. "
+        },
+        {
+          "chapter": 5,
+          "verse": 16,
+          "name": "Amos 5:16",
+          "text": "C\u2019est pourquoi, ainsi dit l\u2019\u00c9ternel, le Dieu des arm\u00e9es, le Seigneur\u00a0: Dans toutes les places, la lamentation\u202f! et dans toutes les rues, on dira\u00a0: H\u00e9las, h\u00e9las\u202f! Et on appellera le laboureur au deuil, et \u00e0 la lamentation ceux qui s\u2019entendent aux chants de douleur. "
+        },
+        {
+          "chapter": 5,
+          "verse": 17,
+          "name": "Amos 5:17",
+          "text": "Et dans toutes les vignes, la lamentation\u202f! car je passerai au milieu de toi, dit l\u2019\u00c9ternel.  "
+        },
+        {
+          "chapter": 5,
+          "verse": 18,
+          "name": "Amos 5:18",
+          "text": "  Malheur \u00e0 vous qui d\u00e9sirez le jour de l\u2019\u00c9ternel\u202f! \u00c0 quoi\u2009 vous [servira] le jour de l\u2019\u00c9ternel\u202f? Il sera t\u00e9n\u00e8bres, et non lumi\u00e8re, "
+        },
+        {
+          "chapter": 5,
+          "verse": 19,
+          "name": "Amos 5:19",
+          "text": "comme si un homme s\u2019enfuyait de devant un lion, et qu\u2019un ours le rencontre\u202f; ou qu\u2019il entre dans la maison et appuie sa main contre le mur, et qu\u2019un serpent le morde. "
+        },
+        {
+          "chapter": 5,
+          "verse": 20,
+          "name": "Amos 5:20",
+          "text": "Le jour de l\u2019\u00c9ternel n\u2019est-il pas t\u00e9n\u00e8bres, et non lumi\u00e8re\u202f? et profonde obscurit\u00e9, et non splendeur\u202f? "
+        },
+        {
+          "chapter": 5,
+          "verse": 21,
+          "name": "Amos 5:21",
+          "text": "Je hais, je m\u00e9prise vos f\u00eates, et je ne flairerai pas [de bonne odeur] dans vos assembl\u00e9es solennelles\u202f; "
+        },
+        {
+          "chapter": 5,
+          "verse": 22,
+          "name": "Amos 5:22",
+          "text": "si\u2009 vous m\u2019offrez des holocaustes et vos offrandes de g\u00e2teau, je ne les agr\u00e9erai pas, et je ne regarderai pas le sacrifice de prosp\u00e9rit\u00e9s de vos b\u00eates grasses. "
+        },
+        {
+          "chapter": 5,
+          "verse": 23,
+          "name": "Amos 5:23",
+          "text": "\u00d4te de devant moi le bruit de tes cantiques\u202f; et la musique de tes luths, je ne l\u2019\u00e9couterai pas. "
+        },
+        {
+          "chapter": 5,
+          "verse": 24,
+          "name": "Amos 5:24",
+          "text": "Mais que le jugement roule comme des eaux, et la justice comme un fleuve qui ne tarit pas\u202f! "
+        },
+        {
+          "chapter": 5,
+          "verse": 25,
+          "name": "Amos 5:25",
+          "text": "M\u2019avez-vous offert des sacrifices et des offrandes dans le d\u00e9sert, pendant 40 ans, maison d\u2019Isra\u00ebl\u202f? "
+        },
+        {
+          "chapter": 5,
+          "verse": 26,
+          "name": "Amos 5:26",
+          "text": "Mais vous avez port\u00e9 le tabernacle de votre Moloc, et le Kiun de vos images, l\u2019\u00e9toile de votre dieu, que vous vous \u00eates fait\u202f; "
+        },
+        {
+          "chapter": 5,
+          "verse": 27,
+          "name": "Amos 5:27",
+          "text": "et je vous transporterai au-del\u00e0 de Damas, dit l\u2019\u00c9ternel\u202f; son nom est le Dieu des arm\u00e9es.   "
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "name": "Amos 6",
+      "verses": [
+        {
+          "chapter": 6,
+          "verse": 1,
+          "name": "Amos 6:1",
+          "text": "*Malheur \u00e0 ceux qui sont \u00e0 l\u2019aise en Sion, et \u00e0 ceux qui vivent en s\u00e9curit\u00e9 sur la montagne de Samarie, les grands de la premi\u00e8re des nations, aupr\u00e8s desquels vient la maison d\u2019Isra\u00ebl\u202f! "
+        },
+        {
+          "chapter": 6,
+          "verse": 2,
+          "name": "Amos 6:2",
+          "text": "Passez \u00e0 Caln\u00e9, et voyez\u202f; et, de l\u00e0, allez \u00e0 Hamath la grande, et descendez \u00e0 Gath des Philistins\u00a0: sont-elles meilleures que ces royaumes-ci\u202f? Est-ce que leur fronti\u00e8re est plus \u00e9tendue que votre fronti\u00e8re\u202f? "
+        },
+        {
+          "chapter": 6,
+          "verse": 3,
+          "name": "Amos 6:3",
+          "text": "Vous qui \u00e9loignez le mauvais jour, et qui faites approcher le si\u00e8ge de la violence, "
+        },
+        {
+          "chapter": 6,
+          "verse": 4,
+          "name": "Amos 6:4",
+          "text": "vous qui vous couchez sur des lits d\u2019ivoire et qui vous \u00e9tendez mollement sur vos divans, et qui mangez les agneaux du troupeau et les veaux gras\u2009 de l\u2019\u00e9table\u202f; "
+        },
+        {
+          "chapter": 6,
+          "verse": 5,
+          "name": "Amos 6:5",
+          "text": "qui chantez au son du luth, [et] inventez, comme David, \u00e0 votre usage, des instruments pour le chant\u202f; "
+        },
+        {
+          "chapter": 6,
+          "verse": 6,
+          "name": "Amos 6:6",
+          "text": "qui buvez le vin dans des coupes, et vous oignez de la meilleure huile, et ne vous affligez pas de la br\u00e8che de Joseph. "
+        },
+        {
+          "chapter": 6,
+          "verse": 7,
+          "name": "Amos 6:7",
+          "text": "C\u2019est pourquoi, maintenant ils iront en captivit\u00e9 \u00e0 la t\u00eate de ceux qui vont en captivit\u00e9, et les cris de ceux qui sont mollement couch\u00e9s cesseront.  "
+        },
+        {
+          "chapter": 6,
+          "verse": 8,
+          "name": "Amos 6:8",
+          "text": "  Le Seigneur, l\u2019\u00c9ternel, a jur\u00e9 par lui-m\u00eame, dit l\u2019\u00c9ternel, le Dieu des arm\u00e9es\u00a0: J\u2019ai en horreur l\u2019orgueil de Jacob, et je hais ses palais\u202f; et je livrerai la ville et tout ce qu\u2019elle contient. "
+        },
+        {
+          "chapter": 6,
+          "verse": 9,
+          "name": "Amos 6:9",
+          "text": "Et il arrivera que, s\u2019il reste dix hommes dans une maison, ils mourront\u202f; "
+        },
+        {
+          "chapter": 6,
+          "verse": 10,
+          "name": "Amos 6:10",
+          "text": "et le parent de [l\u2019un d\u2019eux], celui qui doit le br\u00fbler, prendra le mort pour sortir de la maison les os, et il dira \u00e0 celui qui est dans l\u2019int\u00e9rieur de la maison\u00a0: Y a-t-il encore quelqu\u2019un aupr\u00e8s de toi\u202f? Et il dira\u00a0: Personne\u202f! Et il dira\u00a0: Silence\u202f! car nous ne pouvons faire mention du nom de l\u2019\u00c9ternel.  "
+        },
+        {
+          "chapter": 6,
+          "verse": 11,
+          "name": "Amos 6:11",
+          "text": "  Car voici, l\u2019\u00c9ternel a command\u00e9, et on frappera la grande maison de br\u00e8ches, et la petite maison, de fentes. "
+        },
+        {
+          "chapter": 6,
+          "verse": 12,
+          "name": "Amos 6:12",
+          "text": "Les chevaux courront-ils sur un rocher, ou bien y labourera-t-on avec des b\u0153ufs\u202f? Car vous avez chang\u00e9 le droit en poison, et en absinthe le fruit de la justice, "
+        },
+        {
+          "chapter": 6,
+          "verse": 13,
+          "name": "Amos 6:13",
+          "text": "vous qui vous r\u00e9jouissez en ce qui n\u2019est rien, vous qui dites\u00a0: Avec notre force, ne nous sommes-nous pas acquis de la puissance\u202f? "
+        },
+        {
+          "chapter": 6,
+          "verse": 14,
+          "name": "Amos 6:14",
+          "text": "Car voici, maison d\u2019Isra\u00ebl, dit l\u2019\u00c9ternel, le Dieu des arm\u00e9es, je suscite contre vous une nation, et ils vous opprimeront depuis l\u2019entr\u00e9e de Hamath jusqu\u2019\u00e0 la rivi\u00e8re de la plaine.   "
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "name": "Amos 7",
+      "verses": [
+        {
+          "chapter": 7,
+          "verse": 1,
+          "name": "Amos 7:1",
+          "text": "*Ainsi m\u2019a fait voir le Seigneur, l\u2019\u00c9ternel, et voici, il forma des sauterelles, comme le regain commen\u00e7ait \u00e0 pousser\u202f; et voici, c\u2019\u00e9tait le regain apr\u00e8s la fauche du roi. "
+        },
+        {
+          "chapter": 7,
+          "verse": 2,
+          "name": "Amos 7:2",
+          "text": "Et il arriva, lorsqu\u2019elles eurent enti\u00e8rement mang\u00e9 l\u2019herbe de la terre, que je dis\u00a0: Seigneur \u00c9ternel, pardonne, je te prie\u202f! Comment Jacob se rel\u00e8vera-t-il\u202f? car il est petit. "
+        },
+        {
+          "chapter": 7,
+          "verse": 3,
+          "name": "Amos 7:3",
+          "text": "L\u2019\u00c9ternel se repentit de cela\u00a0: cela ne sera pas, dit l\u2019\u00c9ternel. "
+        },
+        {
+          "chapter": 7,
+          "verse": 4,
+          "name": "Amos 7:4",
+          "text": "Ainsi m\u2019a fait voir le Seigneur, l\u2019\u00c9ternel\u202f; et voici, le Seigneur, l\u2019\u00c9ternel, appela pour juger par le feu\u202f; et il d\u00e9vora le grand ab\u00eeme, et il d\u00e9vora l\u2019h\u00e9ritage. "
+        },
+        {
+          "chapter": 7,
+          "verse": 5,
+          "name": "Amos 7:5",
+          "text": "Et je dis\u00a0: Seigneur \u00c9ternel, cesse, je te prie\u202f! Comment Jacob se rel\u00e8vera-t-il\u202f? car il est petit. "
+        },
+        {
+          "chapter": 7,
+          "verse": 6,
+          "name": "Amos 7:6",
+          "text": "L\u2019\u00c9ternel se repentit de cela\u00a0: cela aussi ne sera pas, dit le Seigneur, l\u2019\u00c9ternel. "
+        },
+        {
+          "chapter": 7,
+          "verse": 7,
+          "name": "Amos 7:7",
+          "text": "Ainsi il m\u2019a fait voir\u202f; et voici, le Seigneur se tenait sur un mur [b\u00e2ti] d\u2019aplomb, et il avait un plomb \u00e0 sa main. "
+        },
+        {
+          "chapter": 7,
+          "verse": 8,
+          "name": "Amos 7:8",
+          "text": "Et l\u2019\u00c9ternel me dit\u00a0: Que vois-tu, Amos\u202f? Et je dis\u00a0: Un plomb. Et le Seigneur dit\u00a0: Voici, je place un plomb au milieu de mon peuple Isra\u00ebl\u202f; je ne passerai plus\u2009 par-dessus lui. "
+        },
+        {
+          "chapter": 7,
+          "verse": 9,
+          "name": "Amos 7:9",
+          "text": "Et les hauts lieux d\u2019Isaac seront d\u00e9sol\u00e9s, et les sanctuaires d\u2019Isra\u00ebl seront d\u00e9vast\u00e9s, et je me l\u00e8verai avec l\u2019\u00e9p\u00e9e contre la maison de J\u00e9roboam.  "
+        },
+        {
+          "chapter": 7,
+          "verse": 10,
+          "name": "Amos 7:10",
+          "text": "  Alors Amatsia, sacrificateur de B\u00e9thel, envoya \u00e0 J\u00e9roboam, roi d\u2019Isra\u00ebl, disant\u00a0: Amos a conspir\u00e9 contre toi au milieu de la maison d\u2019Isra\u00ebl\u202f; le pays ne peut pas supporter toutes ses paroles. "
+        },
+        {
+          "chapter": 7,
+          "verse": 11,
+          "name": "Amos 7:11",
+          "text": "Car ainsi dit Amos\u00a0: J\u00e9roboam mourra par l\u2019\u00e9p\u00e9e, et Isra\u00ebl sera certainement\u2009 transport\u00e9 de dessus sa terre. "
+        },
+        {
+          "chapter": 7,
+          "verse": 12,
+          "name": "Amos 7:12",
+          "text": "Et Amatsia dit \u00e0 Amos\u00a0: Voyant, va-t\u2019en\u202f; fuis au pays de Juda, et mange l\u00e0 du pain, et proph\u00e9tise l\u00e0, "
+        },
+        {
+          "chapter": 7,
+          "verse": 13,
+          "name": "Amos 7:13",
+          "text": "mais ne proph\u00e9tise plus\u2009 \u00e0 B\u00e9thel, car c\u2019est le sanctuaire du roi et la maison du royaume.  "
+        },
+        {
+          "chapter": 7,
+          "verse": 14,
+          "name": "Amos 7:14",
+          "text": "  Et Amos r\u00e9pondit et dit \u00e0 Amatsia\u00a0: Je n\u2019\u00e9tais pas proph\u00e8te, et je n\u2019\u00e9tais pas fils de proph\u00e8te\u202f; mais je gardais le b\u00e9tail, et je cueillais le fruit des sycomores\u202f; "
+        },
+        {
+          "chapter": 7,
+          "verse": 15,
+          "name": "Amos 7:15",
+          "text": "et l\u2019\u00c9ternel me prit quand je suivais le menu b\u00e9tail, et l\u2019\u00c9ternel me dit\u00a0: Va, proph\u00e9tise \u00e0 mon peuple Isra\u00ebl. "
+        },
+        {
+          "chapter": 7,
+          "verse": 16,
+          "name": "Amos 7:16",
+          "text": "Et maintenant, \u00e9coute la parole de l\u2019\u00c9ternel\u00a0: Tu me dis\u00a0: Ne proph\u00e9tise pas contre Isra\u00ebl, et ne prof\u00e8re pas des paroles contre la maison d\u2019Isaac. "
+        },
+        {
+          "chapter": 7,
+          "verse": 17,
+          "name": "Amos 7:17",
+          "text": "C\u2019est pourquoi, ainsi dit l\u2019\u00c9ternel\u00a0: Ta femme se prostituera dans la ville, et tes fils et tes filles tomberont par l\u2019\u00e9p\u00e9e, et ta terre sera partag\u00e9e au cordeau, et tu mourras dans une terre impure, et Isra\u00ebl sera certainement\u2009 transport\u00e9 de dessus sa terre.   "
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "name": "Amos 8",
+      "verses": [
+        {
+          "chapter": 8,
+          "verse": 1,
+          "name": "Amos 8:1",
+          "text": "*Ainsi m\u2019a fait voir le Seigneur, l\u2019\u00c9ternel, et voici, un panier de fruits d\u2019\u00e9t\u00e9\u202f! "
+        },
+        {
+          "chapter": 8,
+          "verse": 2,
+          "name": "Amos 8:2",
+          "text": "Et il dit\u00a0: Que vois-tu, Amos\u202f? Et je dis\u00a0: Un panier de fruits d\u2019\u00e9t\u00e9. Et l\u2019\u00c9ternel me dit\u00a0: La fin est venue pour mon peuple Isra\u00ebl\u202f; je ne passerai plus\u2009 par-dessus lui. "
+        },
+        {
+          "chapter": 8,
+          "verse": 3,
+          "name": "Amos 8:3",
+          "text": "Et, en ce jour-l\u00e0, les cantiques du palais seront des hurlements, dit le Seigneur, l\u2019\u00c9ternel. Les cadavres seront en grand nombre\u202f; en tout lieu on les jettera dehors\u2026 Silence\u202f!  "
+        },
+        {
+          "chapter": 8,
+          "verse": 4,
+          "name": "Amos 8:4",
+          "text": "  \u00c9coutez ceci, vous qui \u00eates acharn\u00e9s apr\u00e8s les pauvres pour faire dispara\u00eetre les d\u00e9bonnaires du pays, "
+        },
+        {
+          "chapter": 8,
+          "verse": 5,
+          "name": "Amos 8:5",
+          "text": "disant\u00a0: Quand sera pass\u00e9e la nouvelle lune, pour que nous vendions du bl\u00e9\u202f? et le sabbat, pour que nous ouvrions nos greniers\u202f? faisant l\u2019\u00e9pha petit et le sicle grand, et falsifiant la balance pour frauder\u202f; "
+        },
+        {
+          "chapter": 8,
+          "verse": 6,
+          "name": "Amos 8:6",
+          "text": "afin d\u2019acheter les ch\u00e9tifs pour de l\u2019argent, et le pauvre pour une paire de sandales, et de vendre la criblure du grain. "
+        },
+        {
+          "chapter": 8,
+          "verse": 7,
+          "name": "Amos 8:7",
+          "text": "L\u2019\u00c9ternel a jur\u00e9 par la gloire de Jacob\u00a0: Si jamais j\u2019oublie aucune de leurs \u0153uvres\u202f! "
+        },
+        {
+          "chapter": 8,
+          "verse": 8,
+          "name": "Amos 8:8",
+          "text": "Pour cela, le pays ne tremblera-t-il pas\u202f? Et chacun de ses habitants ne m\u00e8nera-t-il pas deuil\u202f? Et il montera tout entier comme le Nil, et enflera ses flots, et s\u2019abaissera comme le fleuve d\u2019\u00c9gypte.  "
+        },
+        {
+          "chapter": 8,
+          "verse": 9,
+          "name": "Amos 8:9",
+          "text": "  Et il arrivera en ce jour-l\u00e0, dit le Seigneur, l\u2019\u00c9ternel, que je ferai coucher le soleil en plein midi, et que j\u2019am\u00e8nerai les t\u00e9n\u00e8bres sur la terre en plein jour. "
+        },
+        {
+          "chapter": 8,
+          "verse": 10,
+          "name": "Amos 8:10",
+          "text": "Et je changerai vos f\u00eates en deuil, et toutes vos chansons en lamentation\u202f; et sur tous les reins j\u2019am\u00e8nerai le sac, et chaque t\u00eate je la rendrai chauve\u202f; et je ferai que ce sera comme le deuil d\u2019un [fils] unique, et la fin sera comme un jour d\u2019amertume. "
+        },
+        {
+          "chapter": 8,
+          "verse": 11,
+          "name": "Amos 8:11",
+          "text": "Voici, des jours viennent, dit le Seigneur, l\u2019\u00c9ternel, o\u00f9 j\u2019enverrai une famine dans le pays\u202f; non une famine de pain, ni une soif d\u2019eau, mais\u2009 d\u2019entendre les paroles de l\u2019\u00c9ternel. "
+        },
+        {
+          "chapter": 8,
+          "verse": 12,
+          "name": "Amos 8:12",
+          "text": "Et ils erreront d\u2019une mer \u00e0 l\u2019autre\u2009, et du nord au levant\u202f; ils courront \u00e7\u00e0 et l\u00e0 pour chercher la parole de l\u2019\u00c9ternel, et ils ne la trouveront pas. "
+        },
+        {
+          "chapter": 8,
+          "verse": 13,
+          "name": "Amos 8:13",
+          "text": "En ce jour-l\u00e0, les belles vierges et les jeunes gens d\u00e9failliront de soif, \u2013 "
+        },
+        {
+          "chapter": 8,
+          "verse": 14,
+          "name": "Amos 8:14",
+          "text": "ceux qui jurent par le p\u00e9ch\u00e9 de Samarie et qui disent\u00a0: Dan, ton Dieu est vivant\u202f! et\u00a0: La voie de Be\u00ebr-Sh\u00e9ba est vivante\u202f! Et ils tomberont, et ne se rel\u00e8veront jamais.   "
+        }
+      ]
+    },
+    {
+      "chapter": 9,
+      "name": "Amos 9",
+      "verses": [
+        {
+          "chapter": 9,
+          "verse": 1,
+          "name": "Amos 9:1",
+          "text": "*Je vis le Seigneur se tenant debout sur l\u2019autel, et il dit\u00a0: Frappe le linteau, afin que les seuils soient \u00e9branl\u00e9s, et brise-leur la t\u00eate \u00e0 tous\u202f; et ce qui restera d\u2019eux, je le tuerai par l\u2019\u00e9p\u00e9e. Celui d\u2019entre eux qui s\u2019enfuira, ne se sauvera pas par la fuite, et celui d\u2019entre eux qui \u00e9chappera, ne sera pas d\u00e9livr\u00e9. "
+        },
+        {
+          "chapter": 9,
+          "verse": 2,
+          "name": "Amos 9:2",
+          "text": "Quand ils p\u00e9n\u00e9treraient jusque dans le sh\u00e9ol, de l\u00e0 ma main les prendra\u202f; et quand ils monteraient dans les cieux, je les en ferai descendre\u202f; "
+        },
+        {
+          "chapter": 9,
+          "verse": 3,
+          "name": "Amos 9:3",
+          "text": "et quand ils se cacheraient au sommet du Carmel, je les y chercherai, et de l\u00e0 je les prendrai\u202f; et quand ils se seraient cach\u00e9s de devant mes yeux, au fond de la mer, l\u00e0 je commanderai au serpent, et il les mordra\u202f; "
+        },
+        {
+          "chapter": 9,
+          "verse": 4,
+          "name": "Amos 9:4",
+          "text": "et quand ils iraient en captivit\u00e9 devant leurs ennemis, l\u00e0, je commanderai \u00e0 l\u2019\u00e9p\u00e9e, et elle les tuera\u202f; et je mettrai mes yeux sur eux pour le mal et non pour le bien. "
+        },
+        {
+          "chapter": 9,
+          "verse": 5,
+          "name": "Amos 9:5",
+          "text": "Et le Seigneur, l\u2019\u00c9ternel des arm\u00e9es, c\u2019est lui qui touche le pays, et il fond\u202f; et tous ceux qui y habitent m\u00e8neront deuil\u202f; et il montera tout entier comme le Nil, et il s\u2019abaissera comme le fleuve d\u2019\u00c9gypte. "
+        },
+        {
+          "chapter": 9,
+          "verse": 6,
+          "name": "Amos 9:6",
+          "text": "C\u2019est lui qui b\u00e2tit dans les cieux ses degr\u00e9s, et qui a fond\u00e9 sa vo\u00fbte sur la terre\u202f; qui appelle les eaux de la mer, et les verse sur la face de la terre\u202f; l\u2019\u00c9ternel est son nom.  "
+        },
+        {
+          "chapter": 9,
+          "verse": 7,
+          "name": "Amos 9:7",
+          "text": "  N\u2019\u00eates-vous pas pour moi comme les fils des \u00c9thiopiens, \u00f4 fils d\u2019Isra\u00ebl\u202f? dit l\u2019\u00c9ternel. N\u2019ai-je pas fait monter Isra\u00ebl du pays d\u2019\u00c9gypte, et les Philistins de Caphtor, et les Syriens de Kir\u202f? "
+        },
+        {
+          "chapter": 9,
+          "verse": 8,
+          "name": "Amos 9:8",
+          "text": "Voici, les yeux du Seigneur, l\u2019\u00c9ternel, sont sur le royaume p\u00e9cheur, et je le d\u00e9truirai de dessus la face de la terre\u202f; seulement\u2009 je ne d\u00e9truirai pas enti\u00e8rement la maison de Jacob, dit l\u2019\u00c9ternel. "
+        },
+        {
+          "chapter": 9,
+          "verse": 9,
+          "name": "Amos 9:9",
+          "text": "Car voici, je commande, et je secouerai la maison d\u2019Isra\u00ebl parmi toutes les nations, comme on secoue dans un crible, mais pas un grain ne tombera \u00e0 terre. "
+        },
+        {
+          "chapter": 9,
+          "verse": 10,
+          "name": "Amos 9:10",
+          "text": "C\u2019est par l\u2019\u00e9p\u00e9e que mourront tous les p\u00e9cheurs de mon peuple, qui disent\u00a0: Le mal ne nous atteindra pas, et ne viendra pas jusqu\u2019\u00e0 nous.  "
+        },
+        {
+          "chapter": 9,
+          "verse": 11,
+          "name": "Amos 9:11",
+          "text": "  En ce jour-l\u00e0, je rel\u00e8verai le tabernacle de David, qui est tomb\u00e9, et je fermerai ses br\u00e8ches, et je rel\u00e8verai ses ruines, et je le b\u00e2tirai comme aux jours d\u2019autrefois, "
+        },
+        {
+          "chapter": 9,
+          "verse": 12,
+          "name": "Amos 9:12",
+          "text": "afin qu\u2019ils poss\u00e8dent le reste d\u2019\u00c9dom, et toutes les nations sur lesquelles mon nom est r\u00e9clam\u00e9, dit l\u2019\u00c9ternel qui fait cela.  "
+        },
+        {
+          "chapter": 9,
+          "verse": 13,
+          "name": "Amos 9:13",
+          "text": "  Voici, les jours viennent, dit l\u2019\u00c9ternel, o\u00f9 celui qui laboure atteindra celui qui moissonne, et celui qui foule les raisins, celui qui r\u00e9pand la semence\u202f; et les montagnes ruisselleront de mo\u00fbt, et toutes les collines se fondront. "
+        },
+        {
+          "chapter": 9,
+          "verse": 14,
+          "name": "Amos 9:14",
+          "text": "Et je r\u00e9tablirai les captifs de mon peuple Isra\u00ebl, et ils b\u00e2tiront les villes d\u00e9vast\u00e9es et y habiteront, et ils planteront des vignes et en boiront le vin, et ils feront des jardins et en mangeront le fruit. "
+        },
+        {
+          "chapter": 9,
+          "verse": 15,
+          "name": "Amos 9:15",
+          "text": "Et je les planterai sur leur terre, et ils ne seront plus arrach\u00e9s de dessus leur terre que je leur ai donn\u00e9e, dit l\u2019\u00c9ternel, ton Dieu.    "
+        }
+      ]
+    }
+  ]
+}

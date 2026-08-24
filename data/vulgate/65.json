@@ -1,0 +1,168 @@
+{
+  "translation": "Vulgata Clementina",
+  "abbreviation": "vulgate",
+  "lang": "la",
+  "language": "Latin",
+  "direction": "LTR",
+  "encoding": "UTF-8",
+  "nr": 65,
+  "name": "Iudas",
+  "chapters": [
+    {
+      "chapter": 1,
+      "name": "Iudas 1",
+      "verses": [
+        {
+          "chapter": 1,
+          "verse": 1,
+          "name": "Iudas 1:1",
+          "text": "Judas Jesu Christi servus, frater autem Jacobi, his qui sunt in Deo Patre dilectis, et Christo Jesu conservatis, et vocatis. "
+        },
+        {
+          "chapter": 1,
+          "verse": 2,
+          "name": "Iudas 1:2",
+          "text": "Misericordia vobis, et pax, et caritas adimpleatur.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 3,
+          "name": "Iudas 1:3",
+          "text": " Carissimi, omnem sollicitudinem faciens scribendi vobis de communi vestra salute, necesse habui scribere vobis : deprecans supercertari semel tradit\u00e6 sanctis fidei. "
+        },
+        {
+          "chapter": 1,
+          "verse": 4,
+          "name": "Iudas 1:4",
+          "text": "Subintroierunt enim quidam homines (qui olim pr\u00e6scripti sunt in hoc judicium) impii, Dei nostri gratiam transferentes in luxuriam, et solum Dominatorem, et Dominum nostrum Jesum Christum negantes.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 5,
+          "name": "Iudas 1:5",
+          "text": " Commonere autem vos volo, scientes semel omnia, quoniam Jesus populum de terra \u00c6gypti salvans, secundo eos, qui non crediderunt, perdidit : "
+        },
+        {
+          "chapter": 1,
+          "verse": 6,
+          "name": "Iudas 1:6",
+          "text": "angelos vero, qui non servaverunt suum principatum, sed dereliquerunt suum domicilium, in judicium magni diei, vinculis \u00e6ternis sub caligine reservavit. "
+        },
+        {
+          "chapter": 1,
+          "verse": 7,
+          "name": "Iudas 1:7",
+          "text": "Sicut Sodoma, et Gomorrha, et finitim\u00e6 civitates simili modo exfornicat\u00e6, et abeuntes post carnem alteram, fact\u00e6 sunt exemplum, ignis \u00e6terni p\u0153nam sustinentes. "
+        },
+        {
+          "chapter": 1,
+          "verse": 8,
+          "name": "Iudas 1:8",
+          "text": "Similiter et hi carnem quidem maculant, dominationem autem spernunt, majestatem autem blasphemant. "
+        },
+        {
+          "chapter": 1,
+          "verse": 9,
+          "name": "Iudas 1:9",
+          "text": "Cum Micha\u00ebl Archangelus cum diabolo disputans altercaretur de Moysi corpore, non est ausus judicium inferre blasphemi\u00e6 : sed dixit : Imperet tibi Dominus. "
+        },
+        {
+          "chapter": 1,
+          "verse": 10,
+          "name": "Iudas 1:10",
+          "text": "Hi autem qu\u00e6cumque quidem ignorant, blasphemant : qu\u00e6cumque autem naturaliter, tamquam muta animalia, norunt, in his corrumpuntur. "
+        },
+        {
+          "chapter": 1,
+          "verse": 11,
+          "name": "Iudas 1:11",
+          "text": "V\u00e6 illis, quia in via Cain abierunt, et errore Balaam mercede effusi sunt, et in contradictione Core perierunt !  "
+        },
+        {
+          "chapter": 1,
+          "verse": 12,
+          "name": "Iudas 1:12",
+          "text": " Hi sunt in epulis suis macul\u00e6, convivantes sine timore, semetipsos pascentes, nubes sine aqua, qu\u00e6 a ventis circumferentur, arbores autumnales, infructuos\u00e6, bis mortu\u00e6, eradicat\u00e6, "
+        },
+        {
+          "chapter": 1,
+          "verse": 13,
+          "name": "Iudas 1:13",
+          "text": "fluctus feri maris, despumantes suas confusiones, sidera errantia : quibus procella tenebrarum servata est in \u00e6ternum. "
+        },
+        {
+          "chapter": 1,
+          "verse": 14,
+          "name": "Iudas 1:14",
+          "text": "Prophetavit autem et de his septimus ab Adam Enoch, dicens : Ecce venit Dominus in sanctis millibus suis "
+        },
+        {
+          "chapter": 1,
+          "verse": 15,
+          "name": "Iudas 1:15",
+          "text": "facere judicium contra omnes, et arguere omnes impios de omnibus operibus impietatis eorum, quibus impie egerunt, et de omnibus duris, qu\u00e6 locuti sunt contra Deum peccatores impii. "
+        },
+        {
+          "chapter": 1,
+          "verse": 16,
+          "name": "Iudas 1:16",
+          "text": "Hi sunt murmuratores querulosi, secundum desideria sua ambulantes, et os eorum loquitur superba, mirantes personas qu\u00e6stus causa. "
+        },
+        {
+          "chapter": 1,
+          "verse": 17,
+          "name": "Iudas 1:17",
+          "text": "Vos autem carissimi, memores estote verborum, qu\u00e6 pr\u00e6dicta sunt ab apostolis Domini nostri Jesu Christi, "
+        },
+        {
+          "chapter": 1,
+          "verse": 18,
+          "name": "Iudas 1:18",
+          "text": "qui dicebant vobis, quoniam in novissimo tempore venient illusores, secundum desideria sua ambulantes in impietatibus. "
+        },
+        {
+          "chapter": 1,
+          "verse": 19,
+          "name": "Iudas 1:19",
+          "text": "Hi sunt, qui segregant semetipsos, animales, Spiritum non habentes.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 20,
+          "name": "Iudas 1:20",
+          "text": " Vos autem carissimi super\u00e6dificantes vosmetipsos sanctissim\u00e6 vestr\u00e6 fidei, in Spiritu Sancto orantes, "
+        },
+        {
+          "chapter": 1,
+          "verse": 21,
+          "name": "Iudas 1:21",
+          "text": "vosmetipsos in dilectione Dei servate, exspectantes misericordiam Domini nostri Jesu Christi in vitam \u00e6ternam. "
+        },
+        {
+          "chapter": 1,
+          "verse": 22,
+          "name": "Iudas 1:22",
+          "text": "Et hos quidem arguite judicatos : "
+        },
+        {
+          "chapter": 1,
+          "verse": 23,
+          "name": "Iudas 1:23",
+          "text": "illos vero salvate, de igne rapientes. Aliis autem miseremini in timore : odientes et eam, qu\u00e6 carnalis est, maculatam tunicam. "
+        },
+        {
+          "chapter": 1,
+          "verse": 24,
+          "name": "Iudas 1:24",
+          "text": "Ei autem qui potens est vos conservare sine peccato et constituere ante conspectum glori\u00e6 su\u00e6 immaculatos in exsultatione in adventu Domini nostri Jesu Christi, "
+        },
+        {
+          "chapter": 1,
+          "verse": 25,
+          "name": "Iudas 1:25",
+          "text": "soli Deo Salvatori nostro, per Jesum Christum Dominum nostrum, gloria et magnificentia, imperium et potestas ante omne s\u00e6culum, et nunc, et in omnia s\u00e6cula s\u00e6culorum. Amen.    "
+        }
+      ]
+    }
+  ]
+}

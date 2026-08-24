@@ -1,0 +1,660 @@
+{
+  "translation": "Darby",
+  "abbreviation": "darby",
+  "lang": "fr",
+  "language": "French",
+  "direction": "LTR",
+  "encoding": "UTF-8",
+  "nr": 50,
+  "name": "Philippiens",
+  "chapters": [
+    {
+      "chapter": 1,
+      "name": "Philippiens 1",
+      "verses": [
+        {
+          "chapter": 1,
+          "verse": 1,
+          "name": "Philippiens 1:1",
+          "text": "Paul et Timoth\u00e9e, esclaves de J\u00e9sus Christ, \u00e0 tous les saints dans le christ J\u00e9sus qui sont \u00e0 Philippes, avec les surveillants et les serviteurs\u00a0: "
+        },
+        {
+          "chapter": 1,
+          "verse": 2,
+          "name": "Philippiens 1:2",
+          "text": "Gr\u00e2ce et paix \u00e0 vous, de la part de Dieu notre P\u00e8re et du seigneur J\u00e9sus Christ\u202f!  "
+        },
+        {
+          "chapter": 1,
+          "verse": 3,
+          "name": "Philippiens 1:3",
+          "text": "  Je rends gr\u00e2ces \u00e0 mon Dieu pour tout le souvenir que j\u2019ai de vous, "
+        },
+        {
+          "chapter": 1,
+          "verse": 4,
+          "name": "Philippiens 1:4",
+          "text": "dans chacune de mes supplications, faisant toujours des supplications pour vous tous, avec joie, "
+        },
+        {
+          "chapter": 1,
+          "verse": 5,
+          "name": "Philippiens 1:5",
+          "text": "\u00e0 cause de la part que vous prenez \u00e0 l\u2019\u00e9vangile depuis le premier jour jusqu\u2019\u00e0 maintenant\u202f; "
+        },
+        {
+          "chapter": 1,
+          "verse": 6,
+          "name": "Philippiens 1:6",
+          "text": "\u00e9tant assur\u00e9 de ceci m\u00eame, que celui qui a commenc\u00e9 en vous une bonne \u0153uvre, l\u2019ach\u00e8vera jusqu\u2019au jour de J\u00e9sus Christ\u00a0: "
+        },
+        {
+          "chapter": 1,
+          "verse": 7,
+          "name": "Philippiens 1:7",
+          "text": "comme il est juste que je pense ainsi de vous tous, parce que vous m\u2019avez dans votre c\u0153ur, et que, dans mes liens et dans la d\u00e9fense et la confirmation de l\u2019\u00e9vangile, vous avez tous \u00e9t\u00e9 participants de la gr\u00e2ce avec moi. "
+        },
+        {
+          "chapter": 1,
+          "verse": 8,
+          "name": "Philippiens 1:8",
+          "text": "Car Dieu m\u2019est t\u00e9moin que je pense avec une vive affection \u00e0 vous tous, dans les entrailles du christ J\u00e9sus. "
+        },
+        {
+          "chapter": 1,
+          "verse": 9,
+          "name": "Philippiens 1:9",
+          "text": "Et je demande ceci dans mes pri\u00e8res, que votre amour abonde encore de plus\u2009 en plus en connaissance et toute intelligence, "
+        },
+        {
+          "chapter": 1,
+          "verse": 10,
+          "name": "Philippiens 1:10",
+          "text": "pour que vous discerniez les choses excellentes, afin que vous soyez purs et que vous ne bronchiez pas jusqu\u2019au jour de Christ, "
+        },
+        {
+          "chapter": 1,
+          "verse": 11,
+          "name": "Philippiens 1:11",
+          "text": "\u00e9tant remplis du fruit de la justice, qui est par J\u00e9sus Christ \u00e0 la gloire et \u00e0 la louange de Dieu.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 12,
+          "name": "Philippiens 1:12",
+          "text": "  Or, fr\u00e8res, je veux que vous sachiez que les circonstances par lesquelles je passe sont plut\u00f4t arriv\u00e9es pour l\u2019avancement de l\u2019\u00e9vangile\u202f; "
+        },
+        {
+          "chapter": 1,
+          "verse": 13,
+          "name": "Philippiens 1:13",
+          "text": "en sorte que mes liens sont devenus manifestes comme \u00e9tant en Christ, dans tout le pr\u00e9toire et \u00e0 tous les autres, "
+        },
+        {
+          "chapter": 1,
+          "verse": 14,
+          "name": "Philippiens 1:14",
+          "text": "et que la plupart des fr\u00e8res, ayant, dans le Seigneur, pris confiance par mes liens, ont beaucoup plus de hardiesse pour annoncer la parole sans crainte. "
+        },
+        {
+          "chapter": 1,
+          "verse": 15,
+          "name": "Philippiens 1:15",
+          "text": "Quelques-uns, il est vrai, pr\u00eachent le Christ aussi par envie et par un esprit de dispute, mais quelques-uns aussi de bonne volont\u00e9\u202f; "
+        },
+        {
+          "chapter": 1,
+          "verse": 16,
+          "name": "Philippiens 1:16",
+          "text": "\u2009ceux-ci par amour, sachant que je suis \u00e9tabli pour la d\u00e9fense de l\u2019\u00e9vangile\u202f; "
+        },
+        {
+          "chapter": 1,
+          "verse": 17,
+          "name": "Philippiens 1:17",
+          "text": "ceux-l\u00e0 annoncent le Christ par esprit de parti, non pas purement, croyant susciter de la tribulation pour mes liens. "
+        },
+        {
+          "chapter": 1,
+          "verse": 18,
+          "name": "Philippiens 1:18",
+          "text": "Quoi donc\u202f? \u2013 Toutefois, de toute mani\u00e8re, soit comme pr\u00e9texte, soit en v\u00e9rit\u00e9, Christ est annonc\u00e9\u202f; et en cela je me r\u00e9jouis et aussi je me r\u00e9jouirai. "
+        },
+        {
+          "chapter": 1,
+          "verse": 19,
+          "name": "Philippiens 1:19",
+          "text": "Car je sais que ceci me tournera \u00e0 salut par vos supplications et par les secours de l\u2019Esprit de J\u00e9sus Christ, "
+        },
+        {
+          "chapter": 1,
+          "verse": 20,
+          "name": "Philippiens 1:20",
+          "text": "selon ma vive attente et mon esp\u00e9rance que je ne serai confus en rien, mais qu\u2019avec toute hardiesse, maintenant encore comme toujours, Christ sera magnifi\u00e9 dans mon corps, soit par la vie, soit par la mort. "
+        },
+        {
+          "chapter": 1,
+          "verse": 21,
+          "name": "Philippiens 1:21",
+          "text": "Car pour moi, vivre c\u2019est Christ\u202f; et mourir, un gain\u202f; "
+        },
+        {
+          "chapter": 1,
+          "verse": 22,
+          "name": "Philippiens 1:22",
+          "text": "mais si [je dois] vivre dans la chair,\u2009 il en vaut bien la peine\u202f; et ce que je dois choisir, je n\u2019en sais rien\u202f; "
+        },
+        {
+          "chapter": 1,
+          "verse": 23,
+          "name": "Philippiens 1:23",
+          "text": "mais je suis press\u00e9 des deux c\u00f4t\u00e9s, ayant le d\u00e9sir de d\u00e9loger et d\u2019\u00eatre avec Christ, [car] cela est de beaucoup\u2009 meilleur\u202f; "
+        },
+        {
+          "chapter": 1,
+          "verse": 24,
+          "name": "Philippiens 1:24",
+          "text": "mais il est plus n\u00e9cessaire \u00e0 cause de vous que je demeure dans la chair. "
+        },
+        {
+          "chapter": 1,
+          "verse": 25,
+          "name": "Philippiens 1:25",
+          "text": "Et ayant cette confiance, je sais que je demeurerai et que je resterai avec vous tous pour l\u2019avancement et la joie de votre foi, "
+        },
+        {
+          "chapter": 1,
+          "verse": 26,
+          "name": "Philippiens 1:26",
+          "text": "afin qu\u2019en moi vous ayez plus abondamment sujet de vous glorifier dans le christ J\u00e9sus, par mon retour au milieu de vous. "
+        },
+        {
+          "chapter": 1,
+          "verse": 27,
+          "name": "Philippiens 1:27",
+          "text": "Seulement conduisez-vous d\u2019une mani\u00e8re digne de l\u2019\u00e9vangile du Christ, afin que, soit que je vienne et que je vous voie, soit que je sois absent, j\u2019apprenne \u00e0 votre sujet que vous tenez ferme dans un seul et m\u00eame esprit, combattant ensemble d\u2019une m\u00eame \u00e2me, avec la foi de l\u2019\u00e9vangile, "
+        },
+        {
+          "chapter": 1,
+          "verse": 28,
+          "name": "Philippiens 1:28",
+          "text": "et n\u2019\u00e9tant en rien \u00e9pouvant\u00e9s par les adversaires\u00a0:\u2009 ce qui pour eux est une d\u00e9monstration de perdition, mais de votre salut, et cela de la part de Dieu\u00a0: "
+        },
+        {
+          "chapter": 1,
+          "verse": 29,
+          "name": "Philippiens 1:29",
+          "text": "parce qu\u2019\u00e0 vous, il a \u00e9t\u00e9 gratuitement donn\u00e9, par rapport \u00e0 Christ, non seulement de croire en lui, mais aussi de souffrir pour lui, "
+        },
+        {
+          "chapter": 1,
+          "verse": 30,
+          "name": "Philippiens 1:30",
+          "text": "ayant [\u00e0 soutenir] le m\u00eame combat que vous avez vu en moi et que vous apprenez \u00eatre maintenant en moi.   "
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "name": "Philippiens 2",
+      "verses": [
+        {
+          "chapter": 2,
+          "verse": 1,
+          "name": "Philippiens 2:1",
+          "text": "Si donc il y a quelque consolation en Christ, si quelque soulagement d\u2019amour, si quelque communion de l\u2019Esprit, si quelque tendresse et quelques compassions, "
+        },
+        {
+          "chapter": 2,
+          "verse": 2,
+          "name": "Philippiens 2:2",
+          "text": "rendez ma joie accomplie [en ceci] que vous ayez une m\u00eame pens\u00e9e, ayant un m\u00eame amour, \u00e9tant d\u2019un m\u00eame sentiment, pensant \u00e0 une seule et m\u00eame chose. "
+        },
+        {
+          "chapter": 2,
+          "verse": 3,
+          "name": "Philippiens 2:3",
+          "text": "[Que] rien [ne se fasse] par esprit de parti, ou par vaine gloire\u202f; mais que, dans l\u2019humilit\u00e9, l\u2019un estime l\u2019autre sup\u00e9rieur \u00e0 lui-m\u00eame, "
+        },
+        {
+          "chapter": 2,
+          "verse": 4,
+          "name": "Philippiens 2:4",
+          "text": "chacun ne regardant pas \u00e0 ce qui est \u00e0 lui, mais chacun aussi \u00e0 ce qui est aux autres. "
+        },
+        {
+          "chapter": 2,
+          "verse": 5,
+          "name": "Philippiens 2:5",
+          "text": "Qu\u2019il y ait donc en vous cette pens\u00e9e qui a \u00e9t\u00e9 aussi dans le christ J\u00e9sus, "
+        },
+        {
+          "chapter": 2,
+          "verse": 6,
+          "name": "Philippiens 2:6",
+          "text": "lequel, \u00e9tant en forme de Dieu, n\u2019a pas regard\u00e9 comme un objet \u00e0 ravir d\u2019\u00eatre \u00e9gal \u00e0 Dieu, "
+        },
+        {
+          "chapter": 2,
+          "verse": 7,
+          "name": "Philippiens 2:7",
+          "text": "mais s\u2019est an\u00e9anti lui-m\u00eame, prenant la forme d\u2019esclave, \u00e9tant fait \u00e0 la ressemblance des hommes\u202f; et, \u00e9tant trouv\u00e9 en figure comme un homme, "
+        },
+        {
+          "chapter": 2,
+          "verse": 8,
+          "name": "Philippiens 2:8",
+          "text": "\u2009il s\u2019est abaiss\u00e9 lui-m\u00eame, \u00e9tant devenu ob\u00e9issant jusqu\u2019\u00e0 la mort, et \u00e0 la mort de la croix. "
+        },
+        {
+          "chapter": 2,
+          "verse": 9,
+          "name": "Philippiens 2:9",
+          "text": "C\u2019est pourquoi aussi Dieu l\u2019a haut \u00e9lev\u00e9 et lui a donn\u00e9 un nom au-dessus de tout nom, "
+        },
+        {
+          "chapter": 2,
+          "verse": 10,
+          "name": "Philippiens 2:10",
+          "text": "afin qu\u2019au nom de J\u00e9sus se ploie tout genou des \u00eatres c\u00e9lestes, et terrestres, et infernaux, "
+        },
+        {
+          "chapter": 2,
+          "verse": 11,
+          "name": "Philippiens 2:11",
+          "text": "et que toute langue confesse que J\u00e9sus Christ est Seigneur, \u00e0 la gloire de Dieu le P\u00e8re.  "
+        },
+        {
+          "chapter": 2,
+          "verse": 12,
+          "name": "Philippiens 2:12",
+          "text": "  Ainsi donc, mes bien-aim\u00e9s, de m\u00eame que vous avez toujours ob\u00e9i, non seulement comme en ma pr\u00e9sence, mais beaucoup plus maintenant en mon absence, travaillez \u00e0 votre propre salut avec crainte et tremblement\u00a0: "
+        },
+        {
+          "chapter": 2,
+          "verse": 13,
+          "name": "Philippiens 2:13",
+          "text": "car c\u2019est Dieu qui op\u00e8re en vous et le vouloir et le faire, selon son bon plaisir. "
+        },
+        {
+          "chapter": 2,
+          "verse": 14,
+          "name": "Philippiens 2:14",
+          "text": "Faites toutes choses sans murmures et sans raisonnements, "
+        },
+        {
+          "chapter": 2,
+          "verse": 15,
+          "name": "Philippiens 2:15",
+          "text": "afin que vous soyez sans reproche et purs, des enfants de Dieu irr\u00e9prochables, au milieu d\u2019une g\u00e9n\u00e9ration tortue et perverse, parmi laquelle vous reluisez comme des luminaires dans le monde, "
+        },
+        {
+          "chapter": 2,
+          "verse": 16,
+          "name": "Philippiens 2:16",
+          "text": "pr\u00e9sentant la parole de vie, pour ma gloire au jour de Christ, [en t\u00e9moignage] que je n\u2019ai pas couru en vain ni travaill\u00e9 en vain. "
+        },
+        {
+          "chapter": 2,
+          "verse": 17,
+          "name": "Philippiens 2:17",
+          "text": "Mais si m\u00eame je sers d\u2019aspersion sur le sacrifice et le service de votre foi, j\u2019en suis joyeux et je m\u2019en r\u00e9jouis avec vous tous. "
+        },
+        {
+          "chapter": 2,
+          "verse": 18,
+          "name": "Philippiens 2:18",
+          "text": "\u2009Pareillement, vous aussi, soyez-en joyeux et r\u00e9jouissez-vous-en avec moi.  "
+        },
+        {
+          "chapter": 2,
+          "verse": 19,
+          "name": "Philippiens 2:19",
+          "text": "  Or j\u2019esp\u00e8re dans le seigneur J\u00e9sus vous envoyer bient\u00f4t Timoth\u00e9e, afin que moi aussi j\u2019aie bon courage quand j\u2019aurai connu l\u2019\u00e9tat de vos affaires\u202f; "
+        },
+        {
+          "chapter": 2,
+          "verse": 20,
+          "name": "Philippiens 2:20",
+          "text": "car je n\u2019ai personne qui soit anim\u00e9 d\u2019un m\u00eame sentiment [avec moi] pour avoir une sinc\u00e8re sollicitude \u00e0 l\u2019\u00e9gard de ce qui vous concerne\u202f; "
+        },
+        {
+          "chapter": 2,
+          "verse": 21,
+          "name": "Philippiens 2:21",
+          "text": "parce que tous cherchent leurs propres int\u00e9r\u00eats, non pas ceux de J\u00e9sus Christ. "
+        },
+        {
+          "chapter": 2,
+          "verse": 22,
+          "name": "Philippiens 2:22",
+          "text": "Mais vous savez qu\u2019il a \u00e9t\u00e9 connu \u00e0 l\u2019\u00e9preuve, [savoir] qu\u2019il a servi avec moi dans l\u2019\u00e9vangile comme un enfant [sert] son p\u00e8re. "
+        },
+        {
+          "chapter": 2,
+          "verse": 23,
+          "name": "Philippiens 2:23",
+          "text": "J\u2019esp\u00e8re donc l\u2019envoyer incessamment, quand\u2009 j\u2019aurai vu la tournure que prendront mes affaires. "
+        },
+        {
+          "chapter": 2,
+          "verse": 24,
+          "name": "Philippiens 2:24",
+          "text": "Mais j\u2019ai confiance dans le Seigneur que, moi-m\u00eame aussi, j\u2019irai [vous voir] bient\u00f4t\u202f; "
+        },
+        {
+          "chapter": 2,
+          "verse": 25,
+          "name": "Philippiens 2:25",
+          "text": "mais j\u2019ai estim\u00e9 n\u00e9cessaire de vous envoyer \u00c9paphrodite mon fr\u00e8re,\u2009 mon compagnon d\u2019\u0153uvre et mon compagnon d\u2019armes, mais votre envoy\u00e9 et ministre pour mes besoins. "
+        },
+        {
+          "chapter": 2,
+          "verse": 26,
+          "name": "Philippiens 2:26",
+          "text": "Car il pensait\u2009 \u00e0 vous tous avec une vive affection, et il \u00e9tait fort abattu parce que vous aviez entendu dire qu\u2019il \u00e9tait malade\u202f; "
+        },
+        {
+          "chapter": 2,
+          "verse": 27,
+          "name": "Philippiens 2:27",
+          "text": "\u2009en effet il a \u00e9t\u00e9 malade, fort pr\u00e8s de la mort, mais Dieu a eu piti\u00e9 de lui, et non seulement de lui, mais aussi de moi, afin que je n\u2019aie pas tristesse sur tristesse. "
+        },
+        {
+          "chapter": 2,
+          "verse": 28,
+          "name": "Philippiens 2:28",
+          "text": "Je l\u2019ai donc envoy\u00e9 avec d\u2019autant plus d\u2019empressement, afin qu\u2019en le revoyant\u2009 vous ayez de la joie, et que moi j\u2019aie moins de tristesse. "
+        },
+        {
+          "chapter": 2,
+          "verse": 29,
+          "name": "Philippiens 2:29",
+          "text": "Recevez-le donc dans le Seigneur avec toute sorte de joie, et honorez\u2009 de tels hommes\u202f; "
+        },
+        {
+          "chapter": 2,
+          "verse": 30,
+          "name": "Philippiens 2:30",
+          "text": "car, pour l\u2019\u0153uvre\u2009, il a \u00e9t\u00e9 proche de la mort, ayant expos\u00e9 sa vie, afin de compl\u00e9ter ce qui manquait \u00e0 votre service envers moi.   "
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "name": "Philippiens 3",
+      "verses": [
+        {
+          "chapter": 3,
+          "verse": 1,
+          "name": "Philippiens 3:1",
+          "text": "Au reste, mes fr\u00e8res, r\u00e9jouissez-vous dans le Seigneur\u00a0: vous \u00e9crire les m\u00eames choses n\u2019est pas p\u00e9nible pour moi, et c\u2019est votre s\u00fbret\u00e9. "
+        },
+        {
+          "chapter": 3,
+          "verse": 2,
+          "name": "Philippiens 3:2",
+          "text": "Prenez garde aux chiens, prenez garde aux mauvais ouvriers, prenez garde \u00e0 la concision\u202f; "
+        },
+        {
+          "chapter": 3,
+          "verse": 3,
+          "name": "Philippiens 3:3",
+          "text": "car nous sommes la circoncision, nous qui rendons culte par l\u2019Esprit de Dieu, et qui nous glorifions dans le christ J\u00e9sus, et qui n\u2019avons pas confiance en la chair\u00a0: "
+        },
+        {
+          "chapter": 3,
+          "verse": 4,
+          "name": "Philippiens 3:4",
+          "text": "bien que moi, j\u2019aie [de quoi avoir] confiance m\u00eame dans la chair. Si quelque autre s\u2019imagine [pouvoir] se confier en la chair, moi davantage\u00a0: "
+        },
+        {
+          "chapter": 3,
+          "verse": 5,
+          "name": "Philippiens 3:5",
+          "text": "[moi] circoncis le huiti\u00e8me jour, de la race d\u2019Isra\u00ebl, de la tribu de Benjamin, H\u00e9breu des H\u00e9breux\u202f; quant \u00e0 la loi, pharisien\u202f; "
+        },
+        {
+          "chapter": 3,
+          "verse": 6,
+          "name": "Philippiens 3:6",
+          "text": "quant au z\u00e8le, pers\u00e9cutant l\u2019assembl\u00e9e\u202f; quant \u00e0 la justice qui est par [la] loi, \u00e9tant sans reproche. "
+        },
+        {
+          "chapter": 3,
+          "verse": 7,
+          "name": "Philippiens 3:7",
+          "text": "Mais les choses qui pour moi \u00e9taient un gain, je les ai regard\u00e9es, \u00e0 cause du Christ, comme une perte. "
+        },
+        {
+          "chapter": 3,
+          "verse": 8,
+          "name": "Philippiens 3:8",
+          "text": "Et\u2009 je regarde m\u00eame aussi toutes choses comme \u00e9tant une perte, \u00e0 cause de l\u2019excellence de la connaissance du christ J\u00e9sus, mon Seigneur, \u00e0 cause duquel j\u2019ai fait la perte de toutes et je les estime\u2009 comme des ordures, afin que je gagne Christ, "
+        },
+        {
+          "chapter": 3,
+          "verse": 9,
+          "name": "Philippiens 3:9",
+          "text": "et que je sois trouv\u00e9 en lui, n\u2019ayant pas ma justice qui est de [la] loi, mais celle qui est par [la] foi en Christ, la justice qui est de Dieu, moyennant la foi\u202f; "
+        },
+        {
+          "chapter": 3,
+          "verse": 10,
+          "name": "Philippiens 3:10",
+          "text": "pour le conna\u00eetre, lui, et la puissance de sa r\u00e9surrection, et la communion de ses souffrances, \u00e9tant rendu conforme \u00e0 sa mort, "
+        },
+        {
+          "chapter": 3,
+          "verse": 11,
+          "name": "Philippiens 3:11",
+          "text": "si en quelque mani\u00e8re que ce soit je puis parvenir \u00e0 la r\u00e9surrection d\u2019entre les morts. "
+        },
+        {
+          "chapter": 3,
+          "verse": 12,
+          "name": "Philippiens 3:12",
+          "text": "Non que j\u2019aie d\u00e9j\u00e0 re\u00e7u [le prix] ou que je sois d\u00e9j\u00e0 parvenu \u00e0 la perfection\u202f; mais je poursuis, cherchant \u00e0 le saisir, vu aussi que j\u2019ai \u00e9t\u00e9 saisi par le Christ\u2009. "
+        },
+        {
+          "chapter": 3,
+          "verse": 13,
+          "name": "Philippiens 3:13",
+          "text": "Fr\u00e8res, pour moi, je ne pense pas moi-m\u00eame l\u2019avoir saisi\u202f; mais [je fais] une chose\u00a0:\u2009 oubliant les choses qui sont derri\u00e8re et tendant avec effort vers celles qui sont devant, "
+        },
+        {
+          "chapter": 3,
+          "verse": 14,
+          "name": "Philippiens 3:14",
+          "text": "je cours droit au but pour le prix de l\u2019appel c\u00e9leste de Dieu dans le christ J\u00e9sus. "
+        },
+        {
+          "chapter": 3,
+          "verse": 15,
+          "name": "Philippiens 3:15",
+          "text": "Nous tous donc qui sommes parfaits, ayons ce sentiment\u202f; et si en quelque chose vous avez un autre sentiment, cela aussi Dieu vous le r\u00e9v\u00e9lera\u202f; "
+        },
+        {
+          "chapter": 3,
+          "verse": 16,
+          "name": "Philippiens 3:16",
+          "text": "cependant, dans les choses auxquelles nous sommes parvenus, marchons dans le m\u00eame\u2009 [sentier\u2009].  "
+        },
+        {
+          "chapter": 3,
+          "verse": 17,
+          "name": "Philippiens 3:17",
+          "text": "  Soyez tous ensemble mes imitateurs, fr\u00e8res, et portez vos regards sur ceux qui marchent ainsi suivant le mod\u00e8le que vous avez en nous. "
+        },
+        {
+          "chapter": 3,
+          "verse": 18,
+          "name": "Philippiens 3:18",
+          "text": "Car plusieurs marchent, dont je vous ai dit souvent et dont maintenant je le dis m\u00eame en pleurant, qu\u2019ils sont ennemis de la croix du Christ, "
+        },
+        {
+          "chapter": 3,
+          "verse": 19,
+          "name": "Philippiens 3:19",
+          "text": "dont la fin est la perdition, dont le dieu est le ventre et dont la gloire est dans leur honte, qui ont leurs pens\u00e9es aux choses terrestres. "
+        },
+        {
+          "chapter": 3,
+          "verse": 20,
+          "name": "Philippiens 3:20",
+          "text": "Car notre bourgeoisie est dans les cieux, d\u2019o\u00f9 aussi nous attendons le Seigneur J\u00e9sus Christ [comme] Sauveur, "
+        },
+        {
+          "chapter": 3,
+          "verse": 21,
+          "name": "Philippiens 3:21",
+          "text": "qui transformera le corps de notre abaissement en la conformit\u00e9\u2009 du corps de sa gloire, selon l\u2019op\u00e9ration de ce pouvoir qu\u2019il a de s\u2019assujettir m\u00eame toutes choses.   "
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "name": "Philippiens 4",
+      "verses": [
+        {
+          "chapter": 4,
+          "verse": 1,
+          "name": "Philippiens 4:1",
+          "text": "Ainsi donc, mes fr\u00e8res bien-aim\u00e9s et ardemment d\u00e9sir\u00e9s, ma joie et ma couronne, demeurez ainsi fermes dans le Seigneur, bien-aim\u00e9s. "
+        },
+        {
+          "chapter": 4,
+          "verse": 2,
+          "name": "Philippiens 4:2",
+          "text": "Je supplie \u00c9vodie, et je supplie Syntyche, d\u2019avoir une m\u00eame pens\u00e9e dans le Seigneur. "
+        },
+        {
+          "chapter": 4,
+          "verse": 3,
+          "name": "Philippiens 4:3",
+          "text": "Oui, je te prie, toi aussi, vrai compagnon de travail, aide celles qui ont combattu avec moi dans l\u2019\u00e9vangile avec Cl\u00e9ment aussi et mes autres compagnons d\u2019\u0153uvre, dont les noms sont dans le livre de vie.  "
+        },
+        {
+          "chapter": 4,
+          "verse": 4,
+          "name": "Philippiens 4:4",
+          "text": "  R\u00e9jouissez-vous toujours dans le Seigneur\u202f; encore une fois, je vous le dirai\u00a0: r\u00e9jouissez-vous. "
+        },
+        {
+          "chapter": 4,
+          "verse": 5,
+          "name": "Philippiens 4:5",
+          "text": "Que votre douceur soit connue de tous les hommes\u202f; le Seigneur est proche\u202f; "
+        },
+        {
+          "chapter": 4,
+          "verse": 6,
+          "name": "Philippiens 4:6",
+          "text": "ne vous inqui\u00e9tez de rien, mais, en toutes choses, exposez vos requ\u00eates \u00e0 Dieu par des pri\u00e8res et des supplications avec des actions de gr\u00e2ces\u202f; "
+        },
+        {
+          "chapter": 4,
+          "verse": 7,
+          "name": "Philippiens 4:7",
+          "text": "et la paix de Dieu, laquelle surpasse toute intelligence, gardera vos c\u0153urs et vos pens\u00e9es dans le christ J\u00e9sus.  "
+        },
+        {
+          "chapter": 4,
+          "verse": 8,
+          "name": "Philippiens 4:8",
+          "text": "  Au reste, fr\u00e8res, toutes les choses qui sont vraies, toutes les choses qui sont v\u00e9n\u00e9rables, toutes les choses qui sont justes, toutes les choses qui sont pures, toutes les choses qui sont aimables, toutes les choses qui sont de bonne renomm\u00e9e, \u2013 s\u2019il y a quelque vertu et\u2009 quelque louange, \u2013 que ces choses occupent vos pens\u00e9es\u00a0: "
+        },
+        {
+          "chapter": 4,
+          "verse": 9,
+          "name": "Philippiens 4:9",
+          "text": "ce que vous avez et appris, et re\u00e7u, et entendu, et vu en moi, \u2013 faites ces choses, et le Dieu de paix sera avec vous.  "
+        },
+        {
+          "chapter": 4,
+          "verse": 10,
+          "name": "Philippiens 4:10",
+          "text": "  Or je me suis grandement r\u00e9joui dans le Seigneur de ce que maintenant enfin vous avez fait revivre votre pens\u00e9e pour moi, quoique vous y ayez bien aussi pens\u00e9, mais l\u2019occasion vous manquait\u202f; "
+        },
+        {
+          "chapter": 4,
+          "verse": 11,
+          "name": "Philippiens 4:11",
+          "text": "non que je parle ayant \u00e9gard \u00e0 des privations, car, moi, j\u2019ai appris \u00e0 \u00eatre content en moi-m\u00eame dans les circonstances o\u00f9 je me trouve. "
+        },
+        {
+          "chapter": 4,
+          "verse": 12,
+          "name": "Philippiens 4:12",
+          "text": "\u2009Je sais \u00eatre abaiss\u00e9, je sais aussi \u00eatre dans l\u2019abondance\u202f; en toutes choses et \u00e0 tous \u00e9gards, je suis enseign\u00e9 aussi bien \u00e0 \u00eatre rassasi\u00e9 qu\u2019\u00e0 avoir faim, aussi bien \u00e0 \u00eatre dans l\u2019abondance qu\u2019\u00e0 \u00eatre dans les privations. "
+        },
+        {
+          "chapter": 4,
+          "verse": 13,
+          "name": "Philippiens 4:13",
+          "text": "Je puis toutes choses en celui qui me fortifie. "
+        },
+        {
+          "chapter": 4,
+          "verse": 14,
+          "name": "Philippiens 4:14",
+          "text": "N\u00e9anmoins vous avez bien fait de prendre part \u00e0 mon affliction.  "
+        },
+        {
+          "chapter": 4,
+          "verse": 15,
+          "name": "Philippiens 4:15",
+          "text": "  Or vous aussi, Philippiens, vous savez qu\u2019au commencement de l\u2019\u00e9vangile, quand je quittai\u2009 la Mac\u00e9doine, aucune assembl\u00e9e ne me communiqua [rien], pour ce qui est de\u2009 donner et de recevoir, except\u00e9 vous seuls\u202f; "
+        },
+        {
+          "chapter": 4,
+          "verse": 16,
+          "name": "Philippiens 4:16",
+          "text": "car, m\u00eame \u00e0 Thessalonique,\u2009 une fois et m\u00eame deux fois, vous m\u2019avez fait un envoi pour mes besoins\u202f; "
+        },
+        {
+          "chapter": 4,
+          "verse": 17,
+          "name": "Philippiens 4:17",
+          "text": "non que je recherche un don, mais je recherche du fruit qui abonde pour votre compte. "
+        },
+        {
+          "chapter": 4,
+          "verse": 18,
+          "name": "Philippiens 4:18",
+          "text": "Or j\u2019ai amplement de tout, et je suis dans l\u2019abondance\u202f; je suis combl\u00e9, ayant re\u00e7u d\u2019\u00c9paphrodite ce qui [m\u2019a \u00e9t\u00e9 envoy\u00e9] de votre part\u2026, un parfum de bonne odeur, un sacrifice acceptable, agr\u00e9able \u00e0 Dieu\u00a0: "
+        },
+        {
+          "chapter": 4,
+          "verse": 19,
+          "name": "Philippiens 4:19",
+          "text": "mais mon Dieu suppl\u00e9era \u00e0 tous vos besoins selon ses richesses en gloire par le christ J\u00e9sus. "
+        },
+        {
+          "chapter": 4,
+          "verse": 20,
+          "name": "Philippiens 4:20",
+          "text": "Or \u00e0 notre Dieu et P\u00e8re soit la gloire aux si\u00e8cles des si\u00e8cles\u202f! Amen.  "
+        },
+        {
+          "chapter": 4,
+          "verse": 21,
+          "name": "Philippiens 4:21",
+          "text": "  Saluez chaque saint dans le christ J\u00e9sus. Les fr\u00e8res qui sont avec moi vous saluent. "
+        },
+        {
+          "chapter": 4,
+          "verse": 22,
+          "name": "Philippiens 4:22",
+          "text": "Tous les saints vous saluent, et principalement ceux qui sont de la maison de C\u00e9sar. "
+        },
+        {
+          "chapter": 4,
+          "verse": 23,
+          "name": "Philippiens 4:23",
+          "text": "Que la gr\u00e2ce du seigneur J\u00e9sus Christ soit avec votre esprit\u2009\u202f! Amen.    "
+        }
+      ]
+    }
+  ]
+}

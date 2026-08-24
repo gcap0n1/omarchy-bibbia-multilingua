@@ -1,0 +1,756 @@
+{
+  "translation": "Vulgata Clementina",
+  "abbreviation": "vulgate",
+  "lang": "la",
+  "language": "Latin",
+  "direction": "LTR",
+  "encoding": "UTF-8",
+  "nr": 22,
+  "name": "Canticum Canticorum",
+  "chapters": [
+    {
+      "chapter": 1,
+      "name": "Canticum Canticorum 1",
+      "verses": [
+        {
+          "chapter": 1,
+          "verse": 1,
+          "name": "Canticum Canticorum 1:1",
+          "text": "Osculetur me osculo oris sui ;  quia meliora sunt ubera tua vino, "
+        },
+        {
+          "chapter": 1,
+          "verse": 2,
+          "name": "Canticum Canticorum 1:2",
+          "text": " fragrantia unguentis optimis.  Oleum effusum nomen tuum ;  ideo adolescentul\u00e6 dilexerunt te.   "
+        },
+        {
+          "chapter": 1,
+          "verse": 3,
+          "name": "Canticum Canticorum 1:3",
+          "text": "   Trahe me, post te curremus  in odorem unguentorum tuorum.  Introduxit me rex in cellaria sua ;  exsultabimus et l\u00e6tabimur in te,  memores uberum tuorum super vinum.  Recti diligunt te.   "
+        },
+        {
+          "chapter": 1,
+          "verse": 4,
+          "name": "Canticum Canticorum 1:4",
+          "text": "   Nigra sum, sed formosa, fili\u00e6 Jerusalem,  sicut tabernacula Cedar, sicut pelles Salomonis. "
+        },
+        {
+          "chapter": 1,
+          "verse": 5,
+          "name": "Canticum Canticorum 1:5",
+          "text": " Nolite me considerare quod fusca sim,  quia decoloravit me sol.  Filii matris me\u00e6 pugnaverunt contra me ;  posuerunt me custodem in vineis :  vineam meam non custodivi. "
+        },
+        {
+          "chapter": 1,
+          "verse": 6,
+          "name": "Canticum Canticorum 1:6",
+          "text": " Indica mihi, quem diligit anima mea, ubi pascas,  ubi cubes in meridie,  ne vagari incipiam post greges sodalium tuorum.   "
+        },
+        {
+          "chapter": 1,
+          "verse": 7,
+          "name": "Canticum Canticorum 1:7",
+          "text": "   Si ignoras te, o pulcherrima inter mulieres,  egredere, et abi post vestigia gregum,  et pasce h\u00e6dos tuos juxta tabernacula pastorum. "
+        },
+        {
+          "chapter": 1,
+          "verse": 8,
+          "name": "Canticum Canticorum 1:8",
+          "text": " Equitatui meo in curribus Pharaonis  assimilavi te, amica mea. "
+        },
+        {
+          "chapter": 1,
+          "verse": 9,
+          "name": "Canticum Canticorum 1:9",
+          "text": " Pulchr\u00e6 sunt gen\u00e6 tu\u00e6 sicut turturis ;  collum tuum sicut monilia. "
+        },
+        {
+          "chapter": 1,
+          "verse": 10,
+          "name": "Canticum Canticorum 1:10",
+          "text": " Murenulas aureas faciemus tibi,  vermiculatas argento.   "
+        },
+        {
+          "chapter": 1,
+          "verse": 11,
+          "name": "Canticum Canticorum 1:11",
+          "text": "   Dum esset rex in accubitu suo,  nardus mea dedit odorem suum. "
+        },
+        {
+          "chapter": 1,
+          "verse": 12,
+          "name": "Canticum Canticorum 1:12",
+          "text": " Fasciculus myrrh\u00e6 dilectus meus mihi ;  inter ubera mea commorabitur. "
+        },
+        {
+          "chapter": 1,
+          "verse": 13,
+          "name": "Canticum Canticorum 1:13",
+          "text": " Botrus cypri dilectus meus mihi  in vineis Engaddi.   "
+        },
+        {
+          "chapter": 1,
+          "verse": 14,
+          "name": "Canticum Canticorum 1:14",
+          "text": "   Ecce tu pulchra es, amica mea ! ecce tu pulchra es !  Oculi tui columbarum.   "
+        },
+        {
+          "chapter": 1,
+          "verse": 15,
+          "name": "Canticum Canticorum 1:15",
+          "text": "   Ecce tu pulcher es, dilecte mi, et decorus !  Lectulus noster floridus. "
+        },
+        {
+          "chapter": 1,
+          "verse": 16,
+          "name": "Canticum Canticorum 1:16",
+          "text": " Tigna domorum nostrarum cedrina,  laquearia nostra cypressina.  "
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "name": "Canticum Canticorum 2",
+      "verses": [
+        {
+          "chapter": 2,
+          "verse": 1,
+          "name": "Canticum Canticorum 2:1",
+          "text": "Ego flos campi,  et lilium convallium.   "
+        },
+        {
+          "chapter": 2,
+          "verse": 2,
+          "name": "Canticum Canticorum 2:2",
+          "text": "   Sicut lilium inter spinas,  sic amica mea inter filias.   "
+        },
+        {
+          "chapter": 2,
+          "verse": 3,
+          "name": "Canticum Canticorum 2:3",
+          "text": "   Sicut malus inter ligna silvarum,  sic dilectus meus inter filios.  Sub umbra illius quem desideraveram sedi,  et fructus ejus dulcis gutturi meo. "
+        },
+        {
+          "chapter": 2,
+          "verse": 4,
+          "name": "Canticum Canticorum 2:4",
+          "text": " Introduxit me in cellam vinariam ;  ordinavit in me caritatem. "
+        },
+        {
+          "chapter": 2,
+          "verse": 5,
+          "name": "Canticum Canticorum 2:5",
+          "text": " Fulcite me floribus,  stipate me malis,  quia amore langueo. "
+        },
+        {
+          "chapter": 2,
+          "verse": 6,
+          "name": "Canticum Canticorum 2:6",
+          "text": " L\u00e6va ejus sub capite meo,  et dextera illius amplexabitur me.   "
+        },
+        {
+          "chapter": 2,
+          "verse": 7,
+          "name": "Canticum Canticorum 2:7",
+          "text": "   Adjuro vos, fili\u00e6 Jerusalem,  per capreas cervosque camporum,  ne suscitetis, neque evigilare faciatis dilectam,  quoadusque ipsa velit.   "
+        },
+        {
+          "chapter": 2,
+          "verse": 8,
+          "name": "Canticum Canticorum 2:8",
+          "text": "   Vox dilecti mei ; ecce iste venit,  saliens in montibus, transiliens colles. "
+        },
+        {
+          "chapter": 2,
+          "verse": 9,
+          "name": "Canticum Canticorum 2:9",
+          "text": " Similis est dilectus meus capre\u00e6,  hinnuloque cervorum.  En ipse stat post parietem nostrum,  respiciens per fenestras,  prospiciens per cancellos. "
+        },
+        {
+          "chapter": 2,
+          "verse": 10,
+          "name": "Canticum Canticorum 2:10",
+          "text": " En dilectus meus loquitur mihi.     Surge, propera, amica mea,  columba mea, formosa mea, et veni : "
+        },
+        {
+          "chapter": 2,
+          "verse": 11,
+          "name": "Canticum Canticorum 2:11",
+          "text": " jam enim hiems transiit ;  imber abiit, et recessit. "
+        },
+        {
+          "chapter": 2,
+          "verse": 12,
+          "name": "Canticum Canticorum 2:12",
+          "text": " Flores apparuerunt in terra nostra ;  tempus putationis advenit :  vox turturis audita est in terra nostra ; "
+        },
+        {
+          "chapter": 2,
+          "verse": 13,
+          "name": "Canticum Canticorum 2:13",
+          "text": " ficus protulit grossos suos ;  vine\u00e6 florentes dederunt odorem suum.  Surge, amica mea, speciosa mea, et veni : "
+        },
+        {
+          "chapter": 2,
+          "verse": 14,
+          "name": "Canticum Canticorum 2:14",
+          "text": " columba mea, in foraminibus petr\u00e6, in caverna maceri\u00e6,  ostende mihi faciem tuam,  sonet vox tua in auribus meis :  vox enim tua dulcis, et facies tua decora.   "
+        },
+        {
+          "chapter": 2,
+          "verse": 15,
+          "name": "Canticum Canticorum 2:15",
+          "text": "   Capite nobis vulpes parvulas  qu\u00e6 demoliuntur vineas :  nam vinea nostra floruit. "
+        },
+        {
+          "chapter": 2,
+          "verse": 16,
+          "name": "Canticum Canticorum 2:16",
+          "text": " Dilectus meus mihi, et ego illi,  qui pascitur inter lilia, "
+        },
+        {
+          "chapter": 2,
+          "verse": 17,
+          "name": "Canticum Canticorum 2:17",
+          "text": " donec aspiret dies, et inclinentur umbr\u00e6.  Revertere ; similis esto, dilecte mi, capre\u00e6,  hinnuloque cervorum super montes Bether.  "
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "name": "Canticum Canticorum 3",
+      "verses": [
+        {
+          "chapter": 3,
+          "verse": 1,
+          "name": "Canticum Canticorum 3:1",
+          "text": "In lectulo meo, per noctes,  qu\u00e6sivi quem diligit anima mea :  qu\u00e6sivi illum, et non inveni. "
+        },
+        {
+          "chapter": 3,
+          "verse": 2,
+          "name": "Canticum Canticorum 3:2",
+          "text": " Surgam, et circuibo civitatem :  per vicos et plateas  qu\u00e6ram quem diligit anima mea :  qu\u00e6sivi illum, et non inveni. "
+        },
+        {
+          "chapter": 3,
+          "verse": 3,
+          "name": "Canticum Canticorum 3:3",
+          "text": " Invenerunt me vigiles qui custodiunt civitatem :  Num quem diligit anima mea vidistis ? "
+        },
+        {
+          "chapter": 3,
+          "verse": 4,
+          "name": "Canticum Canticorum 3:4",
+          "text": " Paululum cum pertransissem eos,  inveni quem diligit anima mea :  tenui eum, nec dimittam,  donec introducam illum in domum matris me\u00e6,  et in cubiculum genetricis me\u00e6.   "
+        },
+        {
+          "chapter": 3,
+          "verse": 5,
+          "name": "Canticum Canticorum 3:5",
+          "text": "   Adjuro vos, fili\u00e6 Jerusalem,  per capreas cervosque camporum,  ne suscitetis, neque evigilare faciatis dilectam,  donec ipsa velit.   "
+        },
+        {
+          "chapter": 3,
+          "verse": 6,
+          "name": "Canticum Canticorum 3:6",
+          "text": "   Qu\u00e6 est ista qu\u00e6 ascendit per desertum  sicut virgula fumi ex aromatibus myrrh\u00e6,  et thuris, et universi pulveris pigmentarii ? "
+        },
+        {
+          "chapter": 3,
+          "verse": 7,
+          "name": "Canticum Canticorum 3:7",
+          "text": " En lectulum Salomonis sexaginta fortes ambiunt  ex fortissimis Isra\u00ebl, "
+        },
+        {
+          "chapter": 3,
+          "verse": 8,
+          "name": "Canticum Canticorum 3:8",
+          "text": " omnes tenentes gladios, et ad bella doctissimi :  uniuscujusque ensis super femur suum  propter timores nocturnos. "
+        },
+        {
+          "chapter": 3,
+          "verse": 9,
+          "name": "Canticum Canticorum 3:9",
+          "text": " Ferculum fecit sibi rex Salomon  de lignis Libani ; "
+        },
+        {
+          "chapter": 3,
+          "verse": 10,
+          "name": "Canticum Canticorum 3:10",
+          "text": " columnas ejus fecit argenteas,  reclinatorium aureum, ascensum purpureum ;  media caritate constravit,  propter filias Jerusalem. "
+        },
+        {
+          "chapter": 3,
+          "verse": 11,
+          "name": "Canticum Canticorum 3:11",
+          "text": " Egredimini et videte, fili\u00e6 Sion,  regem Salomonem in diademate quo coronavit illum mater sua  in die desponsationis illius,  et in die l\u00e6titi\u00e6 cordis ejus.  "
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "name": "Canticum Canticorum 4",
+      "verses": [
+        {
+          "chapter": 4,
+          "verse": 1,
+          "name": "Canticum Canticorum 4:1",
+          "text": "Quam pulchra es, amica mea ! quam pulchra es !  Oculi tui columbarum,  absque eo quod intrinsecus latet.  Capilli tui sicut greges caprarum  qu\u00e6 ascenderunt de monte Galaad. "
+        },
+        {
+          "chapter": 4,
+          "verse": 2,
+          "name": "Canticum Canticorum 4:2",
+          "text": " Dentes tui sicut greges tonsarum  qu\u00e6 ascenderunt de lavacro ;  omnes gemellis f\u0153tibus,  et sterilis non est inter eas. "
+        },
+        {
+          "chapter": 4,
+          "verse": 3,
+          "name": "Canticum Canticorum 4:3",
+          "text": " Sicut vitta coccinea labia tua,  et eloquium tuum dulce.  Sicut fragmen mali punici, ita gen\u00e6 tu\u00e6,  absque eo quod intrinsecus latet. "
+        },
+        {
+          "chapter": 4,
+          "verse": 4,
+          "name": "Canticum Canticorum 4:4",
+          "text": " Sicut turris David collum tuum,  qu\u00e6 \u00e6dificata est cum propugnaculis ;  mille clypei pendent ex ea,  omnis armatura fortium. "
+        },
+        {
+          "chapter": 4,
+          "verse": 5,
+          "name": "Canticum Canticorum 4:5",
+          "text": " Duo ubera tua sicut duo hinnuli,  capre\u00e6 gemelli, qui pascuntur in liliis. "
+        },
+        {
+          "chapter": 4,
+          "verse": 6,
+          "name": "Canticum Canticorum 4:6",
+          "text": " Donec aspiret dies, et inclinentur umbr\u00e6,  vadam ad montem myrrh\u00e6, et ad collem thuris. "
+        },
+        {
+          "chapter": 4,
+          "verse": 7,
+          "name": "Canticum Canticorum 4:7",
+          "text": " Tota pulchra es, amica mea,  et macula non est in te. "
+        },
+        {
+          "chapter": 4,
+          "verse": 8,
+          "name": "Canticum Canticorum 4:8",
+          "text": " Veni de Libano, sponsa mea :  veni de Libano, veni, coronaberis :  de capite Amana, de vertice Sanir et Hermon,  de cubilibus leonum, de montibus pardorum. "
+        },
+        {
+          "chapter": 4,
+          "verse": 9,
+          "name": "Canticum Canticorum 4:9",
+          "text": " Vulnerasti cor meum, soror mea, sponsa ;  vulnerasti cor meum in uno oculorum tuorum,  et in uno crine colli tui. "
+        },
+        {
+          "chapter": 4,
+          "verse": 10,
+          "name": "Canticum Canticorum 4:10",
+          "text": " Quam pulchr\u00e6 sunt mamm\u00e6 tu\u00e6, soror mea sponsa !  pulchriora sunt ubera tua vino,  et odor unguentorum tuorum super omnia aromata. "
+        },
+        {
+          "chapter": 4,
+          "verse": 11,
+          "name": "Canticum Canticorum 4:11",
+          "text": " Favus distillans labia tua, sponsa ;  mel et lac sub lingua tua :  et odor vestimentorum tuorum sicut odor thuris. "
+        },
+        {
+          "chapter": 4,
+          "verse": 12,
+          "name": "Canticum Canticorum 4:12",
+          "text": " Hortus conclusus soror mea, sponsa,  hortus conclusus, fons signatus. "
+        },
+        {
+          "chapter": 4,
+          "verse": 13,
+          "name": "Canticum Canticorum 4:13",
+          "text": " Emissiones tu\u00e6 paradisus malorum punicorum,  cum pomorum fructibus, cypri cum nardo. "
+        },
+        {
+          "chapter": 4,
+          "verse": 14,
+          "name": "Canticum Canticorum 4:14",
+          "text": " Nardus et crocus, fistula et cinnamomum,  cum universis lignis Libani ;  myrrha et alo\u00eb, cum omnibus primis unguentis. "
+        },
+        {
+          "chapter": 4,
+          "verse": 15,
+          "name": "Canticum Canticorum 4:15",
+          "text": " Fons hortorum, puteus aquarum viventium,  qu\u00e6 fluunt impetu de Libano.   "
+        },
+        {
+          "chapter": 4,
+          "verse": 16,
+          "name": "Canticum Canticorum 4:16",
+          "text": "   Surge, aquilo, et veni, auster :  perfla hortum meum, et fluant aromata illius.  "
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "name": "Canticum Canticorum 5",
+      "verses": [
+        {
+          "chapter": 5,
+          "verse": 1,
+          "name": "Canticum Canticorum 5:1",
+          "text": "Veniat dilectus meus in hortum suum,  et comedat fructum pomorum suorum.     Veni in hortum meum, soror mea, sponsa ;  messui myrrham meam cum aromatibus meis ;  comedi favum cum melle meo ;  bibi vinum meum cum lacte meo ;  comedite, amici, et bibite,  et inebriamini, carissimi.   "
+        },
+        {
+          "chapter": 5,
+          "verse": 2,
+          "name": "Canticum Canticorum 5:2",
+          "text": "   Ego dormio, et cor meum vigilat.  Vox dilecti mei pulsantis :     Aperi mihi, soror mea, amica mea,  columba mea, immaculata mea,  quia caput meum plenum est rore,  et cincinni mei guttis noctium.   "
+        },
+        {
+          "chapter": 5,
+          "verse": 3,
+          "name": "Canticum Canticorum 5:3",
+          "text": "   Expoliavi me tunica mea : quomodo induar illa ?  lavi pedes meos : quomodo inquinabo illos ? "
+        },
+        {
+          "chapter": 5,
+          "verse": 4,
+          "name": "Canticum Canticorum 5:4",
+          "text": " Dilectus meus misit manum suam per foramen,  et venter meus intremuit ad tactum ejus. "
+        },
+        {
+          "chapter": 5,
+          "verse": 5,
+          "name": "Canticum Canticorum 5:5",
+          "text": " Surrexi ut aperirem dilecto meo ;  manus me\u00e6 stillaverunt myrrham,  et digiti mei pleni myrrha probatissima. "
+        },
+        {
+          "chapter": 5,
+          "verse": 6,
+          "name": "Canticum Canticorum 5:6",
+          "text": " Pessulum ostii mei aperui dilecto meo,  at ille declinaverat, atque transierat.  Anima mea liquefacta est, ut locutus est ;  qu\u00e6sivi, et non inveni illum ;  vocavi, et non respondit mihi. "
+        },
+        {
+          "chapter": 5,
+          "verse": 7,
+          "name": "Canticum Canticorum 5:7",
+          "text": " Invenerunt me custodes qui circumeunt civitatem ;  percusserunt me, et vulneraverunt me.  Tulerunt pallium meum mihi custodes murorum. "
+        },
+        {
+          "chapter": 5,
+          "verse": 8,
+          "name": "Canticum Canticorum 5:8",
+          "text": " Adjuro vos, fili\u00e6 Jerusalem,  si inveneritis dilectum meum,  ut nuntietis ei quia amore langueo.   "
+        },
+        {
+          "chapter": 5,
+          "verse": 9,
+          "name": "Canticum Canticorum 5:9",
+          "text": "   Qualis est dilectus tuus ex dilecto, o pulcherrima mulierum ?  qualis est dilectus tuus ex dilecto, quia sic adjurasti nos ?   "
+        },
+        {
+          "chapter": 5,
+          "verse": 10,
+          "name": "Canticum Canticorum 5:10",
+          "text": "   Dilectus meus candidus et rubicundus ;  electus ex millibus. "
+        },
+        {
+          "chapter": 5,
+          "verse": 11,
+          "name": "Canticum Canticorum 5:11",
+          "text": " Caput ejus aurum optimum ;  com\u00e6 ejus sicut elat\u00e6 palmarum, nigr\u00e6 quasi corvus. "
+        },
+        {
+          "chapter": 5,
+          "verse": 12,
+          "name": "Canticum Canticorum 5:12",
+          "text": " Oculi ejus sicut columb\u00e6 super rivulos aquarum,  qu\u00e6 lacte sunt lot\u00e6, et resident juxta fluenta plenissima. "
+        },
+        {
+          "chapter": 5,
+          "verse": 13,
+          "name": "Canticum Canticorum 5:13",
+          "text": " Gen\u00e6 illius sicut areol\u00e6 aromatum,  consit\u00e6 a pigmentariis.  Labia ejus lilia,  distillantia myrrham primam. "
+        },
+        {
+          "chapter": 5,
+          "verse": 14,
+          "name": "Canticum Canticorum 5:14",
+          "text": " Manus illius tornatiles, aure\u00e6,  plen\u00e6 hyacinthis.  Venter ejus eburneus,  distinctus sapphiris. "
+        },
+        {
+          "chapter": 5,
+          "verse": 15,
+          "name": "Canticum Canticorum 5:15",
+          "text": " Crura illius column\u00e6 marmore\u00e6  qu\u00e6 fundat\u00e6 sunt super bases aureas.  Species ejus ut Libani,  electus ut cedri. "
+        },
+        {
+          "chapter": 5,
+          "verse": 16,
+          "name": "Canticum Canticorum 5:16",
+          "text": " Guttur illius suavissimum,  et totus desiderabilis.  Talis est dilectus meus,  et ipse est amicus meus, fili\u00e6 Jerusalem.   "
+        },
+        {
+          "chapter": 5,
+          "verse": 17,
+          "name": "Canticum Canticorum 5:17",
+          "text": "   Quo abiit dilectus tuus, o pulcherrima mulierum ?  quo declinavit dilectus tuus ?  et qu\u00e6remus eum tecum.  "
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "name": "Canticum Canticorum 6",
+      "verses": [
+        {
+          "chapter": 6,
+          "verse": 1,
+          "name": "Canticum Canticorum 6:1",
+          "text": "Dilectus meus descendit in hortum suum ad areolam aromatum,  ut pascatur in hortis, et lilia colligat. "
+        },
+        {
+          "chapter": 6,
+          "verse": 2,
+          "name": "Canticum Canticorum 6:2",
+          "text": " Ego dilecto meo, et dilectus meus mihi,  qui pascitur inter lilia.   "
+        },
+        {
+          "chapter": 6,
+          "verse": 3,
+          "name": "Canticum Canticorum 6:3",
+          "text": "   Pulchra es, amica mea ;  suavis, et decora sicut Jerusalem ;  terribilis ut castrorum acies ordinata. "
+        },
+        {
+          "chapter": 6,
+          "verse": 4,
+          "name": "Canticum Canticorum 6:4",
+          "text": " Averte oculos tuos a me,  quia ipsi me avolare fecerunt.  Capilli tui sicut grex caprarum  qu\u00e6 apparuerunt de Galaad. "
+        },
+        {
+          "chapter": 6,
+          "verse": 5,
+          "name": "Canticum Canticorum 6:5",
+          "text": " Dentes tui sicut grex ovium  qu\u00e6 ascenderunt de lavacro :  omnes gemellis f\u0153tibus,  et sterilis non est in eis. "
+        },
+        {
+          "chapter": 6,
+          "verse": 6,
+          "name": "Canticum Canticorum 6:6",
+          "text": " Sicut cortex mali punici, sic gen\u00e6 tu\u00e6,  absque occultis tuis. "
+        },
+        {
+          "chapter": 6,
+          "verse": 7,
+          "name": "Canticum Canticorum 6:7",
+          "text": " Sexaginta sunt regin\u00e6, et octoginta concubin\u00e6,  et adolescentularum non est numerus. "
+        },
+        {
+          "chapter": 6,
+          "verse": 8,
+          "name": "Canticum Canticorum 6:8",
+          "text": " Una est columba mea, perfecta mea,  una est matris su\u00e6, electa genetrici su\u00e6.  Viderunt eam fili\u00e6, et beatissimam pr\u00e6dicaverunt ;  regin\u00e6 et concubin\u00e6, et laudaverunt eam. "
+        },
+        {
+          "chapter": 6,
+          "verse": 9,
+          "name": "Canticum Canticorum 6:9",
+          "text": " Qu\u00e6 est ista qu\u00e6 progreditur quasi aurora consurgens,  pulchra ut luna, electa ut sol,  terribilis ut castrorum acies ordinata ?   "
+        },
+        {
+          "chapter": 6,
+          "verse": 10,
+          "name": "Canticum Canticorum 6:10",
+          "text": "   Descendi in hortum nucum,  ut viderem poma convallium,  et inspicerem si floruisset vinea,  et germinassent mala punica. "
+        },
+        {
+          "chapter": 6,
+          "verse": 11,
+          "name": "Canticum Canticorum 6:11",
+          "text": " Nescivi : anima mea conturbavit me,  propter quadrigas Aminadab.   "
+        },
+        {
+          "chapter": 6,
+          "verse": 12,
+          "name": "Canticum Canticorum 6:12",
+          "text": "   Revertere, revertere, Sulamitis !  revertere, revertere ut intueamur te.  "
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "name": "Canticum Canticorum 7",
+      "verses": [
+        {
+          "chapter": 7,
+          "verse": 1,
+          "name": "Canticum Canticorum 7:1",
+          "text": "Quid videbis in Sulamite, nisi choros castrorum ?     Quam pulchri sunt gressus tui in calceamentis, filia principis !  Junctur\u00e6 femorum tuorum sicut monilia  qu\u00e6 fabricata sunt manu artificis. "
+        },
+        {
+          "chapter": 7,
+          "verse": 2,
+          "name": "Canticum Canticorum 7:2",
+          "text": " Umbilicus tuus crater tornatilis,  numquam indigens poculis.  Venter tuus sicut acervus tritici vallatus liliis. "
+        },
+        {
+          "chapter": 7,
+          "verse": 3,
+          "name": "Canticum Canticorum 7:3",
+          "text": " Duo ubera tua sicut duo hinnuli,  gemelli capre\u00e6. "
+        },
+        {
+          "chapter": 7,
+          "verse": 4,
+          "name": "Canticum Canticorum 7:4",
+          "text": " Collum tuum sicut turris eburnea ;  oculi tui sicut piscin\u00e6 in Hesebon  qu\u00e6 sunt in porta fili\u00e6 multitudinis.  Nasus tuus sicut turris Libani,  qu\u00e6 respicit contra Damascum. "
+        },
+        {
+          "chapter": 7,
+          "verse": 5,
+          "name": "Canticum Canticorum 7:5",
+          "text": " Caput tuum ut Carmelus ;  et com\u00e6 capitis tui sicut purpura regis  vincta canalibus.   "
+        },
+        {
+          "chapter": 7,
+          "verse": 6,
+          "name": "Canticum Canticorum 7:6",
+          "text": "   Quam pulchra es, et quam decora,  carissima, in deliciis ! "
+        },
+        {
+          "chapter": 7,
+          "verse": 7,
+          "name": "Canticum Canticorum 7:7",
+          "text": " Statura tua assimilata est palm\u00e6,  et ubera tua botris. "
+        },
+        {
+          "chapter": 7,
+          "verse": 8,
+          "name": "Canticum Canticorum 7:8",
+          "text": " Dixi : Ascendam in palmam,  et apprehendam fructus ejus ;  et erunt ubera tua sicut botri vine\u00e6,  et odor oris tui sicut malorum. "
+        },
+        {
+          "chapter": 7,
+          "verse": 9,
+          "name": "Canticum Canticorum 7:9",
+          "text": " Guttur tuum sicut vinum optimum,  dignum dilecto meo ad potandum,  labiisque et dentibus illius ad ruminandum.   "
+        },
+        {
+          "chapter": 7,
+          "verse": 10,
+          "name": "Canticum Canticorum 7:10",
+          "text": "   Ego dilecto meo,  et ad me conversio ejus. "
+        },
+        {
+          "chapter": 7,
+          "verse": 11,
+          "name": "Canticum Canticorum 7:11",
+          "text": " Veni, dilecte mi, egrediamur in agrum,  commoremur in villis. "
+        },
+        {
+          "chapter": 7,
+          "verse": 12,
+          "name": "Canticum Canticorum 7:12",
+          "text": " Mane surgamus ad vineas :  videamus si floruit vinea,  si flores fructus parturiunt,  si floruerunt mala punica ;  ibi dabo tibi ubera mea. "
+        },
+        {
+          "chapter": 7,
+          "verse": 13,
+          "name": "Canticum Canticorum 7:13",
+          "text": " Mandragor\u00e6 dederunt odorem  in portis nostris omnia poma :  nova et vetera, dilecte mi, servavi tibi.  "
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "name": "Canticum Canticorum 8",
+      "verses": [
+        {
+          "chapter": 8,
+          "verse": 1,
+          "name": "Canticum Canticorum 8:1",
+          "text": "Quis mihi det te fratrem meum,  sugentem ubera matris me\u00e6,  ut inveniam te foris, et deosculer te,  et jam me nemo despiciat ? "
+        },
+        {
+          "chapter": 8,
+          "verse": 2,
+          "name": "Canticum Canticorum 8:2",
+          "text": " Apprehendam te, et ducam in domum matris me\u00e6 :  ibi me docebis,  et dabo tibi poculum ex vino condito,  et mustum malorum granatorum meorum. "
+        },
+        {
+          "chapter": 8,
+          "verse": 3,
+          "name": "Canticum Canticorum 8:3",
+          "text": " L\u00e6va ejus sub capite meo,  et dextera illius amplexabitur me.   "
+        },
+        {
+          "chapter": 8,
+          "verse": 4,
+          "name": "Canticum Canticorum 8:4",
+          "text": "   Adjuro vos, fili\u00e6 Jerusalem,  ne suscitetis, neque evigilare faciatis dilectam,  donec ipsa velit.   "
+        },
+        {
+          "chapter": 8,
+          "verse": 5,
+          "name": "Canticum Canticorum 8:5",
+          "text": "   Qu\u00e6 est ista qu\u00e6 ascendit de deserto, deliciis affluens,  innixa super dilectum suum ?     Sub arbore malo suscitavi te ;  ibi corrupta est mater tua,  ibi violata est genitrix tua.   "
+        },
+        {
+          "chapter": 8,
+          "verse": 6,
+          "name": "Canticum Canticorum 8:6",
+          "text": "   Pone me ut signaculum super cor tuum,  ut signaculum super brachium tuum,  quia fortis est ut mors dilectio,  dura sicut infernus \u00e6mulatio :  lampades ejus lampades ignis atque flammarum. "
+        },
+        {
+          "chapter": 8,
+          "verse": 7,
+          "name": "Canticum Canticorum 8:7",
+          "text": " Aqu\u00e6 mult\u00e6 non potuerunt extinguere caritatem,  nec flumina obruent illam.  Si dederit homo omnem substantiam domus su\u00e6 pro dilectione,  quasi nihil despiciet eam.   "
+        },
+        {
+          "chapter": 8,
+          "verse": 8,
+          "name": "Canticum Canticorum 8:8",
+          "text": "   Soror nostra parva,  et ubera non habet ;  quid faciemus sorori nostr\u00e6  in die quando alloquenda est ? "
+        },
+        {
+          "chapter": 8,
+          "verse": 9,
+          "name": "Canticum Canticorum 8:9",
+          "text": " Si murus est,  \u00e6dificemus super eum propugnacula argentea ;  si ostium est, compingamus illud tabulis cedrinis.   "
+        },
+        {
+          "chapter": 8,
+          "verse": 10,
+          "name": "Canticum Canticorum 8:10",
+          "text": "   Ego murus, et ubera mea sicut turris,  ex quo facta sum coram eo, quasi pacem reperiens.   "
+        },
+        {
+          "chapter": 8,
+          "verse": 11,
+          "name": "Canticum Canticorum 8:11",
+          "text": "   Vinea fuit pacifico in ea qu\u00e6 habet populos :  tradidit eam custodibus ;  vir affert pro fructu ejus mille argenteos.   "
+        },
+        {
+          "chapter": 8,
+          "verse": 12,
+          "name": "Canticum Canticorum 8:12",
+          "text": "   Vinea mea coram me est.  Mille tui pacifici,  et ducenti his qui custodiunt fructus ejus.   "
+        },
+        {
+          "chapter": 8,
+          "verse": 13,
+          "name": "Canticum Canticorum 8:13",
+          "text": "   Qu\u00e6 habitas in hortis, amici auscultant ;  fac me audire vocem tuam.   "
+        },
+        {
+          "chapter": 8,
+          "verse": 14,
+          "name": "Canticum Canticorum 8:14",
+          "text": "   Fuge, dilecte mi, et assimilare capre\u00e6,  hinnuloque cervorum super montes aromatum.    "
+        }
+      ]
+    }
+  ]
+}

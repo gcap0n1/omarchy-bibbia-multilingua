@@ -1,0 +1,4326 @@
+{
+  "translation": "Vulgata Clementina",
+  "abbreviation": "vulgate",
+  "lang": "la",
+  "language": "Latin",
+  "direction": "LTR",
+  "encoding": "UTF-8",
+  "nr": 10,
+  "name": "II Samuelis",
+  "chapters": [
+    {
+      "chapter": 1,
+      "name": "II Samuelis 1",
+      "verses": [
+        {
+          "chapter": 1,
+          "verse": 1,
+          "name": "II Samuelis 1:1",
+          "text": "Factum est autem, postquam mortuus est Saul, ut David reverteretur a c\u00e6de Amalec, et maneret in Siceleg duos dies. "
+        },
+        {
+          "chapter": 1,
+          "verse": 2,
+          "name": "II Samuelis 1:2",
+          "text": "In die autem tertia apparuit homo veniens de castris Saul veste conscissa, et pulvere conspersus caput : et ut venit ad David, cecidit super faciem suam, et adoravit. "
+        },
+        {
+          "chapter": 1,
+          "verse": 3,
+          "name": "II Samuelis 1:3",
+          "text": "Dixitque ad eum David : Unde venis ? Qui ait ad eum : De castris Isra\u00ebl fugi. "
+        },
+        {
+          "chapter": 1,
+          "verse": 4,
+          "name": "II Samuelis 1:4",
+          "text": "Et dixit ad eum David : Quod est verbum quod factum est ? indica mihi. Qui ait : Fugit populus ex pr\u00e6lio, et multi corruentes e populo mortui sunt : sed et Saul et Jonathas filius ejus interierunt. "
+        },
+        {
+          "chapter": 1,
+          "verse": 5,
+          "name": "II Samuelis 1:5",
+          "text": "Dixitque David ad adolescentem qui nuntiabat ei : Unde scis quia mortuus est Saul, et Jonathas filius ejus ? "
+        },
+        {
+          "chapter": 1,
+          "verse": 6,
+          "name": "II Samuelis 1:6",
+          "text": "Et ait adolescens qui nuntiabat ei : Casu veni in montem Gelbo\u00eb, et Saul incumbebat super hastam suam : porro currus et equites appropinquabant ei, "
+        },
+        {
+          "chapter": 1,
+          "verse": 7,
+          "name": "II Samuelis 1:7",
+          "text": "et conversus post tergum suum, vidensque me, vocavit. Cui cum respondissem : Adsum : "
+        },
+        {
+          "chapter": 1,
+          "verse": 8,
+          "name": "II Samuelis 1:8",
+          "text": "dixit mihi : Quisnam es tu ? Et aio ad eum : Amalecites ego sum. "
+        },
+        {
+          "chapter": 1,
+          "verse": 9,
+          "name": "II Samuelis 1:9",
+          "text": "Et locutus est mihi : Sta super me, et interfice me : quoniam tenent me angusti\u00e6, et adhuc tota anima mea in me est. "
+        },
+        {
+          "chapter": 1,
+          "verse": 10,
+          "name": "II Samuelis 1:10",
+          "text": "Stansque super eum, occidi illum : sciebam enim quod vivere non poterat post ruinam : et tuli diadema quod erat in capite ejus, et armillam de brachio illius, et attuli ad te dominum meum huc.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 11,
+          "name": "II Samuelis 1:11",
+          "text": " Apprehendens autem David, vestimenta sua scidit, omnesque viri qui erant cum eo, "
+        },
+        {
+          "chapter": 1,
+          "verse": 12,
+          "name": "II Samuelis 1:12",
+          "text": "et planxerunt, et fleverunt, et jejunaverunt usque ad vesperam super Saul, et super Jonathan filium ejus, et super populum Domini, et super domum Isra\u00ebl, eo quod corruissent gladio. "
+        },
+        {
+          "chapter": 1,
+          "verse": 13,
+          "name": "II Samuelis 1:13",
+          "text": "Dixitque David ad juvenem qui nuntiaverat ei : Unde es tu ? Qui respondit : Filius hominis adven\u00e6 Amalecit\u00e6 ego sum. "
+        },
+        {
+          "chapter": 1,
+          "verse": 14,
+          "name": "II Samuelis 1:14",
+          "text": "Et ait ad eum David : Quare non timuisti mittere manum tuam ut occideres christum Domini ? "
+        },
+        {
+          "chapter": 1,
+          "verse": 15,
+          "name": "II Samuelis 1:15",
+          "text": "Vocansque David unum de pueris suis, ait : Accedens irrue in eum. Qui percussit illum, et mortuus est. "
+        },
+        {
+          "chapter": 1,
+          "verse": 16,
+          "name": "II Samuelis 1:16",
+          "text": "Et ait ad eum David : Sanguis tuus super caput tuum : os enim tuum locutum est adversum te, dicens : Ego interfeci christum Domini.  "
+        },
+        {
+          "chapter": 1,
+          "verse": 17,
+          "name": "II Samuelis 1:17",
+          "text": " Planxit autem David planctum hujuscemodi super Saul, et super Jonathan filium ejus "
+        },
+        {
+          "chapter": 1,
+          "verse": 18,
+          "name": "II Samuelis 1:18",
+          "text": "(et pr\u00e6cepit ut docerent filios Juda arcum, sicut scriptum est in libro justorum), et ait :   Considera, Isra\u00ebl, pro his qui mortui sunt,  super excelsa tua vulnerati. "
+        },
+        {
+          "chapter": 1,
+          "verse": 19,
+          "name": "II Samuelis 1:19",
+          "text": " Inclyti Isra\u00ebl super montes tuos interfecti sunt :  quomodo ceciderunt fortes ? "
+        },
+        {
+          "chapter": 1,
+          "verse": 20,
+          "name": "II Samuelis 1:20",
+          "text": " Nolite annuntiare in Geth,  neque annuntietis in compitis Ascalonis :  ne forte l\u00e6tentur fili\u00e6 Philisthiim ;  ne exultent fili\u00e6 incircumcisorum. "
+        },
+        {
+          "chapter": 1,
+          "verse": 21,
+          "name": "II Samuelis 1:21",
+          "text": " Montes Gelbo\u00eb, nec ros, nec pluvia veniant super vos,  neque sint agri primitiarum :  quia ibi abjectus est clypeus fortium :  clypeus Saul, quasi non esset unctus oleo. "
+        },
+        {
+          "chapter": 1,
+          "verse": 22,
+          "name": "II Samuelis 1:22",
+          "text": " A sanguine interfectorum, ab adipe fortium,  sagitta Jonath\u00e6 numquam rediit retrorsum,  et gladius Saul non est reversus inanis. "
+        },
+        {
+          "chapter": 1,
+          "verse": 23,
+          "name": "II Samuelis 1:23",
+          "text": " Saul et Jonathas amabiles, et decori in vita sua,  in morte quoque non sunt divisi :  aquilis velociores, leonibus fortiores. "
+        },
+        {
+          "chapter": 1,
+          "verse": 24,
+          "name": "II Samuelis 1:24",
+          "text": " Fili\u00e6 Isra\u00ebl, super Saul flete,  qui vestiebat vos coccino in deliciis,  qui pr\u00e6bebat ornamenta aurea cultui vestro. "
+        },
+        {
+          "chapter": 1,
+          "verse": 25,
+          "name": "II Samuelis 1:25",
+          "text": " Quomodo ceciderunt fortes in pr\u00e6lio ?  Jonathas in excelsis tuis occisus est ? "
+        },
+        {
+          "chapter": 1,
+          "verse": 26,
+          "name": "II Samuelis 1:26",
+          "text": " Doleo super te, frater mi Jonatha,  decore nimis, et amabilis super amorem mulierum.  Sicut mater unicum amat filium suum,  ita ego te diligebam. "
+        },
+        {
+          "chapter": 1,
+          "verse": 27,
+          "name": "II Samuelis 1:27",
+          "text": " Quomodo ceciderunt robusti,  et perierunt arma bellica ?  "
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "name": "II Samuelis 2",
+      "verses": [
+        {
+          "chapter": 2,
+          "verse": 1,
+          "name": "II Samuelis 2:1",
+          "text": "Igitur post h\u00e6c consuluit David Dominum, dicens : Num ascendam in unam de civitatibus Juda ? Et ait Dominus ad eum : Ascende. Dixitque David : Quo ascendam ? Et respondit ei : In Hebron. "
+        },
+        {
+          "chapter": 2,
+          "verse": 2,
+          "name": "II Samuelis 2:2",
+          "text": "Ascendit ergo David, et du\u00e6 uxores ejus, Achinoam Jezra\u00eblites, et Abigail uxor Nabal Carmeli : "
+        },
+        {
+          "chapter": 2,
+          "verse": 3,
+          "name": "II Samuelis 2:3",
+          "text": "sed et viros, qui erant cum eo, duxit David singulos cum domo sua : et manserunt in oppidis Hebron. "
+        },
+        {
+          "chapter": 2,
+          "verse": 4,
+          "name": "II Samuelis 2:4",
+          "text": "Veneruntque viri Juda, et unxerunt ibi David ut regnaret super domum Juda. Et nuntiatum est David quod viri Jabes Galaad sepelissent Saul. "
+        },
+        {
+          "chapter": 2,
+          "verse": 5,
+          "name": "II Samuelis 2:5",
+          "text": "Misit ergo David nuntios ad viros Jabes Galaad, dixitque ad eos : Benedicti vos Domino, qui fecistis misericordiam hanc cum domino vestro Saul, et sepelistis eum. "
+        },
+        {
+          "chapter": 2,
+          "verse": 6,
+          "name": "II Samuelis 2:6",
+          "text": "Et nunc retribuet vobis quidem Dominus misericordiam et veritatem : sed et ego reddam gratiam, eo quod fecistis verbum istud. "
+        },
+        {
+          "chapter": 2,
+          "verse": 7,
+          "name": "II Samuelis 2:7",
+          "text": "Confortentur manus vestr\u00e6, et estote filii fortitudinis : licet enim mortuus sit dominus vester Saul, tamen me unxit domus Juda in regem sibi.  "
+        },
+        {
+          "chapter": 2,
+          "verse": 8,
+          "name": "II Samuelis 2:8",
+          "text": " Abner autem filius Ner, princeps exercitus Saul, tulit Isboseth filium Saul, et circumduxit eum per castra, "
+        },
+        {
+          "chapter": 2,
+          "verse": 9,
+          "name": "II Samuelis 2:9",
+          "text": "regemque constituit super Galaad, et super Gessuri, et super Jezra\u00ebl, et super Ephraim, et super Benjamin, et super Isra\u00ebl universum. "
+        },
+        {
+          "chapter": 2,
+          "verse": 10,
+          "name": "II Samuelis 2:10",
+          "text": "Quadraginta annorum erat Isboseth filius Saul cum regnare c\u0153pisset super Isra\u00ebl, et duobus annis regnavit : sola autem domus Juda sequebatur David. "
+        },
+        {
+          "chapter": 2,
+          "verse": 11,
+          "name": "II Samuelis 2:11",
+          "text": "Et fuit numerus dierum quos commoratus est David imperans in Hebron super domum Juda, septem annorum et sex mensium.  "
+        },
+        {
+          "chapter": 2,
+          "verse": 12,
+          "name": "II Samuelis 2:12",
+          "text": " Egressusque est Abner filius Ner, et pueri Isboseth filii Saul, de castris in Gabaon. "
+        },
+        {
+          "chapter": 2,
+          "verse": 13,
+          "name": "II Samuelis 2:13",
+          "text": "Porro Joab filius Sarvi\u00e6, et pueri David, egressi sunt, et occurrerunt eis juxta piscinam Gabaon. Et cum in unum convenissent, e regione sederunt : hi ex una parte piscin\u00e6, et illi ex altera. "
+        },
+        {
+          "chapter": 2,
+          "verse": 14,
+          "name": "II Samuelis 2:14",
+          "text": "Dixitque Abner ad Joab : Surgant pueri, et ludant coram nobis. Et respondit Joab : Surgant. "
+        },
+        {
+          "chapter": 2,
+          "verse": 15,
+          "name": "II Samuelis 2:15",
+          "text": "Surrexerunt ergo, et transierunt numero duodecim de Benjamin, ex parte Isboseth filii Saul, et duodecim de pueris David. "
+        },
+        {
+          "chapter": 2,
+          "verse": 16,
+          "name": "II Samuelis 2:16",
+          "text": "Apprehensoque unusquisque capite comparis sui, defixit gladium in latus contrarii, et ceciderunt simul : vocatumque est nomen loci illius : Ager robustorum, in Gabaon. "
+        },
+        {
+          "chapter": 2,
+          "verse": 17,
+          "name": "II Samuelis 2:17",
+          "text": "Et ortum est bellum durum satis in die illa : fugatusque est Abner et viri Isra\u00ebl a pueris David.  "
+        },
+        {
+          "chapter": 2,
+          "verse": 18,
+          "name": "II Samuelis 2:18",
+          "text": " Erant autem ibi tres filii Sarvi\u00e6, Joab, et Abisai, et Asa\u00ebl : porro Asa\u00ebl cursor velocissimus fuit, quasi unus de capreis qu\u00e6 morantur in silvis. "
+        },
+        {
+          "chapter": 2,
+          "verse": 19,
+          "name": "II Samuelis 2:19",
+          "text": "Persequebatur autem Asa\u00ebl Abner, et non declinavit ad dextram neque ad sinistram omittens persequi Abner. "
+        },
+        {
+          "chapter": 2,
+          "verse": 20,
+          "name": "II Samuelis 2:20",
+          "text": "Respexit itaque Abner post tergum suum, et ait : Tune es Asa\u00ebl ? Qui respondit : Ego sum. "
+        },
+        {
+          "chapter": 2,
+          "verse": 21,
+          "name": "II Samuelis 2:21",
+          "text": "Dixitque ei Abner : Vade ad dexteram, sive ad sinistram, et apprehende unum de adolescentibus, et tolle tibi spolia ejus. Noluit autem Asa\u00ebl omittere quin urgeret eum. "
+        },
+        {
+          "chapter": 2,
+          "verse": 22,
+          "name": "II Samuelis 2:22",
+          "text": "Rursumque locutus est Abner ad Asa\u00ebl : Recede, noli me sequi, ne compellar confodere te in terram, et levare non potero faciem meam ad Joab fratrem tuum. "
+        },
+        {
+          "chapter": 2,
+          "verse": 23,
+          "name": "II Samuelis 2:23",
+          "text": "Qui audire contempsit, et noluit declinare : percussit ergo eum Abner aversa hasta in inguine, et transfodit, et mortuus est in eodem loco : omnesque qui transibant per locum illum, in quo ceciderat Asa\u00ebl et mortuus erat, subsistebant. "
+        },
+        {
+          "chapter": 2,
+          "verse": 24,
+          "name": "II Samuelis 2:24",
+          "text": "Persequentibus autem Joab et Abisai fugientem Abner, sol occubuit : et venerunt usque ad collem aqu\u00e6ductus, qui est ex adverso vallis itineris deserti in Gabaon. "
+        },
+        {
+          "chapter": 2,
+          "verse": 25,
+          "name": "II Samuelis 2:25",
+          "text": "Congregatique sunt filii Benjamin ad Abner : et conglobati in unum cuneum, steterunt in summitate tumuli unius. "
+        },
+        {
+          "chapter": 2,
+          "verse": 26,
+          "name": "II Samuelis 2:26",
+          "text": "Et exclamavit Abner ad Joab, et ait : Num usque ad internecionem tuus mucro des\u00e6viet ? an ignoras quod periculosa sit desperatio ? usquequo non dicis populo ut omittat persequi fratres suos ? "
+        },
+        {
+          "chapter": 2,
+          "verse": 27,
+          "name": "II Samuelis 2:27",
+          "text": "Et ait Joab : Vivit Dominus, si locutus fuisses, mane recessisset populus persequens fratrem suum. "
+        },
+        {
+          "chapter": 2,
+          "verse": 28,
+          "name": "II Samuelis 2:28",
+          "text": "Insonuit ergo Joab buccina, et stetit omnis exercitus, nec persecuti sunt ultra Isra\u00ebl, neque iniere certamen. "
+        },
+        {
+          "chapter": 2,
+          "verse": 29,
+          "name": "II Samuelis 2:29",
+          "text": "Abner autem et viri ejus abierunt per campestria, tota nocte illa : et transierunt Jordanem, et lustrata omni Beth-horon, venerunt ad castra. "
+        },
+        {
+          "chapter": 2,
+          "verse": 30,
+          "name": "II Samuelis 2:30",
+          "text": "Porro Joab reversus, omisso Abner, congregavit omnem populum : et defuerunt de pueris David decem et novem viri, excepto Asa\u00eble. "
+        },
+        {
+          "chapter": 2,
+          "verse": 31,
+          "name": "II Samuelis 2:31",
+          "text": "Servi autem David percusserunt de Benjamin, et de viris qui erant cum Abner, trecentos sexaginta, qui et mortui sunt. "
+        },
+        {
+          "chapter": 2,
+          "verse": 32,
+          "name": "II Samuelis 2:32",
+          "text": "Tuleruntque Asa\u00ebl, et sepelierunt eum in sepulchro patris sui in Bethlehem : et ambulaverunt tota nocte Joab et viri qui erant cum eo, et in ipso crepusculo pervenerunt in Hebron.   "
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "name": "II Samuelis 3",
+      "verses": [
+        {
+          "chapter": 3,
+          "verse": 1,
+          "name": "II Samuelis 3:1",
+          "text": "Facta est ergo longa concertatio inter domum Saul et inter domum David : David proficiscens, et semper seipso robustior, domus autem Saul decrescens quotidie. "
+        },
+        {
+          "chapter": 3,
+          "verse": 2,
+          "name": "II Samuelis 3:2",
+          "text": "Natique sunt filii David in Hebron : fuitque primogenitus ejus Amnon, de Achinoam Jezra\u00eblitide. "
+        },
+        {
+          "chapter": 3,
+          "verse": 3,
+          "name": "II Samuelis 3:3",
+          "text": "Et post eum Cheleab, de Abigail uxore Nabal Carmeli : porro tertius Absalom, filius Maacha fili\u00e6 Tholmai regis Gessur. "
+        },
+        {
+          "chapter": 3,
+          "verse": 4,
+          "name": "II Samuelis 3:4",
+          "text": "Quartus autem Adonias, filius Haggith : et quintus Saphathia, filius Abital. "
+        },
+        {
+          "chapter": 3,
+          "verse": 5,
+          "name": "II Samuelis 3:5",
+          "text": "Sextus quoque Jethraam, de Egla uxore David : hi nati sunt David in Hebron. "
+        },
+        {
+          "chapter": 3,
+          "verse": 6,
+          "name": "II Samuelis 3:6",
+          "text": "Cum ergo esset pr\u00e6lium inter domum Saul et domum David, Abner filius Ner regebat domum Saul.  "
+        },
+        {
+          "chapter": 3,
+          "verse": 7,
+          "name": "II Samuelis 3:7",
+          "text": " Fuerat autem Sauli concubina nomine Respha, filia Aja. Dixitque Isboseth ad Abner : "
+        },
+        {
+          "chapter": 3,
+          "verse": 8,
+          "name": "II Samuelis 3:8",
+          "text": "Quare ingressus es ad concubinam patris mei ? Qui iratus nimis propter verba Isboseth, ait : Numquid caput canis ego sum adversum Judam hodie, qui fecerim misericordiam super domum Saul patris tui, et super fratres et proximos ejus, et non tradidi te in manus David, et tu requisisti in me quod argueres pro muliere hodie ? "
+        },
+        {
+          "chapter": 3,
+          "verse": 9,
+          "name": "II Samuelis 3:9",
+          "text": "H\u00e6c faciat Deus Abner, et h\u00e6c addat ei, nisi quomodo juravit Dominus David, sic faciam cum eo, "
+        },
+        {
+          "chapter": 3,
+          "verse": 10,
+          "name": "II Samuelis 3:10",
+          "text": "ut transferatur regnum de domo Saul, et elevetur thronus David super Isra\u00ebl et super Judam, a Dan usque Bersabee. "
+        },
+        {
+          "chapter": 3,
+          "verse": 11,
+          "name": "II Samuelis 3:11",
+          "text": "Et non potuit respondere ei quidquam, quia metuebat illum. "
+        },
+        {
+          "chapter": 3,
+          "verse": 12,
+          "name": "II Samuelis 3:12",
+          "text": "Misit ergo Abner nuntios ad David pro se dicentes : Cujus est terra ? et ut loquerentur : Fac mecum amicitias, et erit manus mea tecum, et reducam ad te universum Isra\u00ebl. "
+        },
+        {
+          "chapter": 3,
+          "verse": 13,
+          "name": "II Samuelis 3:13",
+          "text": "Qui ait : Optime : ego faciam tecum amicitias : sed unam rem peto a te, dicens : Non videbis faciem meam antequam adduxeris Michol filiam Saul : et sic venies, et videbis me. "
+        },
+        {
+          "chapter": 3,
+          "verse": 14,
+          "name": "II Samuelis 3:14",
+          "text": "Misit autem David nuntios ad Isboseth filium Saul, dicens : Redde uxorem meam Michol, quam despondi mihi centum pr\u00e6putiis Philisthiim. "
+        },
+        {
+          "chapter": 3,
+          "verse": 15,
+          "name": "II Samuelis 3:15",
+          "text": "Misit ergo Isboseth, et tulit eam a viro suo Phaltiel filio Lais. "
+        },
+        {
+          "chapter": 3,
+          "verse": 16,
+          "name": "II Samuelis 3:16",
+          "text": "Sequebaturque eam vir suus, plorans usque Bahurim : et dixit ad eum Abner : Vade, et revertere. Qui reversus est. "
+        },
+        {
+          "chapter": 3,
+          "verse": 17,
+          "name": "II Samuelis 3:17",
+          "text": "Sermonem quoque intulit Abner ad seniores Isra\u00ebl, dicens : Tam heri quam nudiustertius qu\u00e6rebatis David ut regnaret super vos. "
+        },
+        {
+          "chapter": 3,
+          "verse": 18,
+          "name": "II Samuelis 3:18",
+          "text": "Nunc ergo facite : quoniam Dominus locutus est ad David, dicens : In manu servi mei David salvabo populum meum Isra\u00ebl de manu Philisthiim, et omnium inimicorum ejus. "
+        },
+        {
+          "chapter": 3,
+          "verse": 19,
+          "name": "II Samuelis 3:19",
+          "text": "Locutus est autem Abner etiam ad Benjamin. Et abiit ut loqueretur ad David in Hebron omnia qu\u00e6 placuerant Isra\u00ebli et universo Benjamin. "
+        },
+        {
+          "chapter": 3,
+          "verse": 20,
+          "name": "II Samuelis 3:20",
+          "text": "Venitque ad David in Hebron cum viginti viris : et fecit David Abner, et viris ejus qui venerant cum eo, convivium. "
+        },
+        {
+          "chapter": 3,
+          "verse": 21,
+          "name": "II Samuelis 3:21",
+          "text": "Et dixit Abner ad David : Surgam, ut congregem ad te dominum meum regem omnem Isra\u00ebl, et ineam tecum f\u0153dus, et imperes omnibus, sicut desiderat anima tua. Cum ergo deduxisset David Abner, et ille isset in pace, "
+        },
+        {
+          "chapter": 3,
+          "verse": 22,
+          "name": "II Samuelis 3:22",
+          "text": "statim pueri David et Joab venerunt, c\u00e6sis latronibus, cum pr\u00e6da magna nimis : Abner autem non erat cum David in Hebron, quia jam dimiserat eum, et profectus fuerat in pace. "
+        },
+        {
+          "chapter": 3,
+          "verse": 23,
+          "name": "II Samuelis 3:23",
+          "text": "Et Joab, et omnis exercitus qui erat cum eo, postea venerunt : nuntiatum est itaque Joab a narrantibus : Venit Abner filius Ner ad regem, et dimisit eum, et abiit in pace.  "
+        },
+        {
+          "chapter": 3,
+          "verse": 24,
+          "name": "II Samuelis 3:24",
+          "text": " Et ingressus est Joab ad regem, et ait : Quid fecisti ? Ecce venit Abner ad te : quare dimisisti eum, et abiit et recessit ? "
+        },
+        {
+          "chapter": 3,
+          "verse": 25,
+          "name": "II Samuelis 3:25",
+          "text": "ignoras Abner filium Ner, quoniam ad hoc venit ad te ut deciperet te, et sciret exitum tuum et introitum tuum, et nosset omnia qu\u00e6 agis ? "
+        },
+        {
+          "chapter": 3,
+          "verse": 26,
+          "name": "II Samuelis 3:26",
+          "text": "Egressus itaque Joab a David, misit nuntios post Abner, et reduxit eum a cisterna Sira, ignorante David. "
+        },
+        {
+          "chapter": 3,
+          "verse": 27,
+          "name": "II Samuelis 3:27",
+          "text": "Cumque rediisset Abner in Hebron, seorsum adduxit eum Joab ad medium port\u00e6 ut loqueretur ei, in dolo : et percussit illum ibi in inguine, et mortuus est in ultionem sanguinis Asa\u00ebl fratris ejus. "
+        },
+        {
+          "chapter": 3,
+          "verse": 28,
+          "name": "II Samuelis 3:28",
+          "text": "Quod cum audisset David rem jam gestam, ait : Mundus ego sum, et regnum meum apud Dominum usque in sempiternum, a sanguine Abner filii Ner : "
+        },
+        {
+          "chapter": 3,
+          "verse": 29,
+          "name": "II Samuelis 3:29",
+          "text": "et veniat super caput Joab, et super omnem domum patris ejus : nec deficiat de domo Joab fluxum seminis sustinens, et leprosus, et tenens fusum, et cadens gladio, et indigens pane. "
+        },
+        {
+          "chapter": 3,
+          "verse": 30,
+          "name": "II Samuelis 3:30",
+          "text": "Igitur Joab et Abisai frater ejus interfecerunt Abner, eo quod occidisset Asa\u00ebl fratrem eorum in Gabaon in pr\u00e6lio.  "
+        },
+        {
+          "chapter": 3,
+          "verse": 31,
+          "name": "II Samuelis 3:31",
+          "text": " Dixit autem David ad Joab, et ad omnem populum qui erat cum eo : Scindite vestimenta vestra, et accingimini saccis, et plangite ante exequias Abner. Porro rex David sequebatur feretrum. "
+        },
+        {
+          "chapter": 3,
+          "verse": 32,
+          "name": "II Samuelis 3:32",
+          "text": "Cumque sepelissent Abner in Hebron, levavit rex David vocem suam, et flevit super tumulum Abner : flevit autem et omnis populus. "
+        },
+        {
+          "chapter": 3,
+          "verse": 33,
+          "name": "II Samuelis 3:33",
+          "text": "Plangensque rex, et lugens Abner, ait :   Nequaquam ut mori solent ignavi, mortuus est Abner. "
+        },
+        {
+          "chapter": 3,
+          "verse": 34,
+          "name": "II Samuelis 3:34",
+          "text": " Manus tu\u00e6 ligat\u00e6 non sunt,  et pedes tui non sunt compedibus aggravati :  sed sicut solent cadere coram filiis iniquitatis, sic corruisti. Congeminansque omnis populus flevit super eum. "
+        },
+        {
+          "chapter": 3,
+          "verse": 35,
+          "name": "II Samuelis 3:35",
+          "text": "Cumque venisset universa multitudo cibum capere cum David, clara adhuc die juravit David, dicens : H\u00e6c faciat mihi Deus, et h\u00e6c addat, si ante occasum solis gustavero panem vel aliud quidquam. "
+        },
+        {
+          "chapter": 3,
+          "verse": 36,
+          "name": "II Samuelis 3:36",
+          "text": "Omnisque populus audivit, et placuerunt eis cuncta qu\u00e6 fecit rex in conspectu totius populi. "
+        },
+        {
+          "chapter": 3,
+          "verse": 37,
+          "name": "II Samuelis 3:37",
+          "text": "Et cognovit omne vulgus et universus Isra\u00ebl in die illa, quoniam non actum fuisset a rege ut occideretur Abner filius Ner. "
+        },
+        {
+          "chapter": 3,
+          "verse": 38,
+          "name": "II Samuelis 3:38",
+          "text": "Dixit quoque rex ad servos suos : Num ignoratis quoniam princeps et maximus cecidit hodie in Isra\u00ebl ? "
+        },
+        {
+          "chapter": 3,
+          "verse": 39,
+          "name": "II Samuelis 3:39",
+          "text": "Ego autem adhuc delicatus, et unctus rex : porro viri isti filii Sarvi\u00e6 duri sunt mihi : retribuat Dominus facienti malum juxta malitiam suam.  "
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "name": "II Samuelis 4",
+      "verses": [
+        {
+          "chapter": 4,
+          "verse": 1,
+          "name": "II Samuelis 4:1",
+          "text": "Audivit autem Isboseth filius Saul quod cecidisset Abner in Hebron : et dissolut\u00e6 sunt manus ejus, omnisque Isra\u00ebl perturbatus est. "
+        },
+        {
+          "chapter": 4,
+          "verse": 2,
+          "name": "II Samuelis 4:2",
+          "text": "Duo autem viri principes latronum erant filio Saul, nomen uni Baana, et nomen alteri Rechab, filii Remmon Berothit\u00e6 de filiis Benjamin : siquidem et Beroth reputata est in Benjamin. "
+        },
+        {
+          "chapter": 4,
+          "verse": 3,
+          "name": "II Samuelis 4:3",
+          "text": "Et fugerunt Berothit\u00e6 in Gethaim, fueruntque ibi adven\u00e6 usque ad tempus illud. "
+        },
+        {
+          "chapter": 4,
+          "verse": 4,
+          "name": "II Samuelis 4:4",
+          "text": "Erat autem Jonath\u00e6 filio Saul filius debilis pedibus : quinquennis enim fuit, quando venit nuntius de Saul et Jonatha ex Jezrahel. Tollens itaque eum nutrix sua, fugit : cumque festinaret ut fugeret, cecidit, et claudus effectus est : habuitque vocabulum Miphiboseth. "
+        },
+        {
+          "chapter": 4,
+          "verse": 5,
+          "name": "II Samuelis 4:5",
+          "text": "Venientes igitur filii Remmon Berothit\u00e6, Rechab et Baana, ingressi sunt fervente die domum Isboseth : qui dormiebat super stratum suum meridie. Et ostiaria domus purgans triticum, obdormivit. "
+        },
+        {
+          "chapter": 4,
+          "verse": 6,
+          "name": "II Samuelis 4:6",
+          "text": "Ingressi sunt autem domum latenter assumentes spicas tritici, et percusserunt eum in inguine Rechab, et Baana frater ejus, et fugerunt. "
+        },
+        {
+          "chapter": 4,
+          "verse": 7,
+          "name": "II Samuelis 4:7",
+          "text": "Cum autem ingressi fuissent domum, ille dormiebat super lectum suum in conclavi, et percutientes interfecerunt eum : sublatoque capite ejus, abierunt per viam deserti tota nocte, "
+        },
+        {
+          "chapter": 4,
+          "verse": 8,
+          "name": "II Samuelis 4:8",
+          "text": "et attulerunt caput Isboseth ad David in Hebron : dixeruntque ad regem : Ecce caput Isboseth filii Saul inimici tui, qui qu\u00e6rebat animam tuam : et dedit Dominus domino meo regi ultionem hodie de Saul, et de semine ejus.  "
+        },
+        {
+          "chapter": 4,
+          "verse": 9,
+          "name": "II Samuelis 4:9",
+          "text": " Respondens autem David Rechab, et Baana fratri ejus, filiis Remmon Berothit\u00e6, dixit ad eos : Vivit Dominus, qui eruit animam meam de omni angustia, "
+        },
+        {
+          "chapter": 4,
+          "verse": 10,
+          "name": "II Samuelis 4:10",
+          "text": "quoniam eum qui annuntiaverat mihi, et dixerat : Mortuus est Saul : qui putabat se prospera nuntiare, tenui, et occidi eum in Siceleg, cui oportebat mercedem dare pro nuntio. "
+        },
+        {
+          "chapter": 4,
+          "verse": 11,
+          "name": "II Samuelis 4:11",
+          "text": "Quanto magis nunc cum homines impii interfecerunt virum innoxium in domo sua, super lectum suum, non qu\u00e6ram sanguinem ejus de manu vestra, et auferam vos de terra ? "
+        },
+        {
+          "chapter": 4,
+          "verse": 12,
+          "name": "II Samuelis 4:12",
+          "text": "Pr\u00e6cepit itaque David pueris suis, et interfecerunt eos : pr\u00e6cidentesque manus et pedes eorum, suspenderunt eos super piscinam in Hebron : caput autem Isboseth tulerunt, et sepelierunt in sepulchro Abner in Hebron.   "
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "name": "II Samuelis 5",
+      "verses": [
+        {
+          "chapter": 5,
+          "verse": 1,
+          "name": "II Samuelis 5:1",
+          "text": "Et venerunt univers\u00e6 tribus Isra\u00ebl ad David in Hebron, dicentes : Ecce nos os tuum et caro tua sumus. "
+        },
+        {
+          "chapter": 5,
+          "verse": 2,
+          "name": "II Samuelis 5:2",
+          "text": "Sed et heri et nudiustertius cum esset Saul rex super nos, tu eras educens et reducens Isra\u00ebl : dixit autem Dominus ad te : Tu pasces populum meum Isra\u00ebl, et tu eris dux super Isra\u00ebl. "
+        },
+        {
+          "chapter": 5,
+          "verse": 3,
+          "name": "II Samuelis 5:3",
+          "text": "Venerunt quoque et seniores Isra\u00ebl ad regem in Hebron, et percussit cum eis rex David f\u0153dus in Hebron coram Domino : unxeruntque David in regem super Isra\u00ebl. "
+        },
+        {
+          "chapter": 5,
+          "verse": 4,
+          "name": "II Samuelis 5:4",
+          "text": "Filius triginta annorum erat David cum regnare c\u0153pisset, et quadraginta annis regnavit. "
+        },
+        {
+          "chapter": 5,
+          "verse": 5,
+          "name": "II Samuelis 5:5",
+          "text": "In Hebron regnavit super Judam septem annis et sex mensibus : in Jerusalem autem regnavit triginta tribus annis super omnem Isra\u00ebl et Judam.  "
+        },
+        {
+          "chapter": 5,
+          "verse": 6,
+          "name": "II Samuelis 5:6",
+          "text": " Et abiit rex, et omnes viri qui erant cum eo, in Jerusalem, ad Jebus\u00e6um habitatorem terr\u00e6 : dictumque est David ab eis : Non ingredieris huc, nisi abstuleris c\u00e6cos et claudos dicentes : Non ingredietur David huc. "
+        },
+        {
+          "chapter": 5,
+          "verse": 7,
+          "name": "II Samuelis 5:7",
+          "text": "Cepit autem David arcem Sion : h\u00e6c est civitas David. "
+        },
+        {
+          "chapter": 5,
+          "verse": 8,
+          "name": "II Samuelis 5:8",
+          "text": "Proposuerat enim David in die illa pr\u00e6mium, qui percussisset Jebus\u00e6um, et tetigisset domatum fistulas, et abstulisset c\u00e6cos et claudos odientes animam David. Idcirco dicitur in proverbio : C\u00e6cus et claudus non intrabunt in templum. "
+        },
+        {
+          "chapter": 5,
+          "verse": 9,
+          "name": "II Samuelis 5:9",
+          "text": "Habitavit autem David in arce, et vocavit eam civitatem David : et \u00e6dificavit per gyrum a Mello et intrinsecus. "
+        },
+        {
+          "chapter": 5,
+          "verse": 10,
+          "name": "II Samuelis 5:10",
+          "text": "Et ingrediebatur proficiens atque succrescens, et Dominus Deus exercituum erat cum eo. "
+        },
+        {
+          "chapter": 5,
+          "verse": 11,
+          "name": "II Samuelis 5:11",
+          "text": "Misit quoque Hiram rex Tyri nuntios ad David, et ligna cedrina, et artifices lignorum, artificesque lapidum ad parietes : et \u00e6dificaverunt domum David. "
+        },
+        {
+          "chapter": 5,
+          "verse": 12,
+          "name": "II Samuelis 5:12",
+          "text": "Et cognovit David quoniam confirmasset eum Dominus regem super Isra\u00ebl, et quoniam exaltasset regnum ejus super populum suum Isra\u00ebl. "
+        },
+        {
+          "chapter": 5,
+          "verse": 13,
+          "name": "II Samuelis 5:13",
+          "text": "Accepit ergo David adhuc concubinas et uxores de Jerusalem, postquam venerat de Hebron : natique sunt David et alii filii et fili\u00e6 : "
+        },
+        {
+          "chapter": 5,
+          "verse": 14,
+          "name": "II Samuelis 5:14",
+          "text": "et h\u00e6c nomina eorum, qui nati sunt ei in Jerusalem : Samua, et Sobab, et Nathan, et Salomon, "
+        },
+        {
+          "chapter": 5,
+          "verse": 15,
+          "name": "II Samuelis 5:15",
+          "text": "et Jebahar, et Elisua, et Nepheg, "
+        },
+        {
+          "chapter": 5,
+          "verse": 16,
+          "name": "II Samuelis 5:16",
+          "text": "et Japhia, et Elisama, et Elioda, et Eliphaleth.  "
+        },
+        {
+          "chapter": 5,
+          "verse": 17,
+          "name": "II Samuelis 5:17",
+          "text": " Audierunt ergo Philisthiim quod unxissent David in regem super Isra\u00ebl, et ascenderunt universi ut qu\u00e6rerent David : quod cum audisset David, descendit in pr\u00e6sidium. "
+        },
+        {
+          "chapter": 5,
+          "verse": 18,
+          "name": "II Samuelis 5:18",
+          "text": "Philisthiim autem venientes diffusi sunt in valle Raphaim. "
+        },
+        {
+          "chapter": 5,
+          "verse": 19,
+          "name": "II Samuelis 5:19",
+          "text": "Et consuluit David Dominum, dicens : Si ascendam ad Philisthiim ? et si dabis eos in manu mea ? Et dixit Dominus ad David : Ascende, quia tradens dabo Philisthiim in manu tua. "
+        },
+        {
+          "chapter": 5,
+          "verse": 20,
+          "name": "II Samuelis 5:20",
+          "text": "Venit ergo David in Baal Pharasim : et percussit eos ibi, et dixit : Divisit Dominus inimicos meos coram me, sicut dividuntur aqu\u00e6. Propterea vocatum est nomen loci illius, Baal Pharasim. "
+        },
+        {
+          "chapter": 5,
+          "verse": 21,
+          "name": "II Samuelis 5:21",
+          "text": "Et reliquerunt ibi sculptilia sua, qu\u00e6 tulit David et viri ejus. "
+        },
+        {
+          "chapter": 5,
+          "verse": 22,
+          "name": "II Samuelis 5:22",
+          "text": "Et addiderunt adhuc Philisthiim ut ascenderent, et diffusi sunt in valle Raphaim. "
+        },
+        {
+          "chapter": 5,
+          "verse": 23,
+          "name": "II Samuelis 5:23",
+          "text": "Consuluit autem David Dominum : Si ascendam contra Philisth\u00e6os, et tradas eos in manus meas ? Qui respondit : Non ascendas contra eos, sed gyra post tergum eorum, et venies ad eos ex adverso pyrorum. "
+        },
+        {
+          "chapter": 5,
+          "verse": 24,
+          "name": "II Samuelis 5:24",
+          "text": "Et cum audieris sonitum gradientis in cacumine pyrorum, tunc inibis pr\u00e6lium : quia tunc egredietur Dominus ante faciem tuam, ut percutiat castra Philisthiim. "
+        },
+        {
+          "chapter": 5,
+          "verse": 25,
+          "name": "II Samuelis 5:25",
+          "text": "Fecit itaque David sicut pr\u00e6ceperat ei Dominus, et percussit Philisthiim de Gabaa usque dum venias Gezer.   "
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "name": "II Samuelis 6",
+      "verses": [
+        {
+          "chapter": 6,
+          "verse": 1,
+          "name": "II Samuelis 6:1",
+          "text": "Congregavit autem rursum David omnes electos ex Isra\u00ebl, triginta millia. "
+        },
+        {
+          "chapter": 6,
+          "verse": 2,
+          "name": "II Samuelis 6:2",
+          "text": "Surrexitque David, et abiit, et universus populus qui erat cum eo de viris Juda, ut adducerent arcam Dei, super quam invocatum est nomen Domini exercituum, sedentis in cherubim super eam. "
+        },
+        {
+          "chapter": 6,
+          "verse": 3,
+          "name": "II Samuelis 6:3",
+          "text": "Et imposuerunt arcam Dei super plaustrum novum : tuleruntque eam de domo Abinadab, qui erat in Gabaa : Oza autem et Ahio, filii Abinadab, minabant plaustrum novum. "
+        },
+        {
+          "chapter": 6,
+          "verse": 4,
+          "name": "II Samuelis 6:4",
+          "text": "Cumque tulissent eam de domo Abinadab, qui erat in Gabaa, custodiens arcam Dei Ahio pr\u00e6cedebat arcam. "
+        },
+        {
+          "chapter": 6,
+          "verse": 5,
+          "name": "II Samuelis 6:5",
+          "text": "David autem et omnis Isra\u00ebl ludebant coram Domino in omnibus lignis fabrefactis, et citharis et lyris et tympanis et sistris et cymbalis. "
+        },
+        {
+          "chapter": 6,
+          "verse": 6,
+          "name": "II Samuelis 6:6",
+          "text": "Postquam autem venerunt ad aream Nachon, extendit Oza manum ad arcam Dei, et tenuit eam : quoniam calcitrabant boves, et declinaverunt eam. "
+        },
+        {
+          "chapter": 6,
+          "verse": 7,
+          "name": "II Samuelis 6:7",
+          "text": "Iratusque est indignatione Dominus contra Ozam, et percussit eum super temeritate : qui mortuus est ibi juxta arcam Dei. "
+        },
+        {
+          "chapter": 6,
+          "verse": 8,
+          "name": "II Samuelis 6:8",
+          "text": "Contristatus est autem David, eo quod percussisset Dominus Ozam, et vocatum est nomen loci illius : Percussio Oz\u00e6, usque in diem hanc. "
+        },
+        {
+          "chapter": 6,
+          "verse": 9,
+          "name": "II Samuelis 6:9",
+          "text": "Et extimuit David Dominum in die illa, dicens : Quomodo ingredietur ad me arca Domini ? "
+        },
+        {
+          "chapter": 6,
+          "verse": 10,
+          "name": "II Samuelis 6:10",
+          "text": "Et noluit divertere ad se arcam Domini in civitatem David : sed divertit eam in domum Obededom Geth\u00e6i. "
+        },
+        {
+          "chapter": 6,
+          "verse": 11,
+          "name": "II Samuelis 6:11",
+          "text": "Et habitavit arca Domini in domo Obededom Geth\u00e6i tribus mensibus : et benedixit Dominus Obededom, et omnem domum ejus.  "
+        },
+        {
+          "chapter": 6,
+          "verse": 12,
+          "name": "II Samuelis 6:12",
+          "text": " Nuntiatumque est regi David quod benedixisset Dominus Obededom, et omnia ejus, propter arcam Dei. Abiit ergo David, et adduxit arcam Dei de domo Obededom in civitatem David cum gaudio : et erant cum David septem chori, et victima vituli. "
+        },
+        {
+          "chapter": 6,
+          "verse": 13,
+          "name": "II Samuelis 6:13",
+          "text": "Cumque transcendissent qui portabant arcam Domini sex passus, immolabat bovem et arietem, "
+        },
+        {
+          "chapter": 6,
+          "verse": 14,
+          "name": "II Samuelis 6:14",
+          "text": "et David saltabat totis viribus ante Dominum : porro David erat accinctus ephod lineo. "
+        },
+        {
+          "chapter": 6,
+          "verse": 15,
+          "name": "II Samuelis 6:15",
+          "text": "Et David et omnis domus Isra\u00ebl ducebant arcam testamenti Domini in jubilo, et in clangore buccin\u00e6. "
+        },
+        {
+          "chapter": 6,
+          "verse": 16,
+          "name": "II Samuelis 6:16",
+          "text": "Cumque intrasset arca Domini in civitatem David, Michol filia Saul, prospiciens per fenestram, vidit regem David subsilientem atque saltantem coram Domino : et despexit eum in corde suo. "
+        },
+        {
+          "chapter": 6,
+          "verse": 17,
+          "name": "II Samuelis 6:17",
+          "text": "Et introduxerunt arcam Domini, et imposuerunt eam in loco suo in medio tabernaculi, quod tetenderat ei David : et obtulit David holocausta et pacifica coram Domino. "
+        },
+        {
+          "chapter": 6,
+          "verse": 18,
+          "name": "II Samuelis 6:18",
+          "text": "Cumque complesset offerens holocausta et pacifica, benedixit populo in nomine Domini exercituum. "
+        },
+        {
+          "chapter": 6,
+          "verse": 19,
+          "name": "II Samuelis 6:19",
+          "text": "Et partitus est univers\u00e6 multitudini Isra\u00ebl tam viro quam mulieri singulis collyridam panis unam, et assaturam bubul\u00e6 carnis unam, et similam frixam oleo : et abiit omnis populus, unusquisque in domum suam.  "
+        },
+        {
+          "chapter": 6,
+          "verse": 20,
+          "name": "II Samuelis 6:20",
+          "text": " Reversusque est David ut benediceret domui su\u00e6 : et egressa Michol filia Saul in occursum David, ait : Quam gloriosus fuit hodie rex Isra\u00ebl discooperiens se ante ancillas servorum suorum, et nudatus est, quasi si nudetur unus de scurris. "
+        },
+        {
+          "chapter": 6,
+          "verse": 21,
+          "name": "II Samuelis 6:21",
+          "text": "Dixitque David ad Michol : Ante Dominum, qui elegit me potius quam patrem tuum et quam omnem domum ejus, et pr\u00e6cepit mihi ut essem dux super populum Domini in Isra\u00ebl, "
+        },
+        {
+          "chapter": 6,
+          "verse": 22,
+          "name": "II Samuelis 6:22",
+          "text": "et ludam, et vilior fiam plus quam factus sum : et ero humilis in oculis meis, et cum ancillis de quibus locuta es, gloriosior apparebo. "
+        },
+        {
+          "chapter": 6,
+          "verse": 23,
+          "name": "II Samuelis 6:23",
+          "text": "Igitur Michol fili\u00e6 Saul non est natus filius usque in diem mortis su\u00e6.   "
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "name": "II Samuelis 7",
+      "verses": [
+        {
+          "chapter": 7,
+          "verse": 1,
+          "name": "II Samuelis 7:1",
+          "text": "Factum est autem cum sedisset rex in domo sua, et Dominus dedisset ei requiem undique ab universis inimicis suis, "
+        },
+        {
+          "chapter": 7,
+          "verse": 2,
+          "name": "II Samuelis 7:2",
+          "text": "dixit ad Nathan prophetam : Videsne quod ego habitem in domo cedrina, et arca Dei posita sit in medio pellium ? "
+        },
+        {
+          "chapter": 7,
+          "verse": 3,
+          "name": "II Samuelis 7:3",
+          "text": "Dixitque Nathan ad regem : Omne quod est in corde tuo, vade, fac : quia Dominus tecum est. "
+        },
+        {
+          "chapter": 7,
+          "verse": 4,
+          "name": "II Samuelis 7:4",
+          "text": "Factum est autem in illa nocte : et ecce sermo Domini ad Nathan, dicens : "
+        },
+        {
+          "chapter": 7,
+          "verse": 5,
+          "name": "II Samuelis 7:5",
+          "text": "Vade, et loquere ad servum meum David : H\u00e6c dicit Dominus : Numquid tu \u00e6dificabis mihi domum ad habitandum ? "
+        },
+        {
+          "chapter": 7,
+          "verse": 6,
+          "name": "II Samuelis 7:6",
+          "text": "Neque enim habitavi in domo ex die illa, qua eduxi filios Isra\u00ebl de terra \u00c6gypti, usque in diem hanc : sed ambulabam in tabernaculo, et in tentorio. "
+        },
+        {
+          "chapter": 7,
+          "verse": 7,
+          "name": "II Samuelis 7:7",
+          "text": "Per cuncta loca qu\u00e6 transivi cum omnibus filiis Isra\u00ebl, numquid loquens locutus sum ad unam de tribubus Isra\u00ebl, cui pr\u00e6cepi ut pasceret populum meum Isra\u00ebl, dicens : Quare non \u00e6dificastis mihi domum cedrinam ?  "
+        },
+        {
+          "chapter": 7,
+          "verse": 8,
+          "name": "II Samuelis 7:8",
+          "text": " Et nunc h\u00e6c dices servo meo David : H\u00e6c dicit Dominus exercituum : Ego tuli te de pascuis sequentem greges, ut esses dux super populum meum Isra\u00ebl : "
+        },
+        {
+          "chapter": 7,
+          "verse": 9,
+          "name": "II Samuelis 7:9",
+          "text": "et fui tecum in omnibus ubicumque ambulasti, et interfeci universos inimicos tuos a facie tua : fecique tibi nomen grande, juxta nomen magnorum qui sunt in terra. "
+        },
+        {
+          "chapter": 7,
+          "verse": 10,
+          "name": "II Samuelis 7:10",
+          "text": "Et ponam locum populo meo Isra\u00ebl, et plantabo eum, et habitabit sub eo, et non turbabitur amplius : nec addent filii iniquitatis ut affligant eum sicut prius, "
+        },
+        {
+          "chapter": 7,
+          "verse": 11,
+          "name": "II Samuelis 7:11",
+          "text": "ex die qua constitui judices super populum meum Isra\u00ebl : et requiem dabo tibi ab omnibus inimicis tuis : pr\u00e6dicitque tibi Dominus quod domum faciat tibi Dominus. "
+        },
+        {
+          "chapter": 7,
+          "verse": 12,
+          "name": "II Samuelis 7:12",
+          "text": "Cumque completi fuerint dies tui, et dormieris cum patribus tuis, suscitabo semen tuum post te, quod egredietur de utero tuo, et firmabo regnum ejus. "
+        },
+        {
+          "chapter": 7,
+          "verse": 13,
+          "name": "II Samuelis 7:13",
+          "text": "Ipse \u00e6dificabit domum nomini meo, et stabiliam thronum regni ejus usque in sempiternum. "
+        },
+        {
+          "chapter": 7,
+          "verse": 14,
+          "name": "II Samuelis 7:14",
+          "text": "Ego ero ei in patrem, et ipse erit mihi in filium : qui si inique aliquid gesserit, arguam eum in virga virorum, et in plagis filiorum hominum. "
+        },
+        {
+          "chapter": 7,
+          "verse": 15,
+          "name": "II Samuelis 7:15",
+          "text": "Misericordiam autem meam non auferam ab eo, sicut abstuli a Saul, quem amovi a facie mea. "
+        },
+        {
+          "chapter": 7,
+          "verse": 16,
+          "name": "II Samuelis 7:16",
+          "text": "Et fidelis erit domus tua, et regnum tuum usque in \u00e6ternum ante faciem tuam, et thronus tuus erit firmus jugiter. "
+        },
+        {
+          "chapter": 7,
+          "verse": 17,
+          "name": "II Samuelis 7:17",
+          "text": "Secundum omnia verba h\u00e6c, et juxta universam visionem istam, sic locutus est Nathan ad David.  "
+        },
+        {
+          "chapter": 7,
+          "verse": 18,
+          "name": "II Samuelis 7:18",
+          "text": " Ingressus est autem rex David, et sedit coram Domino, et dixit : Quis ego sum, Domine Deus, et qu\u00e6 domus mea, quia adduxisti me hucusque ? "
+        },
+        {
+          "chapter": 7,
+          "verse": 19,
+          "name": "II Samuelis 7:19",
+          "text": "Sed et hoc parum visum est in conspectu tuo, Domine Deus, nisi loquereris etiam de domo servi tui in longinquum : ista est enim lex Adam, Domine Deus. "
+        },
+        {
+          "chapter": 7,
+          "verse": 20,
+          "name": "II Samuelis 7:20",
+          "text": "Quid ergo addere poterit adhuc David, ut loquatur ad te ? tu enim scis servum tuum, Domine Deus. "
+        },
+        {
+          "chapter": 7,
+          "verse": 21,
+          "name": "II Samuelis 7:21",
+          "text": "Propter verbum tuum, et secundum cor tuum, fecisti omnia magnalia h\u00e6c, ita ut notum faceres servo tuo. "
+        },
+        {
+          "chapter": 7,
+          "verse": 22,
+          "name": "II Samuelis 7:22",
+          "text": "Idcirco magnificatus es, Domine Deus, quia non est similis tui, neque est deus extra te, in omnibus qu\u00e6 audivimus auribus nostris. "
+        },
+        {
+          "chapter": 7,
+          "verse": 23,
+          "name": "II Samuelis 7:23",
+          "text": "Qu\u00e6 est autem ut populus tuus Isra\u00ebl gens in terra, propter quam ivit Deus ut redimeret eam sibi in populum, et poneret sibi nomen, faceretque eis magnalia et horribilia super terram a facie populi tui quem redemisti tibi ex \u00c6gypto, gentem, et deum ejus. "
+        },
+        {
+          "chapter": 7,
+          "verse": 24,
+          "name": "II Samuelis 7:24",
+          "text": "Firmasti enim tibi populum tuum Isra\u00ebl in populum sempiternum : et tu, Domine Deus, factus es eis in Deum. "
+        },
+        {
+          "chapter": 7,
+          "verse": 25,
+          "name": "II Samuelis 7:25",
+          "text": "Nunc ergo Domine Deus, verbum quod locutus es super servum tuum, et super domum ejus, suscita in sempiternum : et fac sicut locutus es, "
+        },
+        {
+          "chapter": 7,
+          "verse": 26,
+          "name": "II Samuelis 7:26",
+          "text": "ut magnificetur nomen tuum usque in sempiternum, atque dicatur : Dominus exercituum, Deus super Isra\u00ebl. Et domus servi tui David erit stabilita coram Domino, "
+        },
+        {
+          "chapter": 7,
+          "verse": 27,
+          "name": "II Samuelis 7:27",
+          "text": "quia tu, Domine exercituum Deus Isra\u00ebl, revelasti aurem servi tui, dicens : Domum \u00e6dificabo tibi : propterea invenit servus tuus cor suum ut oraret te oratione hac. "
+        },
+        {
+          "chapter": 7,
+          "verse": 28,
+          "name": "II Samuelis 7:28",
+          "text": "Nunc ergo Domine Deus, tu es Deus, et verba tua erunt vera : locutus es enim ad servum tuum bona h\u00e6c. "
+        },
+        {
+          "chapter": 7,
+          "verse": 29,
+          "name": "II Samuelis 7:29",
+          "text": "Incipe ergo, et benedic domui servi tui, ut sit in sempiternum coram te : quia tu, Domine Deus, locutus es, et benedictione tua benedicetur domus servi tui in sempiternum.   "
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "name": "II Samuelis 8",
+      "verses": [
+        {
+          "chapter": 8,
+          "verse": 1,
+          "name": "II Samuelis 8:1",
+          "text": "Factum est autem post h\u00e6c, percussit David Philisthiim, et humiliavit eos, et tulit David frenum tributi de manu Philisthiim. "
+        },
+        {
+          "chapter": 8,
+          "verse": 2,
+          "name": "II Samuelis 8:2",
+          "text": "Et percussit Moab, et mensus est eos funiculo, co\u00e6quans terr\u00e6 : mensus est autem duos funiculos, unum ad occidendum, et unum ad vivificandum : factusque est Moab David serviens sub tributo. "
+        },
+        {
+          "chapter": 8,
+          "verse": 3,
+          "name": "II Samuelis 8:3",
+          "text": "Et percussit David Adarezer filium Rohob regem Soba, quando profectus est ut dominaretur super flumen Euphraten. "
+        },
+        {
+          "chapter": 8,
+          "verse": 4,
+          "name": "II Samuelis 8:4",
+          "text": "Et captis David ex parte ejus mille septingentis equitibus, et viginti millibus peditum, subnervavit omnes jugales curruum : dereliquit autem ex eis centum currus. "
+        },
+        {
+          "chapter": 8,
+          "verse": 5,
+          "name": "II Samuelis 8:5",
+          "text": "Venit quoque Syria Damasci, ut pr\u00e6sidium ferret Adarezer regi Soba : et percussit David de Syria viginti duo millia virorum. "
+        },
+        {
+          "chapter": 8,
+          "verse": 6,
+          "name": "II Samuelis 8:6",
+          "text": "Et posuit David pr\u00e6sidium in Syria Damasci : factaque est Syria David serviens sub tributo : servavitque Dominus David in omnibus ad qu\u00e6cumque profectus est. "
+        },
+        {
+          "chapter": 8,
+          "verse": 7,
+          "name": "II Samuelis 8:7",
+          "text": "Et tulit David arma aurea qu\u00e6 habebant servi Adarezer, et detulit ea in Jerusalem. "
+        },
+        {
+          "chapter": 8,
+          "verse": 8,
+          "name": "II Samuelis 8:8",
+          "text": "Et de Bete et de Beroth, civitatibus Adarezer, tulit rex David \u00e6s multum nimis. "
+        },
+        {
+          "chapter": 8,
+          "verse": 9,
+          "name": "II Samuelis 8:9",
+          "text": "Audivit autem Thou rex Emath quod percussisset David omne robur Adarezer, "
+        },
+        {
+          "chapter": 8,
+          "verse": 10,
+          "name": "II Samuelis 8:10",
+          "text": "et misit Thou Joram filium suum ad regem David, ut salutaret eum congratulans, et gratias ageret : eo quod expugnasset Adarezer, et percussisset eum. Hostis quippe erat Thou Adarezer, et in manu ejus erant vasa aurea, et vasa argentea, et vasa \u00e6rea : "
+        },
+        {
+          "chapter": 8,
+          "verse": 11,
+          "name": "II Samuelis 8:11",
+          "text": "qu\u00e6 et ipsa sanctificavit rex David Domino cum argento et auro qu\u00e6 sanctificaverat de universis gentibus quas subegerat, "
+        },
+        {
+          "chapter": 8,
+          "verse": 12,
+          "name": "II Samuelis 8:12",
+          "text": "de Syria, et Moab, et filiis Ammon, et Philisthiim, et Amalec, et de manubiis Adarezer filii Rohob regis Soba. "
+        },
+        {
+          "chapter": 8,
+          "verse": 13,
+          "name": "II Samuelis 8:13",
+          "text": "Fecit quoque sibi David nomen cum reverteretur capta Syria in valle Salinarum, c\u00e6sis decem et octo millibus : "
+        },
+        {
+          "chapter": 8,
+          "verse": 14,
+          "name": "II Samuelis 8:14",
+          "text": "et posuit in Idum\u00e6a custodes, statuitque pr\u00e6sidium : et facta est universa Idum\u00e6a serviens David, et servavit Dominus David in omnibus ad qu\u00e6cumque profectus est. "
+        },
+        {
+          "chapter": 8,
+          "verse": 15,
+          "name": "II Samuelis 8:15",
+          "text": "Et regnavit David super omnem Isra\u00ebl : faciebat quoque David judicium et justitiam omni populo suo. "
+        },
+        {
+          "chapter": 8,
+          "verse": 16,
+          "name": "II Samuelis 8:16",
+          "text": "Joab autem filius Sarvi\u00e6 erat super exercitum : porro Josaphat filius Ahilud erat a commentariis : "
+        },
+        {
+          "chapter": 8,
+          "verse": 17,
+          "name": "II Samuelis 8:17",
+          "text": "et Sadoc filius Achitob, et Achimelech filius Abiathar, erant sacerdotes : et Saraias, scriba : "
+        },
+        {
+          "chapter": 8,
+          "verse": 18,
+          "name": "II Samuelis 8:18",
+          "text": "Banaias autem filius Jojad\u00e6 super Cerethi et Phelethi : filii autem David sacerdotes erant.   "
+        }
+      ]
+    },
+    {
+      "chapter": 9,
+      "name": "II Samuelis 9",
+      "verses": [
+        {
+          "chapter": 9,
+          "verse": 1,
+          "name": "II Samuelis 9:1",
+          "text": "Et dixit David : Putasne est aliquis qui remanserit de domo Saul, ut faciam cum eo misericordiam propter Jonathan ? "
+        },
+        {
+          "chapter": 9,
+          "verse": 2,
+          "name": "II Samuelis 9:2",
+          "text": "Erat autem de domo Saul servus nomine Siba : quem cum vocasset rex ad se, dixit ei : Tune es Siba ? Et ille respondit : Ego sum servus tuus. "
+        },
+        {
+          "chapter": 9,
+          "verse": 3,
+          "name": "II Samuelis 9:3",
+          "text": "Et ait rex : Numquid superest aliquis de domo Saul, ut faciam cum eo misericordiam Dei ? Dixitque Siba regi : Superest filius Jonath\u00e6, debilis pedibus. "
+        },
+        {
+          "chapter": 9,
+          "verse": 4,
+          "name": "II Samuelis 9:4",
+          "text": "Ubi, inquit, est ? Et Siba ad regem : Ecce, ait, in domo est Machir filii Ammiel, in Lodabar. "
+        },
+        {
+          "chapter": 9,
+          "verse": 5,
+          "name": "II Samuelis 9:5",
+          "text": "Misit ergo rex David, et tulit eum de domo Machir filii Ammiel, de Lodabar. "
+        },
+        {
+          "chapter": 9,
+          "verse": 6,
+          "name": "II Samuelis 9:6",
+          "text": "Cum autem venisset Miphiboseth filius Jonath\u00e6 filii Saul ad David, corruit in faciem suam, et adoravit. Dixitque David : Miphiboseth ? Qui respondit : Adsum servus tuus. "
+        },
+        {
+          "chapter": 9,
+          "verse": 7,
+          "name": "II Samuelis 9:7",
+          "text": "Et ait ei David : Ne timeas, quia faciens faciam in te misericordiam propter Jonathan patrem tuum, et restituam tibi omnes agros Saul patris tui : et tu comedes panem in mensa mea semper. "
+        },
+        {
+          "chapter": 9,
+          "verse": 8,
+          "name": "II Samuelis 9:8",
+          "text": "Qui adorans eum, dixit : Quis ego sum servus tuus, quoniam respexisti super canem mortuum similem mei ? "
+        },
+        {
+          "chapter": 9,
+          "verse": 9,
+          "name": "II Samuelis 9:9",
+          "text": "Vocavit itaque rex Sibam puerum Saul, et dixit ei : Omnia qu\u00e6cumque fuerunt Saul, et universam domum ejus, dedi filio domini tui. "
+        },
+        {
+          "chapter": 9,
+          "verse": 10,
+          "name": "II Samuelis 9:10",
+          "text": "Operare igitur ei terram tu, et filii tui, et servi tui, et inferes filio domini tui cibos ut alatur : Miphiboseth autem filius domini tui comedet semper panem super mensam meam. Erant autem Sib\u00e6 quindecim filii, et viginti servi. "
+        },
+        {
+          "chapter": 9,
+          "verse": 11,
+          "name": "II Samuelis 9:11",
+          "text": "Dixitque Siba ad regem : Sicut jussisti, domine mi rex, servo tuo, sic faciet servus tuus : et Miphiboseth comedet super mensam meam, quasi unus de filiis regis. "
+        },
+        {
+          "chapter": 9,
+          "verse": 12,
+          "name": "II Samuelis 9:12",
+          "text": "Habebat autem Miphiboseth filium parvulum nomine Micha : omnis vero cognatio domus Sib\u00e6 serviebat Miphiboseth. "
+        },
+        {
+          "chapter": 9,
+          "verse": 13,
+          "name": "II Samuelis 9:13",
+          "text": "Porro Miphiboseth habitabat in Jerusalem, quia de mensa regis jugiter vescebatur : et erat claudus utroque pede.   "
+        }
+      ]
+    },
+    {
+      "chapter": 10,
+      "name": "II Samuelis 10",
+      "verses": [
+        {
+          "chapter": 10,
+          "verse": 1,
+          "name": "II Samuelis 10:1",
+          "text": "Factum est autem post h\u00e6c ut moreretur rex filiorum Ammon, et regnavit Hanon filius ejus pro eo. "
+        },
+        {
+          "chapter": 10,
+          "verse": 2,
+          "name": "II Samuelis 10:2",
+          "text": "Dixitque David : Faciam misericordiam cum Hanon filio Naas, sicut fecit pater ejus mecum misericordiam. Misit ergo David, consolans eum per servos suos super patris interitu. Cum autem venissent servi David in terram filiorum Ammon, "
+        },
+        {
+          "chapter": 10,
+          "verse": 3,
+          "name": "II Samuelis 10:3",
+          "text": "dixerunt principes filiorum Ammon ad Hanon dominum suum : Putas quod propter honorem patris tui miserit David ad te consolatores, et non ideo ut investigaret, et exploraret civitatem, et everteret eam, misit David servos suos ad te ? "
+        },
+        {
+          "chapter": 10,
+          "verse": 4,
+          "name": "II Samuelis 10:4",
+          "text": "Tulit itaque Hanon servos David, rasitque dimidiam partem barb\u00e6 eorum et pr\u00e6scidit vestes eorum medias usque ad nates, et dimisit eos. "
+        },
+        {
+          "chapter": 10,
+          "verse": 5,
+          "name": "II Samuelis 10:5",
+          "text": "Quod cum nuntiatum esset David, misit in occursum eorum : erant enim viri confusi turpiter valde, et mandavit eis David : Manete in Jericho donec crescat barba vestra, et tunc revertimini.  "
+        },
+        {
+          "chapter": 10,
+          "verse": 6,
+          "name": "II Samuelis 10:6",
+          "text": " Videntes autem filii Ammon quod injuriam fecissent David, miserunt, et conduxerunt mercede Syrum Rohob, et Syrum Soba, viginti millia peditum, et a rege Maacha mille viros, et ab Istob duodecim millia virorum. "
+        },
+        {
+          "chapter": 10,
+          "verse": 7,
+          "name": "II Samuelis 10:7",
+          "text": "Quod cum audisset David, misit Joab et omnem exercitum bellatorum. "
+        },
+        {
+          "chapter": 10,
+          "verse": 8,
+          "name": "II Samuelis 10:8",
+          "text": "Egressi sunt ergo filii Ammon, et direxerunt aciem ante ipsum introitum port\u00e6 : Syrus autem Soba, et Rohob, et Istob, et Maacha, seorsum erant in campo. "
+        },
+        {
+          "chapter": 10,
+          "verse": 9,
+          "name": "II Samuelis 10:9",
+          "text": "Videns igitur Joab quod pr\u00e6paratum esset adversum se pr\u00e6lium et ex adverso et post tergum, elegit ex omnibus electis Isra\u00ebl, et instruxit aciem contra Syrum : "
+        },
+        {
+          "chapter": 10,
+          "verse": 10,
+          "name": "II Samuelis 10:10",
+          "text": "reliquam autem partem populi tradidit Abisai fratri suo, qui direxit aciem adversus filios Ammon. "
+        },
+        {
+          "chapter": 10,
+          "verse": 11,
+          "name": "II Samuelis 10:11",
+          "text": "Et ait Joab : Si pr\u00e6valuerint adversum me Syri, eris mihi in adjutorium : si autem filii Ammon pr\u00e6valuerint adversum te, auxiliabor tibi. "
+        },
+        {
+          "chapter": 10,
+          "verse": 12,
+          "name": "II Samuelis 10:12",
+          "text": "Esto vir fortis, et pugnemus pro populo nostro et civitate Dei nostri : Dominus autem faciet quod bonum est in conspectu suo. "
+        },
+        {
+          "chapter": 10,
+          "verse": 13,
+          "name": "II Samuelis 10:13",
+          "text": "Iniit itaque Joab, et populus qui erat cum eo, certamen contra Syros : qui statim fugerunt a facie ejus. "
+        },
+        {
+          "chapter": 10,
+          "verse": 14,
+          "name": "II Samuelis 10:14",
+          "text": "Filii autem Ammon videntes quia fugissent Syri, fugerunt et ipsi a facie Abisai, et ingressi sunt civitatem : reversusque est Joab a filiis Ammon, et venit Jerusalem. "
+        },
+        {
+          "chapter": 10,
+          "verse": 15,
+          "name": "II Samuelis 10:15",
+          "text": "Videntes igitur Syri quoniam corruissent coram Isra\u00ebl, congregati sunt pariter. "
+        },
+        {
+          "chapter": 10,
+          "verse": 16,
+          "name": "II Samuelis 10:16",
+          "text": "Misitque Adarezer, et eduxit Syros qui erant trans fluvium, et adduxit eorum exercitum : Sobach autem, magister militi\u00e6 Adarezer, erat princeps eorum. "
+        },
+        {
+          "chapter": 10,
+          "verse": 17,
+          "name": "II Samuelis 10:17",
+          "text": "Quod cum nuntiatum esset David, contraxit omnem Isra\u00eblem, et transivit Jordanem, venitque in Helam : et direxerunt aciem Syri ex adverso David, et pugnaverunt contra eum. "
+        },
+        {
+          "chapter": 10,
+          "verse": 18,
+          "name": "II Samuelis 10:18",
+          "text": "Fugeruntque Syri a facie Isra\u00ebl, et occidit David de Syris septingentos currus, et quadraginta millia equitum : et Sobach principem militi\u00e6 percussit, qui statim mortuus est. "
+        },
+        {
+          "chapter": 10,
+          "verse": 19,
+          "name": "II Samuelis 10:19",
+          "text": "Videntes autem universi reges qui erant in pr\u00e6sidio Adarezer, se victos esse ab Isra\u00ebl, expaverunt, et fugerunt quinquaginta et octo millia coram Isra\u00ebl. Et fecerunt pacem cum Isra\u00ebl, et servierunt eis : timueruntque Syri auxilium pr\u00e6bere ultra filiis Ammon.   "
+        }
+      ]
+    },
+    {
+      "chapter": 11,
+      "name": "II Samuelis 11",
+      "verses": [
+        {
+          "chapter": 11,
+          "verse": 1,
+          "name": "II Samuelis 11:1",
+          "text": "Factum est autem, vertente anno, eo tempore quo solent reges ad bella procedere, misit David Joab, et servos suos cum eo, et universum Isra\u00ebl, et vastaverunt filios Ammon, et obsederunt Rabba : David autem remansit in Jerusalem. "
+        },
+        {
+          "chapter": 11,
+          "verse": 2,
+          "name": "II Samuelis 11:2",
+          "text": "Dum h\u00e6c agerentur, accidit ut surgeret David de strato suo post meridiem, et deambularet in solario domus regi\u00e6 : viditque mulierem se lavantem ex adverso super solarium suum : erat autem mulier pulchra valde. "
+        },
+        {
+          "chapter": 11,
+          "verse": 3,
+          "name": "II Samuelis 11:3",
+          "text": "Misit ergo rex, et requisivit qu\u00e6 esset mulier. Nuntiatumque est ei quod ipsa esset Bethsabee filia Eliam, uxor Uri\u00e6 Heth\u00e6i. "
+        },
+        {
+          "chapter": 11,
+          "verse": 4,
+          "name": "II Samuelis 11:4",
+          "text": "Missis itaque David nuntiis, tulit eam : qu\u00e6 cum ingressa esset ad illum, dormivit cum ea : statimque sanctificata est ab immunditia sua, "
+        },
+        {
+          "chapter": 11,
+          "verse": 5,
+          "name": "II Samuelis 11:5",
+          "text": "et reversa est domum suam concepto f\u0153tu. Mittensque nuntiavit David, et ait : Concepi. "
+        },
+        {
+          "chapter": 11,
+          "verse": 6,
+          "name": "II Samuelis 11:6",
+          "text": "Misit autem David ad Joab, dicens : Mitte ad me Uriam Heth\u00e6um. Misitque Joab Uriam ad David. "
+        },
+        {
+          "chapter": 11,
+          "verse": 7,
+          "name": "II Samuelis 11:7",
+          "text": "Et venit Urias ad David. Qu\u00e6sivitque David quam recte ageret Joab et populus, et quomodo administraretur bellum. "
+        },
+        {
+          "chapter": 11,
+          "verse": 8,
+          "name": "II Samuelis 11:8",
+          "text": "Et dixit David ad Uriam : Vade in domum tuam, et lava pedes tuos. Et egressus est Urias de domo regis, secutusque est eum cibus regius. "
+        },
+        {
+          "chapter": 11,
+          "verse": 9,
+          "name": "II Samuelis 11:9",
+          "text": "Dormivit autem Urias ante portam domus regi\u00e6 cum aliis servis domini sui, et non descendit ad domum suam. "
+        },
+        {
+          "chapter": 11,
+          "verse": 10,
+          "name": "II Samuelis 11:10",
+          "text": "Nuntiatumque est David a dicentibus : Non ivit Urias in domum suam. Et ait David ad Uriam : Numquid non de via venisti ? quare non descendisti in domum tuam ? "
+        },
+        {
+          "chapter": 11,
+          "verse": 11,
+          "name": "II Samuelis 11:11",
+          "text": "Et ait Urias ad David : Arca Dei et Isra\u00ebl et Juda habitant in papilionibus, et dominus meus Joab et servi domini mei super faciem terr\u00e6 manent : et ego ingrediar domum meam, ut comedam et bibam, et dormiam cum uxore mea ? Per salutem tuam, et per salutem anim\u00e6 tu\u00e6, non faciam rem hanc. "
+        },
+        {
+          "chapter": 11,
+          "verse": 12,
+          "name": "II Samuelis 11:12",
+          "text": "Ait ergo David ad Uriam : Mane hic etiam hodie, et cras dimittam te. Mansit Urias in Jerusalem in die illa et altera : "
+        },
+        {
+          "chapter": 11,
+          "verse": 13,
+          "name": "II Samuelis 11:13",
+          "text": "et vocavit eum David ut comederet coram se et biberet, et inebriavit eum : qui egressus vespere, dormivit in strato suo cum servis domini sui, et in domum suam non descendit.  "
+        },
+        {
+          "chapter": 11,
+          "verse": 14,
+          "name": "II Samuelis 11:14",
+          "text": " Factum est ergo mane, et scripsit David epistolam ad Joab : misitque per manum Uri\u00e6, "
+        },
+        {
+          "chapter": 11,
+          "verse": 15,
+          "name": "II Samuelis 11:15",
+          "text": "scribens in epistola : Ponite Uriam ex adverso belli, ubi fortissimum est pr\u00e6lium : et derelinquite eum, ut percussus intereat. "
+        },
+        {
+          "chapter": 11,
+          "verse": 16,
+          "name": "II Samuelis 11:16",
+          "text": "Igitur cum Joab obsideret urbem, posuit Uriam in loco ubi sciebat viros esse fortissimos. "
+        },
+        {
+          "chapter": 11,
+          "verse": 17,
+          "name": "II Samuelis 11:17",
+          "text": "Egressique viri de civitate, bellabant adversum Joab, et ceciderunt de populo servorum David, et mortuus est etiam Urias Heth\u00e6us. "
+        },
+        {
+          "chapter": 11,
+          "verse": 18,
+          "name": "II Samuelis 11:18",
+          "text": "Misit itaque Joab, et nuntiavit David omnia verba pr\u00e6lii : "
+        },
+        {
+          "chapter": 11,
+          "verse": 19,
+          "name": "II Samuelis 11:19",
+          "text": "pr\u00e6cepitque nuntio, dicens : Cum compleveris universos sermones belli ad regem, "
+        },
+        {
+          "chapter": 11,
+          "verse": 20,
+          "name": "II Samuelis 11:20",
+          "text": "si eum videris indignari, et dixerit : Quare accessistis ad murum, ut pr\u00e6liaremini ? an ignorabatis quod multa desuper ex muro tela mittantur ? "
+        },
+        {
+          "chapter": 11,
+          "verse": 21,
+          "name": "II Samuelis 11:21",
+          "text": "Quis percussit Abimelech filium Jerobaal ? nonne mulier misit super eum fragmen mol\u00e6 de muro, et interfecit eum in Thebes ? quare juxta murum accessistis ? dices : Etiam servus tuus Urias Heth\u00e6us occubuit. "
+        },
+        {
+          "chapter": 11,
+          "verse": 22,
+          "name": "II Samuelis 11:22",
+          "text": "Abiit ergo nuntius, et venit, et narravit David omnia qu\u00e6 ei pr\u00e6ceperat Joab. "
+        },
+        {
+          "chapter": 11,
+          "verse": 23,
+          "name": "II Samuelis 11:23",
+          "text": "Et dixit nuntius ad David : Pr\u00e6valuerunt adversum nos viri, et egressi sunt ad nos in agrum : nos autem facto impetu persecuti eos sumus usque ad portam civitatis. "
+        },
+        {
+          "chapter": 11,
+          "verse": 24,
+          "name": "II Samuelis 11:24",
+          "text": "Et direxerunt jacula sagittarii ad servos tuos ex muro desuper, mortuique sunt de servis regis : quin etiam servus tuus Urias Heth\u00e6us mortuus est. "
+        },
+        {
+          "chapter": 11,
+          "verse": 25,
+          "name": "II Samuelis 11:25",
+          "text": "Et dixit David ad nuntium : H\u00e6c dices Joab : Non te frangat ista res : varius enim eventus est belli, nunc hunc, et nunc illum consumit gladius : conforta bellatores tuos adversus urbem ut destruas eam, et exhortare eos. "
+        },
+        {
+          "chapter": 11,
+          "verse": 26,
+          "name": "II Samuelis 11:26",
+          "text": "Audivit autem uxor Uri\u00e6 quod mortuus esset Urias vir suus, et planxit eum. "
+        },
+        {
+          "chapter": 11,
+          "verse": 27,
+          "name": "II Samuelis 11:27",
+          "text": "Transacto autem luctu, misit David, et introduxit eam in domum suam, et facta est ei uxor, peperitque ei filium : et displicuit verbum hoc quod fecerat David, coram Domino.   "
+        }
+      ]
+    },
+    {
+      "chapter": 12,
+      "name": "II Samuelis 12",
+      "verses": [
+        {
+          "chapter": 12,
+          "verse": 1,
+          "name": "II Samuelis 12:1",
+          "text": "Misit ergo Dominus Nathan ad David : qui cum venisset ad eum, dixit ei : Duo viri erant in civitate una, unus dives, et alter pauper. "
+        },
+        {
+          "chapter": 12,
+          "verse": 2,
+          "name": "II Samuelis 12:2",
+          "text": "Dives habebat oves et boves plurimos valde. "
+        },
+        {
+          "chapter": 12,
+          "verse": 3,
+          "name": "II Samuelis 12:3",
+          "text": "Pauper autem nihil habebat omnino, pr\u00e6ter ovem unam parvulam quam emerat et nutrierat, et qu\u00e6 creverat apud eum cum filiis ejus simul, de pane illius comedens, et de calice ejus bibens, et in sinu illius dormiens : eratque illi sicut filia. "
+        },
+        {
+          "chapter": 12,
+          "verse": 4,
+          "name": "II Samuelis 12:4",
+          "text": "Cum autem peregrinus quidam venisset ad divitem, parcens ille sumere de ovibus et de bobus suis, ut exhiberet convivium peregrino illi qui venerat ad se, tulit ovem viri pauperis, et pr\u00e6paravit cibos homini qui venerat ad se. "
+        },
+        {
+          "chapter": 12,
+          "verse": 5,
+          "name": "II Samuelis 12:5",
+          "text": "Iratus autem indignatione David adversus hominem illum nimis, dixit ad Nathan : Vivit Dominus, quoniam filius mortis est vir qui fecit hoc. "
+        },
+        {
+          "chapter": 12,
+          "verse": 6,
+          "name": "II Samuelis 12:6",
+          "text": "Ovem reddet in quadruplum, eo quod fecerit verbum istud, et non pepercerit. "
+        },
+        {
+          "chapter": 12,
+          "verse": 7,
+          "name": "II Samuelis 12:7",
+          "text": "Dixit autem Nathan ad David : Tu es ille vir. H\u00e6c dicit Dominus Deus Isra\u00ebl : Ego unxi te in regem super Isra\u00ebl, et ego erui te de manu Saul, "
+        },
+        {
+          "chapter": 12,
+          "verse": 8,
+          "name": "II Samuelis 12:8",
+          "text": "et dedi tibi domum domini tui, et uxores domini tui in sinu tuo, dedique tibi domum Isra\u00ebl et Juda : et si parva sunt ista, adjiciam tibi multo majora. "
+        },
+        {
+          "chapter": 12,
+          "verse": 9,
+          "name": "II Samuelis 12:9",
+          "text": "Quare ergo contempsisti verbum Domini, ut faceres malum in conspectu meo ? Uriam Heth\u00e6um percussisti gladio, et uxorem illius accepisti in uxorem tibi, et interfecisti eum gladio filiorum Ammon. "
+        },
+        {
+          "chapter": 12,
+          "verse": 10,
+          "name": "II Samuelis 12:10",
+          "text": "Quam ob rem non recedet gladius de domo tua usque in sempiternum, eo quod despexeris me, et tuleris uxorem Uri\u00e6 Heth\u00e6i ut esset uxor tua. "
+        },
+        {
+          "chapter": 12,
+          "verse": 11,
+          "name": "II Samuelis 12:11",
+          "text": "Itaque h\u00e6c dicit Dominus : Ecce ego suscitabo super te malum de domo tua, et tollam uxores tuas in oculis tuis, et dabo proximo tuo : et dormiet cum uxoribus tuis in oculis solis hujus. "
+        },
+        {
+          "chapter": 12,
+          "verse": 12,
+          "name": "II Samuelis 12:12",
+          "text": "Tu enim fecisti abscondite : ego autem faciam verbum istud in conspectu omnis Isra\u00ebl, et in conspectu solis.  "
+        },
+        {
+          "chapter": 12,
+          "verse": 13,
+          "name": "II Samuelis 12:13",
+          "text": " Et dixit David ad Nathan : Peccavi Domino. Dixitque Nathan ad David : Dominus quoque transtulit peccatum tuum : non morieris. "
+        },
+        {
+          "chapter": 12,
+          "verse": 14,
+          "name": "II Samuelis 12:14",
+          "text": "Verumtamen quoniam blasphemare fecisti inimicos Domini, propter verbum hoc, filius qui natus est tibi, morte morietur. "
+        },
+        {
+          "chapter": 12,
+          "verse": 15,
+          "name": "II Samuelis 12:15",
+          "text": "Et reversus est Nathan in domum suam. Percussit quoque Dominus parvulum quem pepererat uxor Uri\u00e6 David, et desperatus est. "
+        },
+        {
+          "chapter": 12,
+          "verse": 16,
+          "name": "II Samuelis 12:16",
+          "text": "Deprecatusque est David Dominum pro parvulo : et jejunavit David jejunio, et ingressus seorsum, jacuit super terram. "
+        },
+        {
+          "chapter": 12,
+          "verse": 17,
+          "name": "II Samuelis 12:17",
+          "text": "Venerunt autem seniores domus ejus, cogentes eum ut surgeret de terra : qui noluit, nec comedit cum eis cibum. "
+        },
+        {
+          "chapter": 12,
+          "verse": 18,
+          "name": "II Samuelis 12:18",
+          "text": "Accidit autem die septima ut moreretur infans : timueruntque servi David nuntiare ei quod mortuus esset parvulus : dixerunt enim : Ecce cum parvulus adhuc viveret, loquebamur ad eum, et non audiebat vocem nostram : quanto magis si dixerimus : Mortuus est puer, se affliget ? "
+        },
+        {
+          "chapter": 12,
+          "verse": 19,
+          "name": "II Samuelis 12:19",
+          "text": "Cum ergo David vidisset servos suos mussitantes, intellexit quod mortuus esset infantulus : dixitque ad servos suos : Num mortuus est puer ? Qui responderunt ei : Mortuus est.  "
+        },
+        {
+          "chapter": 12,
+          "verse": 20,
+          "name": "II Samuelis 12:20",
+          "text": " Surrexit ergo David de terra, et lotus unctusque est : cumque mutasset vestem, ingressus est domum Domini : et adoravit, et venit in domum suam, petivitque ut ponerent ei panem, et comedit. "
+        },
+        {
+          "chapter": 12,
+          "verse": 21,
+          "name": "II Samuelis 12:21",
+          "text": "Dixerunt autem ei servi sui : Quis est sermo quem fecisti ? propter infantem, cum adhuc viveret, jejunasti et flebas : mortuo autem puero, surrexisti, et comedisti panem. "
+        },
+        {
+          "chapter": 12,
+          "verse": 22,
+          "name": "II Samuelis 12:22",
+          "text": "Qui ait : Propter infantem, dum adhuc viveret, jejunavi et flevi : dicebam enim : Quis scit si forte donet eum mihi Dominus, et vivat infans ? "
+        },
+        {
+          "chapter": 12,
+          "verse": 23,
+          "name": "II Samuelis 12:23",
+          "text": "Nunc autem quia mortuus est, quare jejunem ? numquid potero revocare eum amplius ? ego vadam magis ad eum : ille vero non revertetur ad me. "
+        },
+        {
+          "chapter": 12,
+          "verse": 24,
+          "name": "II Samuelis 12:24",
+          "text": "Et consolatus est David Bethsabee uxorem suam, ingressusque ad eam dormivit cum ea : qu\u00e6 genuit filium, et vocavit nomen ejus Salomon : et Dominus dilexit eum. "
+        },
+        {
+          "chapter": 12,
+          "verse": 25,
+          "name": "II Samuelis 12:25",
+          "text": "Misitque in manu Nathan prophet\u00e6, et vocavit nomen ejus, Amabilis Domino, eo quod diligeret eum Dominus.  "
+        },
+        {
+          "chapter": 12,
+          "verse": 26,
+          "name": "II Samuelis 12:26",
+          "text": " Igitur pugnabat Joab contra Rabbath filiorum Ammon, et expugnabat urbem regiam. "
+        },
+        {
+          "chapter": 12,
+          "verse": 27,
+          "name": "II Samuelis 12:27",
+          "text": "Misitque Joab nuntios ad David, dicens : Dimicavi adversum Rabbath, et capienda est Urbs aquarum. "
+        },
+        {
+          "chapter": 12,
+          "verse": 28,
+          "name": "II Samuelis 12:28",
+          "text": "Nunc igitur congrega reliquam partem populi, et obside civitatem, et cape eam : ne cum a me vastata fuerit urbs, nomini meo ascribatur victoria. "
+        },
+        {
+          "chapter": 12,
+          "verse": 29,
+          "name": "II Samuelis 12:29",
+          "text": "Congregavit itaque David omnem populum, et profectus est adversum Rabbath : cumque dimicasset, cepit eam. "
+        },
+        {
+          "chapter": 12,
+          "verse": 30,
+          "name": "II Samuelis 12:30",
+          "text": "Et tulit diadema regis eorum de capite ejus, pondo auri talentum, habens gemmas pretiosissimas : et impositum est super caput David. Sed et pr\u00e6dam civitatis asportavit multam valde : "
+        },
+        {
+          "chapter": 12,
+          "verse": 31,
+          "name": "II Samuelis 12:31",
+          "text": "populum quoque ejus adducens serravit, et circumegit super eos ferrata carpenta : divisitque cultris, et traduxit in typo laterum : sic fecit universis civitatibus filiorum Ammon. Et reversus est David et omnis exercitus in Jerusalem.   "
+        }
+      ]
+    },
+    {
+      "chapter": 13,
+      "name": "II Samuelis 13",
+      "verses": [
+        {
+          "chapter": 13,
+          "verse": 1,
+          "name": "II Samuelis 13:1",
+          "text": "Factum est autem post h\u00e6c ut Absalom filii David sororem speciosissimam, vocabulo Thamar, adamaret Amnon filius David, "
+        },
+        {
+          "chapter": 13,
+          "verse": 2,
+          "name": "II Samuelis 13:2",
+          "text": "et deperiret eam valde, ita ut propter amorem ejus \u00e6grotaret : quia cum esset virgo, difficile ei videbatur ut quippiam inhoneste ageret cum ea. "
+        },
+        {
+          "chapter": 13,
+          "verse": 3,
+          "name": "II Samuelis 13:3",
+          "text": "Erat autem Amnon amicus nomine Jonadab, filius Semmaa fratris David, vir prudens valde. "
+        },
+        {
+          "chapter": 13,
+          "verse": 4,
+          "name": "II Samuelis 13:4",
+          "text": "Qui dixit ad eum : Quare sic attenuaris macie, fili regis, per singulos dies ? cur non indicas mihi ? Dixitque ei Amnon : Thamar sororem fratris mei Absalom amo. "
+        },
+        {
+          "chapter": 13,
+          "verse": 5,
+          "name": "II Samuelis 13:5",
+          "text": "Cui respondit Jonadab : Cuba super lectum tuum, et languorem simula : cumque venerit pater tuus ut visitet te, dic ei : Veniat, oro, Thamar soror mea, ut det mihi cibum, et faciat pulmentum, ut comedam de manu ejus. "
+        },
+        {
+          "chapter": 13,
+          "verse": 6,
+          "name": "II Samuelis 13:6",
+          "text": "Accubuit itaque Amnon, et quasi \u00e6grotare c\u0153pit : cumque venisset rex ad visitandum eum, ait Amnon ad regem : Veniat, obsecro, Thamar soror mea, ut faciat in oculis meis duas sorbitiunculas, et cibum capiam de manu ejus. "
+        },
+        {
+          "chapter": 13,
+          "verse": 7,
+          "name": "II Samuelis 13:7",
+          "text": "Misit ergo David ad Thamar domum, dicens : Veni in domum Amnon fratris tui, et fac ei pulmentum. "
+        },
+        {
+          "chapter": 13,
+          "verse": 8,
+          "name": "II Samuelis 13:8",
+          "text": "Venitque Thamar in domum Amnon fratris sui : ille autem jacebat. Qu\u00e6 tollens farinam commiscuit, et liquefaciens, in oculis ejus coxit sorbitiunculas. "
+        },
+        {
+          "chapter": 13,
+          "verse": 9,
+          "name": "II Samuelis 13:9",
+          "text": "Tollensque quod coxerat, effudit, et posuit coram eo, et noluit comedere : dixitque Amnon : Ejicite universos a me. Cumque ejecissent omnes, "
+        },
+        {
+          "chapter": 13,
+          "verse": 10,
+          "name": "II Samuelis 13:10",
+          "text": "dixit Amnon ad Thamar : Infer cibum in conclave, ut vescar de manu tua. Tulit ergo Thamar sorbitiunculas quas fecerat, et intulit ad Amnon fratrem suum in conclave. "
+        },
+        {
+          "chapter": 13,
+          "verse": 11,
+          "name": "II Samuelis 13:11",
+          "text": "Cumque obtulisset ei cibum, apprehendit eam, et ait : Veni, cuba mecum, soror mea. "
+        },
+        {
+          "chapter": 13,
+          "verse": 12,
+          "name": "II Samuelis 13:12",
+          "text": "Qu\u00e6 respondit ei : Noli frater mi, noli opprimere me : neque enim hoc fas est in Isra\u00ebl : noli facere stultitiam hanc. "
+        },
+        {
+          "chapter": 13,
+          "verse": 13,
+          "name": "II Samuelis 13:13",
+          "text": "Ego enim ferre non potero opprobrium meum, et tu eris quasi unus de insipientibus in Isra\u00ebl : quin potius loquere ad regem, et non negabit me tibi. "
+        },
+        {
+          "chapter": 13,
+          "verse": 14,
+          "name": "II Samuelis 13:14",
+          "text": "Noluit autem acquiescere precibus ejus, sed pr\u00e6valens viribus oppressit eam, et cubavit cum ea.  "
+        },
+        {
+          "chapter": 13,
+          "verse": 15,
+          "name": "II Samuelis 13:15",
+          "text": " Et exosam eam habuit Amnon odio magno nimis : ita ut majus esset odium quo oderat eam, amore quo ante dilexerat. Dixitque ei Amnon : Surge, et vade. "
+        },
+        {
+          "chapter": 13,
+          "verse": 16,
+          "name": "II Samuelis 13:16",
+          "text": "Qu\u00e6 respondit ei : Majus est hoc malum quod nunc agis adversum me, quam quod ante fecisti, expellens me. Et noluit audire eam : "
+        },
+        {
+          "chapter": 13,
+          "verse": 17,
+          "name": "II Samuelis 13:17",
+          "text": "sed vocato puero qui ministrabat ei, dixit : Ejice hanc a me foras, et claude ostium post eam. "
+        },
+        {
+          "chapter": 13,
+          "verse": 18,
+          "name": "II Samuelis 13:18",
+          "text": "Qu\u00e6 induta erat talari tunica : hujuscemodi enim fili\u00e6 regis virgines vestibus utebantur. Ejecit itaque eam minister illius foras : clausitque fores post eam. "
+        },
+        {
+          "chapter": 13,
+          "verse": 19,
+          "name": "II Samuelis 13:19",
+          "text": "Qu\u00e6 aspergens cinerem capiti suo, scissa talari tunica, impositisque manibus super caput suum, ibat ingrediens, et clamans. "
+        },
+        {
+          "chapter": 13,
+          "verse": 20,
+          "name": "II Samuelis 13:20",
+          "text": "Dixit autem ei Absalom frater suus : Numquid Amnon frater tuus concubuit tecum ? sed nunc soror, tace : frater tuus est : neque affligas cor tuum pro hac re. Mansit itaque Thamar contabescens in domo Absalom fratris sui. "
+        },
+        {
+          "chapter": 13,
+          "verse": 21,
+          "name": "II Samuelis 13:21",
+          "text": "Cum autem audisset rex David verba h\u00e6c, contristatus est valde : et noluit contristare spiritum Amnon filii sui, quoniam diligebat eum, quia primogenitus erat ei. "
+        },
+        {
+          "chapter": 13,
+          "verse": 22,
+          "name": "II Samuelis 13:22",
+          "text": "Porro non est locutus Absalom ad Amnon nec malum nec bonum : oderat enim Absalom Amnon, eo quod violasset Thamar sororem suam.  "
+        },
+        {
+          "chapter": 13,
+          "verse": 23,
+          "name": "II Samuelis 13:23",
+          "text": " Factum est autem post tempus biennii ut tonderentur oves Absalom in Baalhasor, qu\u00e6 est juxta Ephraim : et vocavit Absalom omnes filios regis, "
+        },
+        {
+          "chapter": 13,
+          "verse": 24,
+          "name": "II Samuelis 13:24",
+          "text": "venitque ad regem, et ait ad eum : Ecce tondentur oves servi tui : veniat, oro, rex cum servis suis ad servum suum. "
+        },
+        {
+          "chapter": 13,
+          "verse": 25,
+          "name": "II Samuelis 13:25",
+          "text": "Dixitque rex ad Absalom : Noli fili mi, noli rogare ut veniamus omnes et gravemus te. Cum autem cogeret eum, et noluisset ire, benedixit ei. "
+        },
+        {
+          "chapter": 13,
+          "verse": 26,
+          "name": "II Samuelis 13:26",
+          "text": "Et ait Absalom : Si non vis venire, veniat, obsecro, nobiscum saltem Amnon frater meus. Dixitque ad eum rex : Non est necesse ut vadat tecum. "
+        },
+        {
+          "chapter": 13,
+          "verse": 27,
+          "name": "II Samuelis 13:27",
+          "text": "Co\u00ebgit itaque Absalom eum, et dimisit cum eo Amnon et universos filios regis. Feceratque Absalom convivium quasi convivium regis. "
+        },
+        {
+          "chapter": 13,
+          "verse": 28,
+          "name": "II Samuelis 13:28",
+          "text": "Pr\u00e6ceperat autem Absalom pueris suis, dicens : Observate cum temulentus fuerit Amnon vino, et dixero vobis : Percutite eum, et interficite : nolite timere : ego enim sum qui pr\u00e6cipio vobis : roboramini, et estote viri fortes. "
+        },
+        {
+          "chapter": 13,
+          "verse": 29,
+          "name": "II Samuelis 13:29",
+          "text": "Fecerunt ergo pueri Absalom adversum Amnon sicut pr\u00e6ceperat eis Absalom. Surgentesque omnes filii regis ascenderunt singuli mulas suas, et fugerunt.  "
+        },
+        {
+          "chapter": 13,
+          "verse": 30,
+          "name": "II Samuelis 13:30",
+          "text": " Cumque adhuc pergerent in itinere, fama pervenit ad David, dicens : Percussit Absalom omnes filios regis, et non remansit ex eis saltem unus. "
+        },
+        {
+          "chapter": 13,
+          "verse": 31,
+          "name": "II Samuelis 13:31",
+          "text": "Surrexit itaque rex, et scidit vestimenta sua, et cecidit super terram : et omnes servi illius qui assistebant ei, sciderunt vestimenta sua. "
+        },
+        {
+          "chapter": 13,
+          "verse": 32,
+          "name": "II Samuelis 13:32",
+          "text": "Respondens autem Jonadab filius Semmaa fratris David, dixit : Ne \u00e6stimet dominus meus rex quod omnes pueri filii regis occisi sint : Amnon solus mortuus est, quoniam in ore Absalom erat positus ex die qua oppressit Thamar sororem ejus. "
+        },
+        {
+          "chapter": 13,
+          "verse": 33,
+          "name": "II Samuelis 13:33",
+          "text": "Nunc ergo ne ponat dominus meus rex super cor suum verbum istud, dicens : Omnes filii regis occisi sunt : quoniam Amnon solus mortuus est. "
+        },
+        {
+          "chapter": 13,
+          "verse": 34,
+          "name": "II Samuelis 13:34",
+          "text": "Fugit autem Absalom. Et elevavit puer speculator oculos suos, et aspexit : et ecce populus multus veniebat per iter devium ex latere montis. "
+        },
+        {
+          "chapter": 13,
+          "verse": 35,
+          "name": "II Samuelis 13:35",
+          "text": "Dixit autem Jonadab ad regem : Ecce filii regis adsunt : juxta verbum servi tui, sic factum est. "
+        },
+        {
+          "chapter": 13,
+          "verse": 36,
+          "name": "II Samuelis 13:36",
+          "text": "Cumque cessasset loqui, apparuerunt et filii regis : et intrantes levaverunt vocem suam, et fleverunt : sed et rex et omnes servi ejus fleverunt ploratu magno nimis. "
+        },
+        {
+          "chapter": 13,
+          "verse": 37,
+          "name": "II Samuelis 13:37",
+          "text": "Porro Absalom fugiens abiit ad Tholomai filium Ammiud regem Gessur. Luxit ergo David filium suum cunctis diebus. "
+        },
+        {
+          "chapter": 13,
+          "verse": 38,
+          "name": "II Samuelis 13:38",
+          "text": "Absalom autem cum fugisset, et venisset in Gessur, fuit ibi tribus annis. "
+        },
+        {
+          "chapter": 13,
+          "verse": 39,
+          "name": "II Samuelis 13:39",
+          "text": "Cessavitque rex David persequi Absalom, eo quod consolatus esset super Amnon interitu.   "
+        }
+      ]
+    },
+    {
+      "chapter": 14,
+      "name": "II Samuelis 14",
+      "verses": [
+        {
+          "chapter": 14,
+          "verse": 1,
+          "name": "II Samuelis 14:1",
+          "text": "Intelligens autem Joab filius Sarvi\u00e6 quod cor regis versum esset ad Absalom, "
+        },
+        {
+          "chapter": 14,
+          "verse": 2,
+          "name": "II Samuelis 14:2",
+          "text": "misit Thecuam, et tulit inde mulierem sapientem : dixitque ad eam : Lugere te simula, et induere veste lugubri, et ne ungaris oleo, ut sis quasi mulier jam plurimo tempore lugens mortuum : "
+        },
+        {
+          "chapter": 14,
+          "verse": 3,
+          "name": "II Samuelis 14:3",
+          "text": "et ingredieris ad regem, et loqueris ad eum sermones hujuscemodi. Posuit autem Joab verba in ore ejus. "
+        },
+        {
+          "chapter": 14,
+          "verse": 4,
+          "name": "II Samuelis 14:4",
+          "text": "Itaque cum ingressa fuisset mulier Thecuitis ad regem, cecidit coram eo super terram, et adoravit, et dixit : Serva me, rex. "
+        },
+        {
+          "chapter": 14,
+          "verse": 5,
+          "name": "II Samuelis 14:5",
+          "text": "Et ait ad eam rex : Quid caus\u00e6 habes ? Qu\u00e6 respondit : Heu, mulier vidua ego sum : mortuus est enim vir meus. "
+        },
+        {
+          "chapter": 14,
+          "verse": 6,
+          "name": "II Samuelis 14:6",
+          "text": "Et ancill\u00e6 tu\u00e6 erant duo filii : qui rixati sunt adversum se in agro, nullusque erat qui eos prohibere posset : et percussit alter alterum, et interfecit eum. "
+        },
+        {
+          "chapter": 14,
+          "verse": 7,
+          "name": "II Samuelis 14:7",
+          "text": "Et ecce consurgens universa cognatio adversum ancillam tuam, dicit : Trade eum qui percussit fratrem suum, ut occidamus eum pro anima fratris sui quem interfecit, et deleamus h\u00e6redem : et qu\u00e6runt extinguere scintillam meam qu\u00e6 relicta est, ut non supersit viro meo nomen, et reliqui\u00e6 super terram. "
+        },
+        {
+          "chapter": 14,
+          "verse": 8,
+          "name": "II Samuelis 14:8",
+          "text": "Et ait rex ad mulierem : Vade in domum tuam, et ego jubebo pro te. "
+        },
+        {
+          "chapter": 14,
+          "verse": 9,
+          "name": "II Samuelis 14:9",
+          "text": "Dixitque mulier Thecuitis ad regem : In me, domine mi rex, sit iniquitas, et in domum patris mei : rex autem et thronus ejus sit innocens. "
+        },
+        {
+          "chapter": 14,
+          "verse": 10,
+          "name": "II Samuelis 14:10",
+          "text": "Et ait rex : Qui contradixerit tibi, adduc eum ad me, et ultra non addet ut tangat te. "
+        },
+        {
+          "chapter": 14,
+          "verse": 11,
+          "name": "II Samuelis 14:11",
+          "text": "Qu\u00e6 ait : Recordetur rex Domini Dei sui, ut non multiplicentur proximi sanguinis ad ulciscendum, et nequaquam interficiant filium meum. Qui ait : Vivit Dominus, quia non cadet de capillis filii tui super terram. "
+        },
+        {
+          "chapter": 14,
+          "verse": 12,
+          "name": "II Samuelis 14:12",
+          "text": "Dixit ergo mulier : Loquatur ancilla tua ad dominum meum regem verbum. Et ait : Loquere. "
+        },
+        {
+          "chapter": 14,
+          "verse": 13,
+          "name": "II Samuelis 14:13",
+          "text": "Dixitque mulier : Quare cogitasti hujuscemodi rem contra populum Dei, et locutus est rex verbum istud, ut peccet, et non reducat ejectum suum ? "
+        },
+        {
+          "chapter": 14,
+          "verse": 14,
+          "name": "II Samuelis 14:14",
+          "text": "Omnes morimur, et quasi aqu\u00e6 dilabimur in terram, qu\u00e6 non revertuntur : nec vult Deus perire animam, sed retractat cogitans ne penitus pereat qui abjectus est. "
+        },
+        {
+          "chapter": 14,
+          "verse": 15,
+          "name": "II Samuelis 14:15",
+          "text": "Nunc igitur veni, ut loquar ad dominum meum regem verbum hoc, pr\u00e6sente populo. Et dixit ancilla tua : Loquar ad regem, si quomodo faciat rex verbum ancill\u00e6 su\u00e6. "
+        },
+        {
+          "chapter": 14,
+          "verse": 16,
+          "name": "II Samuelis 14:16",
+          "text": "Et audivit rex, ut liberaret ancillam suam de manu omnium qui volebant de h\u00e6reditate Dei delere me, et filium meum simul. "
+        },
+        {
+          "chapter": 14,
+          "verse": 17,
+          "name": "II Samuelis 14:17",
+          "text": "Dicat ergo ancilla tua, ut fiat verbum domini mei regis sicut sacrificium. Sicut enim angelus Dei, sic est dominus meus rex, ut nec benedictione, nec maledictione moveatur : unde et Dominus Deus tuus est tecum. "
+        },
+        {
+          "chapter": 14,
+          "verse": 18,
+          "name": "II Samuelis 14:18",
+          "text": "Et respondens rex, dixit ad mulierem : Ne abscondas a me verbum quod te interrogo. Dixitque ei mulier : Loquere, domine mi rex. "
+        },
+        {
+          "chapter": 14,
+          "verse": 19,
+          "name": "II Samuelis 14:19",
+          "text": "Et ait rex : Numquid manus Joab tecum est in omnibus istis ? Respondit mulier, et ait : Per salutem anim\u00e6 tu\u00e6, domine mi rex, nec ad sinistram, nec ad dexteram est ex omnibus his qu\u00e6 locutus est dominus meus rex : servus enim tuus Joab, ipse pr\u00e6cepit mihi, et ipse posuit in os ancill\u00e6 tu\u00e6 omnia verba h\u00e6c. "
+        },
+        {
+          "chapter": 14,
+          "verse": 20,
+          "name": "II Samuelis 14:20",
+          "text": "Ut verterem figuram sermonis hujus, servus tuus Joab pr\u00e6cepit istud : tu autem, domine mi rex, sapiens es, sicut habet sapientiam angelus Dei, ut intelligas omnia super terram.  "
+        },
+        {
+          "chapter": 14,
+          "verse": 21,
+          "name": "II Samuelis 14:21",
+          "text": " Et ait rex ad Joab : Ecce placatus feci verbum tuum : vade ergo, et revoca puerum Absalom. "
+        },
+        {
+          "chapter": 14,
+          "verse": 22,
+          "name": "II Samuelis 14:22",
+          "text": "Cadensque Joab super faciem suam in terram, adoravit, et benedixit regi : et dixit Joab : Hodie intellexit servus tuus quia inveni gratiam in oculis tuis, domine mi rex : fecisti enim sermonem servi tui. "
+        },
+        {
+          "chapter": 14,
+          "verse": 23,
+          "name": "II Samuelis 14:23",
+          "text": "Surrexit ergo Joab et abiit in Gessur, et adduxit Absalom in Jerusalem. "
+        },
+        {
+          "chapter": 14,
+          "verse": 24,
+          "name": "II Samuelis 14:24",
+          "text": "Dixit autem rex : Revertatur in domum suam, et faciem meam non videat. Reversus est itaque Absalom in domum suam, et faciem regis non vidit. "
+        },
+        {
+          "chapter": 14,
+          "verse": 25,
+          "name": "II Samuelis 14:25",
+          "text": "Porro sicut Absalom, vir non erat pulcher in omni Isra\u00ebl, et decorus nimis : a vestigio pedis usque ad verticem non erat in eo ulla macula. "
+        },
+        {
+          "chapter": 14,
+          "verse": 26,
+          "name": "II Samuelis 14:26",
+          "text": "Et quando tondebat capillum (semel autem in anno tondebatur, quia gravabat eum c\u00e6saries), ponderabat capillos capitis sui ducentis siclis, pondere publico. "
+        },
+        {
+          "chapter": 14,
+          "verse": 27,
+          "name": "II Samuelis 14:27",
+          "text": "Nati sunt autem Absalom filii tres, et filia una nomine Thamar, elegantis form\u00e6.  "
+        },
+        {
+          "chapter": 14,
+          "verse": 28,
+          "name": "II Samuelis 14:28",
+          "text": " Mansitque Absalom in Jerusalem duobus annis, et faciem regis non vidit. "
+        },
+        {
+          "chapter": 14,
+          "verse": 29,
+          "name": "II Samuelis 14:29",
+          "text": "Misit itaque ad Joab, ut mitteret eum ad regem : qui noluit venire ad eum. Cumque secundo misisset, et ille noluisset venire ad eum, "
+        },
+        {
+          "chapter": 14,
+          "verse": 30,
+          "name": "II Samuelis 14:30",
+          "text": "dixit servis suis : Scitis agrum Joab juxta agrum meum, habentem messem hordei : ite igitur, et succendite eum igni. Succenderunt ergo servi Absalom segetem igni. Et venientes servi Joab, scissis vestibus suis, dixerunt : Succenderunt servi Absalom partem agri igni. "
+        },
+        {
+          "chapter": 14,
+          "verse": 31,
+          "name": "II Samuelis 14:31",
+          "text": "Surrexitque Joab, et venit ad Absalom in domum ejus, et dixit : Quare succenderunt servi tui segetem meam igni ? "
+        },
+        {
+          "chapter": 14,
+          "verse": 32,
+          "name": "II Samuelis 14:32",
+          "text": "Et respondit Absalom ad Joab : Misi ad te obsecrans ut venires ad me, et mitterem te ad regem, et diceres ei : Quare veni de Gessur ? melius mihi erat ibi esse : obsecro ergo ut videam faciem regis : quod si memor est iniquitatis me\u00e6, interficiat me. "
+        },
+        {
+          "chapter": 14,
+          "verse": 33,
+          "name": "II Samuelis 14:33",
+          "text": "Ingressus itaque Joab ad regem, nuntiavit ei omnia : vocatusque est Absalom, et intravit ad regem, et adoravit super faciem terr\u00e6 coram eo : osculatusque est rex Absalom.   "
+        }
+      ]
+    },
+    {
+      "chapter": 15,
+      "name": "II Samuelis 15",
+      "verses": [
+        {
+          "chapter": 15,
+          "verse": 1,
+          "name": "II Samuelis 15:1",
+          "text": "Igitur post h\u00e6c fecit sibi Absalom currus, et equites, et quinquaginta viros qui pr\u00e6cederent eum. "
+        },
+        {
+          "chapter": 15,
+          "verse": 2,
+          "name": "II Samuelis 15:2",
+          "text": "Et mane consurgens Absalom, stabat juxta introitum port\u00e6, et omnem virum qui habebat negotium ut veniret ad regis judicium, vocabat Absalom ad se, et dicebat : De qua civitate es tu ? Qui respondens aiebat : Ex una tribu Isra\u00ebl ego sum servus tuus. "
+        },
+        {
+          "chapter": 15,
+          "verse": 3,
+          "name": "II Samuelis 15:3",
+          "text": "Respondebatque ei Absalom : Videntur mihi sermones tui boni et justi, sed non est qui te audiat constitutus a rege. Dicebatque Absalom : "
+        },
+        {
+          "chapter": 15,
+          "verse": 4,
+          "name": "II Samuelis 15:4",
+          "text": "Quis me constituat judicem super terram, ut ad me veniant omnes qui habent negotium, et juste judicem ? "
+        },
+        {
+          "chapter": 15,
+          "verse": 5,
+          "name": "II Samuelis 15:5",
+          "text": "Sed et cum accederet ad eum homo ut salutaret illum, extendebat manum suam, et apprehendens osculabatur eum. "
+        },
+        {
+          "chapter": 15,
+          "verse": 6,
+          "name": "II Samuelis 15:6",
+          "text": "Faciebatque hoc omni Isra\u00ebl venienti ad judicium ut audiretur a rege, et sollicitabat corda virorum Isra\u00ebl.  "
+        },
+        {
+          "chapter": 15,
+          "verse": 7,
+          "name": "II Samuelis 15:7",
+          "text": " Post quadraginta autem annos, dixit Absalom ad regem David : Vadam, et reddam vota mea qu\u00e6 vovi Domino in Hebron. "
+        },
+        {
+          "chapter": 15,
+          "verse": 8,
+          "name": "II Samuelis 15:8",
+          "text": "Vovens enim vovit servus tuus cum esset in Gessur Syri\u00e6, dicens : Si reduxerit me Dominus in Jerusalem, sacrificabo Domino. "
+        },
+        {
+          "chapter": 15,
+          "verse": 9,
+          "name": "II Samuelis 15:9",
+          "text": "Dixitque ei rex David : Vade in pace. Et surrexit, et abiit in Hebron. "
+        },
+        {
+          "chapter": 15,
+          "verse": 10,
+          "name": "II Samuelis 15:10",
+          "text": "Misit autem Absalom exploratores in universas tribus Isra\u00ebl, dicens : Statim ut audieritis clangorem buccin\u00e6, dicite : Regnavit Absalom in Hebron. "
+        },
+        {
+          "chapter": 15,
+          "verse": 11,
+          "name": "II Samuelis 15:11",
+          "text": "Porro cum Absalom ierunt ducenti viri de Jerusalem vocati, euntes simplici corde, et causam penitus ignorantes. "
+        },
+        {
+          "chapter": 15,
+          "verse": 12,
+          "name": "II Samuelis 15:12",
+          "text": "Accersivit quoque Absalom Achitophel Gilonitem consiliarium David, de civitate sua Gilo. Cumque immolaret victimas, facta est conjuratio valida, populusque concurrens augebatur cum Absalom. "
+        },
+        {
+          "chapter": 15,
+          "verse": 13,
+          "name": "II Samuelis 15:13",
+          "text": "Venit igitur nuntius ad David, dicens : Toto corde universus Isra\u00ebl sequitur Absalom. "
+        },
+        {
+          "chapter": 15,
+          "verse": 14,
+          "name": "II Samuelis 15:14",
+          "text": "Et ait David servis suis qui erant cum eo in Jerusalem : Surgite, fugiamus : neque enim erit nobis effugium a facie Absalom : festinate egredi, ne forte veniens occupet nos, et impellat super nos ruinam, et percutiat civitatem in ore gladii. "
+        },
+        {
+          "chapter": 15,
+          "verse": 15,
+          "name": "II Samuelis 15:15",
+          "text": "Dixeruntque servi regis ad eum : Omnia qu\u00e6cumque pr\u00e6ceperit dominus noster rex, libenter exequemur servi tui.  "
+        },
+        {
+          "chapter": 15,
+          "verse": 16,
+          "name": "II Samuelis 15:16",
+          "text": " Egressus est ergo rex et universa domus ejus pedibus suis : et dereliquit rex decem mulieres concubinas ad custodiendam domum. "
+        },
+        {
+          "chapter": 15,
+          "verse": 17,
+          "name": "II Samuelis 15:17",
+          "text": "Egressusque rex et omnis Isra\u00ebl pedibus suis, stetit procul a domo : "
+        },
+        {
+          "chapter": 15,
+          "verse": 18,
+          "name": "II Samuelis 15:18",
+          "text": "et universi servi ejus ambulabant juxta eum, et legiones Cerethi, et Phelethi, et omnes Geth\u00e6i, pugnatores validi, sexcenti viri qui secuti eum fuerant de Geth pedites, pr\u00e6cedebant regem. "
+        },
+        {
+          "chapter": 15,
+          "verse": 19,
+          "name": "II Samuelis 15:19",
+          "text": "Dixit autem rex ad Ethai Geth\u00e6um : Cur venis nobiscum ? revertere, et habita cum rege, quia peregrinus es, et egressus es de loco tuo. "
+        },
+        {
+          "chapter": 15,
+          "verse": 20,
+          "name": "II Samuelis 15:20",
+          "text": "Heri venisti, et hodie compelleris nobiscum egredi ? ego autem vadam quo iturus sum : revertere, et reduc tecum fratres tuos, et Dominus faciet tecum misericordiam et veritatem, quia ostendisti gratiam et fidem. "
+        },
+        {
+          "chapter": 15,
+          "verse": 21,
+          "name": "II Samuelis 15:21",
+          "text": "Et respondit Ethai regi dicens : Vivit Dominus, et vivit dominus meus rex, quoniam in quocumque loco fueris, domine mi rex, sive in morte, sive in vita, ibi erit servus tuus. "
+        },
+        {
+          "chapter": 15,
+          "verse": 22,
+          "name": "II Samuelis 15:22",
+          "text": "Et ait David Ethai : Veni, et transi. Et transivit Ethai Geth\u00e6us, et omnes viri qui cum eo erant, et reliqua multitudo. "
+        },
+        {
+          "chapter": 15,
+          "verse": 23,
+          "name": "II Samuelis 15:23",
+          "text": "Omnesque flebant voce magna, et universus populus transibat : rex quoque transgrediebatur torrentem Cedron, et cunctus populus incedebat contra viam qu\u00e6 respicit ad desertum. "
+        },
+        {
+          "chapter": 15,
+          "verse": 24,
+          "name": "II Samuelis 15:24",
+          "text": "Venit autem et Sadoc sacerdos, et universi Levit\u00e6 cum eo, portantes arcam f\u0153deris Dei : et deposuerunt arcam Dei. Et ascendit Abiathar, donec expletus esset omnis populus qui egressus fuerat de civitate. "
+        },
+        {
+          "chapter": 15,
+          "verse": 25,
+          "name": "II Samuelis 15:25",
+          "text": "Et dixit rex ad Sadoc : Reporta arcam Dei in urbem : si invenero gratiam in oculis Domini, reducet me, et ostendet mihi eam, et tabernaculum suum. "
+        },
+        {
+          "chapter": 15,
+          "verse": 26,
+          "name": "II Samuelis 15:26",
+          "text": "Si autem dixerit mihi : Non places : pr\u00e6sto sum : faciat quod bonum est coram se. "
+        },
+        {
+          "chapter": 15,
+          "verse": 27,
+          "name": "II Samuelis 15:27",
+          "text": "Et dixit rex ad Sadoc sacerdotem : O videns, revertere in civitatem in pace : et Achimaas filius tuus, et Jonathas filius Abiathar, duo filii vestri, sint vobiscum. "
+        },
+        {
+          "chapter": 15,
+          "verse": 28,
+          "name": "II Samuelis 15:28",
+          "text": "Ecce ego abscondar in campestribus deserti, donec veniat sermo a vobis indicans mihi. "
+        },
+        {
+          "chapter": 15,
+          "verse": 29,
+          "name": "II Samuelis 15:29",
+          "text": "Reportaverunt ergo Sadoc et Abiathar arcam Dei in Jerusalem, et manserunt ibi. "
+        },
+        {
+          "chapter": 15,
+          "verse": 30,
+          "name": "II Samuelis 15:30",
+          "text": "Porro David ascendebat clivum Olivarum, scandens et flens, nudis pedibus incedens, et operto capite : sed et omnis populus qui erat cum eo, operto capite ascendebat plorans. "
+        },
+        {
+          "chapter": 15,
+          "verse": 31,
+          "name": "II Samuelis 15:31",
+          "text": "Nuntiatum est autem David quod et Achitophel esset in conjuratione cum Absalom : dixitque David : Infatua, qu\u00e6so, Domine, consilium Achitophel. "
+        },
+        {
+          "chapter": 15,
+          "verse": 32,
+          "name": "II Samuelis 15:32",
+          "text": "Cumque ascenderet David summitatem montis in quo adoraturus erat Dominum, ecce occurrit ei Chusai Arachites, scissa veste, et terra pleno capite. "
+        },
+        {
+          "chapter": 15,
+          "verse": 33,
+          "name": "II Samuelis 15:33",
+          "text": "Et dixit ei David : Si veneris mecum, eris mihi oneri : "
+        },
+        {
+          "chapter": 15,
+          "verse": 34,
+          "name": "II Samuelis 15:34",
+          "text": "si autem in civitatem revertaris, et dixeris Absalom : Servus tuus sum, rex : sicut fui servus patris tui, sic ero servus tuus : dissipabis consilium Achitophel. "
+        },
+        {
+          "chapter": 15,
+          "verse": 35,
+          "name": "II Samuelis 15:35",
+          "text": "Habes autem tecum Sadoc et Abiathar sacerdotes : et omne verbum quodcumque audieris de domo regis, indicabis Sadoc et Abiathar sacerdotibus. "
+        },
+        {
+          "chapter": 15,
+          "verse": 36,
+          "name": "II Samuelis 15:36",
+          "text": "Sunt autem cum eis duo filii eorum Achimaas filius Sadoc, et Jonathas filius Abiathar : et mittetis per eos ad me omne verbum quod audieritis. "
+        },
+        {
+          "chapter": 15,
+          "verse": 37,
+          "name": "II Samuelis 15:37",
+          "text": "Veniente ergo Chusai amico David in civitatem, Absalom quoque ingressus est Jerusalem.   "
+        }
+      ]
+    },
+    {
+      "chapter": 16,
+      "name": "II Samuelis 16",
+      "verses": [
+        {
+          "chapter": 16,
+          "verse": 1,
+          "name": "II Samuelis 16:1",
+          "text": "Cumque David transisset paululum montis verticem, apparuit Siba puer Miphiboseth in occursum ejus, cum duobus asinis, qui onerati erant ducentis panibus, et centum alligaturis uv\u00e6 pass\u00e6, et centum massis palatharum, et utre vini. "
+        },
+        {
+          "chapter": 16,
+          "verse": 2,
+          "name": "II Samuelis 16:2",
+          "text": "Et dixit rex Sib\u00e6 : Quid sibi volunt h\u00e6c ? Responditque Siba : Asini, domesticis regis ut sedeant : panes et palath\u00e6 ad vescendum pueris tuis : vinum autem ut bibat siquis defecerit in deserto. "
+        },
+        {
+          "chapter": 16,
+          "verse": 3,
+          "name": "II Samuelis 16:3",
+          "text": "Et ait rex : Ubi est filius domini tui ? Responditque Siba regi : Remansit in Jerusalem, dicens : Hodie restituet mihi domus Isra\u00ebl regnum patris mei. "
+        },
+        {
+          "chapter": 16,
+          "verse": 4,
+          "name": "II Samuelis 16:4",
+          "text": "Et ait rex Sib\u00e6 : Tua sint omnia qu\u00e6 fuerunt Miphiboseth. Dixitque Siba : Oro ut inveniam gratiam coram te, domine mi rex.  "
+        },
+        {
+          "chapter": 16,
+          "verse": 5,
+          "name": "II Samuelis 16:5",
+          "text": " Venit ergo rex David usque Bahurim : et ecce egrediebatur inde vir de cognatione domus Saul, nomine Semei, filius Gera : procedebatque egrediens, et maledicebat, "
+        },
+        {
+          "chapter": 16,
+          "verse": 6,
+          "name": "II Samuelis 16:6",
+          "text": "mittebatque lapides contra David et contra universos servos regis David : omnis autem populus, et universi bellatores, a dextro et a sinistro latere regis incedebant. "
+        },
+        {
+          "chapter": 16,
+          "verse": 7,
+          "name": "II Samuelis 16:7",
+          "text": "Ita autem loquebatur Semei cum malediceret regi : Egredere, egredere, vir sanguinum, et vir Belial. "
+        },
+        {
+          "chapter": 16,
+          "verse": 8,
+          "name": "II Samuelis 16:8",
+          "text": "Reddidit tibi Dominus universum sanguinem domus Saul : quoniam invasisti regnum pro eo, et dedit Dominus regnum in manu Absalom filii tui : et ecce premunt te mala tua, quoniam vir sanguinum es. "
+        },
+        {
+          "chapter": 16,
+          "verse": 9,
+          "name": "II Samuelis 16:9",
+          "text": "Dixit autem Abisai filius Sarvi\u00e6 regi : Quare maledicit canis hic mortuus domino meo regi ? vadam, et amputabo caput ejus. "
+        },
+        {
+          "chapter": 16,
+          "verse": 10,
+          "name": "II Samuelis 16:10",
+          "text": "Et ait rex : Quid mihi et vobis est, filii Sarvi\u00e6 ? dimittite eum, ut maledicat : Dominus enim pr\u00e6cepit ei ut malediceret David : et quis est qui audeat dicere quare sic fecerit ? "
+        },
+        {
+          "chapter": 16,
+          "verse": 11,
+          "name": "II Samuelis 16:11",
+          "text": "Et ait rex Abisai, et universis servis suis : Ecce filius meus qui egressus est de utero meo, qu\u00e6rit animam meam : quanto magis nunc filius Jemini ? Dimittite eum ut maledicat juxta pr\u00e6ceptum Domini : "
+        },
+        {
+          "chapter": 16,
+          "verse": 12,
+          "name": "II Samuelis 16:12",
+          "text": "si forte respiciat Dominus afflictionem meam, et reddat mihi Dominus bonum pro maledictione hac hodierna. "
+        },
+        {
+          "chapter": 16,
+          "verse": 13,
+          "name": "II Samuelis 16:13",
+          "text": "Ambulabat itaque David et socii ejus per viam cum eo. Semei autem per jugum montis ex latere contra illum gradiebatur, maledicens, et mittens lapides adversum eum, terramque spargens. "
+        },
+        {
+          "chapter": 16,
+          "verse": 14,
+          "name": "II Samuelis 16:14",
+          "text": "Venit itaque rex, et universus populus cum eo lassus, et refocillati sunt ibi.  "
+        },
+        {
+          "chapter": 16,
+          "verse": 15,
+          "name": "II Samuelis 16:15",
+          "text": " Absalom autem et omnis populus ejus ingressi sunt Jerusalem, sed et Achitophel cum eo. "
+        },
+        {
+          "chapter": 16,
+          "verse": 16,
+          "name": "II Samuelis 16:16",
+          "text": "Cum autem venisset Chusai Arachites amicus David ad Absalom, locutus est ad eum : Salve rex, salve rex. "
+        },
+        {
+          "chapter": 16,
+          "verse": 17,
+          "name": "II Samuelis 16:17",
+          "text": "Ad quem Absalom : H\u00e6c est, inquit, gratia tua ad amicum tuum ? quare non ivisti cum amico tuo ? "
+        },
+        {
+          "chapter": 16,
+          "verse": 18,
+          "name": "II Samuelis 16:18",
+          "text": "Responditque Chusai ad Absalom : Nequaquam : quia illius ero, quem elegit Dominus, et omnis hic populus, et universus Isra\u00ebl : et cum eo manebo. "
+        },
+        {
+          "chapter": 16,
+          "verse": 19,
+          "name": "II Samuelis 16:19",
+          "text": "Sed ut et hoc inferam, cui ego serviturus sum ? nonne filio regis ? Sicut parui patri tuo, ita parebo et tibi. "
+        },
+        {
+          "chapter": 16,
+          "verse": 20,
+          "name": "II Samuelis 16:20",
+          "text": "Dixit autem Absalom ad Achitophel : Inite consilium quid agere debeamus. "
+        },
+        {
+          "chapter": 16,
+          "verse": 21,
+          "name": "II Samuelis 16:21",
+          "text": "Et ait Achitophel ad Absalom : Ingredere ad concubinas patris tui, quas dimisit ad custodiendam domum : ut cum audierit omnis Isra\u00ebl quod f\u0153daveris patrem tuum, roborentur tecum manus eorum. "
+        },
+        {
+          "chapter": 16,
+          "verse": 22,
+          "name": "II Samuelis 16:22",
+          "text": "Tetenderunt ergo Absalom tabernaculum in solario, ingressusque est ad concubinas patris sui coram universo Isra\u00ebl. "
+        },
+        {
+          "chapter": 16,
+          "verse": 23,
+          "name": "II Samuelis 16:23",
+          "text": "Consilium autem Achitophel quod dabat in diebus illis, quasi si quis consuleret Deum : sic erat omne consilium Achitophel, et cum esset cum David, et cum esset cum Absalom.   "
+        }
+      ]
+    },
+    {
+      "chapter": 17,
+      "name": "II Samuelis 17",
+      "verses": [
+        {
+          "chapter": 17,
+          "verse": 1,
+          "name": "II Samuelis 17:1",
+          "text": "Dixit ergo Achitophel ad Absalom : Eligam mihi duodecim millia virorum, et consurgens persequar David hac nocte. "
+        },
+        {
+          "chapter": 17,
+          "verse": 2,
+          "name": "II Samuelis 17:2",
+          "text": "Et irruens super eum (quippe qui lassus est, et solutis manibus), percutiam eum : cumque fugerit omnis populus qui cum eo est, percutiam regem desolatum. "
+        },
+        {
+          "chapter": 17,
+          "verse": 3,
+          "name": "II Samuelis 17:3",
+          "text": "Et reducam universum populum, quomodo unus homo reverti solet : unum enim virum tu qu\u00e6ris : et omnis populus erit in pace. "
+        },
+        {
+          "chapter": 17,
+          "verse": 4,
+          "name": "II Samuelis 17:4",
+          "text": "Placuitque sermo ejus Absalom, et cunctis majoribus natu Isra\u00ebl. "
+        },
+        {
+          "chapter": 17,
+          "verse": 5,
+          "name": "II Samuelis 17:5",
+          "text": "Ait autem Absalom : Vocate Chusai Arachiten, et audiamus quid etiam ipse dicat. "
+        },
+        {
+          "chapter": 17,
+          "verse": 6,
+          "name": "II Samuelis 17:6",
+          "text": "Cumque venisset Chusai ad Absalom, ait Absalom ad eum : Hujuscemodi sermonem locutus est Achitophel : facere debemus an non ? quod das consilium ? "
+        },
+        {
+          "chapter": 17,
+          "verse": 7,
+          "name": "II Samuelis 17:7",
+          "text": "Et dixit Chusai ad Absalom : Non est bonum consilium quod dedit Achitophel hac vice. "
+        },
+        {
+          "chapter": 17,
+          "verse": 8,
+          "name": "II Samuelis 17:8",
+          "text": "Et rursum intulit Chusai : Tu nosti patrem tuum, et viros qui cum eo sunt, esse fortissimos et amaro animo, veluti si ursa raptis catulis in saltu s\u00e6viat : sed et pater tuus vir bellator est, nec morabitur cum populo. "
+        },
+        {
+          "chapter": 17,
+          "verse": 9,
+          "name": "II Samuelis 17:9",
+          "text": "Forsitan nunc latitat in foveis, aut in uno, quo voluerit, loco : et cum ceciderit unus quilibet in principio, audiet quicumque audierit, et dicet : Facta est plaga in populo qui sequebatur Absalom. "
+        },
+        {
+          "chapter": 17,
+          "verse": 10,
+          "name": "II Samuelis 17:10",
+          "text": "Et fortissimus quisque, cujus cor est quasi leonis, pavore solvetur : scit enim omnis populus Isra\u00ebl fortem esse patrem tuum, et robustos omnes qui cum eo sunt. "
+        },
+        {
+          "chapter": 17,
+          "verse": 11,
+          "name": "II Samuelis 17:11",
+          "text": "Sed hoc mihi videtur rectum esse consilium. Congregetur ad te universus Isra\u00ebl, a Dan usque Bersabee, quasi arena maris innumerabilis : et tu eris in medio eorum. "
+        },
+        {
+          "chapter": 17,
+          "verse": 12,
+          "name": "II Samuelis 17:12",
+          "text": "Et irruemus super eum in quocumque loco inventus fuerit, et operiemus eum, sicut cadere solet ros super terram : et non relinquemus de viris qui cum eo sunt, ne unum quidem. "
+        },
+        {
+          "chapter": 17,
+          "verse": 13,
+          "name": "II Samuelis 17:13",
+          "text": "Quod si urbem aliquam fuerit ingressus, circumdabit omnis Isra\u00ebl civitati illi funes, et trahemus eam in torrentem, ut non reperiatur ne calculus quidem ex ea.  "
+        },
+        {
+          "chapter": 17,
+          "verse": 14,
+          "name": "II Samuelis 17:14",
+          "text": " Dixitque Absalom, et omnes viri Isra\u00ebl : Melius est consilium Chusai Arachit\u00e6, consilio Achitophel : Domini autem nutu dissipatum est consilium Achitophel utile, ut induceret Dominus super Absalom malum. "
+        },
+        {
+          "chapter": 17,
+          "verse": 15,
+          "name": "II Samuelis 17:15",
+          "text": "Et ait Chusai Sadoc et Abiathar sacerdotibus : Hoc et hoc modo consilium dedit Achitophel Absalom et senioribus Isra\u00ebl : et ego tale et tale dedi consilium. "
+        },
+        {
+          "chapter": 17,
+          "verse": 16,
+          "name": "II Samuelis 17:16",
+          "text": "Nunc ergo mittite cito, et nuntiate David, dicentes : Ne moreris nocte hac in campestribus deserti, sed absque dilatione transgredere : ne forte absorbeatur rex, et omnis populus qui cum eo est. "
+        },
+        {
+          "chapter": 17,
+          "verse": 17,
+          "name": "II Samuelis 17:17",
+          "text": "Jonathas autem et Achimaas stabant juxta fontem Rogel : abiit ancilla et nuntiavit eis. Et illi profecti sunt, ut referrent ad regem David nuntium : non enim poterant videri, aut introire civitatem. "
+        },
+        {
+          "chapter": 17,
+          "verse": 18,
+          "name": "II Samuelis 17:18",
+          "text": "Vidit autem eos quidam puer, et indicavit Absalom : illi vero concito gradu ingressi sunt domum cujusdam viri in Bahurim, qui habebat puteum in vestibulo suo : et descenderunt in eum. "
+        },
+        {
+          "chapter": 17,
+          "verse": 19,
+          "name": "II Samuelis 17:19",
+          "text": "Tulit autem mulier, et expandit velamen super os putei, quasi siccans ptisanas : et sic latuit res. "
+        },
+        {
+          "chapter": 17,
+          "verse": 20,
+          "name": "II Samuelis 17:20",
+          "text": "Cumque venissent servi Absalom in domum, ad mulierem dixerunt : Ubi est Achimaas et Jonathas ? Et respondit eis mulier : Transierunt festinanter, gustata paululum aqua. At hi qui qu\u00e6rebant, cum non reperissent, reversi sunt in Jerusalem. "
+        },
+        {
+          "chapter": 17,
+          "verse": 21,
+          "name": "II Samuelis 17:21",
+          "text": "Cumque abiissent, ascenderunt illi de puteo, et pergentes nuntiaverunt regi David, et dixerunt : Surgite, et transite cito fluvium : quoniam hujuscemodi dedit consilium contra vos Achitophel. "
+        },
+        {
+          "chapter": 17,
+          "verse": 22,
+          "name": "II Samuelis 17:22",
+          "text": "Surrexit ergo David, et omnis populus qui cum eo erat, et transierunt Jordanem, donec dilucesceret : et ne unus quidem residuus fuit, qui non transisset fluvium. "
+        },
+        {
+          "chapter": 17,
+          "verse": 23,
+          "name": "II Samuelis 17:23",
+          "text": "Porro Achitophel videns quod non fuisset factum consilium suum, stravit asinum suum, surrexitque, et abiit in domum suam et in civitatem suam : et disposita domo sua, suspendio interiit, et sepultus est in sepulchro patris sui.  "
+        },
+        {
+          "chapter": 17,
+          "verse": 24,
+          "name": "II Samuelis 17:24",
+          "text": " David autem venit in castra, et Absalom transivit Jordanem, ipse et omnes viri Isra\u00ebl cum eo. "
+        },
+        {
+          "chapter": 17,
+          "verse": 25,
+          "name": "II Samuelis 17:25",
+          "text": "Amasam vero constituit Absalom pro Joab super exercitum : Amasa autem erat filius viri qui vocabatur Jetra de Jezra\u00ebli, qui ingressus est ad Abigail filiam Naas, sororem Sarvi\u00e6, qu\u00e6 fuit mater Joab. "
+        },
+        {
+          "chapter": 17,
+          "verse": 26,
+          "name": "II Samuelis 17:26",
+          "text": "Et castrametatus est Isra\u00ebl cum Absalom in terra Galaad. "
+        },
+        {
+          "chapter": 17,
+          "verse": 27,
+          "name": "II Samuelis 17:27",
+          "text": "Cumque venisset David in castra, Sobi filius Naas de Rabbath filiorum Ammon, et Machir filius Ammihel de Lodabar, et Berzellai Galaadites de Rogelim, "
+        },
+        {
+          "chapter": 17,
+          "verse": 28,
+          "name": "II Samuelis 17:28",
+          "text": "obtulerunt ei stratoria, et tapetia, et vasa fictilia, frumentum, et hordeum, et farinam, et polentam, et fabam, et lentem, et frixum cicer, "
+        },
+        {
+          "chapter": 17,
+          "verse": 29,
+          "name": "II Samuelis 17:29",
+          "text": "et mel, et butyrum, oves, et pingues vitulos : dederuntque David, et populo qui cum eo erat, ad vescendum : suspicati enim sunt populum fame et siti fatigari in deserto.   "
+        }
+      ]
+    },
+    {
+      "chapter": 18,
+      "name": "II Samuelis 18",
+      "verses": [
+        {
+          "chapter": 18,
+          "verse": 1,
+          "name": "II Samuelis 18:1",
+          "text": "Igitur considerato David populo suo, constituit super eos tribunos et centuriones, "
+        },
+        {
+          "chapter": 18,
+          "verse": 2,
+          "name": "II Samuelis 18:2",
+          "text": "et dedit populi tertiam partem sub manu Joab, et tertiam partem sub manu Abisai filii Sarvi\u00e6 fratris Joab, et tertiam partem sub manu Ethai, qui erat de Geth. Dixitque rex ad populum : Egrediar et ego vobiscum. "
+        },
+        {
+          "chapter": 18,
+          "verse": 3,
+          "name": "II Samuelis 18:3",
+          "text": "Et respondit populus : Non exibis : sive enim fugerimus, non magnopere ad eos de nobis pertinebit : sive media pars ceciderit e nobis, non satis curabunt, quia tu unus pro decem millibus computaris : melius est igitur ut sis nobis in urbe pr\u00e6sidio. "
+        },
+        {
+          "chapter": 18,
+          "verse": 4,
+          "name": "II Samuelis 18:4",
+          "text": "Ad quos rex ait : Quod vobis videtur rectum, hoc faciam. Stetit ergo rex juxta portam : egrediebaturque populus per turmas suas centeni et milleni. "
+        },
+        {
+          "chapter": 18,
+          "verse": 5,
+          "name": "II Samuelis 18:5",
+          "text": "Et pr\u00e6cepit rex Joab, et Abisai, et Ethai, dicens : Servate mihi puerum Absalom. Et omnis populus audiebat pr\u00e6cipientem regem cunctis principibus pro Absalom.  "
+        },
+        {
+          "chapter": 18,
+          "verse": 6,
+          "name": "II Samuelis 18:6",
+          "text": " Itaque egressus est populus in campum contra Isra\u00ebl, et factum est pr\u00e6lium in saltu Ephraim. "
+        },
+        {
+          "chapter": 18,
+          "verse": 7,
+          "name": "II Samuelis 18:7",
+          "text": "Et c\u00e6sus est ibi populus Isra\u00ebl ab exercitu David, factaque est plaga magna in die illa, viginti millium. "
+        },
+        {
+          "chapter": 18,
+          "verse": 8,
+          "name": "II Samuelis 18:8",
+          "text": "Fuit autem ibi pr\u00e6lium dispersum super faciem omnis terr\u00e6, et multo plures erant quos saltus consumpserat de populo, quam hi quos voraverat gladius in die illa. "
+        },
+        {
+          "chapter": 18,
+          "verse": 9,
+          "name": "II Samuelis 18:9",
+          "text": "Accidit autem ut occurreret Absalom servis David, sedens mulo : cumque ingressus fuisset mulus subter condensam quercum et magnam, adh\u00e6sit caput ejus quercui : et illo suspenso inter c\u00e6lum et terram, mulus cui insederat, pertransivit. "
+        },
+        {
+          "chapter": 18,
+          "verse": 10,
+          "name": "II Samuelis 18:10",
+          "text": "Vidit autem hoc quispiam, et nuntiavit Joab, dicens : Vidi Absalom pendere de quercu. "
+        },
+        {
+          "chapter": 18,
+          "verse": 11,
+          "name": "II Samuelis 18:11",
+          "text": "Et ait Joab viro qui nuntiaverat ei : Si vidisti, quare non confodisti eum cum terra, et ego dedissem tibi decem argenti siclos, et unum balteum ? "
+        },
+        {
+          "chapter": 18,
+          "verse": 12,
+          "name": "II Samuelis 18:12",
+          "text": "Qui dixit ad Joab : Si appenderes in manibus meis mille argenteos, nequaquam mitterem manum meam in filium regis : audientibus enim nobis pr\u00e6cepit rex tibi, et Abisai, et Ethai, dicens : Custodite mihi puerum Absalom. "
+        },
+        {
+          "chapter": 18,
+          "verse": 13,
+          "name": "II Samuelis 18:13",
+          "text": "Sed etsi fecissem contra animam meam audacter, nequaquam hoc regem latere potuisset, et tu stares ex adverso ? "
+        },
+        {
+          "chapter": 18,
+          "verse": 14,
+          "name": "II Samuelis 18:14",
+          "text": "Et ait Joab : Non sicut tu vis, sed aggrediar eum coram te. Tulit ergo tres lanceas in manu sua, et infixit eas in corde Absalom : cumque adhuc palpitaret h\u00e6rens in quercu, "
+        },
+        {
+          "chapter": 18,
+          "verse": 15,
+          "name": "II Samuelis 18:15",
+          "text": "cucurrerunt decem juvenes armigeri Joab, et percutientes interfecerunt eum. "
+        },
+        {
+          "chapter": 18,
+          "verse": 16,
+          "name": "II Samuelis 18:16",
+          "text": "Cecinit autem Joab buccina, et retinuit populum, ne persequeretur fugientem Isra\u00ebl, volens parcere multitudini. "
+        },
+        {
+          "chapter": 18,
+          "verse": 17,
+          "name": "II Samuelis 18:17",
+          "text": "Et tulerunt Absalom, et projecerunt eum in saltu, in foveam grandem, et comportaverunt super eum acervum lapidum magnum nimis : omnis autem Isra\u00ebl fugit in tabernacula sua. "
+        },
+        {
+          "chapter": 18,
+          "verse": 18,
+          "name": "II Samuelis 18:18",
+          "text": "Porro Absalom erexerat sibi, cum adhuc viveret, titulum qui est in Valle regis : dixerat enim : Non habeo filium, et hoc erit monimentum nominis mei. Vocavitque titulum nomine suo, et appellatur Manus Absalom, usque ad hanc diem.  "
+        },
+        {
+          "chapter": 18,
+          "verse": 19,
+          "name": "II Samuelis 18:19",
+          "text": " Achimaas autem filius Sadoc, ait : Curram, et nuntiabo regi quia judicium fecerit ei Dominus de manu inimicorum ejus. "
+        },
+        {
+          "chapter": 18,
+          "verse": 20,
+          "name": "II Samuelis 18:20",
+          "text": "Ad quem Joab dixit : Non eris nuntius in hac die, sed nuntiabis in alia : hodie nolo te nuntiare : filius enim regis est mortuus. "
+        },
+        {
+          "chapter": 18,
+          "verse": 21,
+          "name": "II Samuelis 18:21",
+          "text": "Et ait Joab Chusi : Vade, et nuntia regi qu\u00e6 vidisti. Adoravit Chusi Joab, et cucurrit. "
+        },
+        {
+          "chapter": 18,
+          "verse": 22,
+          "name": "II Samuelis 18:22",
+          "text": "Rursus autem Achimaas filius Sadoc dixit ad Joab : Quid impedit si etiam ego curram post Chusi ? Dixitque ei Joab : Quid vis currere, fili mi ? non eris boni nuntii bajulus. "
+        },
+        {
+          "chapter": 18,
+          "verse": 23,
+          "name": "II Samuelis 18:23",
+          "text": "Qui respondit : Quid enim si cucurrero ? Et ait ei : Curre. Currens ergo Achimaas per viam compendii, transivit Chusi. "
+        },
+        {
+          "chapter": 18,
+          "verse": 24,
+          "name": "II Samuelis 18:24",
+          "text": "David autem sedebat inter duas portas : speculator vero, qui erat in fastigio port\u00e6 super murum, elevans oculos, vidit hominem currentem solum. "
+        },
+        {
+          "chapter": 18,
+          "verse": 25,
+          "name": "II Samuelis 18:25",
+          "text": "Et exclamans indicavit regi : dixitque rex : Si solus est, bonus est nuntius in ore ejus. Properante autem illo, et accedente propius, "
+        },
+        {
+          "chapter": 18,
+          "verse": 26,
+          "name": "II Samuelis 18:26",
+          "text": "vidit speculator hominem alterum currentem, et vociferans in culmine, ait : Apparet mihi alter homo currens solus. Dixitque rex : Et iste bonus est nuntius. "
+        },
+        {
+          "chapter": 18,
+          "verse": 27,
+          "name": "II Samuelis 18:27",
+          "text": "Speculator autem : Contemplor, ait, cursum prioris, quasi cursum Achimaas filii Sadoc. Et ait rex : Vir bonus est, et nuntium portans bonum venit. "
+        },
+        {
+          "chapter": 18,
+          "verse": 28,
+          "name": "II Samuelis 18:28",
+          "text": "Clamans autem Achimaas, dixit ad regem : Salve rex. Et adorans regem coram eo pronus in terram, ait : Benedictus Dominus Deus tuus, qui conclusit homines qui levaverunt manus suas contra dominum meum regem. "
+        },
+        {
+          "chapter": 18,
+          "verse": 29,
+          "name": "II Samuelis 18:29",
+          "text": "Et ait rex : Estne pax puero Absalom ? Dixitque Achimaas : Vidi tumultum magnum cum mitteret Joab servus tuus, o rex, me servum tuum : nescio aliud. "
+        },
+        {
+          "chapter": 18,
+          "verse": 30,
+          "name": "II Samuelis 18:30",
+          "text": "Ad quem rex : Transi, ait, et sta hic. Cumque ille transisset, et staret, "
+        },
+        {
+          "chapter": 18,
+          "verse": 31,
+          "name": "II Samuelis 18:31",
+          "text": "apparuit Chusi : et veniens ait : Bonum apporto nuntium, domine mi rex : judicavit enim pro te Dominus hodie de manu omnium qui surrexerunt contra te.  "
+        },
+        {
+          "chapter": 18,
+          "verse": 32,
+          "name": "II Samuelis 18:32",
+          "text": " Dixit autem rex ad Chusi : Estne pax puero Absalom ? Cui respondens Chusi : Fiant, inquit, sicut puer, inimici domini mei regis, et universi qui consurgunt adversus eum in malum. "
+        },
+        {
+          "chapter": 18,
+          "verse": 33,
+          "name": "II Samuelis 18:33",
+          "text": "Contristatus itaque rex, ascendit c\u0153naculum port\u00e6, et flevit. Et sic loquebatur, vadens : Fili mi Absalom, Absalom fili mi : quis mihi tribuat ut ego moriar pro te, Absalom fili mi, fili mi Absalom ?   "
+        }
+      ]
+    },
+    {
+      "chapter": 19,
+      "name": "II Samuelis 19",
+      "verses": [
+        {
+          "chapter": 19,
+          "verse": 1,
+          "name": "II Samuelis 19:1",
+          "text": "Nuntiatum est autem Joab quod rex fleret et lugeret filium suum, "
+        },
+        {
+          "chapter": 19,
+          "verse": 2,
+          "name": "II Samuelis 19:2",
+          "text": "et versa est victoria in luctum in die illa omni populo : audivit enim populus in die illa dici : Dolet rex super filio suo. "
+        },
+        {
+          "chapter": 19,
+          "verse": 3,
+          "name": "II Samuelis 19:3",
+          "text": "Et declinavit populus in die illa ingredi civitatem, quomodo declinare solet populus versus et fugiens de pr\u00e6lio. "
+        },
+        {
+          "chapter": 19,
+          "verse": 4,
+          "name": "II Samuelis 19:4",
+          "text": "Porro rex operuit caput suum, et clamabat voce magna : Fili mi Absalom, Absalom fili mi, fili mi. "
+        },
+        {
+          "chapter": 19,
+          "verse": 5,
+          "name": "II Samuelis 19:5",
+          "text": "Ingressus ergo Joab ad regem in domum, dixit : Confudisti hodie vultus omnium servorum tuorum, qui salvam fecerunt animam tuam, et animam filiorum tuorum et filiarum tuarum, et animam uxorum tuarum, et animam concubinarum tuarum. "
+        },
+        {
+          "chapter": 19,
+          "verse": 6,
+          "name": "II Samuelis 19:6",
+          "text": "Diligis odientes te, et odio habes diligentes te : et ostendisti hodie quia non curas de ducibus tuis et de servis tuis : et vere cognovi modo, quia si Absalom viveret, et omnes nos occubuissemus, tunc placeret tibi. "
+        },
+        {
+          "chapter": 19,
+          "verse": 7,
+          "name": "II Samuelis 19:7",
+          "text": "Nunc igitur surge, et procede, et alloquens satisfac servis tuis : juro enim tibi per Dominum quod si non exieris, ne unus quidem remansurus sit tecum nocte hac : et pejus erit hoc tibi quam omnia mala qu\u00e6 venerunt super te ab adolescentia tua usque in pr\u00e6sens.  "
+        },
+        {
+          "chapter": 19,
+          "verse": 8,
+          "name": "II Samuelis 19:8",
+          "text": " Surrexit ergo rex et sedit in porta : et omni populo nuntiatum est quod rex sederet in porta. Venitque universa multitudo coram rege : Isra\u00ebl autem fugit in tabernacula sua. "
+        },
+        {
+          "chapter": 19,
+          "verse": 9,
+          "name": "II Samuelis 19:9",
+          "text": "Omnis quoque populus certabat in cunctis tribubus Isra\u00ebl, dicens : Rex liberavit nos de manu inimicorum nostrorum ; ipse salvavit nos de manu Philisthinorum : et nunc fugit de terra propter Absalom. "
+        },
+        {
+          "chapter": 19,
+          "verse": 10,
+          "name": "II Samuelis 19:10",
+          "text": "Absalom autem, quem unximus super nos, mortuus est in bello : usquequo siletis, et non reducitis regem ? "
+        },
+        {
+          "chapter": 19,
+          "verse": 11,
+          "name": "II Samuelis 19:11",
+          "text": "Rex vero David misit ad Sadoc et Abiathar sacerdotes, dicens : Loquimini ad majores natu Juda, dicentes : Cur venitis novissimi ad reducendum regem in domum suam ? (Sermo autem omnis Isra\u00ebl pervenerat ad regem in domo ejus.) "
+        },
+        {
+          "chapter": 19,
+          "verse": 12,
+          "name": "II Samuelis 19:12",
+          "text": "Fratres mei vos, os meum, et caro mea vos, quare novissimi reducitis regem ? "
+        },
+        {
+          "chapter": 19,
+          "verse": 13,
+          "name": "II Samuelis 19:13",
+          "text": "Et Amas\u00e6 dicite : Nonne os meum, et caro mea es ? h\u00e6c faciat mihi Deus, et h\u00e6c addat, si non magister militi\u00e6 fueris coram me omni tempore pro Joab.  "
+        },
+        {
+          "chapter": 19,
+          "verse": 14,
+          "name": "II Samuelis 19:14",
+          "text": " Et inclinavit cor omnium virorum Juda quasi viri unius : miseruntque ad regem, dicentes : Revertere tu, et omnes servi tui. "
+        },
+        {
+          "chapter": 19,
+          "verse": 15,
+          "name": "II Samuelis 19:15",
+          "text": "Et reversus est rex, et venit usque ad Jordanem : et omnis Juda venit usque in Galgalam ut occurreret regi, et traduceret eum Jordanem. "
+        },
+        {
+          "chapter": 19,
+          "verse": 16,
+          "name": "II Samuelis 19:16",
+          "text": "Festinavit autem Semei filius Gera filii Jemini de Bahurim, et descendit cum viris Juda in occursum regis David, "
+        },
+        {
+          "chapter": 19,
+          "verse": 17,
+          "name": "II Samuelis 19:17",
+          "text": "cum mille viris de Benjamin, et Siba puer de domo Saul : et quindecim filii ejus, ac viginti servi erant cum eo : et irrumpentes Jordanem, ante regem "
+        },
+        {
+          "chapter": 19,
+          "verse": 18,
+          "name": "II Samuelis 19:18",
+          "text": "transierunt vada, ut traducerent domum regis, et facerent juxta jussionem ejus : Semei autem filius Gera prostratus coram rege, cum jam transisset Jordanem, "
+        },
+        {
+          "chapter": 19,
+          "verse": 19,
+          "name": "II Samuelis 19:19",
+          "text": "dixit ad eum : Ne reputes mihi, domine mi, iniquitatem, neque memineris injuriarum servi tui in die qua egressus es, domine mi rex, de Jerusalem, neque ponas, rex, in corde tuo. "
+        },
+        {
+          "chapter": 19,
+          "verse": 20,
+          "name": "II Samuelis 19:20",
+          "text": "Agnosco enim servus tuus peccatum meum : et idcirco hodie primus veni de omni domo Joseph, descendique in occursum domini mei regis. "
+        },
+        {
+          "chapter": 19,
+          "verse": 21,
+          "name": "II Samuelis 19:21",
+          "text": "Respondens vero Abisai filius Sarvi\u00e6, dixit : Numquid pro his verbis non occidetur Semei, quia maledixit christo Domini ? "
+        },
+        {
+          "chapter": 19,
+          "verse": 22,
+          "name": "II Samuelis 19:22",
+          "text": "Et ait David : Quid mihi et vobis, filii Sarvi\u00e6 ? cur efficimini mihi hodie in satan ? ergone hodie interficietur vir in Isra\u00ebl ? an ignoro hodie me factum regem super Isra\u00ebl ? "
+        },
+        {
+          "chapter": 19,
+          "verse": 23,
+          "name": "II Samuelis 19:23",
+          "text": "Et ait rex Semei : Non morieris. Juravitque ei.  "
+        },
+        {
+          "chapter": 19,
+          "verse": 24,
+          "name": "II Samuelis 19:24",
+          "text": " Miphiboseth quoque filius Saul descendit in occursum regis, illotis pedibus et intonsa barba : vestesque suas non laverat a die qua egressus fuerat rex, usque ad diem reversionis ejus in pace. "
+        },
+        {
+          "chapter": 19,
+          "verse": 25,
+          "name": "II Samuelis 19:25",
+          "text": "Cumque Jerusalem occurrisset regi, dixit ei rex : Quare non venisti mecum, Miphiboseth ? "
+        },
+        {
+          "chapter": 19,
+          "verse": 26,
+          "name": "II Samuelis 19:26",
+          "text": "Et respondens ait : Domine mi rex, servus meus contempsit me : dixique ei ego famulus tuus ut sterneret mihi asinum, et ascendens abirem cum rege : claudus enim sum servus tuus. "
+        },
+        {
+          "chapter": 19,
+          "verse": 27,
+          "name": "II Samuelis 19:27",
+          "text": "Insuper et accusavit me servum tuum ad te dominum meum regem : tu autem, domine mi rex, sicut angelus Dei es : fac quod placitum est tibi. "
+        },
+        {
+          "chapter": 19,
+          "verse": 28,
+          "name": "II Samuelis 19:28",
+          "text": "Neque enim fuit domus patris mei, nisi morti obnoxia domino meo regi : tu autem posuisti me servum tuum inter convivas mens\u00e6 tu\u00e6 : quid ergo habeo just\u00e6 querel\u00e6 ? aut quid possum ultra vociferari ad regem ? "
+        },
+        {
+          "chapter": 19,
+          "verse": 29,
+          "name": "II Samuelis 19:29",
+          "text": "Ait ergo ei rex : Quid ultra loqueris ? fixum est quod locutus sum : tu et Siba dividite possessiones. "
+        },
+        {
+          "chapter": 19,
+          "verse": 30,
+          "name": "II Samuelis 19:30",
+          "text": "Responditque Miphiboseth regi : Etiam cuncta accipiat, postquam reversus est dominus meus rex pacifice in domum suam.  "
+        },
+        {
+          "chapter": 19,
+          "verse": 31,
+          "name": "II Samuelis 19:31",
+          "text": " Berzellai quoque Galaadites, descendens de Rogelim, traduxit regem Jordanem, paratus etiam ultra fluvium prosequi eum. "
+        },
+        {
+          "chapter": 19,
+          "verse": 32,
+          "name": "II Samuelis 19:32",
+          "text": "Erat autem Berzellai Galaadites senex valde, id est, octogenarius, et ipse pr\u00e6buit alimenta regi cum moraretur in castris : fuit quippe vir dives nimis. "
+        },
+        {
+          "chapter": 19,
+          "verse": 33,
+          "name": "II Samuelis 19:33",
+          "text": "Dixit itaque rex ad Berzellai : Veni mecum, ut requiescas securus mecum in Jerusalem. "
+        },
+        {
+          "chapter": 19,
+          "verse": 34,
+          "name": "II Samuelis 19:34",
+          "text": "Et ait Berzellai ad regem : Quot sunt dies annorum vit\u00e6 me\u00e6, ut ascendam cum rege in Jerusalem ? "
+        },
+        {
+          "chapter": 19,
+          "verse": 35,
+          "name": "II Samuelis 19:35",
+          "text": "Octogenarius sum hodie : numquid vigent sensus mei ad discernendum suave aut amarum ? aut delectare potest servum tuum cibus et potus ? vel audire possum ultra vocem cantorum atque cantatricum ? quare servus tuus sit oneri domino meo regi ? "
+        },
+        {
+          "chapter": 19,
+          "verse": 36,
+          "name": "II Samuelis 19:36",
+          "text": "Paululum procedam famulus tuus ab Jordane tecum : non indigeo hac vicissitudine, "
+        },
+        {
+          "chapter": 19,
+          "verse": 37,
+          "name": "II Samuelis 19:37",
+          "text": "sed obsecro ut revertar servus tuus, et moriar in civitate mea, et sepeliar juxta sepulchrum patris mei et matris me\u00e6. Est autem servus tuus Chamaam : ipse vadat tecum, domine mi rex, et fac ei quidquid tibi bonum videtur. "
+        },
+        {
+          "chapter": 19,
+          "verse": 38,
+          "name": "II Samuelis 19:38",
+          "text": "Dixit itaque ei rex : Mecum transeat Chamaam, et ego faciam ei quidquid tibi placuerit : et omne quod petieris a me, impetrabis. "
+        },
+        {
+          "chapter": 19,
+          "verse": 39,
+          "name": "II Samuelis 19:39",
+          "text": "Cumque transisset universus populus et rex Jordanem, osculatus est rex Berzellai, et benedixit ei : et ille reversus est in locum suum. "
+        },
+        {
+          "chapter": 19,
+          "verse": 40,
+          "name": "II Samuelis 19:40",
+          "text": "Transivit ergo rex in Galgalam, et Chamaam cum eo.   Omnis autem populus Juda traduxerat regem, et media tantum pars adfuerat de populo Isra\u00ebl. "
+        },
+        {
+          "chapter": 19,
+          "verse": 41,
+          "name": "II Samuelis 19:41",
+          "text": "Itaque omnes viri Isra\u00ebl concurrentes ad regem dixerunt ei : Quare te furati sunt fratres nostri viri Juda, et traduxerunt regem et domum ejus Jordanem, omnesque viros David cum eo ? "
+        },
+        {
+          "chapter": 19,
+          "verse": 42,
+          "name": "II Samuelis 19:42",
+          "text": "Et respondit omnis vir Juda ad viros Isra\u00ebl : Quia mihi propior est rex : cur irasceris super hac re ? numquid comedimus aliquid ex rege, aut munera nobis data sunt ? "
+        },
+        {
+          "chapter": 19,
+          "verse": 43,
+          "name": "II Samuelis 19:43",
+          "text": "Et respondit vir Isra\u00ebl ad viros Juda, et ait : Decem partibus major ego sum apud regem, magisque ad me pertinet David quam ad te : cur fecisti mihi injuriam, et non mihi nuntiatum est priori, ut reducerem regem meum ? Durius autem responderunt viri Juda viris Isra\u00ebl.   "
+        }
+      ]
+    },
+    {
+      "chapter": 20,
+      "name": "II Samuelis 20",
+      "verses": [
+        {
+          "chapter": 20,
+          "verse": 1,
+          "name": "II Samuelis 20:1",
+          "text": "Accidit quoque ut ibi esset vir Belial, nomine Seba, filius Bochri, vir Jemineus : et cecinit buccina, et ait : Non est nobis pars in David, neque h\u00e6reditas in filio Isai : revertere in tabernacula tua, Isra\u00ebl. "
+        },
+        {
+          "chapter": 20,
+          "verse": 2,
+          "name": "II Samuelis 20:2",
+          "text": "Et separatus est omnis Isra\u00ebl a David, secutusque est Seba filium Bochri : viri autem Juda adh\u00e6serunt regi suo a Jordane usque Jerusalem. "
+        },
+        {
+          "chapter": 20,
+          "verse": 3,
+          "name": "II Samuelis 20:3",
+          "text": "Cumque venisset rex in domum suam in Jerusalem, tulit decem mulieres concubinas quas dereliquerat ad custodiendam domum, et tradidit eas in custodiam, alimenta eis pr\u00e6bens : et non est ingressus ad eas, sed erant claus\u00e6 usque in diem mortis su\u00e6 in viduitate viventes. "
+        },
+        {
+          "chapter": 20,
+          "verse": 4,
+          "name": "II Samuelis 20:4",
+          "text": "Dixit autem rex Amas\u00e6 : Convoca mihi omnes viros Juda in diem tertium, et tu adesto pr\u00e6sens. "
+        },
+        {
+          "chapter": 20,
+          "verse": 5,
+          "name": "II Samuelis 20:5",
+          "text": "Abiit ergo Amasa ut convocaret Judam, et moratus est extra placitum quod ei constituerat rex. "
+        },
+        {
+          "chapter": 20,
+          "verse": 6,
+          "name": "II Samuelis 20:6",
+          "text": "Ait autem David ad Abisai : Nunc magis afflicturus est nos Seba filius Bochri quam Absalom : tolle igitur servos domini tui, et persequere eum, ne forte inveniat civitates munitas, et effugiat nos. "
+        },
+        {
+          "chapter": 20,
+          "verse": 7,
+          "name": "II Samuelis 20:7",
+          "text": "Egressi sunt ergo cum eo viri Joab, Cerethi quoque et Phelethi : et omnes robusti exierunt de Jerusalem ad persequendum Seba filium Bochri. "
+        },
+        {
+          "chapter": 20,
+          "verse": 8,
+          "name": "II Samuelis 20:8",
+          "text": "Cumque illi essent juxta lapidem grandem qui est in Gabaon, Amasa veniens occurrit eis. Porro Joab vestitus erat tunica stricta ad mensuram habitus sui, et desuper accinctus gladio dependente usque ad ilia, in vagina, qui fabricatus levi motu egredi poterat, et percutere. "
+        },
+        {
+          "chapter": 20,
+          "verse": 9,
+          "name": "II Samuelis 20:9",
+          "text": "Dixit itaque Joab ad Amasam : Salve mi frater. Et tenuit manu dextera mentum Amas\u00e6, quasi osculans eum. "
+        },
+        {
+          "chapter": 20,
+          "verse": 10,
+          "name": "II Samuelis 20:10",
+          "text": "Porro Amasa non observavit gladium quem habebat Joab : qui percussit eum in latere, et effudit intestina ejus in terram, nec secundum vulnus apposuit : et mortuus est. Joab autem, et Abisai frater ejus, persecuti sunt Seba filium Bochri. "
+        },
+        {
+          "chapter": 20,
+          "verse": 11,
+          "name": "II Samuelis 20:11",
+          "text": "Interea quidam viri, cum stetissent juxta cadaver Amas\u00e6, de sociis Joab, dixerunt : Ecce qui esse voluit pro Joab comes David. "
+        },
+        {
+          "chapter": 20,
+          "verse": 12,
+          "name": "II Samuelis 20:12",
+          "text": "Amasa autem conspersus sanguine jacebat in media via. Vidit hoc quidam vir, quod subsisteret omnis populus ad videndum eum, et amovit Amasam de via in agrum, operuitque eum vestimento, ne subsisterent transeuntes propter eum.  "
+        },
+        {
+          "chapter": 20,
+          "verse": 13,
+          "name": "II Samuelis 20:13",
+          "text": " Amoto ergo illo de via, transibat omnis vir sequens Joab ad persequendum Seba filium Bochri. "
+        },
+        {
+          "chapter": 20,
+          "verse": 14,
+          "name": "II Samuelis 20:14",
+          "text": "Porro ille transierat per omnes tribus Isra\u00ebl in Abelam et Bethmaacha : omnesque viri electi congregati fuerant ad eum. "
+        },
+        {
+          "chapter": 20,
+          "verse": 15,
+          "name": "II Samuelis 20:15",
+          "text": "Venerunt itaque, et oppugnabant eum in Abela et in Bethmaacha, et circumdederunt munitionibus civitatem, et obsessa est urbs : omnis autem turba qu\u00e6 erat cum Joab, moliebatur destruere muros. "
+        },
+        {
+          "chapter": 20,
+          "verse": 16,
+          "name": "II Samuelis 20:16",
+          "text": "Et exclamavit mulier sapiens de civitate : Audite, audite : dicite Joab : Appropinqua huc, et loquar tecum. "
+        },
+        {
+          "chapter": 20,
+          "verse": 17,
+          "name": "II Samuelis 20:17",
+          "text": "Qui cum accessisset ad eam, ait illi : Tu es Joab ? Et ille respondit : Ego. Ad quem sic locuta est : Audi sermones ancill\u00e6 tu\u00e6. Qui respondit : Audio. "
+        },
+        {
+          "chapter": 20,
+          "verse": 18,
+          "name": "II Samuelis 20:18",
+          "text": "Rursumque illa : Sermo, inquit, dicebatur in veteri proverbio : Qui interrogant, interrogent in Abela : et sic perficiebant. "
+        },
+        {
+          "chapter": 20,
+          "verse": 19,
+          "name": "II Samuelis 20:19",
+          "text": "Nonne ego sum qu\u00e6 respondeo veritatem in Isra\u00ebl, et tu qu\u00e6ris subvertere civitatem et evertere matrem in Isra\u00ebl ? quare pr\u00e6cipitas h\u00e6reditatem Domini ? "
+        },
+        {
+          "chapter": 20,
+          "verse": 20,
+          "name": "II Samuelis 20:20",
+          "text": "Respondensque Joab, ait : Absit, absit hoc a me : non pr\u00e6cipito, neque demolior. "
+        },
+        {
+          "chapter": 20,
+          "verse": 21,
+          "name": "II Samuelis 20:21",
+          "text": "Non sic se habet res, sed homo de monte Ephraim, Seba filius Bochri cognomine, levavit manum suam contra regem David : tradite illum solum, et recedemus a civitate. Et ait mulier ad Joab : Ecce caput ejus mittetur ad te per murum. "
+        },
+        {
+          "chapter": 20,
+          "verse": 22,
+          "name": "II Samuelis 20:22",
+          "text": "Ingressa est ergo ad omnem populum, et locuta est eis sapienter : qui abscissum caput Seba filii Bochri projecerunt ad Joab. Et ille cecinit tuba, et recesserunt ab urbe, unusquisque in tabernacula sua : Joab autem reversus est Jerusalem ad regem. "
+        },
+        {
+          "chapter": 20,
+          "verse": 23,
+          "name": "II Samuelis 20:23",
+          "text": "Fuit ergo Joab super omnem exercitum Isra\u00ebl : Banaias autem filius Jojad\u00e6 super Cereth\u00e6os et Pheleth\u00e6os : "
+        },
+        {
+          "chapter": 20,
+          "verse": 24,
+          "name": "II Samuelis 20:24",
+          "text": "Aduram vero super tributa : porro Josaphat filius Ahilud, a commentariis : "
+        },
+        {
+          "chapter": 20,
+          "verse": 25,
+          "name": "II Samuelis 20:25",
+          "text": "Siva autem, scriba : Sadoc vero et Abiathar, sacerdotes. "
+        },
+        {
+          "chapter": 20,
+          "verse": 26,
+          "name": "II Samuelis 20:26",
+          "text": "Ira autem Jairites erat sacerdos David.   "
+        }
+      ]
+    },
+    {
+      "chapter": 21,
+      "name": "II Samuelis 21",
+      "verses": [
+        {
+          "chapter": 21,
+          "verse": 1,
+          "name": "II Samuelis 21:1",
+          "text": "Facta est quoque fames in diebus David tribus annis jugiter : et consuluit David oraculum Domini. Dixitque Dominus : Propter Saul, et domum ejus sanguinum, quia occidit Gabaonitas. "
+        },
+        {
+          "chapter": 21,
+          "verse": 2,
+          "name": "II Samuelis 21:2",
+          "text": "Vocatis ergo Gabaonitis rex, dixit ad eos (porro Gabaonit\u00e6 non erant de filiis Isra\u00ebl, sed reliqui\u00e6 Amorrh\u00e6orum : filii quippe Isra\u00ebl juraverant eis, et voluit Saul percutere eos zelo, quasi pro filiis Isra\u00ebl et Juda), "
+        },
+        {
+          "chapter": 21,
+          "verse": 3,
+          "name": "II Samuelis 21:3",
+          "text": "dixit ergo David ad Gabaonitas : Quid faciam vobis ? et quod erit vestri piaculum, ut benedicatis h\u00e6reditati Domini ? "
+        },
+        {
+          "chapter": 21,
+          "verse": 4,
+          "name": "II Samuelis 21:4",
+          "text": "Dixeruntque ei Gabaonit\u00e6 : Non est nobis super argento et auro qu\u00e6stio, sed contra Saul, et contra domum ejus : neque volumus ut interficiatur homo de Isra\u00ebl. Ad quos rex ait : Quid ergo vultis ut faciam vobis ? "
+        },
+        {
+          "chapter": 21,
+          "verse": 5,
+          "name": "II Samuelis 21:5",
+          "text": "Qui dixerunt regi : Virum qui attrivit nos et oppressit inique, ita delere debemus, ut ne unus quidem residuus sit de stirpe ejus in cunctis finibus Isra\u00ebl. "
+        },
+        {
+          "chapter": 21,
+          "verse": 6,
+          "name": "II Samuelis 21:6",
+          "text": "Dentur nobis septem viri de filiis ejus, ut crucifigamus eos Domino in Gabaa Saul, quondam electi Domini. Et ait rex : Ego dabo. "
+        },
+        {
+          "chapter": 21,
+          "verse": 7,
+          "name": "II Samuelis 21:7",
+          "text": "Pepercitque rex Miphiboseth filio Jonath\u00e6 filii Saul, propter jusjurandum Domini quod fuerat inter David et inter Jonathan filium Saul. "
+        },
+        {
+          "chapter": 21,
+          "verse": 8,
+          "name": "II Samuelis 21:8",
+          "text": "Tulit itaque rex duos filios Respha fili\u00e6 Aja quos peperit Sauli, Armoni, et Miphiboseth : et quinque filios Michol fili\u00e6 Saul quos genuerat Hadrieli filio Berzellai, qui fuit de Molathi, "
+        },
+        {
+          "chapter": 21,
+          "verse": 9,
+          "name": "II Samuelis 21:9",
+          "text": "et dedit eos in manus Gabaonitarum : qui crucifixerunt eos in monte coram Domino : et ceciderunt hi septem simul occisi in diebus messis primis, incipiente messione hordei. "
+        },
+        {
+          "chapter": 21,
+          "verse": 10,
+          "name": "II Samuelis 21:10",
+          "text": "Tollens autem Respha filia Aja cilicium, substravit sibi supra petram ab initio messis, donec stillaret aqua super eos de c\u00e6lo : et non dimisit aves lacerare eos per diem, neque bestias per noctem. "
+        },
+        {
+          "chapter": 21,
+          "verse": 11,
+          "name": "II Samuelis 21:11",
+          "text": "Et nuntiata sunt David qu\u00e6 fecerat Respha filia Aja, concubina Saul. "
+        },
+        {
+          "chapter": 21,
+          "verse": 12,
+          "name": "II Samuelis 21:12",
+          "text": "Et abiit David, et tulit ossa Saul, et ossa Jonath\u00e6 filii ejus, a viris Jabes Galaad, qui furati fuerant ea de platea Bethsan in qua suspenderant eos Philisthiim cum interfecissent Saul in Gelbo\u00eb : "
+        },
+        {
+          "chapter": 21,
+          "verse": 13,
+          "name": "II Samuelis 21:13",
+          "text": "et asportavit inde ossa Saul, et ossa Jonath\u00e6 filii ejus : et colligentes ossa eorum qui affixi fuerant, "
+        },
+        {
+          "chapter": 21,
+          "verse": 14,
+          "name": "II Samuelis 21:14",
+          "text": "sepelierunt ea cum ossibus Saul et Jonath\u00e6 filii ejus in terra Benjamin, in latere, in sepulchro Cis patris ejus : feceruntque omnia qu\u00e6 pr\u00e6ceperat rex, et repropitiatus est Deus terr\u00e6 post h\u00e6c.  "
+        },
+        {
+          "chapter": 21,
+          "verse": 15,
+          "name": "II Samuelis 21:15",
+          "text": " Factum est autem rursum pr\u00e6lium Philisthinorum adversum Isra\u00ebl, et descendit David, et servi ejus cum eo, et pugnabant contra Philisthiim. Deficiente autem David, "
+        },
+        {
+          "chapter": 21,
+          "verse": 16,
+          "name": "II Samuelis 21:16",
+          "text": "Jesbibenob, qui fuit de genere Arapha, cujus ferrum hast\u00e6 trecentas uncias appendebat, et accinctus erat ense novo, nisus est percutere David. "
+        },
+        {
+          "chapter": 21,
+          "verse": 17,
+          "name": "II Samuelis 21:17",
+          "text": "Pr\u00e6sidioque ei fuit Abisai filius Sarvi\u00e6, et percussum Philisth\u00e6um interfecit. Tunc juraverunt viri David, dicentes : Jam non egredieris nobiscum in bellum, ne extinguas lucernam Isra\u00ebl. "
+        },
+        {
+          "chapter": 21,
+          "verse": 18,
+          "name": "II Samuelis 21:18",
+          "text": "Secundum quoque bellum fuit in Gob contra Philisth\u00e6os : tunc percussit Sobochai de Husati, Saph de stirpe Arapha de genere gigantum. "
+        },
+        {
+          "chapter": 21,
+          "verse": 19,
+          "name": "II Samuelis 21:19",
+          "text": "Tertium quoque fuit bellum in Gob contra Philisth\u00e6os, in quo percussit Adeodatus filius Saltus polymitarius Bethlehemites Goliath Geth\u00e6um, cujus hastile hast\u00e6 erat quasi liciatorium texentium. "
+        },
+        {
+          "chapter": 21,
+          "verse": 20,
+          "name": "II Samuelis 21:20",
+          "text": "Quartum bellum fuit in Geth : in quo vir fuit excelsus, qui senos in manibus pedibusque habebat digitos, id est, viginti quatuor : et erat de origine Arapha. "
+        },
+        {
+          "chapter": 21,
+          "verse": 21,
+          "name": "II Samuelis 21:21",
+          "text": "Et blasphemavit Isra\u00ebl : percussit autem eum Jonathan filius Samaa fratris David. "
+        },
+        {
+          "chapter": 21,
+          "verse": 22,
+          "name": "II Samuelis 21:22",
+          "text": "Hi quatuor nati sunt de Arapha in Geth, et ceciderunt in manu David et servorum ejus.   "
+        }
+      ]
+    },
+    {
+      "chapter": 22,
+      "name": "II Samuelis 22",
+      "verses": [
+        {
+          "chapter": 22,
+          "verse": 1,
+          "name": "II Samuelis 22:1",
+          "text": "Locutus est autem David Domino verba carminis hujus in die qua liberavit eum Dominus de manu omnium inimicorum suorum, et de manu Saul. "
+        },
+        {
+          "chapter": 22,
+          "verse": 2,
+          "name": "II Samuelis 22:2",
+          "text": "Et ait :   Dominus petra mea, et robur meum, et salvator meus. "
+        },
+        {
+          "chapter": 22,
+          "verse": 3,
+          "name": "II Samuelis 22:3",
+          "text": " Deus fortis meus : sperabo in eum ;  scutum meum, et cornu salutis me\u00e6 :  elevator meus, et refugium meum ;  salvator meus : de iniquitate liberabis me. "
+        },
+        {
+          "chapter": 22,
+          "verse": 4,
+          "name": "II Samuelis 22:4",
+          "text": " Laudabilem invocabo Dominum,  et ab inimicis meis salvus ero. "
+        },
+        {
+          "chapter": 22,
+          "verse": 5,
+          "name": "II Samuelis 22:5",
+          "text": " Quia circumdederunt me contritiones mortis :  torrentes Belial terruerunt me. "
+        },
+        {
+          "chapter": 22,
+          "verse": 6,
+          "name": "II Samuelis 22:6",
+          "text": " Funes inferni circumdederunt me :  pr\u00e6venerunt me laquei mortis. "
+        },
+        {
+          "chapter": 22,
+          "verse": 7,
+          "name": "II Samuelis 22:7",
+          "text": " In tribulatione mea invocabo Dominum,  et ad Deum meum clamabo :  et exaudiet de templo suo vocem meam,  et clamor meus veniet ad aures ejus. "
+        },
+        {
+          "chapter": 22,
+          "verse": 8,
+          "name": "II Samuelis 22:8",
+          "text": " Commota est et contremuit terra ;  fundamenta montium concussa sunt, et conquassata :  quoniam iratus est eis. "
+        },
+        {
+          "chapter": 22,
+          "verse": 9,
+          "name": "II Samuelis 22:9",
+          "text": " Ascendit fumus de naribus ejus,  et ignis de ore ejus vorabit :  carbones succensi sunt ab eo. "
+        },
+        {
+          "chapter": 22,
+          "verse": 10,
+          "name": "II Samuelis 22:10",
+          "text": " Inclinavit c\u00e6los, et descendit :  et caligo sub pedibus ejus. "
+        },
+        {
+          "chapter": 22,
+          "verse": 11,
+          "name": "II Samuelis 22:11",
+          "text": " Et ascendit super cherubim, et volavit :  et lapsus est super pennas venti. "
+        },
+        {
+          "chapter": 22,
+          "verse": 12,
+          "name": "II Samuelis 22:12",
+          "text": " Posuit tenebras in circuitu suo latibulum,  cribrans aquas de nubibus c\u00e6lorum. "
+        },
+        {
+          "chapter": 22,
+          "verse": 13,
+          "name": "II Samuelis 22:13",
+          "text": " Pr\u00e6 fulgore in conspectu ejus,  succensi sunt carbones ignis. "
+        },
+        {
+          "chapter": 22,
+          "verse": 14,
+          "name": "II Samuelis 22:14",
+          "text": " Tonabit de c\u00e6lo Dominus,  et excelsus dabit vocem suam. "
+        },
+        {
+          "chapter": 22,
+          "verse": 15,
+          "name": "II Samuelis 22:15",
+          "text": " Misit sagittas et dissipavit eos ;  fulgur, et consumpsit eos. "
+        },
+        {
+          "chapter": 22,
+          "verse": 16,
+          "name": "II Samuelis 22:16",
+          "text": " Et apparuerunt effusiones maris,  et revelata sunt fundamenta orbis  ab increpatione Domini,  ab inspiratione spiritus furoris ejus. "
+        },
+        {
+          "chapter": 22,
+          "verse": 17,
+          "name": "II Samuelis 22:17",
+          "text": " Misit de excelso, et assumpsit me,  et extraxit me de aquis multis. "
+        },
+        {
+          "chapter": 22,
+          "verse": 18,
+          "name": "II Samuelis 22:18",
+          "text": " Liberavit me ab inimico meo potentissimo,  et ab his qui oderant me :  quoniam robustiores me erant. "
+        },
+        {
+          "chapter": 22,
+          "verse": 19,
+          "name": "II Samuelis 22:19",
+          "text": " Pr\u00e6venit me in die afflictionis me\u00e6,  et factus est Dominus firmamentum meum. "
+        },
+        {
+          "chapter": 22,
+          "verse": 20,
+          "name": "II Samuelis 22:20",
+          "text": " Et eduxit me in latitudinem :  liberavit me, quia complacui ei. "
+        },
+        {
+          "chapter": 22,
+          "verse": 21,
+          "name": "II Samuelis 22:21",
+          "text": " Retribuet mihi Dominus secundum justitiam meam :  et secundum munditiam manuum mearum reddet mihi. "
+        },
+        {
+          "chapter": 22,
+          "verse": 22,
+          "name": "II Samuelis 22:22",
+          "text": " Quia custodivi vias Domini,  et non egi impie a Deo meo. "
+        },
+        {
+          "chapter": 22,
+          "verse": 23,
+          "name": "II Samuelis 22:23",
+          "text": " Omnia enim judicia ejus in conspectu meo,  et pr\u00e6cepta ejus non amovi a me. "
+        },
+        {
+          "chapter": 22,
+          "verse": 24,
+          "name": "II Samuelis 22:24",
+          "text": " Et ero perfectus cum eo,  et custodiam me ab iniquitate mea. "
+        },
+        {
+          "chapter": 22,
+          "verse": 25,
+          "name": "II Samuelis 22:25",
+          "text": " Et restituet mihi Dominus secundum justitiam meam,  et secundum munditiam manuum mearum in conspectu oculorum suorum. "
+        },
+        {
+          "chapter": 22,
+          "verse": 26,
+          "name": "II Samuelis 22:26",
+          "text": " Cum sancto sanctus eris,  et cum robusto perfectus. "
+        },
+        {
+          "chapter": 22,
+          "verse": 27,
+          "name": "II Samuelis 22:27",
+          "text": " Cum electo electus eris,  et cum perverso perverteris. "
+        },
+        {
+          "chapter": 22,
+          "verse": 28,
+          "name": "II Samuelis 22:28",
+          "text": " Et populum pauperem salvum facies :  oculisque tuis excelsos humiliabis. "
+        },
+        {
+          "chapter": 22,
+          "verse": 29,
+          "name": "II Samuelis 22:29",
+          "text": " Quia tu lucerna mea, Domine,  et tu, Domine, illuminabis tenebras meas. "
+        },
+        {
+          "chapter": 22,
+          "verse": 30,
+          "name": "II Samuelis 22:30",
+          "text": " In te enim curram accinctus :  in Deo meo transiliam murum. "
+        },
+        {
+          "chapter": 22,
+          "verse": 31,
+          "name": "II Samuelis 22:31",
+          "text": " Deus, immaculata via ejus ;  eloquium Domini igne examinatum :  scutum est omnium sperantium in se. "
+        },
+        {
+          "chapter": 22,
+          "verse": 32,
+          "name": "II Samuelis 22:32",
+          "text": " Quis est Deus pr\u00e6ter Dominum,  et quis fortis pr\u00e6ter Deum nostrum ? "
+        },
+        {
+          "chapter": 22,
+          "verse": 33,
+          "name": "II Samuelis 22:33",
+          "text": " Deus qui accinxit me fortitudine,  et complanavit perfectam viam meam. "
+        },
+        {
+          "chapter": 22,
+          "verse": 34,
+          "name": "II Samuelis 22:34",
+          "text": " Co\u00e6quans pedes meos cervis,  et super excelsa mea statuens me ; "
+        },
+        {
+          "chapter": 22,
+          "verse": 35,
+          "name": "II Samuelis 22:35",
+          "text": " docens manus meas ad pr\u00e6lium,  et componens quasi arcum \u00e6reum brachia mea. "
+        },
+        {
+          "chapter": 22,
+          "verse": 36,
+          "name": "II Samuelis 22:36",
+          "text": " Dedisti mihi clypeum salutis tu\u00e6,  et mansuetudo tua multiplicavit me. "
+        },
+        {
+          "chapter": 22,
+          "verse": 37,
+          "name": "II Samuelis 22:37",
+          "text": " Dilatabis gressus meos subtus me,  et non deficient tali mei. "
+        },
+        {
+          "chapter": 22,
+          "verse": 38,
+          "name": "II Samuelis 22:38",
+          "text": " Persequar inimicos meos, et conteram,  et non convertar donec consumam eos. "
+        },
+        {
+          "chapter": 22,
+          "verse": 39,
+          "name": "II Samuelis 22:39",
+          "text": " Consumam eos et confringam, ut non consurgant :  cadent sub pedibus meis. "
+        },
+        {
+          "chapter": 22,
+          "verse": 40,
+          "name": "II Samuelis 22:40",
+          "text": " Accinxisti me fortitudine ad pr\u00e6lium :  incurvasti resistentes mihi subtus me. "
+        },
+        {
+          "chapter": 22,
+          "verse": 41,
+          "name": "II Samuelis 22:41",
+          "text": " Inimicos meos dedisti mihi dorsum ;  odientes me, et disperdam eos. "
+        },
+        {
+          "chapter": 22,
+          "verse": 42,
+          "name": "II Samuelis 22:42",
+          "text": " Clamabunt, et non erit qui salvet ;  ad Dominum, et non exaudiet eos. "
+        },
+        {
+          "chapter": 22,
+          "verse": 43,
+          "name": "II Samuelis 22:43",
+          "text": " Delebo eos ut pulverem terr\u00e6 ;  quasi lutum platearum comminuam eos atque confringam. "
+        },
+        {
+          "chapter": 22,
+          "verse": 44,
+          "name": "II Samuelis 22:44",
+          "text": " Salvabis me a contradictionibus populi mei ;  custodies me in caput gentium :  populus quem ignoro serviet mihi. "
+        },
+        {
+          "chapter": 22,
+          "verse": 45,
+          "name": "II Samuelis 22:45",
+          "text": " Filii alieni resistent mihi ;  auditu auris obedient mihi. "
+        },
+        {
+          "chapter": 22,
+          "verse": 46,
+          "name": "II Samuelis 22:46",
+          "text": " Filii alieni defluxerunt,  et contrahentur in angustiis suis. "
+        },
+        {
+          "chapter": 22,
+          "verse": 47,
+          "name": "II Samuelis 22:47",
+          "text": " Vivit Dominus, et benedictus Deus meus,  et exaltabitur Deus fortis salutis me\u00e6. "
+        },
+        {
+          "chapter": 22,
+          "verse": 48,
+          "name": "II Samuelis 22:48",
+          "text": " Deus qui das vindictas mihi,  et dejicis populos sub me. "
+        },
+        {
+          "chapter": 22,
+          "verse": 49,
+          "name": "II Samuelis 22:49",
+          "text": " Qui educis me ab inimicis meis,  et a resistentibus mihi elevas me :  a viro iniquo liberabis me. "
+        },
+        {
+          "chapter": 22,
+          "verse": 50,
+          "name": "II Samuelis 22:50",
+          "text": " Propterea confitebor tibi, Domine, in gentibus,  et nomini tuo cantabo : "
+        },
+        {
+          "chapter": 22,
+          "verse": 51,
+          "name": "II Samuelis 22:51",
+          "text": " magnificans salutes regis sui,  et faciens misericordiam christo suo David,  et semini ejus in sempiternum.  "
+        }
+      ]
+    },
+    {
+      "chapter": 23,
+      "name": "II Samuelis 23",
+      "verses": [
+        {
+          "chapter": 23,
+          "verse": 1,
+          "name": "II Samuelis 23:1",
+          "text": "H\u00e6c autem sunt verba David novissima. Dixit David filius Isai :   Dixit vir, cui constitutum est de christo Dei Jacob,  egregius psaltes Isra\u00ebl : "
+        },
+        {
+          "chapter": 23,
+          "verse": 2,
+          "name": "II Samuelis 23:2",
+          "text": " Spiritus Domini locutus est per me,  et sermo ejus per linguam meam. "
+        },
+        {
+          "chapter": 23,
+          "verse": 3,
+          "name": "II Samuelis 23:3",
+          "text": " Dixit Deus Isra\u00ebl mihi,  locutus est fortis Isra\u00ebl :  Dominator hominum,  justus dominator in timore Dei, "
+        },
+        {
+          "chapter": 23,
+          "verse": 4,
+          "name": "II Samuelis 23:4",
+          "text": " sicut lux auror\u00e6, oriente sole,  mane absque nubibus rutilat :  et sicut pluviis germinat herba de terra. "
+        },
+        {
+          "chapter": 23,
+          "verse": 5,
+          "name": "II Samuelis 23:5",
+          "text": " Nec tanta est domus mea apud Deum,  ut pactum \u00e6ternum iniret mecum,  firmum in omnibus atque munitum.  Cuncta enim salus mea, et omnis voluntas,  nec est quidquam ex ea quod non germinet. "
+        },
+        {
+          "chapter": 23,
+          "verse": 6,
+          "name": "II Samuelis 23:6",
+          "text": " Pr\u00e6varicatores autem quasi spin\u00e6 evellentur universi,  qu\u00e6 non tolluntur manibus. "
+        },
+        {
+          "chapter": 23,
+          "verse": 7,
+          "name": "II Samuelis 23:7",
+          "text": " Et si quis tangere voluerit eas,  armabitur ferro et ligno lanceato,  igneque succens\u00e6 comburentur usque ad nihilum.  "
+        },
+        {
+          "chapter": 23,
+          "verse": 8,
+          "name": "II Samuelis 23:8",
+          "text": " H\u00e6c nomina fortium David. Sedens in cathedra sapientissimus princeps inter tres, ipse est quasi tenerrimus ligni vermiculus, qui octingentos interfecit impetu uno. "
+        },
+        {
+          "chapter": 23,
+          "verse": 9,
+          "name": "II Samuelis 23:9",
+          "text": "Post hunc, Eleazar filius patrui ejus Ahohites inter tres fortes, qui erant cum David quando exprobraverunt Philisthiim, et congregati sunt illuc in pr\u00e6lium. "
+        },
+        {
+          "chapter": 23,
+          "verse": 10,
+          "name": "II Samuelis 23:10",
+          "text": "Cumque ascendissent viri Isra\u00ebl, ipse stetit et percussit Philisth\u00e6os donec deficeret manus ejus, et obrigesceret cum gladio : fecitque Dominus salutem magnam in die illa : et populus qui fugerat, reversus est ad c\u00e6sorum spolia detrahenda. "
+        },
+        {
+          "chapter": 23,
+          "verse": 11,
+          "name": "II Samuelis 23:11",
+          "text": "Et post hunc, Semma filius Age de Arari. Et congregati sunt Philisthiim in statione : erat quippe ibi ager lente plenus. Cumque fugisset populus a facie Philisthiim, "
+        },
+        {
+          "chapter": 23,
+          "verse": 12,
+          "name": "II Samuelis 23:12",
+          "text": "stetit ille in medio agri, et tuitus est eum, percussitque Philisth\u00e6os : et fecit Dominus salutem magnam.  "
+        },
+        {
+          "chapter": 23,
+          "verse": 13,
+          "name": "II Samuelis 23:13",
+          "text": " Necnon et ante descenderant tres qui erant principes inter triginta, et venerant tempore messis ad David in speluncam Odollam : castra autem Philisthinorum erant posita in Valle gigantum. "
+        },
+        {
+          "chapter": 23,
+          "verse": 14,
+          "name": "II Samuelis 23:14",
+          "text": "Et David erat in pr\u00e6sidio : porro statio Philisthinorum tunc erat in Bethlehem. "
+        },
+        {
+          "chapter": 23,
+          "verse": 15,
+          "name": "II Samuelis 23:15",
+          "text": "Desideravit ergo David, et ait : O si quis mihi daret potum aqu\u00e6 de cisterna qu\u00e6 est in Bethlehem juxta portam ! "
+        },
+        {
+          "chapter": 23,
+          "verse": 16,
+          "name": "II Samuelis 23:16",
+          "text": "Irruperunt ergo tres fortes castra Philisthinorum, et hauserunt aquam de cisterna Bethlehem, qu\u00e6 erat juxta portam, et attulerunt ad David : at ille noluit bibere, sed libavit eam Domino, "
+        },
+        {
+          "chapter": 23,
+          "verse": 17,
+          "name": "II Samuelis 23:17",
+          "text": "dicens : Propitius sit mihi Dominus, ne faciam hoc : num sanguinem hominum istorum qui profecti sunt, et animarum periculum bibam ? Noluit ergo bibere. H\u00e6c fecerunt tres robustissimi. "
+        },
+        {
+          "chapter": 23,
+          "verse": 18,
+          "name": "II Samuelis 23:18",
+          "text": "Abisai quoque frater Joab filius Sarvi\u00e6, princeps erat de tribus : ipse est qui levavit hastam suam contra trecentos, quos interfecit : nominatus in tribus, "
+        },
+        {
+          "chapter": 23,
+          "verse": 19,
+          "name": "II Samuelis 23:19",
+          "text": "et inter tres nobilior, eratque eorum princeps, sed usque ad tres primos non pervenerat. "
+        },
+        {
+          "chapter": 23,
+          "verse": 20,
+          "name": "II Samuelis 23:20",
+          "text": "Et Banaias filius Jojad\u00e6 viri fortissimi, magnorum operum, de Cabseel. Ipse percussit duos leones Moab, et ipse descendit, et percussit leonem in media cisterna in diebus nivis. "
+        },
+        {
+          "chapter": 23,
+          "verse": 21,
+          "name": "II Samuelis 23:21",
+          "text": "Ipse quoque interfecit virum \u00e6gyptium, virum dignum spectaculo, habentem in manu hastam : itaque cum descendisset ad eum in virga, vi extorsit hastam de manu \u00c6gyptii, et interfecit eum hasta sua. "
+        },
+        {
+          "chapter": 23,
+          "verse": 22,
+          "name": "II Samuelis 23:22",
+          "text": "H\u00e6c fecit Banaias filius Jojad\u00e6. "
+        },
+        {
+          "chapter": 23,
+          "verse": 23,
+          "name": "II Samuelis 23:23",
+          "text": "Et ipse nominatus inter tres robustos, qui erant inter triginta nobiliores : verumtamen usque ad tres non pervenerat : fecitque eum sibi David auricularium, a secreto.  "
+        },
+        {
+          "chapter": 23,
+          "verse": 24,
+          "name": "II Samuelis 23:24",
+          "text": " Asa\u00ebl frater Joab inter triginta, Elehanan filius patrui ejus de Bethlehem, "
+        },
+        {
+          "chapter": 23,
+          "verse": 25,
+          "name": "II Samuelis 23:25",
+          "text": "Semma de Harodi, Elica de Harodi, "
+        },
+        {
+          "chapter": 23,
+          "verse": 26,
+          "name": "II Samuelis 23:26",
+          "text": "Heles de Phalti, Hira filius Acces de Thecua, "
+        },
+        {
+          "chapter": 23,
+          "verse": 27,
+          "name": "II Samuelis 23:27",
+          "text": "Abiezer de Anathoth, Mobonnai de Husati, "
+        },
+        {
+          "chapter": 23,
+          "verse": 28,
+          "name": "II Samuelis 23:28",
+          "text": "Selmon Ahohites, Maharai Netophathites, "
+        },
+        {
+          "chapter": 23,
+          "verse": 29,
+          "name": "II Samuelis 23:29",
+          "text": "Heled filius Baana, et ipse Netophathites, Ithai filius Ribai de Gabaath filiorum Benjamin, "
+        },
+        {
+          "chapter": 23,
+          "verse": 30,
+          "name": "II Samuelis 23:30",
+          "text": "Banaia Pharathonites, Heddai de torrente Gaas, "
+        },
+        {
+          "chapter": 23,
+          "verse": 31,
+          "name": "II Samuelis 23:31",
+          "text": "Abialbon Arbathites, Azmaveth de Beromi, "
+        },
+        {
+          "chapter": 23,
+          "verse": 32,
+          "name": "II Samuelis 23:32",
+          "text": "Eliaba de Salaboni. Filii Jassen, Jonathan, "
+        },
+        {
+          "chapter": 23,
+          "verse": 33,
+          "name": "II Samuelis 23:33",
+          "text": "Semma de Orori, Ajam filius Sarar Arorites, "
+        },
+        {
+          "chapter": 23,
+          "verse": 34,
+          "name": "II Samuelis 23:34",
+          "text": "Eliphelet filius Aasbai filii Machati, Eliam filius Achitophel Gelonites, "
+        },
+        {
+          "chapter": 23,
+          "verse": 35,
+          "name": "II Samuelis 23:35",
+          "text": "Hesrai de Carmelo, Pharai de Arbi, "
+        },
+        {
+          "chapter": 23,
+          "verse": 36,
+          "name": "II Samuelis 23:36",
+          "text": "Igaal filius Nathan de Soba, Bonni de Gadi, "
+        },
+        {
+          "chapter": 23,
+          "verse": 37,
+          "name": "II Samuelis 23:37",
+          "text": "Selec de Ammoni, Naharai Berothites armiger Joab filii Sarvi\u00e6, "
+        },
+        {
+          "chapter": 23,
+          "verse": 38,
+          "name": "II Samuelis 23:38",
+          "text": "Ira Jethrites, Gareb et ipse Jethrites, "
+        },
+        {
+          "chapter": 23,
+          "verse": 39,
+          "name": "II Samuelis 23:39",
+          "text": "Urias Heth\u00e6us : omnes triginta septem.   "
+        }
+      ]
+    },
+    {
+      "chapter": 24,
+      "name": "II Samuelis 24",
+      "verses": [
+        {
+          "chapter": 24,
+          "verse": 1,
+          "name": "II Samuelis 24:1",
+          "text": "Et addidit furor Domini irasci contra Isra\u00ebl, commovitque David in eis dicentem : Vade, numera Isra\u00ebl et Judam. "
+        },
+        {
+          "chapter": 24,
+          "verse": 2,
+          "name": "II Samuelis 24:2",
+          "text": "Dixitque rex ad Joab principem exercitus sui : Perambula omnes tribus Isra\u00ebl a Dan usque Bersabee, et numerate populum, ut sciam numerum ejus. "
+        },
+        {
+          "chapter": 24,
+          "verse": 3,
+          "name": "II Samuelis 24:3",
+          "text": "Dixitque Joab regi : Adaugeat Dominus Deus tuus ad populum tuum, quantus nunc est, iterumque centuplicet in conspectu domini mei regis : sed quid sibi dominus meus rex vult in re hujuscemodi ? "
+        },
+        {
+          "chapter": 24,
+          "verse": 4,
+          "name": "II Samuelis 24:4",
+          "text": "Obtinuit autem sermo regis verba Joab et principum exercitus : egressusque est Joab et princeps militum a facie regis, ut numerarent populum Isra\u00ebl. "
+        },
+        {
+          "chapter": 24,
+          "verse": 5,
+          "name": "II Samuelis 24:5",
+          "text": "Cumque pertransissent Jordanem, venerunt in Aro\u00ebr ad dexteram urbis, qu\u00e6 est in valle Gad : "
+        },
+        {
+          "chapter": 24,
+          "verse": 6,
+          "name": "II Samuelis 24:6",
+          "text": "et per Jazer transierunt in Galaad, et in terram inferiorem Hodsi, et venerunt in Dan silvestria. Circumeuntesque juxta Sidonem, "
+        },
+        {
+          "chapter": 24,
+          "verse": 7,
+          "name": "II Samuelis 24:7",
+          "text": "transierunt prope m\u0153nia Tyri, et omnem terram Hev\u00e6i et Chanan\u00e6i, veneruntque ad meridiem Juda in Bersabee : "
+        },
+        {
+          "chapter": 24,
+          "verse": 8,
+          "name": "II Samuelis 24:8",
+          "text": "et lustrata universa terra, affuerunt post novem menses et viginti dies in Jerusalem. "
+        },
+        {
+          "chapter": 24,
+          "verse": 9,
+          "name": "II Samuelis 24:9",
+          "text": "Dedit ergo Joab numerum descriptionis populi regi, et inventa sunt de Isra\u00ebl octingenta millia virorum fortium qui educerent gladium, et de Juda quingenta millia pugnatorum.  "
+        },
+        {
+          "chapter": 24,
+          "verse": 10,
+          "name": "II Samuelis 24:10",
+          "text": " Percussit autem cor David eum, postquam numeratus est populus : et dixit David ad Dominum : Peccavi valde in hoc facto : sed precor, Domine, ut transferas iniquitatem servi tui, quia stulte egi nimis. "
+        },
+        {
+          "chapter": 24,
+          "verse": 11,
+          "name": "II Samuelis 24:11",
+          "text": "Surrexit itaque David mane, et sermo Domini factus est ad Gad prophetam et videntem David, dicens : "
+        },
+        {
+          "chapter": 24,
+          "verse": 12,
+          "name": "II Samuelis 24:12",
+          "text": "Vade, et loquere ad David : H\u00e6c dicit Dominus : Trium tibi datur optio : elige unum quod volueris ex his, ut faciam tibi. "
+        },
+        {
+          "chapter": 24,
+          "verse": 13,
+          "name": "II Samuelis 24:13",
+          "text": "Cumque venisset Gad ad David, nuntiavit ei, dicens : Aut septem annis veniet tibi fames in terra tua : aut tribus mensibus fugies adversarios tuos, et ille te persequentur : aut certe tribus diebus erit pestilentia in terra tua. Nunc ergo delibera, et vide quem respondeam ei qui me misit sermonem. "
+        },
+        {
+          "chapter": 24,
+          "verse": 14,
+          "name": "II Samuelis 24:14",
+          "text": "Dixit autem David ad Gad : Coarctor nimis : sed melius est ut incidam in manus Domini (mult\u00e6 enim misericordi\u00e6 ejus sunt) quam in manus hominum.  "
+        },
+        {
+          "chapter": 24,
+          "verse": 15,
+          "name": "II Samuelis 24:15",
+          "text": " Immisitque Dominus pestilentiam in Isra\u00ebl, de mane usque ad tempus constitutum, et mortui sunt ex populo a Dan usque ad Bersabee septuaginta millia virorum. "
+        },
+        {
+          "chapter": 24,
+          "verse": 16,
+          "name": "II Samuelis 24:16",
+          "text": "Cumque extendisset manum suam angelus Domini super Jerusalem ut disperderet eam, misertus est Dominus super afflictione, et ait angelo percutienti populum : Sufficit : nunc contine manum tuam. Erat autem angelus Domini juxta aream Areuna Jebus\u00e6i. "
+        },
+        {
+          "chapter": 24,
+          "verse": 17,
+          "name": "II Samuelis 24:17",
+          "text": "Dixitque David ad Dominum cum vidisset angelum c\u00e6dentem populum : Ego sum qui peccavi, ego inique egi : isti qui oves sunt, quid fecerunt ? vertatur, obsecro, manus tua contra me, et contra domum patris mei.  "
+        },
+        {
+          "chapter": 24,
+          "verse": 18,
+          "name": "II Samuelis 24:18",
+          "text": " Venit autem Gad ad David in die illa, et dixit ei : Ascende, et constitue altare Domino in area Areuna Jebus\u00e6i. "
+        },
+        {
+          "chapter": 24,
+          "verse": 19,
+          "name": "II Samuelis 24:19",
+          "text": "Et ascendit David juxta sermonem Gad, quem pr\u00e6ceperat ei Dominus. "
+        },
+        {
+          "chapter": 24,
+          "verse": 20,
+          "name": "II Samuelis 24:20",
+          "text": "Conspiciensque Areuna, animadvertit regem et servos ejus transire ad se : "
+        },
+        {
+          "chapter": 24,
+          "verse": 21,
+          "name": "II Samuelis 24:21",
+          "text": "et egressus adoravit regem prono vultu in terram, et ait : Quid caus\u00e6 est ut veniat dominus meus rex ad servum suum ? Cui David ait : Ut emam a te aream, et \u00e6dificem altare Domino, et cesset interfectio qu\u00e6 grassatur in populo. "
+        },
+        {
+          "chapter": 24,
+          "verse": 22,
+          "name": "II Samuelis 24:22",
+          "text": "Et ait Areuna ad David : Accipiat, et offerat dominus meus rex sicut placet ei : habes boves in holocaustum, et plaustrum, et juga boum in usum lignorum. "
+        },
+        {
+          "chapter": 24,
+          "verse": 23,
+          "name": "II Samuelis 24:23",
+          "text": "Omnia dedit Areuna rex regi : dixitque Areuna ad regem : Dominus Deus tuus suscipiat votum tuum. "
+        },
+        {
+          "chapter": 24,
+          "verse": 24,
+          "name": "II Samuelis 24:24",
+          "text": "Cui respondens rex, ait : Nequaquam ut vis, sed emam pretio a te, et non offeram Domino Deo meo holocausta gratuita. Emit ergo David aream, et boves, argenti siclis quinquaginta : "
+        },
+        {
+          "chapter": 24,
+          "verse": 25,
+          "name": "II Samuelis 24:25",
+          "text": "et \u00e6dificavit ibi David altare Domino, et obtulit holocausta et pacifica : et propitiatus est Dominus terr\u00e6, et cohibita est plaga ab Isra\u00ebl.    "
+        }
+      ]
+    }
+  ]
+}
